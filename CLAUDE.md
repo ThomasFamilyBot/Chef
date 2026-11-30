@@ -85,9 +85,9 @@ Read the recipe file first and answer from it. The person may be at the stove an
 
 Why: on 2026-11-23 a tip to "pour the cold milk in first" for an immersion-blender custard did not say the caramel had to be dissolved in the cream first, and the caramel seized in the pan.
 
-## When asked to process the recipe inbox (friends' email / Drive submissions)
+## When asked to process the recipe inbox (friends' email submissions)
 
-Follow `.claude/skills/inbox-processing/SKILL.md`. A scheduled Routine runs it; it can also be run on request.
+Follow `.claude/skills/inbox-processing/SKILL.md`. The ChefBot Inbox Apps Script (`docs/INBOX_API.md`) acknowledges each email and starts the "ChefBot inbox" scheduled task when there is something to do; it can also be run on request. Senders' emails go only through `scripts/inbox.py`.
 
 ## When someone sends a photo of a shopping item ("item photos")
 
@@ -119,7 +119,7 @@ Why: on 2026-11-25 all 168 recipes were regrouped ("one bowl, one moment"). The 
 ## Google identities
 
 - The `google_account` in `data/site.yaml` owns everything in Google: the Drive folders, the Google Docs, the shared shopping-lists sheet and its Apps Script, and the Claude connectors. Any Google setup step is done signed in as this account.
-- The public recipe-submission address (`submission_email` in `data/site.yaml`) is a forwarder only; it owns nothing.
+- The public recipe-submission address (`submission_email` in `data/site.yaml`) owns nothing in Drive. Its Gmail account runs the ChefBot Inbox script (`docs/INBOX_API.md`), so the inbox's acknowledgements, questions and "done" emails come from it. Set that script up signed in as that account, not `google_account`.
 - **Whenever you ask the household to do something in Google, say which account to be signed in as.**
 
 ## Always

@@ -37,6 +37,8 @@ video:
 # --- Google (all optional; see SETUP.md for the add-ons that fill these in)
 google_account: ""               # owns the Drive folders, the Docs, the lists sheet and its Apps Script, and the Claude connectors
 summary_email: ""                # recipe-inbox runs send their summary here
+# inbox_api: the ChefBot Inbox Apps Script web-app URL that watches the submission address (see docs/INBOX_API.md); empty = no email inbox.
+inbox_api: ""
 # submission_email: the public address friends send recipes to (shown on the Send a recipe page). Leave empty to hide the page.
 submission_email: ""
 inbox_folder_url: ""
