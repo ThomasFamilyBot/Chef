@@ -7,7 +7,7 @@
 Do all of this signed in to Google as the account that owns the recipe Docs (`google_account` in `data/site.yaml`).
 
 1. Go to https://script.new. Name the project **ChefBot Docs**.
-2. Delete the sample code, paste the contents of `docs/docs-apps-script.gs`, press Save.
+2. Delete the sample code, paste the contents of `docs/docs-apps-script.gs`, press Save. Claude gives you a link to open it: `https://raw.githubusercontent.com/<repo>/main/docs/docs-apps-script.gs`, with `<repo>` from `data/site.yaml`. That page is the bare script, so select all and copy. (A private repo needs you signed in to GitHub; otherwise Claude puts the script in a Google Doc for you.)
 3. In the left bar, press **+** next to **Services**, pick **Drive API**, press **Add**.
 4. **Deploy → New deployment**. Click the gear next to "Select type" and choose **Web app**. Execute as: **Me**. Who has access: **Anyone**. Press **Deploy** and approve the permissions it asks for (it needs to see and edit Drive files and Docs).
 5. Copy the web app URL and give it to Claude ("the docs API URL is …").
