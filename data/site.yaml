@@ -50,7 +50,7 @@ video:
 google_account: ahinthomas@gmail.com   # owns the Drive folders, the Docs, the lists sheet and its Apps Script, and the Claude connectors
 summary_email: ahinthomas@gmail.com    # recipe-inbox runs send their summary here
 # submission_email: the public address friends send recipes to (shown on the Send a recipe page). Leave empty to hide the page.
-submission_email: ""
+submission_email: "thomasfamilybot+ChefBot@gmail.com"
 inbox_folder_url: https://drive.google.com/drive/folders/1yDhgpXc_rXGO5I7U_QmIm8QRqL62JPo9
 google:
   docs_folder: {name: Converted Recipies, id: 1r7iPvPCANIL6WebFZSeCiCyS0Kr57bdN}   # where Google Doc copies of recipes go
