@@ -31,7 +31,7 @@ lists_api: "https://script.google.com/macros/s/AKfycbz-DRGBlGvj0H4haTfkUzh6SPKe4
 # docs_api: the Apps Script web-app URL that rewrites recipe Google Docs in place (see docs/DOCS_API.md); empty = use the drive-export skill's slower routes.
 docs_api: "https://script.google.com/macros/s/AKfycbyVivAulPxPXbkhBjlvH_RwmeU0N_SD58Y15eSH7qsTiC7zFSQ9jN2iRR1DFuMxcPpV/exec"
 # inbox_api: the ChefBot Inbox Apps Script web-app URL that watches the submission address (see docs/INBOX_API.md); empty = no email inbox.
-inbox_api: ""
+inbox_api: "https://script.google.com/macros/s/AKfycbw4qL9HImYlRaY9MUQ8zXG5_LQTgj2MpumFu9pMJj5apfzS_s_DIYdRX0vW59C7Oqqd/exec"
 
 # --- Ask ChefBot: the Ask page opens a new Claude session with the question typed in (the recommend skill answers it)
 ask:
