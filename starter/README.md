@@ -51,5 +51,5 @@ By hand, the steps are:
 ## Guide doc
 
 "ChefBot: set up your own": https://docs.google.com/document/d/1_RxgX3-mVqsKxdlMdPP7hiZRK2qg7-RdHTTfadEjLz0/edit
-Rendered from `overlay/GETTING_STARTED.md` on 2026-11-17. The Drive connector can't replace a Doc's content,
+Rendered from `overlay/GETTING_STARTED.md` on 2026-11-17; the "Docs that keep themselves up to date" row was added to its extras table in place on 2026-11-30. The Drive connector can't replace a Doc's content,
 so a changed guide means a new Doc (and a new link to hand out) or editing the Doc in place with the Docs connector.
