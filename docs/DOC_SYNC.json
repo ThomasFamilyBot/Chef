@@ -509,6 +509,12 @@
   "pushed": "2026-11-30T21:13:10.324Z",
   "sha": "1b4e58b23ac4fd70c5c3e4f7039d10eb5dfcb8ba463de4590c19f35811fc672b"
  },
+ "lemon-garlic-green-beans": {
+  "doc": "1zb0fp1XfAGw24GyChcWWv_kXndg3kUP3OMsqeSfJOyo",
+  "method": "create",
+  "pushed": "2026-11-30T21:33:19.283Z",
+  "sha": "938675eb9a9bca567a9f52f648b78b63632cefe8e6ce5aba1ad475d8da89c83c"
+ },
  "mango-sorbet": {
   "doc": "1iXhBSxKuxBe6wewNgt_E_K6ZTsmHl6_DaiePY8T_0k0",
   "method": "update",
