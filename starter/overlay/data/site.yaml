@@ -20,6 +20,8 @@ lists:
   - Household
 # lists_api: the Apps Script web-app URL (see docs/SHARED_LISTS.md); empty = each phone keeps its own lists.
 lists_api: ""
+# docs_api: the Apps Script web-app URL that rewrites recipe Google Docs in place (see docs/DOCS_API.md); empty = slower routes.
+docs_api: ""
 
 # --- Ask ChefBot: the Ask page opens a new Claude session with the question typed in (the recommend skill answers it)
 ask:

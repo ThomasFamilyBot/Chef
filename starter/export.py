@@ -32,7 +32,7 @@ SAMPLE_RECIPES = [
 EXCLUDE = [
     "starter/", "recipes/", "README.md", "data/site.yaml", "data/menus.yaml", "data/pairings.yaml",
     "data/items.yaml", "data/shopping_templates/", "site/static/items/", "docs/DOC_MAP.md",
-    "docs/DRIVE_TRASH_LOG.md", "answers/", "data/taste_lenses.yaml",
+    "docs/DRIVE_TRASH_LOG.md", "docs/DOC_SYNC.json", "answers/", "data/taste_lenses.yaml",
     ".github/workflows/starter.yml",
 ]
 # Recipe front-matter keys that point at our Google Drive.
