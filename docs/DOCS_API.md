@@ -34,4 +34,11 @@ To change the script later: edit it, then **Deploy → Manage deployments → ed
 - `docs/DOC_SYNC.json` records, per recipe, which Doc was written and a fingerprint of the page. `--stale` pushes only recipes whose page has changed since, so it is safe to run after every change.
 - A recipe named on the command line that has no Doc yet gets one, in the main recipes folder (or `--folder-id`), and its `drive_doc_id` is written into the recipe file.
 - About 3 seconds per Doc; the whole library takes roughly ten minutes.
-- Untested until the first household sets it up: the web app first asks Drive to convert the page straight over the existing Doc, and if Drive refuses, it copies the content in from a scratch Doc instead. `DOC_SYNC.json` records which method each Doc used.
+- The web app asks Drive to convert the page straight over the existing Doc (`method: update` in `DOC_SYNC.json`). Tested 2026-11-30: same Doc and link; table, bold headings, bullets, links and small fractions all kept. If Drive ever refuses, it copies the content in from a scratch Doc instead (`method: copy`).
+- The first push to a Doc made before this script existed compares the Doc's last edit with when it was created; one touched by hand more than two minutes after it was made is skipped until someone checks it.
+
+## When it doesn't work
+
+- **"Script function not found: doGet" (or doPost):** the deployed version has no ChefBot code. Check the editor's function menu (next to Run and Debug) lists `doPost`; if it shows `myFunction`, paste again and save, then **Deploy → Manage deployments → pencil → Version: New version → Deploy**. A new version can take a few minutes to go live, so try again before changing anything else.
+- **A Google Drive "Page Not Found" page when testing with `curl -X POST -L`:** that is curl, not the web app. Apps Script answers a POST with a redirect that must be followed with GET; `push_docs.py` does that. Test with a plain GET instead: it should answer `{"ok":true,"service":"chefbot-docs"}`.
+- **"forbidden":** this computer's secret doesn't match the web app's. See "What keeps it safe" above.
