@@ -21,6 +21,7 @@ REQUIRED = [
 ]
 ADDONS = [
     ("Google Doc copies of recipes", lambda s: bool(((s.get("google") or {}).get("docs_folder") or {}).get("id"))),
+    ("Google Docs that keep themselves up to date (docs_api; SETUP.md A2)", lambda s: bool(s.get("docs_api"))),
     ("Shared shopping lists (Google Sheet)", lambda s: bool(s.get("lists_api"))),
     ("Recipe inbox: Drive folder", lambda s: bool((s.get("google") or {}).get("inbox_folder_id"))),
     ("Recipe inbox: email address", lambda s: bool(s.get("submission_email"))),

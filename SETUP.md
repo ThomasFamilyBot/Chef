@@ -78,7 +78,7 @@ Set `setup_done: true` in `data/site.yaml`, commit, push. Then list the add-ons 
 
 ## Part 2: add-ons (each optional)
 
-All three need Google connectors turned on in Claude (claude.ai → Settings → Connectors): **Google Drive** for A, B and C, and **Gmail** for C. If a connector is missing, tell them which one to connect and wait. Every Google step is done signed in as `google_account`; say so each time.
+All of them need Google connectors turned on in Claude (claude.ai → Settings → Connectors): **Google Drive** for A, B and C, and **Gmail** for C. If a connector is missing, tell them which one to connect and wait. Every Google step is done signed in as `google_account`; say so each time.
 
 ### A. Google Doc copies of every recipe (5 minutes)
 
@@ -86,7 +86,19 @@ Each recipe also gets a clean, printable Google Doc. The household can edit the 
 
 1. Ask what the Drive folder should be called (default "Recipes"). Create it with the Drive connector if it can create folders; otherwise ask them to make it at drive.google.com (New → New folder), open it, and paste the address from the browser. The folder id is the last part of that address.
 2. Write it to `google.docs_folder` in `data/site.yaml` as `{name: <name>, id: <id>}`.
-3. Export one recipe with the `drive-export` skill, give them the Doc link, and ask if it looks right. Then offer to export the rest.
+3. Export one recipe with the `drive-export` skill, give them the Doc link, and ask if it looks right. Then offer to export the rest. With more than a handful of recipes, offer A2 first: it makes the rest one command.
+
+### A2. Docs that keep themselves up to date (5 minutes, after A)
+
+Without it, every recipe change means re-making its Doc through the chat, one at a time, with a new link each time. With it, one command (`python3 scripts/push_docs.py --stale`) rewrites every out-of-date Doc in place: same links, nothing trashed, and Docs someone edited by hand are left alone. It matters most for changes that touch many recipes. Walk them through `docs/DOCS_API.md`:
+
+1. **Where Claude runs.** On their own computer (Claude desktop app or Claude Code there): nothing extra. In the cloud (Claude Code on the web): also do "Claude in the cloud" in `docs/DOCS_API.md` (two hosts on the network allowlist, and the secret as an environment variable).
+2. **The script.** They open script.new, signed in as `google_account`, name it "ChefBot Docs". Show them the **full contents of `docs/docs-apps-script.gs` in a code block** to copy and paste; they cannot open the repository's files themselves. Before they deploy, have them check the function menu next to Run and Debug lists `doPost`; if it says `myFunction`, the paste was not saved.
+3. **Drive API and deploy.** Services → + → Drive API → Add. Then Deploy → New deployment → gear → Web app; Execute as **Me**; Who has access **Anyone**; Deploy. On "Google hasn't verified this app" they choose **Advanced → Go to ChefBot Docs**: it is their own script. They paste you the Web app URL.
+4. **Check it.** Put the URL in `docs_api` in `data/site.yaml`. A plain fetch of the URL should return `{"ok":true,"service":"chefbot-docs"}`. "Script function not found" means the deployed version has no ChefBot code: wait a few minutes first (a new version is not live straight away), then have them save, and redeploy as a new version (Deploy → Manage deployments → pencil → Version: New version). Don't test with `curl -X POST -L`: Apps Script's redirect breaks it and shows a Drive "Page Not Found".
+5. **Set up and test.** `python3 scripts/push_docs.py --setup`, then `python3 scripts/push_docs.py <one slug>`; give them that Doc's link and ask if it looks right. Then `python3 scripts/push_docs.py --stale`, and commit `docs/DOC_SYNC.json` and `data/site.yaml`.
+
+Explain once: the web-app address is reachable by anyone, but it does nothing without the secret, which lives only where Claude runs (never in the repository), and it only touches Google Docs inside the recipe folders.
 
 ### B. Shared shopping lists (10 minutes)
 

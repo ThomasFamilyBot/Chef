@@ -7,9 +7,9 @@
 Do all of this signed in to Google as the account that owns the recipe Docs (`google_account` in `data/site.yaml`).
 
 1. Go to https://script.new. Name the project **ChefBot Docs**.
-2. Delete the sample code, paste the contents of `docs/docs-apps-script.gs`, press Save. Claude gives you a link to open it: `https://raw.githubusercontent.com/<repo>/main/docs/docs-apps-script.gs`, with `<repo>` from `data/site.yaml`. That page is the bare script, so select all and copy. (A private repo needs you signed in to GitHub; otherwise Claude puts the script in a Google Doc for you.)
+2. Delete the sample code and paste in the script from `docs/docs-apps-script.gs`, then press Save (Cmd+S or Ctrl+S). You can't open that file from your own computer, so Claude shows you the whole script in the chat to copy (or, if this repository is public, gives you a link: `https://raw.githubusercontent.com/<repo>/main/docs/docs-apps-script.gs`, with `<repo>` from `data/site.yaml`). Check it saved: the function menu in the toolbar, next to Run and Debug, should list `doPost`.
 3. In the left bar, press **+** next to **Services**, pick **Drive API**, press **Add**.
-4. **Deploy → New deployment**. Click the gear next to "Select type" and choose **Web app**. Execute as: **Me**. Who has access: **Anyone**. Press **Deploy** and approve the permissions it asks for (it needs to see and edit Drive files and Docs).
+4. **Deploy → New deployment**. Click the gear next to "Select type" and choose **Web app**. Execute as: **Me**. Who has access: **Anyone**. Press **Deploy** and approve the permissions it asks for (it needs to see and edit Drive files and Docs). Google shows "Google hasn't verified this app": choose **Advanced → Go to ChefBot Docs**. It is your own script, so nobody else has verified it.
 5. Copy the web app URL and give it to Claude ("the docs API URL is …").
 
 Claude then puts the URL in `data/site.yaml` as `docs_api` and runs, on the computer:
@@ -19,6 +19,13 @@ python3 scripts/push_docs.py --setup          # hands the web app a secret and t
 python3 scripts/push_docs.py <one-slug>       # test on one recipe, then open that Doc and look at it
 python3 scripts/push_docs.py --stale          # bring every Doc up to date
 ```
+
+### Claude in the cloud (Claude Code on the web)
+
+The steps above assume Claude runs on your own computer, where the secret file stays put. A cloud session starts fresh each time, so two more things, done once:
+
+- **Network.** The cloud environment must be allowed to reach `script.google.com` and `script.googleusercontent.com`. Claude asks to add them; you approve.
+- **The secret.** Right after `--setup`, save the secret as the environment variable `CHEFBOT_DOCS_SECRET` in the environment's settings (Claude says where). It is stored in plain text there; the worst it allows is rewriting your recipe Docs, and only in the recipe folders.
 
 To change the script later: edit it, then **Deploy → Manage deployments → edit → Version: New version → Deploy**. The URL stays the same.
 

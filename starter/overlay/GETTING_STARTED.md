@@ -125,6 +125,7 @@ After the basics, Claude offers these. Take any of them now or come back later a
 | Extra | What you get | Time |
 |---|---|---|
 | **Google Doc copies** | Every recipe also becomes a clean, printable Google Doc in your Drive. Edit the Doc, tell Claude "doc updated", and the site follows | 5 min |
+| **Docs that keep themselves up to date** | Goes with Google Doc copies. When recipes change, one command updates every Doc that needs it, keeping the same links, instead of Claude re-making them one at a time. Worth it once you have more than a few recipes. Say "set up Docs that update themselves" | 5 min |
 | **Shared shopping lists** | Everyone's phone shows the same lists, live. One person plans while another shops. Stored in a Google Sheet you own | 10 min |
 | **Recipe inbox** | Friends email a recipe link (or drop a photo in a shared folder); the bot adds it and emails them back the page. Can run by itself once a day | 15 min |
 | **Item photos** | Send a photo of the exact yogurt you buy; it shows up when anyone taps that item on the list | none |

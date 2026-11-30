@@ -10,7 +10,8 @@
 
 Runs on the computer, so no recipe text passes through a Claude session. Talks to the small Apps Script
 web app in docs/docs-apps-script.gs (`docs_api` in data/site.yaml; setup in docs/DOCS_API.md). The secret
-lives in ~/.config/chefbot/docs_secret, never in the repo. docs/DOC_SYNC.json records what was pushed.
+lives in ~/.config/chefbot/docs_secret, or in the environment variable CHEFBOT_DOCS_SECRET (for cloud sessions,
+whose files don't last); never in the repo. docs/DOC_SYNC.json records what was pushed.
 """
 import sys, os, re, json, html, hashlib, secrets, argparse, pathlib, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -20,6 +21,13 @@ from export_gdoc_html import render
 
 STATE = ROOT / "docs" / "DOC_SYNC.json"
 SECRET = pathlib.Path.home() / ".config" / "chefbot" / "docs_secret"
+ENV_SECRET = "CHEFBOT_DOCS_SECRET"
+
+
+def secret():
+    if os.environ.get(ENV_SECRET, "").strip():
+        return os.environ[ENV_SECRET].strip()
+    return SECRET.read_text().strip() if SECRET.exists() else ""
 
 
 def site():
@@ -77,12 +85,15 @@ def main():
         sys.exit("docs_api is not set in data/site.yaml. Follow docs/DOCS_API.md, or use the drive-export skill's other routes.")
 
     if a.setup:
-        if not SECRET.exists():
+        if not secret():
             SECRET.parent.mkdir(parents=True, exist_ok=True)
             SECRET.write_text(secrets.token_urlsafe(48))
             SECRET.chmod(0o600)
-        r = call(api, {"action": "claim", "secret": SECRET.read_text().strip(), "folders": folders(s)})
+        r = call(api, {"action": "claim", "secret": secret(), "folders": folders(s)})
         print("claimed: this computer now holds the web app's secret" if r.get("ok") else f"not claimed: {r.get('error')}")
+        if r.get("ok") and not os.environ.get(ENV_SECRET) and os.environ.get("CLAUDE_CODE_REMOTE"):
+            print(f"This is a cloud session: its files don't last. Save the secret in {SECRET} as the environment "
+                  f"variable {ENV_SECRET} for this environment now (docs/DOCS_API.md, 'Claude in the cloud').")
         return 0 if r.get("ok") else 1
 
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
@@ -92,9 +103,10 @@ def main():
         paths = sorted(RECIPES.glob("*.md"))
     else:
         ap.error("name recipes, or use --stale or --all")
-    key = SECRET.read_text().strip() if SECRET.exists() else ""
+    key = secret()
     if not key and not a.dry_run:
-        sys.exit("No secret on this computer. Run: python3 scripts/push_docs.py --setup")
+        sys.exit(f"No secret here (~/.config/chefbot/docs_secret or {ENV_SECRET}). First time: python3 scripts/push_docs.py --setup. "
+                 "Cloud session: see 'Claude in the cloud' in docs/DOCS_API.md.")
 
     done, skipped, failed = [], [], []
     for p in paths:
