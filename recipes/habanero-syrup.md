@@ -114,4 +114,10 @@ nutrition:
 
 - Remove from the heat and stir in `2 -> Finish the syrup`.
 - Let stand for at least 1 hour before using to bring out the flavors.
-- Keeps up to 1 week refrigerated in a covered container.
+
+**Notes**
+
+- **Best flavor:** after the 1 hour on the counter, cover it and let it steep overnight in the fridge. The heat keeps building as long as the habanero is in it, so taste it after the hour; if it is already hot enough, strain it then.
+- **Then strain it.** Pour it through a fine-mesh strainer and press on the solids to get all the syrup out. Throw out the solids. Over time the scallions and garlic go soft and slimy and spoil the syrup faster.
+- **Storage:** strained, in a clean covered jar, it keeps up to 1 month in the fridge. Unstrained, use it within 1 week. Throw it out if it turns cloudy or fizzy or smells sour.
+- **Freshen it up:** the lime fades after a week or two. A squeeze of fresh lime before you use it brings it back.

@@ -97,3 +97,10 @@ nutrition:
 **Chill**
 
 - Transfer to a bowl or other container and let cool, then refrigerate overnight before using.
+
+**Notes**
+
+- **Best flavor:** the overnight chill is the steep. Make it the day before you brine, and use it cold (under 40°F), never warm.
+- **Then strain it.** Once it has steeped overnight, strain out the garlic and pepper so the brine stays the same strength from day to day.
+- **Storage:** strained and covered, it keeps up to 1 week in the fridge. The apple juice can start to ferment after that (a fizzy or sour smell means throw it out). It also freezes for up to 3 months; thaw it in the fridge.
+- **Once raw meat has been in it, throw it out.** Never reuse brine or save it for later.

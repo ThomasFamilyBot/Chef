@@ -147,3 +147,10 @@ nutrition:
 **Chill**
 
 - Transfer to a bowl or other container and let cool, then refrigerate overnight before using.
+
+**Notes**
+
+- **Best flavor:** the overnight chill is the steep. Make it the day before you brine, and use it cold (under 40°F), never warm.
+- **Then strain it.** Once it has steeped overnight, strain out the lemon, garlic, herbs and spices. Left in, the lemon pith turns the brine bitter after a day or two and the garlic keeps getting stronger.
+- **Storage:** strained and covered, it keeps up to 1 week in the fridge, or up to 3 months frozen. Thaw it in the fridge.
+- **Once raw meat has been in it, throw it out.** Never reuse brine or save it for later.
