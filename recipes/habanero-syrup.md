@@ -38,7 +38,7 @@ ingredients:
     unit: clove
   - measure: 1/4 cup
     item: Scallions
-    prep: Finely chopped
+    prep: Finely chopped; about 2 whole scallions
     group: 2 -> Finish the syrup
     qty: 0.25
     unit: cup
