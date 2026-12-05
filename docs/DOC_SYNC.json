@@ -347,6 +347,12 @@
   "pushed": "2026-12-03T17:04:56.189Z",
   "sha": "0744004e5f81e5d4f2277c69f0f14c27bf2fea0eb8e2181f9f918ae48e00eaee"
  },
+ "four-seasons-blend": {
+  "doc": "1hmS6-sFBb5If_GLmZd-J5v6c6mnQ2R8P5U18DXcgMtg",
+  "method": "create",
+  "pushed": "2026-12-05T01:56:31.626Z",
+  "sha": "c48e8ec54a5820e7c0d26a11fdf55178fbc4c3aa11ae4e5b08bc1d121ffc0ef6"
+ },
  "french-onion-beef-noodle-soup": {
   "doc": "1sDk95ihrSp_QIbjwUbN8oW0NAE9W5GN75cLOKphg8cw",
   "method": "update",
