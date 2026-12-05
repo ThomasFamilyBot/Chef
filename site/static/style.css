@@ -207,7 +207,7 @@ dialog.item-card::backdrop { background:rgba(15,13,12,.55); }
 .fold-head h2 { align-self:flex-start; }
 .legs { width:40px; height:40px; flex:0 0 auto; transition: transform .15s ease; }
 .legs g { transform-origin:16px 16px; transition: transform .25s ease, opacity .25s ease; }
-.legs .leg-v { transform: rotate(90deg); }
+.legs .leg-v { transform: rotate(-90deg); }
 .menu-fold[open] .legs .leg-v { transform: rotate(0deg); opacity:0; }
 .menu-fold > summary:hover .legs { transform: scale(1.08); }
 .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
