@@ -132,36 +132,37 @@
     - day: Before Tuesday (shop)
       steps:
         - "Tap \"Add to shopping list\" below. Also buy 1 cup extra Half and Half for Friday's reheat, and 1 pear for the salad instead of the berries (December). Neither change is on the list."
+        - "Also buy 3 foil pans with lids (half-size, one deep enough for the ribs and their sauce) and a stack of microwave-safe paper bowls or plates for warm-ups at school."
         - "Gluten-free label checks in the store: chicken stock, white miso (rice miso, not barley/mugi), tamari, tomato paste."
         - "Buy the mushrooms Tuesday or Wednesday and keep them in a paper bag in the fridge until Thursday."
     - day: Tuesday, Dec 8 (short ribs, about 5 hours, mostly hands-off)
       steps:
         - "Make the short ribs start to finish: sear, braise 2 to 3 hours at 300°F, strain and reduce the sauce. Make the port syrup on the stove while they braise."
-        - "Cool, then refrigerate the ribs in their sauce (in the Dutch oven or an airtight container). The recipe says they keep 5 days, so Friday is day 3."
+        - "Cool, then put the ribs and their sauce straight into a foil pan, lid on, and refrigerate. The recipe says they keep 5 days, so Friday is day 3."
     - day: Thursday, Dec 10 (bourguignon and purée, about 2 hours)
       steps:
         - "Start the mushroom bourguignon (about 1 3/4 hours). Make it all the way through the cornstarch slurry, but hold back the parsley."
         - "While its sauce reduces (the 25-minute stretch), peel and cut the potatoes for the purée."
         - "After you strain the bourguignon sauce, wash the fine-mesh strainer (the purée needs it), then put the potatoes on to cook while the pearl onions braise."
-        - "Finish the purée as written, including the reserved third of the half and half. Cool, then refrigerate it with plastic wrap pressed onto the surface."
-        - "Cool and refrigerate the bourguignon. Wash and dry the greens."
-    - day: Friday, Dec 11 (reheat and pack, 8:45 to 10:30)
-      note: "Low and slow for all three. Aim for 165°F in the center of each before packing."
+        - "Finish the purée as written, including the reserved third of the half and half. Spread it in a foil pan, press plastic wrap onto the surface, put the foil lid on and refrigerate."
+        - "Cool the bourguignon, then move it into a foil pan, lid on, and refrigerate. Wash and dry the greens."
+    - day: Friday, Dec 11 (oven reheat in the foil pans, 8:45 to 10:30)
+      note: "No pots to wash: everything reheats in the foil pans it travels in. Oven 325°F, lids on. Aim for 165°F in the center of each. Times from the fridge are estimates, so go by the thermometer."
       steps:
-        - "8:45 Everything out of the fridge. Lift the solid fat off the top of the short ribs (easy while cold)."
-        - "9:00 Short ribs: covered, over low heat on the stove, spooning sauce over now and then, about 40 minutes. Keep the sauce at a bare simmer (180-190°F), never a boil, or the ribs fall apart."
-        - "9:15 Bourguignon: covered, over low heat, stirring gently, 20 to 25 minutes. If the sauce has gone thin, stir in 1 tsp cornstarch mixed with 2 tsp cold water and simmer 1 minute. Stir in the parsley at the end."
-        - "9:30 Purée: heat 1/2 cup of the extra half and half until steaming. Rewarm the purée in a heavy pot over low heat, whisking in the hot half and half a splash at a time, until smooth and hot, 15 to 20 minutes. Never let it bubble; too hot and the butter separates. If it turns greasy, take it off the heat and whisk hard with another splash of hot half and half. Then move it to an Instant Pot on Keep Warm (lid on) or a slow cooker on Warm, if you're using one."
+        - "8:45 Oven to 325°F, racks in the middle and lower-middle. Take the pans out of the fridge. Lift the solid fat off the short ribs (easy while cold) and peel the plastic wrap off the purée."
+        - "9:00 All three pans into the oven, foil lids on tight. Heat 1/2 cup of the extra half and half until steaming (a cup in the microwave works)."
+        - "9:20 Stir the bourguignon gently. Stir half the hot half and half into the purée; it loosens as it warms. Lids back on. Spoon some sauce over the ribs."
+        - "9:40 Start checking with the thermometer: bourguignon first (about 40 minutes), purée next (40 to 45), ribs last (45 to 60). Stir the rest of the half and half into the purée if it looks stiff. If the purée looks greasy, whisk it hard right in the pan with a splash of hot half and half. If the bourguignon is thin, stir in 1 tsp cornstarch mixed with 2 tsp cold water and give it 5 more minutes. Stir the parsley into the bourguignon once it's hot."
         - "10:00 Salad: make the dressing (the onion soaks 5 minutes). Pack the greens, sliced pear and blue cheese in a bowl, undressed, and the dressing in a jar."
-        - "10:15 Pack: lids on, pots wrapped in towels in a cooler or insulated bag. Bring a separate serving spoon for each dish, and label the bourguignon \"vegetarian\" and the table \"all gluten-free\"."
-        - "At school: dress the salad just before eating. Wrapped pots stay hot for about 2 hours, so if lunch is later than about 12:15, warm it up in the school microwave first."
-        - "Microwave warm-up (a Dutch oven can't go in): spoon each dish onto a plate or into a microwave-safe container, cover loosely, and heat at 50% power, 1 to 2 minutes at a time, stirring the purée and bourguignon between rounds. Half power keeps the short ribs tender and stops the purée's butter from separating. Bring a microwave-safe bowl or two in case the school's are in use."
+        - "10:15 Pack: lids on tight, pans wrapped in towels in a cooler or insulated bag. Foil pans lose heat faster than a pot, so figure about an hour of real heat. Bring a separate serving spoon for each dish, and label the bourguignon \"vegetarian\" and the table \"all gluten-free\"."
+        - "At school: dress the salad just before eating. Unless they eat right at 11, plan on the microwave."
+        - "Microwave warm-up (foil can't go in): spoon portions into the microwave-safe paper bowls or plates, cover loosely, and heat at 50% power, 1 to 2 minutes at a time, stirring the purée and bourguignon between rounds. Half power keeps the short ribs tender and stops the purée's butter from separating."
   items:
     - slug: red-wine-braised-beef-short-ribs
       note: Tuesday; gluten-free as written (check the stock label)
     - slug: mushroom-bourguignon
       note: Thursday; the vegetarian main
     - slug: food-52-pommes-puree-mashed-potatoes
-      note: Thursday; reheated Friday with extra half and half
+      note: Thursday; reheated Friday in the oven with extra half and half
     - slug: balsamic-vinaigrette-salad
       note: 1 pear instead of berries; dressed at school
