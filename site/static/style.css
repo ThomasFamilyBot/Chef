@@ -198,3 +198,17 @@ dialog.item-card::backdrop { background:rgba(15,13,12,.55); }
 .answer:target { border-color:var(--accent); }
 .menu .schedule h3 { margin:.9em 0 .1em; font-size:1em; }
 .menu .schedule p { margin:.1em 0 .2em; }
+
+/* collapsible menus: crossed drumsticks = expand, one drumstick = collapse */
+.menu-fold > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px; }
+.menu-fold > summary::-webkit-details-marker { display:none; }
+.menu-fold > summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; border-radius:8px; }
+.fold-head { flex:1; min-width:0; display:flex; flex-direction:column; }
+.fold-head h2 { align-self:flex-start; }
+.legs { width:40px; height:40px; flex:0 0 auto; transition: transform .15s ease; }
+.legs g { transform-origin:16px 16px; transition: transform .25s ease, opacity .25s ease; }
+.legs .leg-v { transform: rotate(90deg); }
+.menu-fold[open] .legs .leg-v { transform: rotate(0deg); opacity:0; }
+.menu-fold > summary:hover .legs { transform: scale(1.08); }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+@media (prefers-reduced-motion: reduce) { .legs g { transition:none; } }

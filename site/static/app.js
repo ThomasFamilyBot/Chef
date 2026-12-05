@@ -268,6 +268,10 @@
   }
   function menusPage() {
     updateNav();
+    // menus whose date has passed start collapsed (checked on the phone, so no rebuild is needed when a date passes)
+    const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    document.querySelectorAll('details.menu-fold').forEach(f => { if (f.dataset.date && f.dataset.date < today) f.open = false; });
+    if (location.hash) { const t = document.querySelector(location.hash + ' details.menu-fold'); if (t) { t.open = true; const p = t.closest('details.past'); if (p) p.open = true; } }
     document.querySelectorAll('button.add-menu').forEach(b => b.addEventListener('click', () => addMenu(b.dataset.menu, true).then(() => { b.textContent = `✓ Added to ${listName()}'s list`; b.classList.add('on'); })));
   }
 
