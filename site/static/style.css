@@ -196,3 +196,5 @@ dialog.item-card::backdrop { background:rgba(15,13,12,.55); }
 .answer ul.lib { padding-left:1.2em; margin:.2em 0; }
 .answer-notes { border-top:1px solid var(--line); margin-top:.8em; padding-top:.2em; font-size:.95em; }
 .answer:target { border-color:var(--accent); }
+.menu .schedule h3 { margin:.9em 0 .1em; font-size:1em; }
+.menu .schedule p { margin:.1em 0 .2em; }

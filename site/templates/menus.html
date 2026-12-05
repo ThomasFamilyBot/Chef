@@ -1,6 +1,11 @@
 {% extends "base.html" %}
 {% block title %}Menus · {{ site.site_name or "Chef" }}{% endblock %}
 {% block content %}
+{% macro schedule(m) %}{% if m.schedule %}<div class="schedule">
+  {% for d in m.schedule %}<h3>{{ d.day }}</h3>
+  {% if d.note %}<p class="muted small">{{ d.note|frac }}</p>{% endif %}
+  <ul>{% for s in d.steps %}<li>{{ s|frac }}</li>{% endfor %}</ul>
+  {% endfor %}</div>{% endif %}{% endmacro %}
 <h1>Menus</h1>
 <p class="muted">Items without a link aren't in the library yet.</p>
 {% set active = menus|rejectattr('archived')|list %}
@@ -16,6 +21,7 @@
   {% endfor %}
   </ul>
   {% if m.notes %}<p class="small">{{ m.notes|frac }}</p>{% endif %}
+  {{ schedule(m) }}
   {% if m.slugs %}<button class="btn add-menu" data-menu="{{ m.id }}">+ Add {{ m.slugs|length }} recipe{{ 's' if m.slugs|length != 1 else '' }} to shopping list</button>{% endif %}
 </section>
 {% endfor %}
@@ -31,6 +37,7 @@
   {% endfor %}
   </ul>
   {% if m.notes %}<p class="small">{{ m.notes|frac }}</p>{% endif %}
+  {{ schedule(m) }}
   {% if m.slugs %}<button class="btn add-menu" data-menu="{{ m.id }}">+ Add {{ m.slugs|length }} recipe{{ 's' if m.slugs|length != 1 else '' }} to shopping list</button>{% endif %}
 </section>
 {% endfor %}
