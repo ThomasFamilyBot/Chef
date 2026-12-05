@@ -127,12 +127,12 @@
   occasion: Lunch brought in for four teachers, dropped off by 11 am
   date: 2026-12-11
   serves: 4 adults (1 gluten-free, 1 vegetarian), with leftovers to send home
-  notes: "Everything on this menu except the ice cream is gluten-free once the labels check out (chicken stock, white miso, tamari, tomato paste). The ice cream has Oreos, so it contains gluten; a separate gluten-free dessert is still to be decided. The bourguignon is vegan and is the vegetarian's main; the purée and salad are vegetarian. Cooking happens Tuesday and Thursday; Friday is only reheating and packing. The reheating times and temperatures below are ChefBot's suggestions, not from the recipes."
+  notes: "Everything on this menu is gluten-free once the labels check out (chicken stock, white miso, tamari, tomato paste, and the certified gluten-free mark on the Oreos). The bourguignon is vegan and is the vegetarian's main; the purée and salad are vegetarian. Cooking happens Tuesday and Thursday; Friday is only reheating and packing. The reheating times and temperatures below are ChefBot's suggestions, not from the recipes."
   schedule:
     - day: Before Tuesday (shop)
       steps:
         - "Tap \"Add to shopping list\" below. Also buy 1 cup extra Half and Half for Friday's reheat, and 1 pear for the salad instead of the berries (December). Neither change is on the list."
-        - "Also buy 3 foil pans with lids (half-size, one deep enough for the ribs and their sauce) a stack of microwave-safe paper bowls or plates for warm-ups at school, and 2 disposable quart containers with lids for the ice cream."
+        - "Also buy 3 foil pans with lids (half-size, one deep enough for the ribs and their sauce) a stack of microwave-safe paper bowls or plates for warm-ups at school, and 1 disposable quart container with a lid for the ice cream."
         - "Gluten-free label checks in the store: chicken stock, white miso (rice miso, not barley/mugi), tamari, tomato paste."
         - "Buy the mushrooms Tuesday or Wednesday and keep them in a paper bag in the fridge until Thursday."
     - day: Tuesday, Dec 8 (short ribs, about 5 hours, mostly hands-off)
@@ -149,7 +149,7 @@
         - "After you strain the bourguignon sauce, wash the fine-mesh strainer (the purée needs it), then put the potatoes on to cook while the pearl onions braise."
         - "Finish the purée as written, including the reserved third of the half and half. Spread it in a foil pan, press plastic wrap onto the surface, put the foil lid on and refrigerate."
         - "Cool the bourguignon, then move it into a foil pan, lid on, and refrigerate. Wash and dry the greens."
-        - "Ice cream (about 25 minutes of work, any time Thursday): make the base and chill it at least 1 hour, freeze the cookie crumbs and chunks, churn, fold, swirl, and freeze overnight. Thursday gives the crunchiest cookies on Friday. Pack it in disposable quart containers so nothing comes home to wash."
+        - "Ice cream (about 25 minutes of work, any time Thursday): make the base and chill it at least 1 hour, freeze the cookie crumbs and chunks, churn, fold, swirl, and freeze overnight. Thursday gives the crunchiest cookies on Friday. Pack it in the disposable quart container so nothing comes home to wash. If regular Oreos are in the house, keep them well away (see the recipe's Notes)."
     - day: Friday, Dec 11 (oven reheat in the foil pans, 8:45 to 10:30)
       note: "No pots to wash: everything reheats in the foil pans it travels in. Oven 325°F, lids on. Aim for 165°F in the center of each. Times from the fridge are estimates, so go by the thermometer."
       steps:
@@ -159,7 +159,7 @@
         - "9:40 Start checking with the thermometer: bourguignon first (about 40 minutes), purée next (40 to 45), ribs last (45 to 60). Stir the rest of the half and half into the purée if it looks stiff. If the purée looks greasy, whisk it hard right in the pan with a splash of hot half and half. If the bourguignon is thin, stir in 1 tsp cornstarch mixed with 2 tsp cold water and give it 5 more minutes. Stir the parsley into the bourguignon once it's hot."
         - "10:00 Salad: make the dressing (the onion soaks 5 minutes). Pack the greens, sliced pear and blue cheese in a bowl, undressed, and the dressing in a jar."
         - "10:00 Fill the cooler with hot tap water and let it sit 10 minutes to warm it, then empty and dry it."
-        - "10:15 Pack: lids on tight, pans wrapped in towels in the warmed cooler, with more towels stuffed into the empty space. Foil pans lose heat faster than a pot, so it will be warm, not hot, by lunch. Bring a separate serving spoon for each dish, and label the bourguignon \"vegetarian\" and the ice cream \"contains gluten\". Everything else is gluten-free."
+        - "10:15 Pack: lids on tight, pans wrapped in towels in the warmed cooler, with more towels stuffed into the empty space. Foil pans lose heat faster than a pot, so it will be warm, not hot, by lunch. Bring a separate serving spoon for each dish, and label the bourguignon \"vegetarian\" and the table \"all gluten-free\"."
         - "10:15 Ice cream: straight from your freezer into its own cooler with ice packs, apart from the hot food."
         - "At drop-off: ask for the ice cream to go into the school freezer (a cooler with ice packs will not keep it firm until 12:35). Lunch is at 12:35, so ask that the cooler stay closed until then (no unpacking at 11). Leave the salad and dressing in the fridge if there is one."
         - "12:30 at school: a quick microwave top-up for each plate (below), and dress the salad. Afterwards, leftovers go into the fridge within an hour or so, not out on the table all afternoon."
@@ -173,7 +173,5 @@
       note: Thursday; reheated Friday in the oven with extra half and half
     - slug: balsamic-vinaigrette-salad
       note: 1 pear instead of berries; dressed at school
-    - slug: annika-cookies-n-creme
-      note: Thursday; contains gluten (Oreos)
-    - title: Gluten-free dessert
-      note: to be decided
+    - slug: annika-cookies-n-creme-teachers-lunch
+      note: Thursday; gluten-free Oreos, about 1 quart
