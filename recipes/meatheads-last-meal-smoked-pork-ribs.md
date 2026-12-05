@@ -13,6 +13,12 @@ times:
 tags: [pork, ribs, bbq, smoker, main]
 drive_doc_id: 1IOjrvACAfmS6ObyozO5kD_Kr-oLEIFzzIdFq9Y6URr4
 ingredients:
+  - measure: 1 tsp (1/4 tsp per lb)
+    item: Kosher Salt
+    prep: Morton coarse. Skip if using a salted bottled rub
+    group: 1 -> Prep & dry brine
+    qty: 1
+    unit: tsp
   - measure: 1 slab (about 4 lb)
     item: St. Louis Cut Ribs
     prep: Or spare ribs or baby backs. Membrane removed, excess fat trimmed
@@ -20,25 +26,6 @@ ingredients:
     qty: 4
     unit: lb
     section: Meat & Seafood
-  - measure: 1 tsp (1/4 tsp per lb)
-    item: Kosher Salt
-    prep: Morton coarse. Skip if using a salted bottled rub
-    group: 1 -> Prep & dry brine
-    qty: 1
-    unit: tsp
-  - measure: 3/4 cup
-    item: Dark Brown Sugar
-    prep: Firmly packed
-    group: 2 -> Memphis Dust (full batch, about 2 1/2 cups)
-    qty: 0.75
-    unit: cup
-    nutrition: {fraction: 0.1, note: 'only 4 TBLS of the ~40 TBLS Memphis Dust batch goes on one slab (10%); the rest is stored'}
-  - measure: 3/4 cup
-    item: Granulated Sugar
-    group: 2 -> Memphis Dust (full batch, about 2 1/2 cups)
-    qty: 0.75
-    unit: cup
-    nutrition: {fraction: 0.1, note: '10% of the rub batch used'}
   - measure: 1/2 cup
     item: Paprika
     prep: American
@@ -79,6 +66,19 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Spices & Dried Herbs
+    nutrition: {fraction: 0.1, note: '10% of the rub batch used'}
+  - measure: 3/4 cup
+    item: Dark Brown Sugar
+    prep: Firmly packed
+    group: 2 -> Memphis Dust (full batch, about 2 1/2 cups)
+    qty: 0.75
+    unit: cup
+    nutrition: {fraction: 0.1, note: 'only 4 TBLS of the ~40 TBLS Memphis Dust batch goes on one slab (10%); the rest is stored'}
+  - measure: 3/4 cup
+    item: Granulated Sugar
+    group: 2 -> Memphis Dust (full batch, about 2 1/2 cups)
+    qty: 0.75
+    unit: cup
     nutrition: {fraction: 0.1, note: '10% of the rub batch used'}
   - measure: 8 oz
     item: Hardwood Chunks

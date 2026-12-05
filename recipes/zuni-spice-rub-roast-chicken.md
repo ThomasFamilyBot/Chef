@@ -13,19 +13,6 @@ tags: [chicken, main]
 source_doc: https://docs.google.com/document/d/1nJczmw0-DSpb6TbqY_B6xgXCQojeO1osDFqBntLeCwk/edit
 drive_doc_id: 1zLfDgUzwbdRbg4OiLCf4b54Y8bcTypvmgTN0IYE_peY
 ingredients:
-  - measure: 3-4 lb
-    item: Whole Chicken
-    prep: Spatchcocked
-    group: 1 -> Salt the chicken
-    qty: 4
-    unit: lb
-  - measure: 4 sprigs (recently put in 8 and was good)
-    item: Fresh Herbs
-    prep: Thyme, marjoram, rosemary or sage
-    group: 1 -> Salt the chicken
-    qty: 8
-    unit: sprig
-    section: Produce
   - measure: 1 TBLS
     item: Kosher Salt
     prep: 3/4 tsp per lb of chicken
@@ -38,11 +25,19 @@ ingredients:
     group: 1 -> Salt the chicken
     qty: 1
     unit: TBLS
-  - measure: 1 TBLS
-    item: Dark Brown Sugar
-    group: 2 -> Rub
-    qty: 1
-    unit: TBLS
+  - measure: 4 sprigs (recently put in 8 and was good)
+    item: Fresh Herbs
+    prep: Thyme, marjoram, rosemary or sage
+    group: 1 -> Salt the chicken
+    qty: 8
+    unit: sprig
+    section: Produce
+  - measure: 3-4 lb
+    item: Whole Chicken
+    prep: Spatchcocked
+    group: 1 -> Salt the chicken
+    qty: 4
+    unit: lb
   - measure: 1 tsp
     item: Ancho Chili Powder
     prep: Or New Mexico chili powder
@@ -77,6 +72,11 @@ ingredients:
     group: 2 -> Rub
     qty: 2
     unit: leaf
+  - measure: 1 TBLS
+    item: Dark Brown Sugar
+    group: 2 -> Rub
+    qty: 1
+    unit: TBLS
   - measure: 1
     item: Lemon
     prep: Optional, for serving

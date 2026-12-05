@@ -13,13 +13,6 @@ times:
 tags: [beef, braise, main, italian, make-ahead, winter]
 drive_doc_id: 1yRYZzn7H5_-D-hQeUXA11Mt0Y8MkSwFiO2LJX6RQZ-4
 ingredients:
-  - measure: 3 lb
-    item: Beef Shank
-    prep: Cross-cut, bone-in; patted dry
-    group: 1 -> Season the shanks
-    qty: 3
-    unit: lb
-    section: Meat & Seafood
   - measure: Pinch, plus about 1 tsp
     item: Kosher Salt
     group: 1 -> Season the shanks (then 4 -> Vegetables)
@@ -30,6 +23,13 @@ ingredients:
     group: 1 -> Season the shanks (then 4 -> Vegetables)
     qty: 1
     unit: to taste
+  - measure: 3 lb
+    item: Beef Shank
+    prep: Cross-cut, bone-in; patted dry
+    group: 1 -> Season the shanks
+    qty: 3
+    unit: lb
+    section: Meat & Seafood
   - measure: 1 cup, loosely packed
     item: All-Purpose Flour
     group: 2 -> Dredge
@@ -47,6 +47,17 @@ ingredients:
     group: 4 -> Vegetables
     qty: 1
     unit: each
+  - measure: 3 cloves
+    item: Garlic
+    prep: Chopped
+    group: 4 -> Vegetables
+    qty: 3
+    unit: clove
+  - measure: 1 tsp
+    item: Dried Oregano
+    group: 4 -> Vegetables
+    qty: 1
+    unit: tsp
   - measure: 1 cup
     item: Carrots
     prep: Diced
@@ -59,17 +70,6 @@ ingredients:
     group: 4 -> Vegetables
     qty: 0.5
     unit: cup
-  - measure: 3 cloves
-    item: Garlic
-    prep: Chopped
-    group: 4 -> Vegetables
-    qty: 3
-    unit: clove
-  - measure: 1 tsp
-    item: Dried Oregano
-    group: 4 -> Vegetables
-    qty: 1
-    unit: tsp
   - measure: 2 cups
     item: Beef Stock
     prep: 1 cup to deglaze (or dry white wine), 1 cup for the braise

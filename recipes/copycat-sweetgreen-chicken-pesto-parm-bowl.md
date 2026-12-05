@@ -13,18 +13,6 @@ times:
 tags: [chicken, main, salad, weeknight]
 drive_doc_id: 1HU-EcP3T7suYI3ngNSLOJiRGwOixAREDo5C1g4NtrcU
 ingredients:
-  - measure: 2 small slices (3 oz)
-    item: Crusty Italian Bread
-    prep: Sourdough or French; cubed
-    group: 1 -> Za'atar breadcrumbs
-    qty: 3
-    unit: oz
-  - measure: 1/4 cup + 2 1/2 TBLS
-    item: Olive Oil
-    prep: 1 TBLS breadcrumbs, 1/2 TBLS broccoli, 1 TBLS chicken, 1/4 cup vinaigrette
-    group: 1 -> Za'atar breadcrumbs (then 3 -> Spicy broccoli, 4 -> Chicken, 5 -> Pesto vinaigrette)
-    qty: 6.5
-    unit: TBLS
   - measure: 1 TBLS
     item: Za'atar
     group: 1 -> Za'atar breadcrumbs
@@ -36,6 +24,18 @@ ingredients:
     group: 1 -> Za'atar breadcrumbs
     qty: 1
     unit: to taste
+  - measure: 1/4 cup + 2 1/2 TBLS
+    item: Olive Oil
+    prep: 1 TBLS breadcrumbs, 1/2 TBLS broccoli, 1 TBLS chicken, 1/4 cup vinaigrette
+    group: 1 -> Za'atar breadcrumbs (then 3 -> Spicy broccoli, 4 -> Chicken, 5 -> Pesto vinaigrette)
+    qty: 6.5
+    unit: TBLS
+  - measure: 2 small slices (3 oz)
+    item: Crusty Italian Bread
+    prep: Sourdough or French; cubed
+    group: 1 -> Za'atar breadcrumbs
+    qty: 3
+    unit: oz
   - measure: 1/2 cup, dry
     item: Quinoa
     group: 2 -> Quinoa
@@ -48,12 +48,6 @@ ingredients:
     group: 2 -> Quinoa
     qty: 14
     unit: TBLS
-  - measure: 8 oz
-    item: Broccoli
-    prep: Florets, cut small
-    group: 3 -> Spicy broccoli
-    qty: 8
-    unit: oz
   - measure: 1 TBLS + 1 1/2 tsp
     item: Umami Seasoning
     prep: 1/2 tsp broccoli, 1 TBLS chicken, 1 tsp vinaigrette
@@ -66,41 +60,47 @@ ingredients:
     group: 3 -> Spicy broccoli
     qty: 0.25
     unit: tsp
+  - measure: 8 oz
+    item: Broccoli
+    prep: Florets, cut small
+    group: 3 -> Spicy broccoli
+    qty: 8
+    unit: oz
   - measure: 1 lb
     item: Chicken Breasts, boneless skinless
     prep: Butterflied and/or pounded 1/4-1/2 inch thick
     group: 4 -> Chicken
     qty: 1
     unit: lb
-  - measure: 1 cup
-    item: Basil
-    prep: Leaves
-    group: 5 -> Pesto vinaigrette
-    qty: 1
-    unit: cup
-  - measure: 2 TBLS
-    item: Cider Vinegar
-    group: 5 -> Pesto vinaigrette
-    qty: 2
-    unit: TBLS
   - measure: 1 clove
     item: Garlic
     prep: Peeled
     group: 5 -> Pesto vinaigrette
     qty: 1
     unit: clove
-  - measure: 8 oz
-    item: Baby Spinach
-    group: 6 -> Bowl
-    qty: 8
-    unit: oz
-    section: Produce
+  - measure: 2 TBLS
+    item: Cider Vinegar
+    group: 5 -> Pesto vinaigrette
+    qty: 2
+    unit: TBLS
+  - measure: 1 cup
+    item: Basil
+    prep: Leaves
+    group: 5 -> Pesto vinaigrette
+    qty: 1
+    unit: cup
   - measure: 1 pint
     item: Cherry Tomatoes
     prep: Halved or quartered
     group: 6 -> Bowl
     qty: 1
     unit: pint
+  - measure: 8 oz
+    item: Baby Spinach
+    group: 6 -> Bowl
+    qty: 8
+    unit: oz
+    section: Produce
   - measure: 2 oz
     item: Parmesan
     prep: Shaved

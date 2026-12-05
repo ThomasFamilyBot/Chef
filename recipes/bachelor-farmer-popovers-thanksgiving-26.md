@@ -16,6 +16,11 @@ times:
 tags: [bread, side, baking, thanksgiving-26]
 drive_doc_id: 1ZetXaIT8t2IE07VgcnKIVyOMwZSMhcMwtpn0TzMdOjI
 ingredients:
+  - measure: 2 TBLS + 1 tsp
+    item: Kosher Salt
+    group: 1 -> Egg mixture
+    qty: 7
+    unit: tsp
   - measure: 1.76 kg (about 7 1/4 cups)
     item: Whole Milk
     prep: Room temperature
@@ -28,11 +33,6 @@ ingredients:
     group: 1 -> Egg mixture
     qty: 14
     unit: each
-  - measure: 2 TBLS + 1 tsp
-    item: Kosher Salt
-    group: 1 -> Egg mixture
-    qty: 7
-    unit: tsp
   - measure: 900 g (about 7 1/4 cups)
     item: All-Purpose Flour
     group: 2 -> Flour
@@ -44,22 +44,22 @@ ingredients:
     group: 3 -> Melted butter
     qty: 14
     unit: oz
+  - measure: Pinch
+    item: Kosher Salt
+    group: 4 -> Honey butter
+    qty: 1
+    unit: pinch
+  - measure: ~2 1/2 tsp
+    item: Honey
+    group: 4 -> Honey butter
+    qty: 2.5
+    unit: tsp
   - measure: 5 oz (1 1/4 sticks)
     item: Unsalted Butter
     prep: Softened
     group: 4 -> Honey butter
     qty: 5
     unit: oz
-  - measure: ~2 1/2 tsp
-    item: Honey
-    group: 4 -> Honey butter
-    qty: 2.5
-    unit: tsp
-  - measure: Pinch
-    item: Kosher Salt
-    group: 4 -> Honey butter
-    qty: 1
-    unit: pinch
 nutrition:
   computed: '2026-11-22'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

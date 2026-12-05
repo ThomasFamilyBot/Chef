@@ -19,36 +19,6 @@ ingredients:
     group: 1 -> Soak
     qty: 3
     unit: lb
-  - measure: 1/2 cup
-    item: Soy Sauce
-    prep: Momofuku Soy Sauce in the original
-    group: 2 -> Braise
-    qty: 0.5
-    unit: cup
-  - measure: 2 TBLS
-    item: Granulated Sugar
-    group: 2 -> Braise
-    qty: 2
-    unit: TBLS
-  - measure: 1/2 cup
-    item: Sake
-    group: 2 -> Braise
-    qty: 0.5
-    unit: cup
-    section: Beverages, Beer & Wine
-  - measure: 1/4 cup + 1 TBLS
-    item: Momofuku Spicy Seasoned Salt
-    prep: A seasoning blend, not plain salt
-    group: 2 -> Braise
-    qty: 5
-    unit: TBLS
-    section: Spices & Dried Herbs
-    nutrition: {fraction: 1, note: "counted as salt (zero); the label lists 0 calories per 1/4 tsp serving, so the real figure is small but not zero"}
-  - measure: 1/4 cup
-    item: Apple Juice
-    group: 2 -> Braise
-    qty: 0.25
-    unit: cup
   - measure: 6-8 cloves
     item: Garlic
     prep: Roughly chopped or blended
@@ -61,6 +31,36 @@ ingredients:
     group: 2 -> Braise
     qty: 0.5
     unit: oz
+  - measure: 1/4 cup + 1 TBLS
+    item: Momofuku Spicy Seasoned Salt
+    prep: A seasoning blend, not plain salt
+    group: 2 -> Braise
+    qty: 5
+    unit: TBLS
+    section: Spices & Dried Herbs
+    nutrition: {fraction: 1, note: "counted as salt (zero); the label lists 0 calories per 1/4 tsp serving, so the real figure is small but not zero"}
+  - measure: 2 TBLS
+    item: Granulated Sugar
+    group: 2 -> Braise
+    qty: 2
+    unit: TBLS
+  - measure: 1/2 cup
+    item: Soy Sauce
+    prep: Momofuku Soy Sauce in the original
+    group: 2 -> Braise
+    qty: 0.5
+    unit: cup
+  - measure: 1/4 cup
+    item: Apple Juice
+    group: 2 -> Braise
+    qty: 0.25
+    unit: cup
+  - measure: 1/2 cup
+    item: Sake
+    group: 2 -> Braise
+    qty: 0.5
+    unit: cup
+    section: Beverages, Beer & Wine
   - measure: 2-3 cups
     item: Water
     prep: Enough to mostly cover the ribs
@@ -68,12 +68,6 @@ ingredients:
     qty: 2.5
     unit: cup
     shop: false
-  - measure: 1 lb
-    item: Carrots
-    prep: Halved, cut into 1-inch pieces
-    group: 3 -> Vegetables
-    qty: 1
-    unit: lb
   - measure: 2
     item: Yellow Onion
     prep: Quartered, layers separated
@@ -94,6 +88,18 @@ ingredients:
     qty: 1
     unit: cup
     section: International
+  - measure: 1 lb
+    item: Carrots
+    prep: Halved, cut into 1-inch pieces
+    group: 3 -> Vegetables
+    qty: 1
+    unit: lb
+  - measure: For serving
+    item: Sesame Seeds
+    group: 4 -> Serve
+    qty: 1
+    unit: tsp
+    nutrition: exclude
   - measure: For serving
     item: White Rice
     prep: Steamed; the original gives no amount, 2 cups raw is enough for 4 to 6
@@ -107,12 +113,6 @@ ingredients:
     group: 4 -> Serve
     qty: 3
     unit: each
-    nutrition: exclude
-  - measure: For serving
-    item: Sesame Seeds
-    group: 4 -> Serve
-    qty: 1
-    unit: tsp
     nutrition: exclude
 nutrition:
   computed: '2026-11-21'

@@ -13,17 +13,17 @@ times:
 tags: [sauce, pasta-sauce, tomato, italian-american, vegetarian]
 drive_doc_id: 1DRoXnLtn6DZA03SuAnvnf9AQhKTknHYYY-P-JsMiw04
 ingredients:
-  - measure: 2 TBLS
-    item: Extra-Virgin Olive Oil
-    group: 1 -> Oil and garlic
-    qty: 2
-    unit: TBLS
   - measure: 4 cloves
     item: Garlic
     prep: Crushed with the flat of a knife
     group: 1 -> Oil and garlic
     qty: 4
     unit: clove
+  - measure: 2 TBLS
+    item: Extra-Virgin Olive Oil
+    group: 1 -> Oil and garlic
+    qty: 2
+    unit: TBLS
   - measure: Generous pinch
     item: Red Pepper Flakes
     group: 2 -> Red pepper flakes

@@ -13,17 +13,6 @@ times:
 tags: [pork, beef, italian, pasta, main]
 drive_doc_id: 1cmasBYhl33Ldo0az7S3_4ahOOyXmg6YDaz01BWbP2kk
 ingredients:
-  - measure: 2 lb
-    item: Ground Pork
-    group: 1 -> Meatballs
-    qty: 2
-    unit: lb
-  - measure: 1 lb
-    item: Ground Beef 80/20
-    prep: Chuck (20% fat)
-    group: 1 -> Meatballs
-    qty: 1
-    unit: lb
   - measure: To taste
     item: Kosher Salt
     prep: Season generously; more for the ragù and béchamel
@@ -36,6 +25,17 @@ ingredients:
     group: 1 -> Meatballs (then 12 -> Finish the béchamel)
     qty: 1
     unit: to taste
+  - measure: 2 lb
+    item: Ground Pork
+    group: 1 -> Meatballs
+    qty: 2
+    unit: lb
+  - measure: 1 lb
+    item: Ground Beef 80/20
+    prep: Chuck (20% fat)
+    group: 1 -> Meatballs
+    qty: 1
+    unit: lb
   - measure: 2 TBLS
     item: Extra-Virgin Olive Oil
     group: 2 -> Brown the meatballs
@@ -53,6 +53,12 @@ ingredients:
     group: 4 -> Soffritto
     qty: 1
     unit: each
+  - measure: 6 cloves
+    item: Garlic
+    prep: Sliced
+    group: 4 -> Soffritto
+    qty: 6
+    unit: clove
   - measure: 1 stalk
     item: Celery
     prep: Finely chopped
@@ -65,12 +71,6 @@ ingredients:
     group: 4 -> Soffritto
     qty: 1
     unit: each
-  - measure: 6 cloves
-    item: Garlic
-    prep: Sliced
-    group: 4 -> Soffritto
-    qty: 6
-    unit: clove
   - measure: 2 TBLS
     item: Tomato Paste
     group: 5 -> Tomato paste
@@ -118,12 +118,6 @@ ingredients:
     group: 11 -> Béchamel milk
     qty: 6
     unit: cup
-  - measure: 4 oz
-    item: Parmesan
-    prep: Coarsely grated (about 1 cup)
-    group: 12 -> Finish the béchamel
-    qty: 4
-    unit: oz
   - measure: Pinch
     item: Cayenne
     group: 12 -> Finish the béchamel
@@ -135,6 +129,12 @@ ingredients:
     group: 12 -> Finish the béchamel
     qty: 1
     unit: pinch
+  - measure: 4 oz
+    item: Parmesan
+    prep: Coarsely grated (about 1 cup)
+    group: 12 -> Finish the béchamel
+    qty: 4
+    unit: oz
   - measure: 1 1/4 lb
     item: Lasagna Noodles
     prep: Dried, preferably De Cecco

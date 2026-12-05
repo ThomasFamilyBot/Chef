@@ -40,17 +40,17 @@ ingredients:
     group: 3 -> Sauce
     qty: 0.5
     unit: tsp
-  - measure: 1/2 cup
-    item: Dry White Wine
-    group: 3 -> Sauce
-    qty: 0.5
-    unit: cup
   - measure: 5 TBLS
     item: Unsalted Butter
     prep: Or salted
     group: 3 -> Sauce
     qty: 5
     unit: TBLS
+  - measure: 1/2 cup
+    item: Dry White Wine
+    group: 3 -> Sauce
+    qty: 0.5
+    unit: cup
   - measure: 1 lb
     item: Pasta
     prep: Optional; any long or short shape

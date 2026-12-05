@@ -27,12 +27,31 @@ ingredients:
     group: 2 -> Toast the vanilla bean (then 3 -> Yolk blend)
     qty: 1
     unit: each
+  - measure: 1/2 tsp (1.5 g)
+    item: Kosher Salt
+    group: 3 -> Yolk blend
+    qty: 0.5
+    unit: tsp
   - measure: 90 g (about 7 TBLS)
     item: Granulated Sugar
     prep: "Split: 40 g for the yolk blend, 50 g for the caramel"
     group: 3 -> Yolk blend (then 4 -> Caramel sugar)
     qty: 90
     unit: g
+  - measure: 30 g
+    item: Dextrose Powder
+    prep: Or 40 g light corn syrup, or 40 g sugar
+    group: 3 -> Yolk blend
+    qty: 30
+    unit: g
+    section: Baking
+  - measure: 1 g
+    item: Locust Bean Gum
+    prep: Optional, for texture
+    group: 3 -> Yolk blend
+    qty: 1
+    unit: g
+    section: Baking
   - measure: 1 1/3 cups (325 g)
     item: Whole Milk
     group: 3 -> Yolk blend
@@ -43,25 +62,6 @@ ingredients:
     group: 3 -> Yolk blend
     qty: 4
     unit: each
-  - measure: 30 g
-    item: Dextrose Powder
-    prep: Or 40 g light corn syrup, or 40 g sugar
-    group: 3 -> Yolk blend
-    qty: 30
-    unit: g
-    section: Baking
-  - measure: 1/2 tsp (1.5 g)
-    item: Kosher Salt
-    group: 3 -> Yolk blend
-    qty: 0.5
-    unit: tsp
-  - measure: 1 g
-    item: Locust Bean Gum
-    prep: Optional, for texture
-    group: 3 -> Yolk blend
-    qty: 1
-    unit: g
-    section: Baking
   - measure: 1 1/2 cups (350 g)
     item: Heavy Cream
     group: 5 -> Cream

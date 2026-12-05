@@ -13,6 +13,12 @@ times:
 tags: [pasta, side, main, vegetarian, cheese, thanksgiving, holiday, make-ahead]
 drive_doc_id: 1b4pVtk9e9199L4wEEYmsGKH70aodFoqmHmCH_wayCf0
 ingredients:
+  - measure: 3/4 tsp, plus more for the pasta water
+    item: Kosher Salt
+    prep: Diamond Crystal
+    group: 1 -> Pasta (then 4 -> Spices)
+    qty: 0.75
+    unit: tsp
   - measure: 1 lb
     item: Cavatappi
     prep: Dried; or another hollow pasta such as elbows
@@ -20,12 +26,6 @@ ingredients:
     qty: 1
     unit: lb
     section: Pasta, Rice & Grains
-  - measure: 3/4 tsp, plus more for the pasta water
-    item: Kosher Salt
-    prep: Diamond Crystal
-    group: 1 -> Pasta (then 4 -> Spices)
-    qty: 0.75
-    unit: tsp
   - measure: 1 lb
     item: Mozzarella, low-moisture
     prep: Grated yourself (about 4 cups)

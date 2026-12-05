@@ -13,24 +13,17 @@ tags: [beef, main, sous-vide]
 source_doc: https://docs.google.com/document/d/198hmK5EVRc8ZFcF1T5V67_5r6g0uD9YMwpWLgUm0suo/edit
 drive_doc_id: 1Dz7HPw3v0b0Ztx4we-yPO74Erv575MbxUCZiNRQ5QE8
 ingredients:
+  - measure: 5 lb
+    item: Brisket
+    group: 1 -> Marinate
+    qty: 5
+    unit: lb
   - measure: 36 fl oz
     item: Root Beer
     prep: Virgil's preferred
     group: 1 -> Marinate (then 2 -> Rub and sous vide)
     qty: 36
     unit: fl oz
-  - measure: 5 lb
-    item: Brisket
-    group: 1 -> Marinate
-    qty: 5
-    unit: lb
-  - measure: 1 TBLS
-    item: Coffee, coarse ground
-    prep: Med - 2nd notch
-    group: 3 -> Rub
-    qty: 1
-    unit: TBLS
-    section: Beverages, Beer & Wine
   - measure: 1 1/2 TBLS
     item: Curing Salt
     prep: "CHECK: if this is Prague powder #1 (pink cure), 1 1/2 TBLS is ~4x the usual 1 tsp per 5 lb. Confirm the product and amount before using"
@@ -43,11 +36,6 @@ ingredients:
     qty: 1.5
     unit: TBLS
     section: Spices & Dried Herbs
-  - measure: 2 TBLS
-    item: Brown Sugar
-    group: 3 -> Rub
-    qty: 2
-    unit: TBLS
   - measure: 1 tsp
     item: Black Pepper
     group: 3 -> Rub
@@ -69,6 +57,18 @@ ingredients:
     group: 3 -> Rub
     qty: 0.25
     unit: tsp
+  - measure: 2 TBLS
+    item: Brown Sugar
+    group: 3 -> Rub
+    qty: 2
+    unit: TBLS
+  - measure: 1 TBLS
+    item: Coffee, coarse ground
+    prep: Med - 2nd notch
+    group: 3 -> Rub
+    qty: 1
+    unit: TBLS
+    section: Beverages, Beer & Wine
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

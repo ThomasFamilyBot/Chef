@@ -19,18 +19,35 @@ ingredients:
     group: 1 -> Cook pasta
     qty: 8
     unit: oz
-  - measure: 3/4 cup
-    item: Kimchi
-    prep: Rough chop
+  - measure: 2 cloves
+    item: Garlic
+    prep: Peeled & crushed (or 2 tsp of garlic paste)
     group: 2 -> Kimchi Butter
-    qty: 0.75
-    unit: cup
+    qty: 2
+    unit: clove
+  - measure: 2 tsp
+    item: Soy Sauce
+    group: 2 -> Kimchi Butter
+    qty: 2
+    unit: tsp
+  - measure: 2
+    item: Scallions
+    prep: Thin matchsticks. Half goes in the pan, half on top
+    group: 2 -> Kimchi Butter (then 5 -> Plate)
+    qty: 2
+    unit: each
   - measure: 2 TBLS
     item: Unsalted Butter
     prep: Cubed
     group: 2 -> Kimchi Butter
     qty: 2
     unit: TBLS
+  - measure: 3/4 cup
+    item: Kimchi
+    prep: Rough chop
+    group: 2 -> Kimchi Butter
+    qty: 0.75
+    unit: cup
   - measure: 2 TBLS + 2 tsp
     item: Kochujang
     prep: Gochujang paste
@@ -38,40 +55,23 @@ ingredients:
     qty: 8
     unit: tsp
     section: Oils, Vinegars & Condiments
-  - measure: 2 tsp
-    item: Soy Sauce
-    group: 2 -> Kimchi Butter
-    qty: 2
-    unit: tsp
-  - measure: 2 cloves
-    item: Garlic
-    prep: Peeled & crushed (or 2 tsp of garlic paste)
-    group: 2 -> Kimchi Butter
-    qty: 2
-    unit: clove
-  - measure: 2
-    item: Scallions
-    prep: Thin matchsticks. Half goes in the pan, half on top
-    group: 2 -> Kimchi Butter (then 5 -> Plate)
-    qty: 2
-    unit: each
   - measure: 1 TBLS
     item: Grapeseed Oil
     prep: Or any flavorless oil
     group: 3 -> Oil for the eggs
     qty: 1
     unit: TBLS
-  - measure: 2
-    item: Eggs
-    group: 4 -> Eggs
-    qty: 2
-    unit: each
   - measure: pinch
     item: Kosher Salt
     prep: For the eggs
     group: 4 -> Eggs
     qty: 1
     unit: pinch
+  - measure: 2
+    item: Eggs
+    group: 4 -> Eggs
+    qty: 2
+    unit: each
   - measure: 2 TBLS
     item: Dried Seaweed
     prep: Crumbled
@@ -79,18 +79,18 @@ ingredients:
     qty: 2
     unit: TBLS
     section: International
-  - measure: 2 TBLS
-    item: Parmesan
-    prep: Grated
-    group: 5 -> Plate
-    qty: 2
-    unit: TBLS
   - measure: 1
     item: Lime
     prep: Cut into wedges
     group: 5 -> Plate
     qty: 1
     unit: each
+  - measure: 2 TBLS
+    item: Parmesan
+    prep: Grated
+    group: 5 -> Plate
+    qty: 2
+    unit: TBLS
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

@@ -15,29 +15,6 @@ tags: [salad, side, vegetarian]
 source_doc: https://docs.google.com/document/d/11UJjJ3in67tUuF_2HJjKuwhzlexmQjawbOKqg3DcQZk/edit
 drive_doc_id: 1SutSlk2QhqxCjYs2Qx4Gtwdpk-1JYntz13Cfs4cf07Q
 ingredients:
-  - measure: 1/2 loaf
-    item: Crusty Italian Bread
-    prep: Hand-torn into small pieces
-    group: 1 -> Croutons
-    qty: 0.5
-    unit: loaf
-  - measure: 1/4 cup
-    item: Extra-Virgin Olive Oil
-    group: 1 -> Croutons
-    qty: 0.25
-    unit: cup
-  - measure: 1/4 cup
-    item: Parmesan
-    prep: Grated
-    group: 1 -> Croutons
-    qty: 0.25
-    unit: cup
-  - measure: 2 TBLS
-    item: Fresh Thyme
-    prep: Leaves only
-    group: 1 -> Croutons
-    qty: 2
-    unit: TBLS
   - measure: To taste
     item: Kosher Salt
     group: 1 -> Croutons (then 4 -> Finish the dressing)
@@ -49,18 +26,41 @@ ingredients:
     group: 1 -> Croutons (then 4 -> Finish the dressing)
     qty: 1
     unit: to taste
-  - measure: 4 fillets
-    item: Anchovy Fillets
-    group: 2 -> Dressing base
-    qty: 4
-    unit: fillet
-    section: Canned & Jarred
+  - measure: 1/4 cup
+    item: Extra-Virgin Olive Oil
+    group: 1 -> Croutons
+    qty: 0.25
+    unit: cup
+  - measure: 2 TBLS
+    item: Fresh Thyme
+    prep: Leaves only
+    group: 1 -> Croutons
+    qty: 2
+    unit: TBLS
+  - measure: 1/4 cup
+    item: Parmesan
+    prep: Grated
+    group: 1 -> Croutons
+    qty: 0.25
+    unit: cup
+  - measure: 1/2 loaf
+    item: Crusty Italian Bread
+    prep: Hand-torn into small pieces
+    group: 1 -> Croutons
+    qty: 0.5
+    unit: loaf
   - measure: 1 clove
     item: Garlic
     prep: Smashed
     group: 2 -> Dressing base
     qty: 1
     unit: clove
+  - measure: 4 fillets
+    item: Anchovy Fillets
+    group: 2 -> Dressing base
+    qty: 4
+    unit: fillet
+    section: Canned & Jarred
   - measure: 2
     item: Lemon
     prep: Juiced

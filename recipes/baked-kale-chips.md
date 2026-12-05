@@ -13,22 +13,22 @@ times:
 tags: [snack, side, vegetarian]
 drive_doc_id: 1yhrkIH61zRZBOqMqHb5nQbmbNquE8hBkdT4vT6xo__k
 ingredients:
+  - measure: 1 tsp
+    item: Flaky Sea Salt
+    group: 1 -> Kale
+    qty: 1
+    unit: tsp
+  - measure: 1 TBLS
+    item: Olive Oil
+    group: 1 -> Kale
+    qty: 1
+    unit: TBLS
   - measure: 1 bunch
     item: Kale
     prep: Leaves stripped from the thick stems, torn into bite-size pieces; washed & dried well
     group: 1 -> Kale
     qty: 1
     unit: bunch
-  - measure: 1 TBLS
-    item: Olive Oil
-    group: 1 -> Kale
-    qty: 1
-    unit: TBLS
-  - measure: 1 tsp
-    item: Flaky Sea Salt
-    group: 1 -> Kale
-    qty: 1
-    unit: tsp
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

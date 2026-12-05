@@ -19,15 +19,20 @@ ingredients:
     group: 1 -> Roasted onion
     qty: 1
     unit: each
-  - measure: 1 tsp
-    item: Soy Sauce
-    group: 1 -> Roasted onion
-    qty: 1
-    unit: tsp
   - measure: 1/2 tsp
     item: Garlic Powder
     group: 1 -> Roasted onion
     qty: 0.5
+    unit: tsp
+  - measure: To taste
+    item: Kosher Salt
+    group: 1 -> Roasted onion (then 2 -> Herb sauce, 4 -> Eggs)
+    qty: 1
+    unit: to taste
+  - measure: 1 tsp
+    item: Soy Sauce
+    group: 1 -> Roasted onion
+    qty: 1
     unit: tsp
   - measure: 2 TBLS
     item: Extra-Virgin Olive Oil
@@ -35,11 +40,6 @@ ingredients:
     group: 1 -> Roasted onion (then 2 -> Herb sauce)
     qty: 2
     unit: TBLS
-  - measure: To taste
-    item: Kosher Salt
-    group: 1 -> Roasted onion (then 2 -> Herb sauce, 4 -> Eggs)
-    qty: 1
-    unit: to taste
   - measure: 1/4 cup
     item: Fresh Herbs
     prep: Soft herbs (basil, cilantro and/or dill), finely chopped
@@ -63,6 +63,12 @@ ingredients:
     group: 4 -> Eggs
     qty: 4
     unit: each
+  - measure: 2 oz
+    item: Cheddar Cheese
+    prep: Sharp; sliced
+    group: 5 -> Assemble
+    qty: 2
+    unit: oz
   - measure: 2
     item: English Muffins
     prep: Whole-grain; split and toasted
@@ -70,12 +76,6 @@ ingredients:
     qty: 2
     unit: each
     section: Bakery & Bread
-  - measure: 2 oz
-    item: Cheddar Cheese
-    prep: Sharp; sliced
-    group: 5 -> Assemble
-    qty: 2
-    unit: oz
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

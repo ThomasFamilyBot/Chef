@@ -14,12 +14,6 @@ tags: [salad, chicken, main]
 drive_doc_id: 190MqFqTvVobkscsmaHhQjZm1Kj5zAfmNyh6Bd9MAzZI
 ingredients:
   - measure: 1 TBLS
-    item: Dried Currants
-    group: 1 -> Plump the currants
-    qty: 1
-    unit: TBLS
-    section: Nuts, Snacks & Dried Fruit
-  - measure: 1 TBLS
     item: Red Wine Vinegar
     prep: For plumping
     group: 1 -> Plump the currants
@@ -27,12 +21,24 @@ ingredients:
     unit: TBLS
     nutrition: {fraction: 0.25, note: plumping liquid is drained; ~25% absorbed by the currants}
   - measure: 1 TBLS
+    item: Dried Currants
+    group: 1 -> Plump the currants
+    qty: 1
+    unit: TBLS
+    section: Nuts, Snacks & Dried Fruit
+  - measure: 1 TBLS
     item: Water
     prep: Warm
     group: 1 -> Plump the currants
     qty: 1
     unit: TBLS
     shop: false
+  - measure: 6-8 TBLS
+    item: Olive Oil
+    prep: Mild-tasting; divided
+    group: 2 -> Toast the bread (then 4 -> Vinaigrette, 5 -> Skillet oil)
+    qty: 8
+    unit: TBLS
   - measure: 8 oz
     item: Crusty Italian Bread
     prep: Slightly stale, open-crumbed, chewy peasant loaf (not sourdough); crusts carved off, torn into 2-3 inch chunks (about 4 cups)
@@ -40,12 +46,6 @@ ingredients:
     qty: 8
     unit: oz
     nutrition: {fraction: 0.75, note: weighed before trimming; bottom and most of the top and side crusts (~25%) are carved off and saved}
-  - measure: 6-8 TBLS
-    item: Olive Oil
-    prep: Mild-tasting; divided
-    group: 2 -> Toast the bread (then 4 -> Vinaigrette, 5 -> Skillet oil)
-    qty: 8
-    unit: TBLS
   - measure: 2 tsp
     item: Pine Nuts
     prep: Toasted (recommended)
@@ -53,12 +53,6 @@ ingredients:
     qty: 2
     unit: tsp
     section: Nuts, Snacks & Dried Fruit
-  - measure: 1 1/2 TBLS
-    item: Champagne Vinegar
-    prep: Or white wine vinegar
-    group: 4 -> Vinaigrette
-    qty: 1.5
-    unit: TBLS
   - measure: To taste
     item: Kosher Salt
     group: 4 -> Vinaigrette (then 8 -> Finish)
@@ -70,6 +64,12 @@ ingredients:
     group: 4 -> Vinaigrette (then 8 -> Finish)
     qty: 1
     unit: to taste
+  - measure: 1 1/2 TBLS
+    item: Champagne Vinegar
+    prep: Or white wine vinegar
+    group: 4 -> Vinaigrette
+    qty: 1.5
+    unit: TBLS
   - measure: 2-3 cloves
     item: Garlic
     prep: Slivered
@@ -88,18 +88,18 @@ ingredients:
     group: 7 -> Chicken stock
     qty: 2
     unit: TBLS
-  - measure: 1 (3-4 lb)
-    item: Whole Chicken
-    prep: Roasted, with its pan juices (Zuni or Barbara Kafka's simplest roast chicken)
-    group: 8 -> Finish
-    qty: 4
-    unit: lb
   - measure: 3 handfuls (about 3 oz)
     item: Arugula
     prep: Or frisée or red mustard greens; washed & dried
     group: 8 -> Finish
     qty: 3
     unit: oz
+  - measure: 1 (3-4 lb)
+    item: Whole Chicken
+    prep: Roasted, with its pan juices (Zuni or Barbara Kafka's simplest roast chicken)
+    group: 8 -> Finish
+    qty: 4
+    unit: lb
 nutrition:
   computed: '2026-11-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

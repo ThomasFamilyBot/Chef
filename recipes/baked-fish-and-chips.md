@@ -13,6 +13,31 @@ times:
 tags: [seafood, main, kids]
 drive_doc_id: 1Abqw_BkuT73d5sbAyVj8b2qFdb6cy4LgYmHVos9m7DA
 ingredients:
+  - measure: Pinch
+    item: Sea Salt
+    prep: Fine
+    group: 1 -> Horseradish tartar sauce
+    qty: 1
+    unit: pinch
+  - measure: 1 tsp, plus more as needed
+    item: Black Pepper
+    prep: Divided across the sauce, crumbs, fish and potatoes
+    group: 1 -> Horseradish tartar sauce (then 3 -> Panko, 6 -> Fish, 7 -> Chips)
+    qty: 1
+    unit: tsp
+  - measure: 1 TBLS
+    item: Fresh Dill
+    prep: Chopped
+    group: 1 -> Horseradish tartar sauce
+    qty: 1
+    unit: TBLS
+    section: Produce
+  - measure: 1/2 tsp juice + 1/2 tsp zest
+    item: Lemon
+    group: 1 -> Horseradish tartar sauce
+    qty: 1
+    unit: each
+    nutrition: {oz: 0.15, note: 1/2 tsp juice and zest only}
   - measure: 1/2 cup
     item: Mayonnaise
     group: 1 -> Horseradish tartar sauce
@@ -30,37 +55,18 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Oils, Vinegars & Condiments
-  - measure: 1 TBLS
-    item: Fresh Dill
-    prep: Chopped
-    group: 1 -> Horseradish tartar sauce
-    qty: 1
-    unit: TBLS
-    section: Produce
-  - measure: 1/2 tsp juice + 1/2 tsp zest
-    item: Lemon
-    group: 1 -> Horseradish tartar sauce
-    qty: 1
-    unit: each
-    nutrition: {oz: 0.15, note: 1/2 tsp juice and zest only}
-  - measure: Pinch
-    item: Sea Salt
-    prep: Fine
-    group: 1 -> Horseradish tartar sauce
-    qty: 1
-    unit: pinch
-  - measure: 1 tsp, plus more as needed
-    item: Black Pepper
-    prep: Divided across the sauce, crumbs, fish and potatoes
-    group: 1 -> Horseradish tartar sauce (then 3 -> Panko, 6 -> Fish, 7 -> Chips)
-    qty: 1
-    unit: tsp
   - measure: 6 TBLS, more as needed
     item: Extra-Virgin Olive Oil
     prep: 2 TBLS for the crumbs, 4 TBLS for the potatoes
     group: 2 -> Oil for the crumbs (then 7 -> Chips)
     qty: 6
     unit: TBLS
+  - measure: 1 large clove
+    item: Garlic
+    prep: Grated or minced
+    group: 3 -> Panko
+    qty: 1
+    unit: clove
   - measure: 1 1/3 cups
     item: Panko Bread Crumbs
     group: 3 -> Panko
@@ -73,23 +79,17 @@ ingredients:
     group: 3 -> Panko
     qty: 1.5
     unit: tsp
-  - measure: 1 large clove
-    item: Garlic
-    prep: Grated or minced
-    group: 3 -> Panko
-    qty: 1
-    unit: clove
-  - measure: 1/4 cup
-    item: Dijon Mustard
-    group: 4 -> Egg wash
-    qty: 0.25
-    unit: cup
   - measure: 2 large
     item: Eggs
     group: 4 -> Egg wash
     qty: 2
     unit: each
     nutrition: {fraction: 0.5, note: egg wash; about half coats the fish}
+  - measure: 1/4 cup
+    item: Dijon Mustard
+    group: 4 -> Egg wash
+    qty: 0.25
+    unit: cup
   - measure: 1 1/4 cups
     item: All-Purpose Flour
     prep: For dredging
@@ -97,6 +97,12 @@ ingredients:
     qty: 1.25
     unit: cup
     nutrition: {fraction: 0.3, note: dredge flour; ~30% sticks}
+  - measure: 1 1/2 tsp, more as needed
+    item: Kosher Salt
+    prep: 1 tsp for the fish, 1/2 tsp for the potatoes
+    group: 6 -> Fish (then 7 -> Chips)
+    qty: 1.5
+    unit: tsp
   - measure: 1 1/4 lb
     item: White Fish Fillets
     prep: Skinless hake, cod or similar; cut into 1-inch-thick strips
@@ -104,12 +110,6 @@ ingredients:
     qty: 1.25
     unit: lb
     section: Meat & Seafood
-  - measure: 1 1/2 tsp, more as needed
-    item: Kosher Salt
-    prep: 1 tsp for the fish, 1/2 tsp for the potatoes
-    group: 6 -> Fish (then 7 -> Chips)
-    qty: 1.5
-    unit: tsp
   - measure: 1 1/2 lb (about 3 large)
     item: Russet Potatoes
     prep: Cut into 1/4-inch sticks

@@ -13,6 +13,12 @@ tags: [chinese, main]
 source_doc: https://docs.google.com/document/d/1M-5G-5nkhfSTgc8oy_ON8RE7wwvTKtEhVfro4HfhRTk/edit
 drive_doc_id: 1yca8hDZghW76A0hI_l10mEN51Zaw_aMO_nMnKB2oazw
 ingredients:
+  - measure: 1 TBLS + 2 tsp (5 tsp)
+    item: Neutral Oil
+    prep: Doc says "5 tsp oil (1 2/3 TBLS)"
+    group: 1 -> Pan-fry the bottoms
+    qty: 5
+    unit: tsp
   - measure: 1 package (est.)
     item: Soup Dumplings, frozen
     prep: Not listed in the doc; store-bought, straight from the freezer
@@ -20,12 +26,6 @@ ingredients:
     qty: 1
     unit: package
     section: Frozen
-  - measure: 1 TBLS + 2 tsp (5 tsp)
-    item: Neutral Oil
-    prep: Doc says "5 tsp oil (1 2/3 TBLS)"
-    group: 1 -> Pan-fry the bottoms
-    qty: 5
-    unit: tsp
   - measure: 1/2 cup
     item: Chicken Stock
     prep: Broth OR water

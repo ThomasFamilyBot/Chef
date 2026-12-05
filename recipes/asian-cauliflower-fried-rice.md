@@ -19,12 +19,6 @@ ingredients:
     group: 1 -> Bacon
     qty: 3
     unit: slice
-  - measure: 2 large
-    item: Eggs
-    prep: Whisked
-    group: 2 -> Omelet
-    qty: 2
-    unit: each
   - measure: To taste
     item: Kosher Salt
     group: 2 -> Omelet (then 3 -> Onion, 4 -> Mushrooms, 6 -> Cauliflower)
@@ -36,6 +30,12 @@ ingredients:
     group: 2 -> Omelet (then 3 -> Onion, 4 -> Mushrooms, 6 -> Cauliflower)
     qty: 1
     unit: to taste
+  - measure: 2 large
+    item: Eggs
+    prep: Whisked
+    group: 2 -> Omelet
+    qty: 2
+    unit: each
   - measure: 1 small
     item: Yellow Onion
     prep: Minced
@@ -67,6 +67,12 @@ ingredients:
     qty: 2
     unit: TBLS
     section: International
+  - measure: Splash
+    item: Rice Vinegar, unseasoned
+    prep: Or coconut vinegar; optional
+    group: 7 -> Finish
+    qty: 1
+    unit: tsp
   - measure: 2
     item: Scallions
     prep: Thinly sliced
@@ -91,12 +97,6 @@ ingredients:
     group: 7 -> Finish
     qty: 1
     unit: TBLS
-  - measure: Splash
-    item: Rice Vinegar, unseasoned
-    prep: Or coconut vinegar; optional
-    group: 7 -> Finish
-    qty: 1
-    unit: tsp
   - measure: Splash
     item: Fish Sauce
     prep: Red Boat; not optional

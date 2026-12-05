@@ -13,13 +13,6 @@ times:
 tags: [lamb, main, roast, holiday]
 drive_doc_id: 14KzdfuOdTP12aBtfzpT8KOKXN0oE3HAewqENNUZlFIo
 ingredients:
-  - measure: 5 1/2-6 lb
-    item: Leg of Lamb
-    prep: Bone-in, fat trimmed
-    group: 1 -> Season the lamb
-    qty: 6
-    unit: lb
-    section: Meat & Seafood
   - measure: To taste
     item: Kosher Salt
     group: 1 -> Season the lamb (then 2 -> Herb crumbs)
@@ -31,19 +24,24 @@ ingredients:
     group: 1 -> Season the lamb (then 2 -> Herb crumbs)
     qty: 1
     unit: to taste
-  - measure: 2 1/2 cups
-    item: Fresh Bread Crumbs
-    prep: From a day-old loaf
-    group: 2 -> Herb crumbs
-    qty: 2.5
-    unit: cup
-    section: Bakery & Bread
+  - measure: 5 1/2-6 lb
+    item: Leg of Lamb
+    prep: Bone-in, fat trimmed
+    group: 1 -> Season the lamb
+    qty: 6
+    unit: lb
+    section: Meat & Seafood
   - measure: 2 cloves
     item: Garlic
     prep: Minced
     group: 2 -> Herb crumbs
     qty: 2
     unit: clove
+  - measure: 1/4 cup
+    item: Olive Oil
+    group: 2 -> Herb crumbs
+    qty: 0.25
+    unit: cup
   - measure: 1/4 cup
     item: Flat-Leaf Parsley
     prep: Chopped
@@ -62,11 +60,13 @@ ingredients:
     group: 2 -> Herb crumbs
     qty: 1
     unit: TBLS
-  - measure: 1/4 cup
-    item: Olive Oil
+  - measure: 2 1/2 cups
+    item: Fresh Bread Crumbs
+    prep: From a day-old loaf
     group: 2 -> Herb crumbs
-    qty: 0.25
+    qty: 2.5
     unit: cup
+    section: Bakery & Bread
   - measure: 1/4 cup
     item: Dijon Mustard
     group: 3 -> Coat & roast

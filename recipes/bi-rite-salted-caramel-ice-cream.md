@@ -25,6 +25,11 @@ ingredients:
     group: 2 -> Cream
     qty: 1.75
     unit: cup
+  - measure: 1 tsp
+    item: Kosher Salt
+    group: 3 -> Milk and salt
+    qty: 1
+    unit: tsp
   - measure: 3/4 cup
     item: Low-Fat Milk
     prep: 1% or 2%
@@ -32,11 +37,6 @@ ingredients:
     qty: 0.75
     unit: cup
     section: Dairy & Eggs
-  - measure: 1 tsp
-    item: Kosher Salt
-    group: 3 -> Milk and salt
-    qty: 1
-    unit: tsp
   - measure: 5 large
     item: Egg Yolks
     group: 4 -> Yolks

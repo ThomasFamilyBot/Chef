@@ -13,13 +13,6 @@ times:
 tags: [seafood, main, project]
 drive_doc_id: 1PVIviodT5BD9_t91o-kc6WN4QzTqz1YZcGwXJTc9Ucw
 ingredients:
-  - measure: 1/2 lb
-    item: Unsalted Butter
-    prep: For the BBQ sauce
-    group: 1 -> BBQ sauce sweat
-    qty: 0.5
-    unit: lb
-    nutrition: {fraction: 0.025, note: the BBQ sauce makes ~6 quarts; 2 cups go into the Voodoo sauce, of which about 7 oz reach the plate}
   - measure: 3 large
     item: Yellow Onion
     prep: Chopped
@@ -34,6 +27,25 @@ ingredients:
     qty: 1
     unit: cup
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 1/2 lb
+    item: Unsalted Butter
+    prep: For the BBQ sauce
+    group: 1 -> BBQ sauce sweat
+    qty: 0.5
+    unit: lb
+    nutrition: {fraction: 0.025, note: the BBQ sauce makes ~6 quarts; 2 cups go into the Voodoo sauce, of which about 7 oz reach the plate}
+  - measure: 1/4 cup
+    item: Dry Mustard Powder
+    group: 2 -> BBQ sauce blend
+    qty: 4
+    unit: TBLS
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 1/2 box (about 8 oz)
+    item: Brown Sugar
+    group: 2 -> BBQ sauce blend
+    qty: 8
+    unit: oz
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 16 fl oz
     item: White Wine Vinegar
     group: 2 -> BBQ sauce blend
@@ -47,64 +59,17 @@ ingredients:
     unit: jar
     section: Canned & Jarred
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 1/4 cup
-    item: Dry Mustard Powder
-    group: 2 -> BBQ sauce blend
-    qty: 4
-    unit: TBLS
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 1/2 box (about 8 oz)
-    item: Brown Sugar
-    group: 2 -> BBQ sauce blend
-    qty: 8
-    unit: oz
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 3/4 cup
     item: Dijon Mustard
     group: 2 -> BBQ sauce blend
     qty: 0.75
     unit: cup
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: "13 cups (1 #10 can)"
-    item: Chili Sauce
-    prep: Heinz-style
-    group: 3 -> BBQ sauce simmer
-    qty: 13
-    unit: cup
-    section: Oils, Vinegars & Condiments
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 1 quart
-    item: Apple Juice
-    group: 3 -> BBQ sauce simmer
-    qty: 1
-    unit: quart
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 1/2 cup
-    item: Cornichons
-    prep: Finely chopped
-    group: 3 -> BBQ sauce simmer
-    qty: 0.5
-    unit: cup
-    section: Canned & Jarred
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 2 TBLS
-    item: Hot Sauce
-    prep: Red pepper sauce
-    group: 3 -> BBQ sauce simmer
-    qty: 2
-    unit: TBLS
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 3/4 TBLS
     item: Cayenne
     group: 3 -> BBQ sauce simmer
     qty: 2.25
     unit: tsp
-    nutrition: {fraction: 0.025, note: see Unsalted Butter}
-  - measure: 1/2 cup
-    item: Worcestershire Sauce
-    group: 3 -> BBQ sauce simmer
-    qty: 0.5
-    unit: cup
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 1/4 cup
     item: Ground Turmeric
@@ -120,12 +85,47 @@ ingredients:
     unit: cup
     section: Spices & Dried Herbs
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: "13 cups (1 #10 can)"
+    item: Chili Sauce
+    prep: Heinz-style
+    group: 3 -> BBQ sauce simmer
+    qty: 13
+    unit: cup
+    section: Oils, Vinegars & Condiments
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 1/2 cup
+    item: Worcestershire Sauce
+    group: 3 -> BBQ sauce simmer
+    qty: 0.5
+    unit: cup
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 1 quart
+    item: Apple Juice
+    group: 3 -> BBQ sauce simmer
+    qty: 1
+    unit: quart
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 1 1/4 cups
     item: Apples
     prep: Peeled, cored, diced
     group: 3 -> BBQ sauce simmer
     qty: 1.25
     unit: cup
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 1/2 cup
+    item: Cornichons
+    prep: Finely chopped
+    group: 3 -> BBQ sauce simmer
+    qty: 0.5
+    unit: cup
+    section: Canned & Jarred
+    nutrition: {fraction: 0.025, note: see Unsalted Butter}
+  - measure: 2 TBLS
+    item: Hot Sauce
+    prep: Red pepper sauce
+    group: 3 -> BBQ sauce simmer
+    qty: 2
+    unit: TBLS
     nutrition: {fraction: 0.025, note: see Unsalted Butter}
   - measure: 1 cup
     item: Heavy Cream
@@ -188,12 +188,6 @@ ingredients:
     qty: 0.5
     unit: cup
     section: Meat & Seafood
-  - measure: 1 (9 oz)
-    item: Swordfish Steak
-    group: 11 -> Swordfish
-    qty: 9
-    unit: oz
-    section: Meat & Seafood
   - measure: 1/2 cup
     item: Blackening Spice
     group: 11 -> Swordfish
@@ -201,6 +195,12 @@ ingredients:
     unit: cup
     section: Spices & Dried Herbs
     nutrition: {fraction: 0.3, note: dredge; ~30% sticks}
+  - measure: 1 (9 oz)
+    item: Swordfish Steak
+    group: 11 -> Swordfish
+    qty: 9
+    unit: oz
+    section: Meat & Seafood
   - measure: 1 oz
     item: Tomatoes
     prep: Concassé (peeled, seeded, diced)

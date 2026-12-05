@@ -34,6 +34,12 @@ ingredients:
     unit: oz
     section: Pasta, Rice & Grains
     nutrition: {fraction: 0.5, note: only half the pan of treats goes into the ice cream}
+  - measure: 1/2 cup (100 g)
+    item: Granulated Sugar
+    prep: Divided; 1/4 cup with the yolks, 1/4 cup in the pot
+    group: 4 -> Yolks (then 7 -> Milk)
+    qty: 0.5
+    unit: cup
   - measure: 4 large
     item: Eggs
     prep: Separated; yolks for the custard, 3 whites for the fluff
@@ -41,12 +47,6 @@ ingredients:
     qty: 4
     unit: each
     nutrition: {fraction: 0.9, note: 4 yolks and 3 whites used; one white is left over}
-  - measure: 1/2 cup (100 g)
-    item: Granulated Sugar
-    prep: Divided; 1/4 cup with the yolks, 1/4 cup in the pot
-    group: 4 -> Yolks (then 7 -> Milk)
-    qty: 0.5
-    unit: cup
   - measure: 4 TBLS (2 oz)
     item: Unsalted Butter
     prep: For the custard
@@ -58,16 +58,16 @@ ingredients:
     group: 6 -> Cream
     qty: 1.5
     unit: cup
-  - measure: 1 1/2 cups
-    item: Whole Milk
-    group: 7 -> Milk
-    qty: 1.5
-    unit: cup
   - measure: 1/4 tsp
     item: Kosher Salt
     group: 7 -> Milk
     qty: 0.25
     unit: tsp
+  - measure: 1 1/2 cups
+    item: Whole Milk
+    group: 7 -> Milk
+    qty: 1.5
+    unit: cup
   - measure: 2 tsp
     item: Vanilla Extract
     group: 8 -> Vanilla

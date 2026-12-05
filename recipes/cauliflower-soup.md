@@ -25,17 +25,17 @@ ingredients:
     group: 2 -> Sweat the onion
     qty: 1
     unit: each
+  - measure: To taste
+    item: Kosher Salt
+    group: 3 -> Stew the cauliflower
+    qty: 1
+    unit: to taste
   - measure: 1 head (about 1 1/2 lb)
     item: Cauliflower
     prep: Very fresh; broken into florets
     group: 3 -> Stew the cauliflower
     qty: 1
     unit: head
-  - measure: To taste
-    item: Kosher Salt
-    group: 3 -> Stew the cauliflower
-    qty: 1
-    unit: to taste
   - measure: 5 1/2 cups
     item: Water
     prep: Hot; used in three parts (1/2 cup, 4 1/2 cups, 1/2 cup)
@@ -44,14 +44,14 @@ ingredients:
     unit: cup
     shop: false
   - measure: To taste
-    item: Extra-Virgin Olive Oil
-    prep: For drizzling at the table
+    item: Black Pepper
+    prep: Freshly ground, for serving
     group: 6 -> Serve
     qty: 1
     unit: to taste
   - measure: To taste
-    item: Black Pepper
-    prep: Freshly ground, for serving
+    item: Extra-Virgin Olive Oil
+    prep: For drizzling at the table
     group: 6 -> Serve
     qty: 1
     unit: to taste

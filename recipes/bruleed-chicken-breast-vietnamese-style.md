@@ -13,17 +13,6 @@ times:
 tags: [chicken, main, vietnamese, asian]
 drive_doc_id: 1Rune1gMpjz25REUBct5oAIBqj9QRQPCsDh6rmDNzdiQ
 ingredients:
-  - measure: 1/4 cup
-    item: Fish Sauce
-    group: 1 -> Brine
-    qty: 4
-    unit: TBLS
-  - measure: 2 TBLS
-    item: Water
-    group: 1 -> Brine
-    qty: 2
-    unit: TBLS
-    shop: false
   - measure: 2 large
     item: Shallot
     prep: Finely chopped
@@ -36,6 +25,17 @@ ingredients:
     group: 1 -> Brine
     qty: 2
     unit: clove
+  - measure: 1 tsp
+    item: Black Pepper
+    prep: Finely ground
+    group: 1 -> Brine
+    qty: 1
+    unit: tsp
+  - measure: 2 TBLS
+    item: Granulated Sugar
+    group: 1 -> Brine
+    qty: 2
+    unit: TBLS
   - measure: 1
     item: Serrano Peppers
     prep: Halved, seeded, finely chopped
@@ -43,17 +43,17 @@ ingredients:
     qty: 1
     unit: each
     section: Produce
+  - measure: 1/4 cup
+    item: Fish Sauce
+    group: 1 -> Brine
+    qty: 4
+    unit: TBLS
   - measure: 2 TBLS
-    item: Granulated Sugar
+    item: Water
     group: 1 -> Brine
     qty: 2
     unit: TBLS
-  - measure: 1 tsp
-    item: Black Pepper
-    prep: Finely ground
-    group: 1 -> Brine
-    qty: 1
-    unit: tsp
+    shop: false
   - measure: 2 (8 oz each)
     item: Chicken Breasts, boneless skin-on
     group: 2 -> Chicken

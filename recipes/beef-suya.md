@@ -13,13 +13,6 @@ times:
 tags: [beef, main, nigerian, african, skewers, broil, weeknight]
 drive_doc_id: 1z_8yrQdbItmk-XmdXnYaIoxnsMymyvFu1V1x8qGm20I
 ingredients:
-  - measure: 1/2 cup
-    item: Peanuts
-    prep: Unsalted, dry-roasted
-    group: 1 -> Spice mix
-    qty: 0.5
-    unit: cup
-    section: Nuts, Snacks & Dried Fruit
   - measure: 1 TBLS
     item: Paprika
     prep: Sweet
@@ -41,12 +34,6 @@ ingredients:
     group: 1 -> Spice mix
     qty: 1
     unit: TBLS
-  - measure: 2 tsp
-    item: Brown Sugar
-    prep: Packed light
-    group: 1 -> Spice mix
-    qty: 2
-    unit: tsp
   - measure: 1 tsp
     item: Cayenne
     group: 1 -> Spice mix
@@ -64,6 +51,19 @@ ingredients:
     group: 1 -> Spice mix
     qty: 1
     unit: tsp
+  - measure: 2 tsp
+    item: Brown Sugar
+    prep: Packed light
+    group: 1 -> Spice mix
+    qty: 2
+    unit: tsp
+  - measure: 1/2 cup
+    item: Peanuts
+    prep: Unsalted, dry-roasted
+    group: 1 -> Spice mix
+    qty: 0.5
+    unit: cup
+    section: Nuts, Snacks & Dried Fruit
   - measure: 3 TBLS
     item: Grapeseed Oil
     prep: Or another neutral oil

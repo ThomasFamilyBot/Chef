@@ -13,11 +13,11 @@ times:
 tags: [beef, main, instant-pot]
 drive_doc_id: 1cCT8Wouh6INvj5M_oJ4K1-NMdZ7Rk7SfrO4gbFwSJFs
 ingredients:
-  - measure: 1-1 1/2 lb (about 4 large pieces)
-    item: Beef Short Ribs, bone-in
+  - measure: 4 cloves
+    item: Garlic
     group: 1 -> Short ribs
-    qty: 1.5
-    unit: lb
+    qty: 4
+    unit: clove
   - measure: To taste
     item: Kosher Salt
     prep: Generous
@@ -36,17 +36,33 @@ ingredients:
     group: 1 -> Short ribs
     qty: 1
     unit: each
-  - measure: 4 cloves
-    item: Garlic
+  - measure: 1-1 1/2 lb (about 4 large pieces)
+    item: Beef Short Ribs, bone-in
     group: 1 -> Short ribs
-    qty: 4
-    unit: clove
+    qty: 1.5
+    unit: lb
   - measure: 1/2 cup
     item: Beer
     prep: Your favorite; a bitter IPA is good
     group: 1 -> Short ribs
     qty: 4
     unit: fl oz
+  - measure: 1/2 tsp, plus more to taste
+    item: Kosher Salt
+    prep: For the sauce
+    group: 2 -> Mint sauce
+    qty: 0.5
+    unit: tsp
+  - measure: 1 tsp
+    item: Granulated Sugar
+    group: 2 -> Mint sauce
+    qty: 1
+    unit: tsp
+  - measure: 2 TBLS
+    item: Rice Vinegar, unseasoned
+    group: 2 -> Mint sauce
+    qty: 2
+    unit: TBLS
   - measure: 2 cups
     item: Mint
     prep: Roughly chopped
@@ -60,22 +76,6 @@ ingredients:
     qty: 0.25
     unit: cup
     shop: false
-  - measure: 2 TBLS
-    item: Rice Vinegar, unseasoned
-    group: 2 -> Mint sauce
-    qty: 2
-    unit: TBLS
-  - measure: 1 tsp
-    item: Granulated Sugar
-    group: 2 -> Mint sauce
-    qty: 1
-    unit: tsp
-  - measure: 1/2 tsp, plus more to taste
-    item: Kosher Salt
-    prep: For the sauce
-    group: 2 -> Mint sauce
-    qty: 0.5
-    unit: tsp
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

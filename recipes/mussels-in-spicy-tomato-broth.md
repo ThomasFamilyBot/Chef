@@ -24,29 +24,23 @@ ingredients:
     group: 2 -> Aromatics (then 6 -> Garlic-ginger mayo)
     qty: 7
     unit: clove
-  - measure: 1 heart
-    item: Celery
-    prep: Thinly sliced crosswise (about 1 1/4 cups); 1/4 cup plus the leaves saved for serving
-    group: 2 -> Aromatics (then 7 -> Serve)
-    qty: 4
-    unit: stalk
   - measure: 1 (3-inch) piece
     item: Ginger
     prep: Peeled; thinly sliced, with a 1/2-inch nub saved for the mayo
     group: 2 -> Aromatics (then 6 -> Garlic-ginger mayo)
     qty: 3
     unit: TBLS
+  - measure: 1 heart
+    item: Celery
+    prep: Thinly sliced crosswise (about 1 1/4 cups); 1/4 cup plus the leaves saved for serving
+    group: 2 -> Aromatics (then 7 -> Serve)
+    qty: 4
+    unit: stalk
   - measure: 1/2 cup
     item: Mirin
     prep: Sweet Japanese rice wine
     group: 3 -> Broth
     qty: 0.5
-    unit: cup
-    section: International
-  - measure: 1/3 cup
-    item: Sambal Oelek
-    group: 3 -> Broth
-    qty: 0.333
     unit: cup
     section: International
   - measure: 1/4 cup + 1 TBLS
@@ -55,17 +49,23 @@ ingredients:
     group: 3 -> Broth (then 6 -> Garlic-ginger mayo)
     qty: 5
     unit: TBLS
+  - measure: 1/3 cup
+    item: Sambal Oelek
+    group: 3 -> Broth
+    qty: 0.333
+    unit: cup
+    section: International
+  - measure: To taste
+    item: Kosher Salt
+    group: 4 -> Tomatoes
+    qty: 1
+    unit: to taste
   - measure: 1 (28 oz) can
     item: Whole Peeled Tomatoes, 28 oz can
     prep: Crushed by hand as they go in
     group: 4 -> Tomatoes
     qty: 1
     unit: can
-  - measure: To taste
-    item: Kosher Salt
-    group: 4 -> Tomatoes
-    qty: 1
-    unit: to taste
   - measure: 4 lb
     item: Mussels
     prep: Rinsed, debearded; discard any open ones that don't close when tapped

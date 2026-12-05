@@ -13,22 +13,6 @@ times:
 tags: [pork, sausage, main]
 drive_doc_id: 1V2u1v8Smi97eHn6HFu6fKwkKMfy6HMBjk7aLAJk_Z5w
 ingredients:
-  - measure: 2 (15 oz) cans
-    item: Chickpeas, 15 oz can
-    prep: Drained
-    group: 1 -> Chickpeas
-    qty: 2
-    unit: can
-    section: Canned & Jarred
-    nutrition:
-      oz: 17.85
-      note: 'drained weight: 2 cans x 253 g drained solids (USDA) = 506 g; the 15 oz on the label includes the liquid'
-  - measure: 2 TBLS
-    item: Extra-Virgin Olive Oil
-    prep: Divided
-    group: 1 -> Chickpeas (then 2 -> Sausages)
-    qty: 2
-    unit: TBLS
   - measure: 2 cloves
     item: Garlic
     prep: Finely grated; divided
@@ -53,6 +37,22 @@ ingredients:
     group: 1 -> Chickpeas (then 3 -> Garlic vinegar, 4 -> Finish)
     qty: 1
     unit: to taste
+  - measure: 2 (15 oz) cans
+    item: Chickpeas, 15 oz can
+    prep: Drained
+    group: 1 -> Chickpeas
+    qty: 2
+    unit: can
+    section: Canned & Jarred
+    nutrition:
+      oz: 17.85
+      note: 'drained weight: 2 cans x 253 g drained solids (USDA) = 506 g; the 15 oz on the label includes the liquid'
+  - measure: 2 TBLS
+    item: Extra-Virgin Olive Oil
+    prep: Divided
+    group: 1 -> Chickpeas (then 2 -> Sausages)
+    qty: 2
+    unit: TBLS
   - measure: 1 lb
     item: Sweet Italian Sausage
     prep: Links, sweet or hot; at room temperature

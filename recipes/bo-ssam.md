@@ -39,18 +39,17 @@ ingredients:
     nutrition:
       fraction: 0.1
       note: brine rub; ~10% assumed absorbed
-  - measure: 2 1/2 cups (2 large bunches)
-    item: Scallions
-    prep: Thin slice, green & white
-    group: 4 -> Ginger Scallion Sauce
-    qty: 2
-    unit: bunch
   - measure: 1/2 cup (~ full handful)
     item: Ginger
     prep: Peeled & minced
     group: 4 -> Ginger Scallion Sauce
     qty: 0.5
     unit: cup
+  - measure: 1/2 tsp
+    item: Kosher Salt
+    group: 4 -> Ginger Scallion Sauce
+    qty: 0.5
+    unit: tsp
   - measure: 1/4 cup
     item: Grapeseed Oil
     prep: Or any neutral oil. Get more for ssam sauce
@@ -68,11 +67,23 @@ ingredients:
     group: 4 -> Ginger Scallion Sauce
     qty: 1
     unit: tsp
-  - measure: 1/2 tsp
-    item: Kosher Salt
+  - measure: 2 1/2 cups (2 large bunches)
+    item: Scallions
+    prep: Thin slice, green & white
     group: 4 -> Ginger Scallion Sauce
+    qty: 2
+    unit: bunch
+  - measure: 1/2 cup
+    item: Sherry Vinegar
+    group: 5 -> Ssam Sauce
     qty: 0.5
-    unit: tsp
+    unit: cup
+  - measure: 1/2 cup
+    item: Grapeseed Oil
+    prep: Or any neutral oil
+    group: 5 -> Ssam Sauce
+    qty: 0.5
+    unit: cup
   - measure: 2 TBLS
     item: Ssamjang
     prep: Can be hard to find. First Korean Market (4625 Geary Blvd) has it
@@ -87,17 +98,6 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Oils, Vinegars & Condiments
-  - measure: 1/2 cup
-    item: Sherry Vinegar
-    group: 5 -> Ssam Sauce
-    qty: 0.5
-    unit: cup
-  - measure: 1/2 cup
-    item: Grapeseed Oil
-    prep: Or any neutral oil
-    group: 5 -> Ssam Sauce
-    qty: 0.5
-    unit: cup
   - measure: 2 cups
     item: White Rice
     group: 6 -> Prep accompaniments

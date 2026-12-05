@@ -19,24 +19,6 @@ ingredients:
     group: 1 -> Slice the beef
     qty: 3
     unit: lb
-  - measure: 1 cup, packed
-    item: Dark Brown Sugar
-    group: 2 -> Marinade
-    qty: 1
-    unit: cup
-    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
-  - measure: 1 cup
-    item: Soy Sauce
-    group: 2 -> Marinade
-    qty: 1
-    unit: cup
-    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
-  - measure: 3 TBLS
-    item: Worcestershire Sauce
-    group: 2 -> Marinade
-    qty: 3
-    unit: TBLS
-    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
   - measure: 1 TBLS
     item: Smoked Paprika
     group: 2 -> Marinade
@@ -70,6 +52,24 @@ ingredients:
     group: 2 -> Marinade
     qty: 0.5
     unit: tsp
+  - measure: 1 cup, packed
+    item: Dark Brown Sugar
+    group: 2 -> Marinade
+    qty: 1
+    unit: cup
+    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
+  - measure: 1 cup
+    item: Soy Sauce
+    group: 2 -> Marinade
+    qty: 1
+    unit: cup
+    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
+  - measure: 3 TBLS
+    item: Worcestershire Sauce
+    group: 2 -> Marinade
+    qty: 3
+    unit: TBLS
+    nutrition: {fraction: 0.15, note: marinade is drained off; ~15% clings to the meat}
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

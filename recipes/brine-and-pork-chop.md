@@ -15,13 +15,6 @@ tags: [pork, main, brine]
 source_doc: https://docs.google.com/document/d/10l2ut-xI75zPT9e5X19KD7a3mz0fmBGPNvspldla8Nw/edit
 drive_doc_id: 1suOcnn-nb3OvJCjYOAI7ZvEr9QU1moOTaX0_S7HWWxk
 ingredients:
-  - measure: 80 g (1/3 cup)
-    item: Water
-    prep: Hot, ~180°F
-    group: 1 -> Slurry
-    qty: 80
-    unit: g
-    shop: false
   - measure: 77 g
     item: Kosher Salt
     group: 1 -> Slurry
@@ -38,6 +31,13 @@ ingredients:
     nutrition:
       fraction: 0.1
       note: brine; ~10% assumed absorbed, rest discarded
+  - measure: 80 g (1/3 cup)
+    item: Water
+    prep: Hot, ~180°F
+    group: 1 -> Slurry
+    qty: 80
+    unit: g
+    shop: false
   - measure: 870 g (3 2/3 cups)
     item: Water
     prep: Cold

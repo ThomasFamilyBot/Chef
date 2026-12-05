@@ -25,6 +25,12 @@ ingredients:
     qty: 3
     unit: TBLS
     shop: false
+  - measure: 1/8 tsp
+    item: Sea Salt
+    prep: Fine
+    group: 2 -> Cream and milk
+    qty: 0.125
+    unit: tsp
   - measure: 2 cups
     item: Heavy Cream
     group: 2 -> Cream and milk
@@ -35,12 +41,6 @@ ingredients:
     group: 2 -> Cream and milk
     qty: 1
     unit: cup
-  - measure: 1/8 tsp
-    item: Sea Salt
-    prep: Fine
-    group: 2 -> Cream and milk
-    qty: 0.125
-    unit: tsp
   - measure: 6 large
     item: Egg Yolks
     group: 3 -> Yolks

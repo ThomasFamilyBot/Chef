@@ -13,37 +13,30 @@ times:
 tags: [salad, side, vegetarian, italian, make-ahead]
 drive_doc_id: 1SV6yQ2rpD5nEs4HSC_HqGYR4_cYuLXOMoZujCLVbuiw
 ingredients:
-  - measure: 4 oz (about 3 cups cubed)
-    item: Crusty Italian Bread
-    prep: Ciabatta or baguette, preferably stale; 1-inch cubes
-    group: 1 -> Toast the bread
-    qty: 4
-    unit: oz
-  - measure: 6 TBLS, more to taste
-    item: Extra-Virgin Olive Oil
-    prep: 2 TBLS for the bread, 4 TBLS for the dressing
-    group: 1 -> Toast the bread (then 4 -> Dressing oil)
-    qty: 6
-    unit: TBLS
   - measure: 3/4 tsp, more to taste
     item: Kosher Salt
     prep: A pinch for the bread, 1/4 tsp for the tomatoes, 1/4 tsp for the dressing
     group: 1 -> Toast the bread (then 2 -> Tomatoes, 3 -> Dressing)
     qty: 0.75
     unit: tsp
+  - measure: 6 TBLS, more to taste
+    item: Extra-Virgin Olive Oil
+    prep: 2 TBLS for the bread, 4 TBLS for the dressing
+    group: 1 -> Toast the bread (then 4 -> Dressing oil)
+    qty: 6
+    unit: TBLS
+  - measure: 4 oz (about 3 cups cubed)
+    item: Crusty Italian Bread
+    prep: Ciabatta or baguette, preferably stale; 1-inch cubes
+    group: 1 -> Toast the bread
+    qty: 4
+    unit: oz
   - measure: 2 lb
     item: Tomatoes
     prep: Very ripe, a mix of varieties and colors; bite-size pieces
     group: 2 -> Tomatoes
     qty: 2
     unit: lb
-  - measure: 6 oz
-    item: Fresh Mozzarella
-    prep: Torn or cut into bite-size pieces
-    group: 2 -> Tomatoes
-    qty: 6
-    unit: oz
-    section: Cheese & Deli
   - measure: 1/2 cup (about 1/2 small)
     item: Red Onion
     prep: Thinly sliced
@@ -56,6 +49,12 @@ ingredients:
     group: 2 -> Tomatoes
     qty: 2
     unit: clove
+  - measure: Large pinch
+    item: Red Pepper Flakes
+    prep: Optional
+    group: 2 -> Tomatoes
+    qty: 1
+    unit: pinch
   - measure: 2 TBLS, more to taste
     item: Red Wine Vinegar
     prep: 1 TBLS for the tomatoes, 1 TBLS for the dressing
@@ -69,23 +68,24 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Produce
-  - measure: Large pinch
-    item: Red Pepper Flakes
-    prep: Optional
+  - measure: 6 oz
+    item: Fresh Mozzarella
+    prep: Torn or cut into bite-size pieces
     group: 2 -> Tomatoes
-    qty: 1
-    unit: pinch
-  - measure: 1/2 tsp
-    item: Dijon Mustard
-    group: 3 -> Dressing
-    qty: 0.5
-    unit: tsp
+    qty: 6
+    unit: oz
+    section: Cheese & Deli
   - measure: To taste
     item: Black Pepper
     prep: Freshly ground
     group: 3 -> Dressing
     qty: 1
     unit: to taste
+  - measure: 1/2 tsp
+    item: Dijon Mustard
+    group: 3 -> Dressing
+    qty: 0.5
+    unit: tsp
   - measure: 1/2 cup (about 1 small)
     item: Cucumbers
     prep: Persian or Kirby; thinly sliced

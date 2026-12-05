@@ -24,21 +24,16 @@ ingredients:
     group: 2 -> Butter
     qty: 3
     unit: TBLS
-  - measure: 3 TBLS
-    item: All-Purpose Flour
-    group: 3 -> Flour and mustard
-    qty: 3
-    unit: TBLS
   - measure: 1 TBLS
     item: Dry Mustard Powder
     group: 3 -> Flour and mustard
     qty: 1
     unit: TBLS
-  - measure: 3 cups
-    item: Whole Milk
-    group: 4 -> Milk
+  - measure: 3 TBLS
+    item: All-Purpose Flour
+    group: 3 -> Flour and mustard
     qty: 3
-    unit: cup
+    unit: TBLS
   - measure: 1/2 cup
     item: Yellow Onion
     prep: Finely diced
@@ -55,17 +50,16 @@ ingredients:
     group: 4 -> Milk
     qty: 0.5
     unit: tsp
+  - measure: 3 cups
+    item: Whole Milk
+    group: 4 -> Milk
+    qty: 3
+    unit: cup
   - measure: 1 large
     item: Eggs
     group: 5 -> Egg
     qty: 1
     unit: each
-  - measure: 12 oz
-    item: Cheddar Cheese
-    prep: Sharp; shredded. 3/4 into the sauce, 1/4 on top
-    group: 6 -> Cheese (then 7 -> Cheese for the top)
-    qty: 12
-    unit: oz
   - measure: 1 tsp
     item: Kosher Salt
     group: 6 -> Cheese
@@ -77,6 +71,12 @@ ingredients:
     group: 6 -> Cheese
     qty: 1
     unit: to taste
+  - measure: 12 oz
+    item: Cheddar Cheese
+    prep: Sharp; shredded. 3/4 into the sauce, 1/4 on top
+    group: 6 -> Cheese (then 7 -> Cheese for the top)
+    qty: 12
+    unit: oz
   - measure: 3 TBLS
     item: Unsalted Butter
     group: 8 -> Topping butter

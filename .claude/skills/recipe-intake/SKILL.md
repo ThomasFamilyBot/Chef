@@ -84,7 +84,7 @@ A mise group is a bowl on the counter. **Everything in a bowl goes into the pot,
 - Numbered **1..N consecutively in order of first use, no gaps.** A bowl of one ingredient is normal. A step that adds nothing new (baking, resting) gets no bowl.
 - Name the bowl for the moment or for what is in it: `5 -> Deglaze`, `6 -> Stock`, `7 -> Herbs`. Never name it for a whole step that has several additions (`3 -> Braise`, `2 -> Sauce`); that is how wrong bowls get made.
 - An ingredient used at two moments is listed once with both: `2 -> Onion (then 6 -> Finish)`, and `prep` says how it is divided.
-- Keep the table in bowl order.
+- Keep the table in bowl order. Inside each bowl, list the ingredients in kitchen order (next section).
 - `scripts/renumber_groups.py` fixes numbering; the validator rejects gaps and dangling references. Neither can tell whether a bowl is right. That is the check below.
 
 **Check every recipe before saving it** (new recipes, Google Doc syncs, event versions, and any edit that changes the order of the directions):
@@ -94,6 +94,15 @@ A mise group is a bowl on the counter. **Everything in a bowl goes into the pot,
 3. If a direction would have to say "everything from `N -> ...` except" or "the rest of", the bowl is wrong. Split it; don't write around it.
 
 Why: the short ribs for Thanksgiving 2026 had wine, stock, gelatin, thyme and bay in one `3 -> Braise` bowl, though the wine goes in alone and comes to a simmer first. Until then bowls had been grouped by step. All 168 recipes were regrouped on 2026-11-25.
+
+### Kitchen order inside a bowl
+
+Inside each bowl, ingredients that live in the same place in the kitchen are listed together, in the spot order of `data/kitchen_storage.yaml` (counter produce, spices & dried herbs, pantry, baking, oils & vinegars, fridge produce, fridge meat, fridge dairy, fridge jars, freezer, bread, nuts, bar, water). Several dried spices in one bowl sit next to each other, so the cook goes to the spice drawer once per bowl. The site shows no spot names or subheadings; only the order changes. Bowls themselves never move, and ingredients in the same spot keep the recipe's order.
+
+- Don't sort by hand: after writing the table, run `python3 scripts/sort_storage.py --write <slug>`. `validate.py` rejects a recipe that is out of order.
+- If an item lands in the wrong spot, add a keyword to `data/kitchen_storage.yaml` (good for every recipe), or set `storage: <spot name>` on that one ingredient line.
+
+Why: on 2026-12-05 the household asked for this so that gathering one bowl means standing in one place per kitchen spot. The whole library was re-sorted that day.
 
 ## 5. Directions
 

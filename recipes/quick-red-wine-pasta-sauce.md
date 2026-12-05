@@ -25,6 +25,11 @@ ingredients:
     group: 2 -> Onion
     qty: 0.5
     unit: cup
+  - measure: 1/2 tsp + to taste
+    item: Kosher Salt
+    group: 2 -> Onion (then 6 -> Finish)
+    qty: 0.5
+    unit: tsp
   - measure: 1 TBLS
     item: Fresh Oregano
     prep: Minced; or 1 tsp dried
@@ -32,11 +37,6 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Produce
-  - measure: 1/2 tsp + to taste
-    item: Kosher Salt
-    group: 2 -> Onion (then 6 -> Finish)
-    qty: 0.5
-    unit: tsp
   - measure: 2 cloves
     item: Garlic
     prep: Minced
@@ -59,18 +59,18 @@ ingredients:
     group: 5 -> Tomatoes
     qty: 1
     unit: TBLS
-  - measure: 2 TBLS
-    item: Basil
-    prep: Chopped, plus more to taste
-    group: 6 -> Finish
-    qty: 2
-    unit: TBLS
   - measure: To taste
     item: Black Pepper
     prep: Freshly ground
     group: 6 -> Finish
     qty: 1
     unit: to taste
+  - measure: 2 TBLS
+    item: Basil
+    prep: Chopped, plus more to taste
+    group: 6 -> Finish
+    qty: 2
+    unit: TBLS
   - measure: 1-2 lb
     item: Whole-Wheat Pasta
     prep: Spaghetti or penne; 1 lb serves 4, 1 1/2-2 lb serves 6-8

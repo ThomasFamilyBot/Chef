@@ -13,12 +13,6 @@ times:
 tags: [pork, main, sous-vide, vietnamese, asian, grill]
 drive_doc_id: 1QojBQEFoKIvip2w4zqXXKpx6YUKqYu4PpLJJ918dvE0
 ingredients:
-  - measure: 2 3/4-3 lb (about 4 chops, 1-1 1/2 inches thick)
-    item: Pork Loin Chops, bone-in
-    prep: Rib chops are best; loin or boneless work
-    group: 1 -> Season the chops
-    qty: 3
-    unit: lb
   - measure: To taste
     item: Kosher Salt
     group: 1 -> Season the chops
@@ -34,6 +28,29 @@ ingredients:
     group: 1 -> Season the chops
     qty: 1
     unit: to taste
+  - measure: 2 3/4-3 lb (about 4 chops, 1-1 1/2 inches thick)
+    item: Pork Loin Chops, bone-in
+    prep: Rib chops are best; loin or boneless work
+    group: 1 -> Season the chops
+    qty: 3
+    unit: lb
+  - measure: 2 tsp
+    item: Ginger
+    prep: Freshly grated (or 1/8 tsp ground)
+    group: 2 -> Marinade
+    qty: 2
+    unit: tsp
+  - measure: 1/2 tsp
+    item: Red Pepper Flakes
+    group: 2 -> Marinade
+    qty: 0.5
+    unit: tsp
+  - measure: 1/4 cup
+    item: Brown Sugar
+    prep: Or honey or maple syrup
+    group: 2 -> Marinade
+    qty: 0.25
+    unit: cup
   - measure: 3 TBLS
     item: Neutral Oil
     prep: Neutral olive or vegetable oil
@@ -46,41 +63,17 @@ ingredients:
     group: 2 -> Marinade
     qty: 0.25
     unit: cup
-  - measure: 1/4 cup
-    item: Brown Sugar
-    prep: Or honey or maple syrup
-    group: 2 -> Marinade
-    qty: 0.25
-    unit: cup
-  - measure: 1 TBLS
-    item: Fish Sauce
-    group: 2 -> Marinade
-    qty: 1
-    unit: TBLS
-  - measure: 2 tsp
-    item: Ginger
-    prep: Freshly grated (or 1/8 tsp ground)
-    group: 2 -> Marinade
-    qty: 2
-    unit: tsp
-  - measure: 1/2 tsp
-    item: Red Pepper Flakes
-    group: 2 -> Marinade
-    qty: 0.5
-    unit: tsp
   - measure: 2 TBLS, plus more to serve
     item: Cilantro
     prep: Chopped
     group: 2 -> Marinade
     qty: 2
     unit: TBLS
-  - measure: 3 TBLS (1 large lime)
-    item: Lime
-    prep: Juiced
-    group: 3 -> Glaze
+  - measure: 1 TBLS
+    item: Fish Sauce
+    group: 2 -> Marinade
     qty: 1
-    unit: each
-    nutrition: {oz: 1.6, note: 3 TBLS juice (~45 g), not the whole lime}
+    unit: TBLS
   - measure: 2 tsp (2 cloves)
     item: Garlic
     prep: Minced or grated
@@ -93,6 +86,13 @@ ingredients:
     qty: 0.5
     unit: tsp
     section: Baking
+  - measure: 3 TBLS (1 large lime)
+    item: Lime
+    prep: Juiced
+    group: 3 -> Glaze
+    qty: 1
+    unit: each
+    nutrition: {oz: 1.6, note: 3 TBLS juice (~45 g), not the whole lime}
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

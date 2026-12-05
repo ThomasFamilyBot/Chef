@@ -13,12 +13,6 @@ tags: [pasta, italian, pork, main, pasta-sauce]
 source_doc: https://docs.google.com/document/d/1sAfYqceKhntU6b9jBdofqTX_IlN-w5dY9BjPHoH3YTg/edit
 drive_doc_id: 1HFvG833Ed7puUVnas6ojRKtLHpJUyOT1N-S1j0Mhpi4
 ingredients:
-  - measure: 4 oz
-    item: Smoked Bacon
-    prep: Cubed
-    group: 1 -> Sauté the bacon and onion
-    qty: 4
-    unit: oz
   - measure: 1 medium
     item: Yellow Onion
     prep: Finely chopped
@@ -30,18 +24,12 @@ ingredients:
     group: 1 -> Sauté the bacon and onion
     qty: 3
     unit: TBLS
-  - measure: 15 oz can
-    item: Crushed Tomatoes, 15 oz can
-    group: 2 -> Simmer the sauce
-    qty: 1
-    unit: can
-  - measure: 1 large
-    item: Yellow Bell Pepper
-    prep: Julienned
-    group: 2 -> Simmer the sauce
-    qty: 1
-    unit: each
-    section: Produce
+  - measure: 4 oz
+    item: Smoked Bacon
+    prep: Cubed
+    group: 1 -> Sauté the bacon and onion
+    qty: 4
+    unit: oz
   - measure: to taste
     item: Kosher Salt
     prep: For seasoning
@@ -54,6 +42,18 @@ ingredients:
     group: 2 -> Simmer the sauce
     qty: 1
     unit: to taste
+  - measure: 15 oz can
+    item: Crushed Tomatoes, 15 oz can
+    group: 2 -> Simmer the sauce
+    qty: 1
+    unit: can
+  - measure: 1 large
+    item: Yellow Bell Pepper
+    prep: Julienned
+    group: 2 -> Simmer the sauce
+    qty: 1
+    unit: each
+    section: Produce
   - measure: to taste
     item: Paprika
     prep: Added before serving

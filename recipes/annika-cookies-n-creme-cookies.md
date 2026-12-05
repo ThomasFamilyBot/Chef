@@ -14,6 +14,12 @@ tags: [dessert, baking, cookies, kids, vegetarian]
 drive_doc_id: 1gqJ9ZDMMBYtUJRfms1i3Q04vm8DU-l9sgN2DGJvCsGc
 techniques_skip: [medium heat]
 ingredients:
+  - measure: 3/4 cup (130 g)
+    item: Semisweet Chocolate Chips
+    group: 1 -> Mix-ins
+    qty: 0.75
+    unit: cup
+    section: Baking
   - measure: 12
     item: Double Stuf Oreos
     prep: Each cut into about 6 chunks, then frozen
@@ -21,12 +27,6 @@ ingredients:
     qty: 12
     unit: each
     section: Nuts, Snacks & Dried Fruit
-  - measure: 3/4 cup (130 g)
-    item: Semisweet Chocolate Chips
-    group: 1 -> Mix-ins
-    qty: 0.75
-    unit: cup
-    section: Baking
   - measure: 4
     item: Double Stuf Oreos
     prep: Each broken into 6 pieces, then frozen
@@ -34,6 +34,11 @@ ingredients:
     qty: 4
     unit: each
     section: Nuts, Snacks & Dried Fruit
+  - measure: 1/2 tsp
+    item: Kosher Salt
+    group: 3 -> Dry
+    qty: 0.5
+    unit: tsp
   - measure: 2 1/4 cups (280 g)
     item: All-Purpose Flour
     prep: Spooned into the cup and leveled
@@ -51,17 +56,6 @@ ingredients:
     group: 3 -> Dry
     qty: 1
     unit: tsp
-  - measure: 1/2 tsp
-    item: Kosher Salt
-    group: 3 -> Dry
-    qty: 0.5
-    unit: tsp
-  - measure: 3/4 cup (170 g)
-    item: Unsalted Butter
-    prep: 1 1/2 sticks, softened (about 65°F)
-    group: 4 -> Butter and sugar
-    qty: 0.75
-    unit: cup
   - measure: 3/4 cup (150 g)
     item: Granulated Sugar
     group: 4 -> Butter and sugar
@@ -73,6 +67,17 @@ ingredients:
     group: 4 -> Butter and sugar
     qty: 0.25
     unit: cup
+  - measure: 3/4 cup (170 g)
+    item: Unsalted Butter
+    prep: 1 1/2 sticks, softened (about 65°F)
+    group: 4 -> Butter and sugar
+    qty: 0.75
+    unit: cup
+  - measure: 2 tsp
+    item: Vanilla Extract
+    group: 5 -> Egg and vanilla
+    qty: 2
+    unit: tsp
   - measure: 1 large
     item: Eggs
     prep: Room temperature
@@ -85,11 +90,6 @@ ingredients:
     group: 5 -> Egg and vanilla
     qty: 1
     unit: each
-  - measure: 2 tsp
-    item: Vanilla Extract
-    group: 5 -> Egg and vanilla
-    qty: 2
-    unit: tsp
 nutrition:
   computed: '2026-11-23'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

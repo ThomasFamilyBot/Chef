@@ -13,18 +13,6 @@ times:
 tags: [dessert, side, vegetarian, thanksgiving]
 drive_doc_id: 1zZBDJMMcx8nyF9mp_0zCYNLYeFWOmOTG108r7Io2RDY
 ingredients:
-  - measure: 8 cups (about 6 large, 2 lb)
-    item: Apples
-    prep: Tart & firm (Granny Smith, Jonagold); peeled, cored, 1-inch dice
-    group: 1 -> Toss the apples
-    qty: 2
-    unit: lb
-  - measure: 2 TBLS
-    item: Brown Sugar
-    prep: Light muscovado; or maple syrup
-    group: 1 -> Toss the apples
-    qty: 2
-    unit: TBLS
   - measure: 1 tsp
     item: Ground Cinnamon
     group: 1 -> Toss the apples
@@ -35,6 +23,18 @@ ingredients:
     group: 1 -> Toss the apples
     qty: 0.5
     unit: tsp
+  - measure: 2 TBLS
+    item: Brown Sugar
+    prep: Light muscovado; or maple syrup
+    group: 1 -> Toss the apples
+    qty: 2
+    unit: TBLS
+  - measure: 8 cups (about 6 large, 2 lb)
+    item: Apples
+    prep: Tart & firm (Granny Smith, Jonagold); peeled, cored, 1-inch dice
+    group: 1 -> Toss the apples
+    qty: 2
+    unit: lb
   - measure: 2 TBLS
     item: Unsalted Butter
     prep: Cold, cut into small cubes

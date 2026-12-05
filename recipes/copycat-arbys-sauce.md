@@ -13,29 +13,6 @@ times:
 tags: [sauce, condiment, make-ahead]
 drive_doc_id: 1abcYY3j9Z79_rEapEJ1zqchprGWFQUeJlwi2ErQPH3I
 ingredients:
-  - measure: 1/2 cup
-    item: Ketchup
-    group: 1 -> Sauce
-    qty: 0.5
-    unit: cup
-  - measure: 1 TBLS
-    item: Cider Vinegar
-    group: 1 -> Sauce
-    qty: 1
-    unit: TBLS
-  - measure: 1/4 cup, plus up to 2 TBLS more
-    item: Water
-    prep: Filtered; enough to make it pourable
-    group: 1 -> Sauce
-    qty: 6
-    unit: TBLS
-    shop: false
-  - measure: 4-5 drops
-    item: Hot Sauce
-    prep: Tabasco or Crystal
-    group: 1 -> Sauce
-    qty: 5
-    unit: dash
   - measure: 1/4 tsp
     item: Onion Powder
     group: 1 -> Sauce
@@ -46,17 +23,40 @@ ingredients:
     group: 1 -> Sauce
     qty: 0.25
     unit: tsp
+  - measure: 1/4 tsp
+    item: Sea Salt
+    group: 1 -> Sauce
+    qty: 0.25
+    unit: tsp
   - measure: 2 TBLS
     item: Brown Sugar
     prep: Or maple syrup or honey
     group: 1 -> Sauce
     qty: 2
     unit: TBLS
-  - measure: 1/4 tsp
-    item: Sea Salt
+  - measure: 1 TBLS
+    item: Cider Vinegar
     group: 1 -> Sauce
-    qty: 0.25
-    unit: tsp
+    qty: 1
+    unit: TBLS
+  - measure: 1/2 cup
+    item: Ketchup
+    group: 1 -> Sauce
+    qty: 0.5
+    unit: cup
+  - measure: 4-5 drops
+    item: Hot Sauce
+    prep: Tabasco or Crystal
+    group: 1 -> Sauce
+    qty: 5
+    unit: dash
+  - measure: 1/4 cup, plus up to 2 TBLS more
+    item: Water
+    prep: Filtered; enough to make it pourable
+    group: 1 -> Sauce
+    qty: 6
+    unit: TBLS
+    shop: false
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

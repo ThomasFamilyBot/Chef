@@ -19,11 +19,6 @@ ingredients:
     group: 1 -> Roast
     qty: 3
     unit: lb
-  - measure: 1/4 cup
-    item: Extra-Virgin Olive Oil
-    group: 1 -> Roast
-    qty: 0.25
-    unit: cup
   - measure: 2 tsp Diamond Crystal (1 1/4 tsp Morton)
     item: Kosher Salt
     group: 1 -> Roast
@@ -35,6 +30,11 @@ ingredients:
     group: 1 -> Roast
     qty: 0.5
     unit: tsp
+  - measure: 1/4 cup
+    item: Extra-Virgin Olive Oil
+    group: 1 -> Roast
+    qty: 0.25
+    unit: cup
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

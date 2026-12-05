@@ -13,11 +13,6 @@ times:
 tags: [beef, main, grill, asian]
 drive_doc_id: 1zVyUVBReYNjKL96Wx53MAhvFqZ4k1Qec-_M4u6bjrKI
 ingredients:
-  - measure: 1/4 cup
-    item: Soy Sauce
-    group: 1 -> Marinade
-    qty: 0.25
-    unit: cup
   - measure: 1 tsp
     item: Ginger
     prep: Peeled & minced
@@ -30,18 +25,23 @@ ingredients:
     group: 1 -> Marinade
     qty: 1
     unit: clove
-  - measure: 1 TBLS
-    item: Honey
-    prep: Or molasses or hoisin
-    group: 1 -> Marinade
-    qty: 1
-    unit: TBLS
   - measure: To taste
     item: Black Pepper
     prep: Freshly ground
     group: 1 -> Marinade
     qty: 1
     unit: to taste
+  - measure: 1 TBLS
+    item: Honey
+    prep: Or molasses or hoisin
+    group: 1 -> Marinade
+    qty: 1
+    unit: TBLS
+  - measure: 1/4 cup
+    item: Soy Sauce
+    group: 1 -> Marinade
+    qty: 0.25
+    unit: cup
   - measure: Juice of 1/2
     item: Lime
     group: 1 -> Marinade

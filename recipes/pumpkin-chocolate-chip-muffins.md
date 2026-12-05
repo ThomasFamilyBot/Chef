@@ -14,9 +14,22 @@ tags: [baking, dessert, breakfast, vegetarian]
 drive_doc_id: 1xQfHiBf2I-V_rmqjcpNXfnGjrOz8dFP99J8ffJWhTWo
 ingredients:
   - measure: 3/4 cup
+    item: Pumpkin Puree
+    prep: Canned
+    group: 1 -> Wet
+    qty: 0.75
+    unit: cup
+    section: Canned & Jarred
+  - measure: 3/4 cup
     item: Granulated Sugar
     group: 1 -> Wet
     qty: 0.75
+    unit: cup
+  - measure: 1/4 cup
+    item: Neutral Oil
+    prep: Vegetable oil
+    group: 1 -> Wet
+    qty: 0.25
     unit: cup
   - measure: 2 large
     item: Eggs
@@ -24,39 +37,11 @@ ingredients:
     qty: 2
     unit: each
   - measure: 1/4 cup
-    item: Neutral Oil
-    prep: Vegetable oil
-    group: 1 -> Wet
-    qty: 0.25
-    unit: cup
-  - measure: 3/4 cup
-    item: Pumpkin Puree
-    prep: Canned
-    group: 1 -> Wet
-    qty: 0.75
-    unit: cup
-    section: Canned & Jarred
-  - measure: 1/4 cup
     item: Water
     group: 1 -> Wet
     qty: 0.25
     unit: cup
     shop: false
-  - measure: 1 1/2 cups
-    item: All-Purpose Flour
-    group: 2 -> Dry
-    qty: 1.5
-    unit: cup
-  - measure: 3/4 tsp
-    item: Baking Powder
-    group: 2 -> Dry
-    qty: 0.75
-    unit: tsp
-  - measure: 1/2 tsp
-    item: Baking Soda
-    group: 2 -> Dry
-    qty: 0.5
-    unit: tsp
   - measure: 1/2 tsp
     item: Ground Cinnamon
     group: 2 -> Dry
@@ -77,6 +62,21 @@ ingredients:
     item: Kosher Salt
     group: 2 -> Dry
     qty: 0.25
+    unit: tsp
+  - measure: 1 1/2 cups
+    item: All-Purpose Flour
+    group: 2 -> Dry
+    qty: 1.5
+    unit: cup
+  - measure: 3/4 tsp
+    item: Baking Powder
+    group: 2 -> Dry
+    qty: 0.75
+    unit: tsp
+  - measure: 1/2 tsp
+    item: Baking Soda
+    group: 2 -> Dry
+    qty: 0.5
     unit: tsp
   - measure: 1/2 cup (up to 1 cup)
     item: Semisweet Chocolate Chips

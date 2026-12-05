@@ -13,17 +13,22 @@ times:
 tags: [beef, pork, meatballs, italian-american, main, project]
 drive_doc_id: 1U-r5ODON1ZhEMWCQmhpeBTudE5uyCaDSP4mKzYNY19g
 ingredients:
+  - measure: 1/2 cup, optional
+    item: Chicken Stock
+    prep: Homemade or low-sodium
+    group: 1 -> Gelled stock (optional)
+    qty: 0.5
+    unit: cup
   - measure: 1 packet (1/4 oz; 7 g), optional
     item: Unflavored Gelatin
     group: 1 -> Gelled stock (optional)
     qty: 1
     unit: package
     section: Baking
-  - measure: 1/2 cup, optional
-    item: Chicken Stock
-    prep: Homemade or low-sodium
-    group: 1 -> Gelled stock (optional)
-    qty: 0.5
+  - measure: 1/3 cup, plus more as needed
+    item: Buttermilk
+    group: 2 -> Panade
+    qty: 0.33
     unit: cup
   - measure: 6 oz (about 2 1/2 cups)
     item: White Bread
@@ -32,29 +37,11 @@ ingredients:
     qty: 6
     unit: oz
     section: Bakery & Bread
-  - measure: 1/3 cup, plus more as needed
-    item: Buttermilk
-    group: 2 -> Panade
-    qty: 0.33
-    unit: cup
   - measure: 2 cups (9 oz; 1 large onion)
     item: Yellow Onion
     prep: Finely minced
     group: 3 -> Flavorings
     qty: 9
-    unit: oz
-  - measure: 3 oz (about 3/4 cup)
-    item: Pancetta
-    prep: Fatty (mostly fat, not >50% lean). Finely minced; easiest nearly frozen
-    group: 3 -> Flavorings
-    qty: 3
-    unit: oz
-    section: Cheese & Deli
-  - measure: 2 oz (about 1 1/4 cups), plus more for serving
-    item: Parmesan
-    prep: Parmigiano-Reggiano, grated
-    group: 3 -> Flavorings (then 6 -> Simmer & serve)
-    qty: 2
     unit: oz
   - measure: 8 medium cloves (1 3/4 oz)
     item: Garlic
@@ -62,17 +49,6 @@ ingredients:
     group: 3 -> Flavorings
     qty: 8
     unit: clove
-  - measure: 1/2 cup loosely packed (1/2 oz)
-    item: Flat-Leaf Parsley
-    prep: Leaves, minced
-    group: 3 -> Flavorings
-    qty: 0.5
-    unit: cup
-  - measure: 4 large
-    item: Egg Yolks
-    group: 3 -> Flavorings
-    qty: 4
-    unit: each
   - measure: 1 tsp
     item: Dried Oregano
     group: 3 -> Flavorings
@@ -95,6 +71,30 @@ ingredients:
     group: 3 -> Flavorings
     qty: 0.5
     unit: tsp
+  - measure: 1/2 cup loosely packed (1/2 oz)
+    item: Flat-Leaf Parsley
+    prep: Leaves, minced
+    group: 3 -> Flavorings
+    qty: 0.5
+    unit: cup
+  - measure: 3 oz (about 3/4 cup)
+    item: Pancetta
+    prep: Fatty (mostly fat, not >50% lean). Finely minced; easiest nearly frozen
+    group: 3 -> Flavorings
+    qty: 3
+    unit: oz
+    section: Cheese & Deli
+  - measure: 2 oz (about 1 1/4 cups), plus more for serving
+    item: Parmesan
+    prep: Parmigiano-Reggiano, grated
+    group: 3 -> Flavorings (then 6 -> Simmer & serve)
+    qty: 2
+    unit: oz
+  - measure: 4 large
+    item: Egg Yolks
+    group: 3 -> Flavorings
+    qty: 4
+    unit: each
   - measure: 1 lb
     item: Ground Beef 80/20
     prep: At least 25% fat, fine or medium grind

@@ -13,16 +13,6 @@ tags: [turkey, sausage]
 source_doc: https://docs.google.com/document/d/1eA5LuLDfcho9fTf7kQm2u3lcIw15PHQLknAx2yhz7N4/edit
 drive_doc_id: 1OKMOQPBlqA-ASK-iv1ywYH6OUBAojtnrxLNd5DGNkT8
 ingredients:
-  - measure: 1 lb
-    item: Ground Turkey
-    group: 1 -> Mix the sausage
-    qty: 1
-    unit: lb
-  - measure: 1 tsp
-    item: Red Wine Vinegar
-    group: 1 -> Mix the sausage
-    qty: 1
-    unit: tsp
   - measure: 1 tsp
     item: Kosher Salt
     group: 1 -> Mix the sausage
@@ -71,11 +61,6 @@ ingredients:
     qty: 0.25
     unit: tsp
   - measure: 1/4 tsp
-    item: Brown Sugar
-    group: 1 -> Mix the sausage
-    qty: 0.25
-    unit: tsp
-  - measure: 1/4 tsp
     item: Dried Oregano
     group: 1 -> Mix the sausage
     qty: 0.25
@@ -85,6 +70,21 @@ ingredients:
     group: 1 -> Mix the sausage
     qty: 0.25
     unit: tsp
+  - measure: 1/4 tsp
+    item: Brown Sugar
+    group: 1 -> Mix the sausage
+    qty: 0.25
+    unit: tsp
+  - measure: 1 tsp
+    item: Red Wine Vinegar
+    group: 1 -> Mix the sausage
+    qty: 1
+    unit: tsp
+  - measure: 1 lb
+    item: Ground Turkey
+    group: 1 -> Mix the sausage
+    qty: 1
+    unit: lb
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

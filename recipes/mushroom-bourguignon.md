@@ -13,6 +13,12 @@ times:
 tags: [vegetarian, vegan, gluten-free, main, braise, french, mushrooms, make-ahead]
 drive_doc_id: 1VPvcltMqOxHFIHMsppwBIht7irP3EOrdrsZ7ZS4AIqs
 ingredients:
+  - measure: 1/4 cup
+    item: Extra-Virgin Olive Oil
+    prep: Divided, 2 TBLS each
+    group: 1 -> Water and oil (then 3 -> Carrots and shallot)
+    qty: 0.25
+    unit: cup
   - measure: 1/4 cup (then 4 1/2 cups)
     item: Water
     group: 1 -> Water and oil (then 6 -> Braising liquid)
@@ -20,19 +26,6 @@ ingredients:
     qty: 4.75
     unit: cup
     shop: false
-  - measure: 1/4 cup
-    item: Extra-Virgin Olive Oil
-    prep: Divided, 2 TBLS each
-    group: 1 -> Water and oil (then 3 -> Carrots and shallot)
-    qty: 0.25
-    unit: cup
-  - measure: 2 1/2 lb
-    item: Portobello Mushrooms
-    prep: Caps only (stems removed), cut into 1-inch pieces
-    group: 2 -> Mushrooms
-    qty: 2.5
-    unit: lb
-    section: Produce
   - measure: 1 tsp, plus more to taste
     item: Kosher Salt
     prep: Diamond Crystal (ATK calls for 1/2 tsp table salt)
@@ -45,18 +38,25 @@ ingredients:
     group: 2 -> Mushrooms (then 10 -> Season to taste)
     qty: 0.25
     unit: tsp
-  - measure: 2
-    item: Carrots
-    prep: Peeled, sliced 1/4 inch thick
-    group: 3 -> Carrots and shallot
-    qty: 2
-    unit: each
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+  - measure: 2 1/2 lb
+    item: Portobello Mushrooms
+    prep: Caps only (stems removed), cut into 1-inch pieces
+    group: 2 -> Mushrooms
+    qty: 2.5
+    unit: lb
+    section: Produce
   - measure: 1 large
     item: Shallot
     prep: Chopped
     group: 3 -> Carrots and shallot
     qty: 1
+    unit: each
+    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+  - measure: 2
+    item: Carrots
+    prep: Peeled, sliced 1/4 inch thick
+    group: 3 -> Carrots and shallot
+    qty: 2
     unit: each
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 4 cloves
@@ -72,6 +72,17 @@ ingredients:
     group: 5 -> Deglaze (then 8 -> Pearl onions and wine)
     qty: 1.125
     unit: cup
+  - measure: 1 TBLS
+    item: Tomato Paste
+    group: 6 -> Braising liquid
+    qty: 1
+    unit: TBLS
+  - measure: 2 TBLS
+    item: Tamari
+    prep: "Gluten-free, in place of ATK's soy sauce (regular soy sauce has wheat)"
+    group: 6 -> Braising liquid
+    qty: 2
+    unit: TBLS
   - measure: 2 TBLS
     item: White Miso
     prep: "Gluten-free: check the label. Rice miso is fine; barley (mugi) miso is not"
@@ -79,23 +90,6 @@ ingredients:
     qty: 2
     unit: TBLS
     section: International
-  - measure: 2 TBLS
-    item: Tamari
-    prep: "Gluten-free, in place of ATK's soy sauce (regular soy sauce has wheat)"
-    group: 6 -> Braising liquid
-    qty: 2
-    unit: TBLS
-  - measure: 1 TBLS
-    item: Tomato Paste
-    group: 6 -> Braising liquid
-    qty: 1
-    unit: TBLS
-  - measure: 6 sprigs
-    item: Fresh Thyme
-    group: 7 -> Herbs and porcini
-    qty: 6
-    unit: sprig
-    nutrition: exclude
   - measure: 2
     item: Bay Leaves
     group: 7 -> Herbs and porcini
@@ -110,6 +104,12 @@ ingredients:
     unit: oz
     section: Produce
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+  - measure: 6 sprigs
+    item: Fresh Thyme
+    group: 7 -> Herbs and porcini
+    qty: 6
+    unit: sprig
+    nutrition: exclude
   - measure: 1 cup
     item: Pearl Onions
     prep: Frozen, thawed

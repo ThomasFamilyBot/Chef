@@ -13,12 +13,6 @@ times:
 tags: [dessert, sorbet, vegetarian, make-ahead]
 drive_doc_id: 1N9onhBxsNbcqdwGdiF3-a1gBUNaSajSvMdm26FEMllE
 ingredients:
-  - measure: 1/2 cup (125 g)
-    item: Water
-    group: 1 -> Vanilla syrup
-    qty: 0.5
-    unit: cup
-    shop: false
   - measure: 1
     item: Vanilla Bean
     prep: Split and scraped; or 1 tsp vanilla extract
@@ -30,6 +24,12 @@ ingredients:
     group: 1 -> Vanilla syrup
     qty: 0.75
     unit: cup
+  - measure: 1/2 cup (125 g)
+    item: Water
+    group: 1 -> Vanilla syrup
+    qty: 0.5
+    unit: cup
+    shop: false
   - measure: 4 large (2 1/2 lb; 1,125 g)
     item: Pears
     prep: Ripe; peeled, quartered and cored

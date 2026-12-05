@@ -37,12 +37,12 @@ ingredients:
     qty: 5.5
     unit: TBLS
     shop: false
-  - measure: 1/2 cup + 1/2 cup (226 g)
-    item: Unsalted Butter
-    prep: 1/2 cup softened for the butter, 1/2 cup for the syrup
-    group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
-    qty: 226
-    unit: g
+  - measure: 3/4 tsp + 1/2 tsp + 1/2 tsp
+    item: Sea Salt
+    prep: 3/4 tsp butter, 1/2 tsp syrup, 1/2 tsp batter
+    group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup, 7 -> Batter dry)
+    qty: 1.75
+    unit: tsp
   - measure: 3 TBLS + 1/3 cup (100 g)
     item: Honey
     prep: 3 TBLS for the butter, 1/3 cup for the syrup
@@ -55,24 +55,17 @@ ingredients:
     group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
     qty: 3.5
     unit: TBLS
-  - measure: 3/4 tsp + 1/2 tsp + 1/2 tsp
-    item: Sea Salt
-    prep: 3/4 tsp butter, 1/2 tsp syrup, 1/2 tsp batter
-    group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup, 7 -> Batter dry)
-    qty: 1.75
-    unit: tsp
+  - measure: 1/2 cup + 1/2 cup (226 g)
+    item: Unsalted Butter
+    prep: 1/2 cup softened for the butter, 1/2 cup for the syrup
+    group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
+    qty: 226
+    unit: g
   - measure: 1 tsp
     item: Soy Sauce
     group: 4 -> Maple-honey syrup
     qty: 1
     unit: tsp
-  - measure: 14 oz (400 g)
-    item: Mixed Berries
-    prep: Blueberries, raspberries and stemmed strawberries, cut to blueberry size
-    group: 6 -> Berry compote
-    qty: 14
-    unit: oz
-    section: Produce
   - measure: 1/3 cup (67 g) + 2 TBLS
     item: Granulated Sugar
     prep: 1/3 cup for the compote, 2 TBLS for the batter
@@ -84,22 +77,29 @@ ingredients:
     group: 6 -> Berry compote
     qty: 1.5
     unit: tsp
+  - measure: 14 oz (400 g)
+    item: Mixed Berries
+    prep: Blueberries, raspberries and stemmed strawberries, cut to blueberry size
+    group: 6 -> Berry compote
+    qty: 14
+    unit: oz
+    section: Produce
   - measure: 3/4 tsp
     item: Baking Soda
     group: 7 -> Batter dry
     qty: 0.75
     unit: tsp
-  - measure: 2 large
-    item: Eggs
-    group: 8 -> Batter wet
-    qty: 2
-    unit: each
   - measure: 1/4 cup (60 g)
     item: Neutral Oil
     prep: Canola
     group: 8 -> Batter wet
     qty: 0.25
     unit: cup
+  - measure: 2 large
+    item: Eggs
+    group: 8 -> Batter wet
+    qty: 2
+    unit: each
   - measure: 1
     item: Lemon
     prep: For zesting over the top

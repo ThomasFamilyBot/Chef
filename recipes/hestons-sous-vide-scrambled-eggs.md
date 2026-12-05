@@ -13,6 +13,17 @@ times:
 tags: [breakfast, eggs, sous vide]
 drive_doc_id: 1jTQPNntKMoWTo6DObBHpP6RUF8MR404HI76y5TO7C6I
 ingredients:
+  - measure: To taste
+    item: Kosher Salt
+    group: 1 -> Egg mixture
+    qty: 1
+    unit: to taste
+  - measure: To taste
+    item: Black Pepper
+    prep: Freshly ground
+    group: 1 -> Egg mixture
+    qty: 1
+    unit: to taste
   - measure: 6 large
     item: Eggs
     group: 1 -> Egg mixture
@@ -28,17 +39,6 @@ ingredients:
     group: 1 -> Egg mixture
     qty: 2
     unit: TBLS
-  - measure: To taste
-    item: Kosher Salt
-    group: 1 -> Egg mixture
-    qty: 1
-    unit: to taste
-  - measure: To taste
-    item: Black Pepper
-    prep: Freshly ground
-    group: 1 -> Egg mixture
-    qty: 1
-    unit: to taste
   - measure: 2 TBLS + 2 TBLS
     item: Unsalted Butter
     prep: 2 TBLS melted and kept warm for the eggs; 2 TBLS softened for the brown butter

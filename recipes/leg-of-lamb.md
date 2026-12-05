@@ -15,17 +15,17 @@ tags: [lamb, main, grill]
 source_doc: https://docs.google.com/document/d/1fdKQpPr1fnFykeeiJC8SyJqfGu7u6xO-35WtybFuj3c/edit
 drive_doc_id: 1THGT1QxYreqY-pKzZw2C6bnG0xpjV58EUh145XJl08U
 ingredients:
+  - measure: 1/2 tsp per lb
+    item: Coarse Sea Salt
+    group: 1 -> Dry brine
+    qty: 1
+    unit: TBLS
   - measure: 1
     item: Leg of Lamb
     prep: Remove shank & aitchbone. Remove fat cap & silver skin
     group: 1 -> Dry brine
     qty: 1
     unit: each
-  - measure: 1/2 tsp per lb
-    item: Coarse Sea Salt
-    group: 1 -> Dry brine
-    qty: 1
-    unit: TBLS
   - measure: 8 cloves
     item: Garlic
     prep: Thinly sliced
@@ -65,6 +65,17 @@ ingredients:
     group: 6 -> Bell peppers
     qty: 4
     unit: each
+  - measure: 3 cloves
+    item: Garlic
+    group: 7 -> Board Sauce
+    qty: 3
+    unit: clove
+  - measure: 3/4 tsp
+    item: Black Pepper
+    prep: Ground
+    group: 7 -> Board Sauce
+    qty: 0.75
+    unit: tsp
   - measure: 1 cup + 2 TBLS
     item: Olive Oil
     group: 7 -> Board Sauce
@@ -81,23 +92,12 @@ ingredients:
     group: 7 -> Board Sauce
     qty: 6
     unit: TBLS
-  - measure: 3 cloves
-    item: Garlic
-    group: 7 -> Board Sauce
-    qty: 3
-    unit: clove
   - measure: 1 1/2
     item: Red Jalapeño
     prep: Fresh; or green jalapeños or Fresno chiles, same amount
     group: 7 -> Board Sauce
     qty: 2
     unit: each
-  - measure: 3/4 tsp
-    item: Black Pepper
-    prep: Ground
-    group: 7 -> Board Sauce
-    qty: 0.75
-    unit: tsp
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

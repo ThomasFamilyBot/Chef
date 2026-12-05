@@ -32,6 +32,33 @@ ingredients:
     group: 1 -> Assemble
     qty: 0.25
     unit: cup
+  - measure: 1/2 tsp
+    item: Ground Cinnamon
+    group: 2 -> Custard
+    qty: 0.5
+    unit: tsp
+  - measure: Pinch
+    item: Nutmeg
+    prep: Freshly grated
+    group: 2 -> Custard
+    qty: 0.125
+    unit: tsp
+  - measure: 1/4 tsp
+    item: Kosher Salt
+    group: 2 -> Custard
+    qty: 0.25
+    unit: tsp
+  - measure: 1/3 cup
+    item: Brown Sugar
+    prep: Light
+    group: 2 -> Custard
+    qty: 0.333
+    unit: cup
+  - measure: 1/2 tsp
+    item: Vanilla Extract
+    group: 2 -> Custard
+    qty: 0.5
+    unit: tsp
   - measure: 6 large
     item: Eggs
     group: 2 -> Custard
@@ -48,38 +75,17 @@ ingredients:
     qty: 0.5
     unit: cup
   - measure: 1/3 cup
-    item: Brown Sugar
-    prep: Light
-    group: 2 -> Custard
-    qty: 0.333
-    unit: cup
-  - measure: 1/2 tsp
-    item: Ground Cinnamon
-    group: 2 -> Custard
-    qty: 0.5
-    unit: tsp
-  - measure: Pinch
-    item: Nutmeg
-    prep: Freshly grated
-    group: 2 -> Custard
-    qty: 0.125
-    unit: tsp
-  - measure: 1/2 tsp
-    item: Vanilla Extract
-    group: 2 -> Custard
-    qty: 0.5
-    unit: tsp
-  - measure: 1/4 tsp
-    item: Kosher Salt
-    group: 2 -> Custard
-    qty: 0.25
-    unit: tsp
-  - measure: 1/3 cup
     item: Pecans
     prep: Chopped; optional
     group: 3 -> Bake
     qty: 0.333
     unit: cup
+  - measure: For serving
+    item: Maple Syrup
+    group: 4 -> Serve
+    qty: 0.5
+    unit: cup
+    nutrition: {oz: 4, note: about 1/3 cup poured at the table}
   - measure: For dusting
     item: Confectioners' Sugar
     prep: Optional
@@ -87,12 +93,6 @@ ingredients:
     qty: 1
     unit: TBLS
     nutrition: {oz: 0.3, note: about 1 TBLS dusted over the top}
-  - measure: For serving
-    item: Maple Syrup
-    group: 4 -> Serve
-    qty: 0.5
-    unit: cup
-    nutrition: {oz: 4, note: about 1/3 cup poured at the table}
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

@@ -14,16 +14,16 @@ times:
 tags: [dessert, ice-cream, chocolate, vegetarian, make-ahead]
 drive_doc_id: 10huuqeim85hJIp8AdCcOODOXVXQXv_SntoZnUAh7e54
 ingredients:
-  - measure: 2 cups (divided 1 & 1)
-    item: Heavy Cream
-    group: 1 -> Cream and cocoa (then 3 -> Remaining cream)
-    qty: 2
-    unit: cup
   - measure: 1/4 cup
     item: Dutch Process Cocoa Powder
     prep: Sifted if lumpy. Original uses natural unsweetened cocoa
     group: 1 -> Cream and cocoa
     qty: 0.25
+    unit: cup
+  - measure: 2 cups (divided 1 & 1)
+    item: Heavy Cream
+    group: 1 -> Cream and cocoa (then 3 -> Remaining cream)
+    qty: 2
     unit: cup
   - measure: 3 oz
     item: Semisweet Chocolate
@@ -43,21 +43,21 @@ ingredients:
     group: 4 -> Yolks
     qty: 4
     unit: each
-  - measure: 1 1/2 cups
-    item: Whole Milk
-    group: 5 -> Custard
-    qty: 1.5
-    unit: cup
-  - measure: 3/4 cup
-    item: Granulated Sugar
-    group: 5 -> Custard
-    qty: 0.75
-    unit: cup
   - measure: 1/8 tsp
     item: Sea Salt
     group: 5 -> Custard
     qty: 0.125
     unit: tsp
+  - measure: 3/4 cup
+    item: Granulated Sugar
+    group: 5 -> Custard
+    qty: 0.75
+    unit: cup
+  - measure: 1 1/2 cups
+    item: Whole Milk
+    group: 5 -> Custard
+    qty: 1.5
+    unit: cup
   - measure: 1/2 tsp
     item: Vanilla Extract
     group: 6 -> Finish

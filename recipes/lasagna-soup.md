@@ -13,6 +13,11 @@ times:
 tags: [soup, main, beef, pork, italian]
 drive_doc_id: 1hY-TUzzpyvDClGh1uguhGSPimVgSJ7JPVryzt4Qs11w
 ingredients:
+  - measure: 2 TBLS
+    item: Olive Oil
+    group: 1 -> Brown the meat
+    qty: 2
+    unit: TBLS
   - measure: 1/2 lb
     item: Ground Beef, lean
     group: 1 -> Brown the meat
@@ -24,23 +29,6 @@ ingredients:
     group: 1 -> Brown the meat
     qty: 0.5
     unit: lb
-  - measure: 2 TBLS
-    item: Olive Oil
-    group: 1 -> Brown the meat
-    qty: 2
-    unit: TBLS
-  - measure: 32 oz (4 cups)
-    item: Marinara Sauce
-    group: 2 -> Soup
-    qty: 32
-    unit: oz
-    section: Canned & Jarred
-  - measure: 4 cups
-    item: Vegetable Broth
-    prep: Low sodium; or chicken broth
-    group: 2 -> Soup
-    qty: 4
-    unit: cup
   - measure: 1 large
     item: Yellow Onion
     prep: Diced
@@ -53,11 +41,6 @@ ingredients:
     group: 2 -> Soup
     qty: 4
     unit: clove
-  - measure: 2 TBLS
-    item: Tomato Paste
-    group: 2 -> Soup
-    qty: 2
-    unit: TBLS
   - measure: 1 TBLS
     item: Kosher Salt
     group: 2 -> Soup
@@ -84,6 +67,29 @@ ingredients:
     group: 2 -> Soup
     qty: 0.5
     unit: tsp
+  - measure: 32 oz (4 cups)
+    item: Marinara Sauce
+    group: 2 -> Soup
+    qty: 32
+    unit: oz
+    section: Canned & Jarred
+  - measure: 4 cups
+    item: Vegetable Broth
+    prep: Low sodium; or chicken broth
+    group: 2 -> Soup
+    qty: 4
+    unit: cup
+  - measure: 2 TBLS
+    item: Tomato Paste
+    group: 2 -> Soup
+    qty: 2
+    unit: TBLS
+  - measure: 3 TBLS
+    item: Flat-Leaf Parsley
+    prep: Chopped; 2 TBLS in the cheese, 1 TBLS to finish
+    group: 3 -> Cheese topping (then 5 -> Serve)
+    qty: 3
+    unit: TBLS
   - measure: 9 1/2 oz
     item: Whole-Milk Ricotta
     group: 3 -> Cheese topping
@@ -103,12 +109,6 @@ ingredients:
     group: 3 -> Cheese topping
     qty: 0.5
     unit: cup
-  - measure: 3 TBLS
-    item: Flat-Leaf Parsley
-    prep: Chopped; 2 TBLS in the cheese, 1 TBLS to finish
-    group: 3 -> Cheese topping (then 5 -> Serve)
-    qty: 3
-    unit: TBLS
   - measure: 10 noodles (about 6 oz)
     item: Lasagna Noodles
     prep: Soaked and cut into pieces

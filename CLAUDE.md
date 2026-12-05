@@ -19,6 +19,7 @@ Everything lives in this repo. A static site is built from it and deployed to Gi
 - `recipes/*.md` — one recipe per file. YAML front matter (structured) + Markdown directions. **This is the source of truth.** See `docs/RECIPE_FORMAT.md`.
 - `data/canonical_ingredients.csv` — the canonical nutrition table (per 1 oz by weight). Never overwrite a row silently.
 - `data/store_sections.yaml` — ordered grocery-store sections + keyword fallbacks for ingredients that don't declare a section.
+- `data/kitchen_storage.yaml` — kitchen spots (counter produce, spices, pantry, fridge…) in order; decides the order of ingredients inside each mise group. `scripts/sort_storage.py` applies it.
 - `data/shopping_templates/*.yaml` — recurring lists (e.g. house staples) that can be added to any shopping list.
 - `data/items.yaml` + `site/static/items/` — item details cards (photo, notes) shown when an item is tapped; see "item photos" below.
 - `data/techniques.yaml` — technique glossary (sweat, sauté, medium-high, simmer, fry…) with target temperatures; auto-appended to recipe pages and Docs.
@@ -56,6 +57,19 @@ A mise group holds only the ingredients that go into the pot at the same moment.
 - The validator only checks numbering. It warns when a direction says "everything from a bowl except...", which means the bowl is wrong, but it cannot tell that a bowl is right.
 
 Why: on 2026-11-25 the Thanksgiving short ribs had the wine in the same bowl as the stock and herbs, though the wine goes in first, alone. The whole library was regrouped that day.
+
+## Kitchen order inside each mise group
+
+Inside a bowl, ingredients kept in the same place in the kitchen are listed together, in the spot order of `data/kitchen_storage.yaml` (all the dried spices next to each other, all the fridge jars next to each other), so gathering a bowl means one trip per spot. No spot names or subheadings appear anywhere; only the order changes. Bowls never move.
+
+- After any change to a recipe's ingredients, run `python3 scripts/sort_storage.py --write <slug>`; `validate.py` rejects a recipe that is out of order. Details are in the recipe-intake skill ("Kitchen order inside a bowl").
+- An item in the wrong spot: add a keyword to `data/kitchen_storage.yaml`, or `storage: <spot>` on that ingredient line.
+
+Why: asked for on 2026-12-05, so the cook stands in one place per spot while gathering a bowl. The whole library was re-sorted that day.
+
+## Recipe pages: tap to strike through
+
+Tapping an ingredient row on a recipe page puts a line through it; tapping again removes it. It is a place-keeper, not a checklist: no checkboxes. Lines are kept on that phone for 12 hours after the last tap (a "Clear lines" link shows while any are struck) and never print. Tapping an item's name when it has a photo or notes card opens the card instead. Code: `strikeRows` in `site/static/app.js`. Added 2026-12-05.
 
 ## When the family edits a Google Doc and says "doc updated, update the app"
 

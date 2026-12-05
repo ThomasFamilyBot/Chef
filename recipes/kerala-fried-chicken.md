@@ -13,18 +13,18 @@ times:
 tags: [chicken, main, indian, make-ahead]
 drive_doc_id: 1FMSa8UfdqYsg55GsVgI0fQxZV31PohKvAgSZuyXiH6Y
 ingredients:
-  - measure: 2 cups
-    item: Buttermilk
-    group: 1 -> Marinade
-    qty: 2
-    unit: cup
-    nutrition: {fraction: 0.15, note: marinade is shaken off; ~15% clings}
   - measure: 10 cloves
     item: Garlic
     group: 1 -> Marinade
     qty: 10
     unit: clove
     nutrition: {fraction: 0.15, note: marinade is shaken off; ~15% clings}
+  - measure: 2 TBLS + 1 tsp
+    item: Kosher Salt
+    prep: 2 TBLS in the marinade, 1 tsp in the flour
+    group: 1 -> Marinade (then 4 -> Dredge)
+    qty: 7
+    unit: tsp
   - measure: 6
     item: Serrano Peppers
     prep: Whole; seeded if you like
@@ -45,12 +45,12 @@ ingredients:
     qty: 1
     unit: bunch
     nutrition: {fraction: 0.15, note: marinade is shaken off; ~15% clings}
-  - measure: 2 TBLS + 1 tsp
-    item: Kosher Salt
-    prep: 2 TBLS in the marinade, 1 tsp in the flour
-    group: 1 -> Marinade (then 4 -> Dredge)
-    qty: 7
-    unit: tsp
+  - measure: 2 cups
+    item: Buttermilk
+    group: 1 -> Marinade
+    qty: 2
+    unit: cup
+    nutrition: {fraction: 0.15, note: marinade is shaken off; ~15% clings}
   - measure: 8 (about 3 lb)
     item: Chicken Thighs, boneless skinless
     group: 2 -> Chicken

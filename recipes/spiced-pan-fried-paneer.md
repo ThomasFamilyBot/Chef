@@ -20,12 +20,6 @@ ingredients:
     qty: 7.5
     unit: oz
     section: Cheese & Deli
-  - measure: 2 1/2 TBLS
-    item: Olive Oil
-    prep: 1 TBLS for the spiced oil, 1 1/2 TBLS for the pan
-    group: 2 -> Spiced oil (then 3 -> Cook the paneer)
-    qty: 2.5
-    unit: TBLS
   - measure: 1/4 tsp
     item: Ground Turmeric
     group: 2 -> Spiced oil
@@ -52,6 +46,17 @@ ingredients:
     group: 2 -> Spiced oil
     qty: 0.75
     unit: tsp
+  - measure: 2 1/2 TBLS
+    item: Olive Oil
+    prep: 1 TBLS for the spiced oil, 1 1/2 TBLS for the pan
+    group: 2 -> Spiced oil (then 3 -> Cook the paneer)
+    qty: 2.5
+    unit: TBLS
+  - measure: Optional, a small pinch
+    item: Flaky Sea Salt
+    group: 4 -> Serve
+    qty: 1
+    unit: to taste
   - measure: Optional, to garnish
     item: Chives
     prep: Chopped
@@ -59,11 +64,6 @@ ingredients:
     qty: 1
     unit: TBLS
     nutrition: exclude
-  - measure: Optional, a small pinch
-    item: Flaky Sea Salt
-    group: 4 -> Serve
-    qty: 1
-    unit: to taste
 nutrition:
   computed: '2026-11-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

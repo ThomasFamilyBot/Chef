@@ -13,12 +13,6 @@ times:
 tags: [chicken, main, one-pot, british, spinach]
 drive_doc_id: 1ALaccMCvX_X8qqtVL0EO5bTAOXg8rwdIeWTaXf_f8rk
 ingredients:
-  - measure: 1 (3 1/2 to 4 lb, est.)
-    item: Whole Chicken
-    prep: Really good quality
-    group: 1 -> Chicken
-    qty: 3.75
-    unit: lb
   - measure: 1
     item: Yellow Onion
     prep: Peeled, halved; for the cavity
@@ -33,13 +27,6 @@ ingredients:
     qty: 1
     unit: head
     nutrition: exclude
-  - measure: 1
-    item: Lemon
-    prep: Halved; for the cavity
-    group: 1 -> Chicken
-    qty: 1
-    unit: each
-    nutrition: exclude
   - measure: 2 tsp (est.)
     item: Dried Thyme
     prep: Or a small bunch of dried herb sprigs (thyme, rosemary, oregano); for the cavity
@@ -53,6 +40,19 @@ ingredients:
     group: 1 -> Chicken (then 5 -> Cream and cheese)
     qty: 2
     unit: tsp
+  - measure: 1
+    item: Lemon
+    prep: Halved; for the cavity
+    group: 1 -> Chicken
+    qty: 1
+    unit: each
+    nutrition: exclude
+  - measure: 1 (3 1/2 to 4 lb, est.)
+    item: Whole Chicken
+    prep: Really good quality
+    group: 1 -> Chicken
+    qty: 3.75
+    unit: lb
   - measure: 8 TBLS (1 stick, est.) + 2 TBLS (est.)
     item: Unsalted Butter
     prep: 8 TBLS soft, for the breast; 2 TBLS for the spinach
@@ -60,26 +60,26 @@ ingredients:
     qty: 10
     unit: TBLS
   - measure: 1 cup (est.)
-    item: Dry White Wine
-    group: 2 -> Pot liquid
-    qty: 1
-    unit: cup
-  - measure: 1 cup (est.)
     item: Chicken Stock
     group: 2 -> Pot liquid
     qty: 1
     unit: cup
-  - measure: 1 TBLS (est.)
-    item: Olive Oil
-    group: 3 -> Creamed spinach garlic
+  - measure: 1 cup (est.)
+    item: Dry White Wine
+    group: 2 -> Pot liquid
     qty: 1
-    unit: TBLS
+    unit: cup
   - measure: 2 cloves (est.)
     item: Garlic
     prep: Finely grated
     group: 3 -> Creamed spinach garlic
     qty: 2
     unit: clove
+  - measure: 1 TBLS (est.)
+    item: Olive Oil
+    group: 3 -> Creamed spinach garlic
+    qty: 1
+    unit: TBLS
   - measure: 1 1/2 lb (est.)
     item: Spinach
     prep: Large-leaf, washed and drained
@@ -87,6 +87,12 @@ ingredients:
     qty: 1.5
     unit: lb
     section: Produce
+  - measure: To taste
+    item: Black Pepper
+    prep: Freshly ground
+    group: 5 -> Cream and cheese
+    qty: 1
+    unit: to taste
   - measure: 3/4 cup (est.)
     item: Heavy Cream
     prep: Double cream in the original
@@ -104,12 +110,6 @@ ingredients:
     group: 5 -> Cream and cheese
     qty: 0.5
     unit: cup
-  - measure: To taste
-    item: Black Pepper
-    prep: Freshly ground
-    group: 5 -> Cream and cheese
-    qty: 1
-    unit: to taste
 nutrition:
   computed: '2026-11-22'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

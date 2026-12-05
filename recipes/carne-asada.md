@@ -14,6 +14,31 @@ tags: [beef, mexican, grill, tacos, main]
 techniques_skip: [smoke, deep fry]
 drive_doc_id: 1SIfU0n9ecbE0Dc_iRD08qzCDWsSpQBBvshn0ZuX-GY0
 ingredients:
+  - measure: 4 cloves
+    item: Garlic
+    prep: Minced
+    group: 1 -> Marinade
+    qty: 4
+    unit: clove
+    nutrition: {fraction: 0.15, note: mostly brushed off before grilling}
+  - measure: 1 tsp
+    item: Black Pepper
+    prep: Freshly ground
+    group: 1 -> Marinade
+    qty: 1
+    unit: tsp
+  - measure: 1 tsp
+    item: Ground Cumin
+    prep: Or toast and grind whole seeds
+    group: 1 -> Marinade
+    qty: 1
+    unit: tsp
+  - measure: 2 TBLS
+    item: Granulated Sugar
+    group: 1 -> Marinade
+    qty: 2
+    unit: TBLS
+    nutrition: {fraction: 0.15, note: discarded marinade; ~15% absorbed}
   - measure: 1/3 cup
     item: Extra-Virgin Olive Oil
     group: 1 -> Marinade
@@ -27,43 +52,18 @@ ingredients:
     unit: cup
     nutrition: {fraction: 0.15, note: discarded marinade; ~15% absorbed}
   - measure: 2 TBLS
-    item: Lime
-    prep: Juiced (about 1 lime). Extra wedges for serving
-    group: 1 -> Marinade
-    qty: 2
-    unit: each
-    nutrition: {oz: 0.15, note: '2 TBLS juice (31 g), ~15% stays with the steak; serving wedges not counted'}
-  - measure: 2 TBLS
     item: Cider Vinegar
     group: 1 -> Marinade
     qty: 2
     unit: TBLS
     nutrition: {fraction: 0.15, note: discarded marinade; ~15% absorbed}
   - measure: 2 TBLS
-    item: Granulated Sugar
+    item: Lime
+    prep: Juiced (about 1 lime). Extra wedges for serving
     group: 1 -> Marinade
     qty: 2
-    unit: TBLS
-    nutrition: {fraction: 0.15, note: discarded marinade; ~15% absorbed}
-  - measure: 1 tsp
-    item: Black Pepper
-    prep: Freshly ground
-    group: 1 -> Marinade
-    qty: 1
-    unit: tsp
-  - measure: 1 tsp
-    item: Ground Cumin
-    prep: Or toast and grind whole seeds
-    group: 1 -> Marinade
-    qty: 1
-    unit: tsp
-  - measure: 4 cloves
-    item: Garlic
-    prep: Minced
-    group: 1 -> Marinade
-    qty: 4
-    unit: clove
-    nutrition: {fraction: 0.15, note: mostly brushed off before grilling}
+    unit: each
+    nutrition: {oz: 0.15, note: '2 TBLS juice (31 g), ~15% stays with the steak; serving wedges not counted'}
   - measure: 1
     item: Jalapeño
     prep: Seeded & minced
@@ -85,14 +85,6 @@ ingredients:
     qty: 2
     unit: lb
     section: Meat & Seafood
-  - measure: For serving
-    item: Tortillas
-    prep: Corn or flour
-    group: 3 -> Serve
-    qty: 1
-    unit: package
-    section: Bakery & Bread
-    nutrition: exclude
   - measure: For serving
     item: Avocado
     prep: Chopped
@@ -122,6 +114,14 @@ ingredients:
     qty: 1
     unit: container
     section: Produce
+    nutrition: exclude
+  - measure: For serving
+    item: Tortillas
+    prep: Corn or flour
+    group: 3 -> Serve
+    qty: 1
+    unit: package
+    section: Bakery & Bread
     nutrition: exclude
 nutrition:
   computed: '2026-11-07'

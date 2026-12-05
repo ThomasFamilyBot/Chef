@@ -30,16 +30,6 @@ ingredients:
     group: 3 -> Cook the onion
     qty: 1
     unit: each
-  - measure: 15 oz can
-    item: Crushed Tomatoes, 15 oz can
-    group: 4 -> Simmer the sauce
-    qty: 1
-    unit: can
-  - measure: 2 tsp
-    item: Tomato Paste
-    group: 4 -> Simmer the sauce
-    qty: 2
-    unit: tsp
   - measure: to taste
     item: Kosher Salt
     group: 4 -> Simmer the sauce
@@ -50,6 +40,16 @@ ingredients:
     group: 4 -> Simmer the sauce
     qty: 1
     unit: to taste
+  - measure: 15 oz can
+    item: Crushed Tomatoes, 15 oz can
+    group: 4 -> Simmer the sauce
+    qty: 1
+    unit: can
+  - measure: 2 tsp
+    item: Tomato Paste
+    group: 4 -> Simmer the sauce
+    qty: 2
+    unit: tsp
   - measure: 1-1 1/2 lb
     item: Spaghetti
     prep: Or rotini

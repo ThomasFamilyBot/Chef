@@ -26,6 +26,13 @@ ingredients:
     group: 2 -> Butter (then 7 -> Assemble & bake)
     qty: 1
     unit: stick
+  - measure: 1 (2 1/2 cups)
+    item: Sweet Onion
+    prep: Finely diced
+    group: 3 -> Vegetables
+    qty: 1
+    unit: each
+    section: Produce
   - measure: 4 ribs (1 1/2 cups)
     item: Celery
     prep: Inner ribs, finely diced
@@ -38,13 +45,6 @@ ingredients:
     group: 3 -> Vegetables
     qty: 2
     unit: each
-  - measure: 1 (2 1/2 cups)
-    item: Sweet Onion
-    prep: Finely diced
-    group: 3 -> Vegetables
-    qty: 1
-    unit: each
-    section: Produce
   - measure: 1 lb
     item: Breakfast Sausage
     prep: Loose (bulk) pork or turkey

@@ -13,13 +13,6 @@ times:
 tags: [beef, main, vietnamese, asian]
 drive_doc_id: 1mw7D3l_9vx5PUg86sxpA-nT2iZZYurcqC57POpanAM4
 ingredients:
-  - measure: 1 1/2-2 lb
-    item: Filet Mignon
-    prep: Fat trimmed, cut into 1 1/4-inch cubes
-    group: 1 -> Marinate the beef
-    qty: 2
-    unit: lb
-    section: Meat & Seafood
   - measure: 1 tsp
     item: Black Pepper
     prep: Ground; 1/2 tsp for the marinade, 1/2 tsp for the dipping sauce
@@ -33,16 +26,30 @@ ingredients:
     qty: 9
     unit: TBLS
     nutrition: {fraction: 0.5, note: wok oil; about half stays in the pan}
-  - measure: 2 TBLS
-    item: White Vinegar
-    group: 2 -> Stir-fry sauce
+  - measure: 1 1/2-2 lb
+    item: Filet Mignon
+    prep: Fat trimmed, cut into 1 1/4-inch cubes
+    group: 1 -> Marinate the beef
     qty: 2
-    unit: TBLS
+    unit: lb
+    section: Meat & Seafood
+  - measure: 1 tsp
+    item: Rice Wine
+    prep: Cooking rice wine (Shaoxing)
+    group: 2 -> Stir-fry sauce
+    qty: 1
+    unit: tsp
+    section: International
   - measure: 1/4 cup
     item: Granulated Sugar
     group: 2 -> Stir-fry sauce
     qty: 0.25
     unit: cup
+  - measure: 2 TBLS
+    item: White Vinegar
+    group: 2 -> Stir-fry sauce
+    qty: 2
+    unit: TBLS
   - measure: 1/4 cup
     item: Light Soy Sauce
     group: 2 -> Stir-fry sauce
@@ -53,31 +60,24 @@ ingredients:
     group: 2 -> Stir-fry sauce
     qty: 4
     unit: TBLS
-  - measure: 1 tsp
-    item: Rice Wine
-    prep: Cooking rice wine (Shaoxing)
-    group: 2 -> Stir-fry sauce
-    qty: 1
-    unit: tsp
-    section: International
   - measure: 1 cup
     item: Red Onion
     prep: Thinly sliced; spring onions if you can get them
     group: 4 -> Onions
     qty: 1
     unit: cup
-  - measure: 3 stalks
-    item: Scallions
-    prep: Trimmed, cut in 1-inch lengths
-    group: 4 -> Onions
-    qty: 3
-    unit: each
   - measure: 1 TBLS
     item: Garlic
     prep: Chopped
     group: 4 -> Onions
     qty: 3
     unit: clove
+  - measure: 3 stalks
+    item: Scallions
+    prep: Trimmed, cut in 1-inch lengths
+    group: 4 -> Onions
+    qty: 3
+    unit: each
   - measure: 2 TBLS
     item: Unsalted Butter
     group: 5 -> Butter

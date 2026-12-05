@@ -14,34 +14,34 @@ tags: [beans, side, italian, pressure-cooker, make-ahead]
 drive_doc_id: 1cIEnPgfjyufDZ2jMow25jpC0cmzhejW2LicUG8lB_vY
 techniques_skip: [sauté, sear, deep fry]
 ingredients:
-  - measure: 1 lb
-    item: Cannellini Beans, dried
-    prep: 1 bag, about 16 oz
-    group: 1 -> Soak (then 8 -> Beans)
-    qty: 1
-    unit: lb
   - measure: To taste
     item: Kosher Salt
     prep: For the soak; make the water briny
     group: 1 -> Soak
     qty: 1
     unit: to taste
+  - measure: 1 lb
+    item: Cannellini Beans, dried
+    prep: 1 bag, about 16 oz
+    group: 1 -> Soak (then 8 -> Beans)
+    qty: 1
+    unit: lb
   - measure: 1/4 cup
     item: Olive Oil
     group: 2 -> Oil
     qty: 0.25
     unit: cup
-  - measure: 1/4 tsp
-    item: Fennel Seeds
-    group: 3 -> Fennel and onion
-    qty: 0.25
-    unit: tsp
   - measure: 1
     item: Yellow Onion
     prep: Finely chopped
     group: 3 -> Fennel and onion
     qty: 1
     unit: each
+  - measure: 1/4 tsp
+    item: Fennel Seeds
+    group: 3 -> Fennel and onion
+    qty: 0.25
+    unit: tsp
   - measure: 1
     item: Leek
     prep: Finely chopped
@@ -117,6 +117,12 @@ ingredients:
     group: 7 -> Garlic, herbs and spices
     qty: 1
     unit: sprig
+  - measure: 4 1/2 cups (36 fl oz)
+    item: Chicken Stock
+    prep: Or vegetable broth
+    group: 8 -> Beans
+    qty: 4.5
+    unit: cup
   - measure: 5 oz
     item: Parmesan Rind
     prep: Italian red cow
@@ -127,12 +133,6 @@ ingredients:
     nutrition:
       fraction: 0.2
       note: rind is simmered with the beans, then removed; about 20% assumed to melt into the pot (estimate)
-  - measure: 4 1/2 cups (36 fl oz)
-    item: Chicken Stock
-    prep: Or vegetable broth
-    group: 8 -> Beans
-    qty: 4.5
-    unit: cup
   - measure: To taste
     item: Flaky Sea Salt
     group: 9 -> Season

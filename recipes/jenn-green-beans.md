@@ -12,16 +12,16 @@ times:
 tags: [side, vegetable, vegetarian, thanksgiving, holiday]
 drive_doc_id: 11GpV9Emvk5Qn9YxGVeMfZltjB88ODR2Wp4WhooLpxc8
 ingredients:
-  - measure: 4 lb
-    item: Green Beans
-    group: 1 -> Prep
-    qty: 4
-    unit: lb
   - measure: 3
     item: Shallot
     group: 1 -> Prep
     qty: 3
     unit: each
+  - measure: 4 lb
+    item: Green Beans
+    group: 1 -> Prep
+    qty: 4
+    unit: lb
 nutrition:
   computed: '2026-11-21'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

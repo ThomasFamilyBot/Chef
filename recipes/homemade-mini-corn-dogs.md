@@ -20,6 +20,11 @@ ingredients:
     qty: 14
     unit: oz
     section: Meat & Seafood
+  - measure: 1/2 tsp
+    item: Kosher Salt
+    group: 2 -> Batter dry
+    qty: 0.5
+    unit: tsp
   - measure: 1/2 cup
     item: Cornmeal
     prep: Not stone ground
@@ -37,11 +42,11 @@ ingredients:
     group: 2 -> Batter dry
     qty: 2
     unit: tsp
-  - measure: 1/2 tsp
-    item: Kosher Salt
-    group: 2 -> Batter dry
-    qty: 0.5
-    unit: tsp
+  - measure: 2 TBLS
+    item: Honey
+    group: 3 -> Batter wet
+    qty: 2
+    unit: TBLS
   - measure: 2/3 cup
     item: Whole Milk
     group: 3 -> Batter wet
@@ -52,11 +57,6 @@ ingredients:
     group: 3 -> Batter wet
     qty: 1
     unit: each
-  - measure: 2 TBLS
-    item: Honey
-    group: 3 -> Batter wet
-    qty: 2
-    unit: TBLS
   - measure: 1 quart
     item: Neutral Oil
     prep: Vegetable oil, for frying

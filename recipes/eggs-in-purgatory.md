@@ -35,32 +35,20 @@ ingredients:
     group: 2 -> Garlic (then 4 -> Eggs, 6 -> Salad)
     qty: 1
     unit: to taste
-  - measure: 1/2 tsp
-    item: Red Pepper Flakes
-    group: 3 -> Tomatoes
-    qty: 0.5
-    unit: tsp
   - measure: 20 oz
     item: Cherry Tomatoes
     group: 3 -> Tomatoes
     qty: 20
     unit: oz
+  - measure: 1/2 tsp
+    item: Red Pepper Flakes
+    group: 3 -> Tomatoes
+    qty: 0.5
+    unit: tsp
   - measure: 6 large
     item: Eggs
     group: 4 -> Eggs
     qty: 6
-    unit: each
-  - measure: 4 thin slices (about 4 oz)
-    item: Crusty Italian Bread
-    prep: Country-style
-    group: 5 -> Toasts
-    qty: 4
-    unit: oz
-  - measure: 1
-    item: Lemon
-    prep: Whole, for rubbing the toasts; then about 2 TBLS juice for the salad
-    group: 5 -> Toasts (then 6 -> Salad)
-    qty: 1
     unit: each
   - measure: To finish
     item: Flaky Sea Salt
@@ -68,6 +56,18 @@ ingredients:
     group: 5 -> Toasts
     qty: 1
     unit: to taste
+  - measure: 1
+    item: Lemon
+    prep: Whole, for rubbing the toasts; then about 2 TBLS juice for the salad
+    group: 5 -> Toasts (then 6 -> Salad)
+    qty: 1
+    unit: each
+  - measure: 4 thin slices (about 4 oz)
+    item: Crusty Italian Bread
+    prep: Country-style
+    group: 5 -> Toasts
+    qty: 4
+    unit: oz
   - measure: 1 bunch
     item: Swiss Chard
     prep: Rainbow if you can; leaves stripped and torn, stems saved for another day

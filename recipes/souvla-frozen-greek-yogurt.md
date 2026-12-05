@@ -13,16 +13,16 @@ times:
 tags: [dessert, ice-cream, greek, vegetarian]
 drive_doc_id: 1FXQ6tc9aBFx35MOnDPKapaGoAlbYr0-nLYNbn6r5QDg
 ingredients:
+  - measure: 1/4 cup
+    item: Granulated Sugar
+    group: 1 -> Milk and sugar
+    qty: 0.25
+    unit: cup
   - measure: 1 cup
     item: Whole Milk
     prep: Or low-fat
     group: 1 -> Milk and sugar
     qty: 1
-    unit: cup
-  - measure: 1/4 cup
-    item: Granulated Sugar
-    group: 1 -> Milk and sugar
-    qty: 0.25
     unit: cup
   - measure: 2 cups
     item: Greek Yogurt
@@ -31,17 +31,17 @@ ingredients:
     qty: 2
     unit: cup
     section: Dairy & Eggs
+  - measure: Pinch
+    item: Flaky Sea Salt
+    group: 3 -> Toppings
+    qty: 1
+    unit: pinch
   - measure: Drizzle (about 1 TBLS)
     item: Extra-Virgin Olive Oil
     prep: Meyer lemon olive oil if you have it
     group: 3 -> Toppings
     qty: 1
     unit: TBLS
-  - measure: Pinch
-    item: Flaky Sea Salt
-    group: 3 -> Toppings
-    qty: 1
-    unit: pinch
   - measure: Handful (about 1/4 cup)
     item: Pomegranate Seeds
     prep: Fresh

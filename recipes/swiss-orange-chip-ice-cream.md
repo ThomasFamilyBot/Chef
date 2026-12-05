@@ -14,45 +14,45 @@ tags: [dessert, vegetarian]
 source_doc: https://docs.google.com/document/d/1fXMdKRDsqw5mKW-n7X_dSEqM5Ug81GtNdj1QuP7Gf_U/edit
 drive_doc_id: 1Jwj0RycnPm2BFTb9KuIBt5US6aTQj-LNoztobvRMTz8
 ingredients:
-  - measure: 2 cups (1 pint)
-    item: Heavy Cream
-    prep: Divided (1 & 1)
-    group: 1 -> Cream and cocoa (then 3 -> Remaining cream)
-    qty: 2
-    unit: cup
   - measure: 3 TBLS
     item: Cocoa Powder
     prep: Unsweetened Dutch-process
     group: 1 -> Cream and cocoa
     qty: 3
     unit: TBLS
+  - measure: 2 cups (1 pint)
+    item: Heavy Cream
+    prep: Divided (1 & 1)
+    group: 1 -> Cream and cocoa (then 3 -> Remaining cream)
+    qty: 2
+    unit: cup
   - measure: 10 oz
     item: Bittersweet Chocolate
     prep: Chopped, divided (5 & 5). Guittard 72% cacao
     group: 2 -> Melting chocolate (then 7 -> Chocolate chips)
     qty: 10
     unit: oz
-  - measure: 1 cup
-    item: Whole Milk
-    group: 4 -> Custard
-    qty: 1
-    unit: cup
-  - measure: 3/4 cup
-    item: Granulated Sugar
-    group: 4 -> Custard
-    qty: 0.75
-    unit: cup
   - measure: Pinch
     item: Kosher Salt
     group: 4 -> Custard
     qty: 1
     unit: pinch
+  - measure: 3/4 cup
+    item: Granulated Sugar
+    group: 4 -> Custard
+    qty: 0.75
+    unit: cup
   - measure: 2 large
     item: Orange
     prep: Zest grated
     group: 4 -> Custard
     qty: 2
     unit: each
+  - measure: 1 cup
+    item: Whole Milk
+    group: 4 -> Custard
+    qty: 1
+    unit: cup
   - measure: 5 large
     item: Egg Yolks
     group: 5 -> Yolks

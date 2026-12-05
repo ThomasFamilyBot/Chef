@@ -13,16 +13,6 @@ tags: [dessert, ice-cream, chocolate]
 source_doc: https://docs.google.com/document/d/164mIZ5uahu7OQh9mgrjMxpx4iWifss3NgGJPXQcGiRs/edit
 drive_doc_id: 1-WYyFdOsruVbuvgInxIi4i-_BCwZq3TcMzud217rczY
 ingredients:
-  - measure: 2 cups
-    item: Whole Milk
-    group: 1 -> Make the base
-    qty: 2
-    unit: cup
-  - measure: 1 cup
-    item: Heavy Cream
-    group: 1 -> Make the base
-    qty: 1
-    unit: cup
   - measure: 3/4 cup
     item: Granulated Sugar
     group: 1 -> Make the base
@@ -40,6 +30,16 @@ ingredients:
     group: 1 -> Make the base
     qty: 3
     unit: TBLS
+  - measure: 2 cups
+    item: Whole Milk
+    group: 1 -> Make the base
+    qty: 2
+    unit: cup
+  - measure: 1 cup
+    item: Heavy Cream
+    group: 1 -> Make the base
+    qty: 1
+    unit: cup
   - measure: 10 (divided 5 & 5)
     item: Peeps
     prep: 3.5 oz marshmallow. 5 chopped, 5 whole

@@ -13,27 +13,32 @@ tags: [dessert, vegetarian, cake]
 source_doc: https://docs.google.com/document/d/1jfGj7gtbvqeMbGDA-xO40c1YqBLMkz_4jUXc6XumPcE/edit
 drive_doc_id: 1zQ0t7RGSRLW9UhCQG8khs0G75Z6Mq5ZuOIoGnmdSZ7w
 ingredients:
-  - measure: 1/4 cup (4 TBLS, 1/2 stick)
-    item: Unsalted Butter
-    group: 2 -> Filling
-    qty: 0.25
-    unit: cup
-  - measure: 1/3 cup
-    item: Brown Sugar
-    group: 2 -> Filling
-    qty: 0.333
-    unit: cup
   - measure: 1/2 tsp
     item: Ground Cinnamon
     group: 2 -> Filling
     qty: 0.5
     unit: tsp
+  - measure: 1/3 cup
+    item: Brown Sugar
+    group: 2 -> Filling
+    qty: 0.333
+    unit: cup
+  - measure: 1/4 cup (4 TBLS, 1/2 stick)
+    item: Unsalted Butter
+    group: 2 -> Filling
+    qty: 0.25
+    unit: cup
   - measure: '2'
     item: Apples
     prep: Peeled, cored, sliced into half moons
     group: 3 -> Apples
     qty: 2
     unit: each
+  - measure: 1 1/2 tsp
+    item: Kosher Salt
+    group: 4 -> Dry Ingredients
+    qty: 1.5
+    unit: tsp
   - measure: 2 cups
     item: All-Purpose Flour
     group: 4 -> Dry Ingredients
@@ -44,11 +49,6 @@ ingredients:
     group: 4 -> Dry Ingredients
     qty: 1.75
     unit: cup
-  - measure: 1 1/2 tsp
-    item: Kosher Salt
-    group: 4 -> Dry Ingredients
-    qty: 1.5
-    unit: tsp
   - measure: 1 1/2 tsp
     item: Baking Soda
     group: 4 -> Dry Ingredients
@@ -64,16 +64,6 @@ ingredients:
     group: 5 -> Wet Ingredients
     qty: 1.333
     unit: cup
-  - measure: 1 1/4 cups
-    item: Whole Milk
-    group: 5 -> Wet Ingredients
-    qty: 1.25
-    unit: cup
-  - measure: '3'
-    item: Eggs
-    group: 5 -> Wet Ingredients
-    qty: 3
-    unit: each
   - measure: 1 TBLS (zest of ~1 orange)
     item: Orange
     prep: Zested
@@ -86,6 +76,16 @@ ingredients:
     group: 5 -> Wet Ingredients
     qty: 0.25
     unit: cup
+  - measure: 1 1/4 cups
+    item: Whole Milk
+    group: 5 -> Wet Ingredients
+    qty: 1.25
+    unit: cup
+  - measure: '3'
+    item: Eggs
+    group: 5 -> Wet Ingredients
+    qty: 3
+    unit: each
   - measure: 1/4 cup
     item: Grand Marnier
     group: 5 -> Wet Ingredients
@@ -98,6 +98,12 @@ ingredients:
     group: 6 -> Remove from pan
     qty: 1
     unit: to taste
+  - measure: ~1 TBLS
+    item: Unsalted Butter
+    prep: Plus a little flour, for greasing the pan
+    group: 1 -> Heat oven and prep the pan
+    qty: 1
+    unit: TBLS
   - measure: 1 round
     item: Parchment Paper
     prep: Cut to fit the 10" pan
@@ -106,12 +112,6 @@ ingredients:
     unit: each
     section: Household
     nutrition: exclude
-  - measure: ~1 TBLS
-    item: Unsalted Butter
-    prep: Plus a little flour, for greasing the pan
-    group: 1 -> Heat oven and prep the pan
-    qty: 1
-    unit: TBLS
   - measure: '1'
     item: 10" Round Baking Pan
     prep: Equipment

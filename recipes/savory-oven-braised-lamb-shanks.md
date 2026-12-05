@@ -48,13 +48,6 @@ ingredients:
     group: 3 -> Garlic
     qty: 4
     unit: clove
-  - measure: 4 (about 4 lb)
-    item: Lamb Shanks
-    prep: Bone-in
-    group: 5 -> Shanks
-    qty: 4
-    unit: lb
-    section: Meat & Seafood
   - measure: Dash
     item: Kosher Salt
     group: 5 -> Shanks
@@ -66,6 +59,13 @@ ingredients:
     group: 5 -> Shanks
     qty: 1
     unit: to taste
+  - measure: 4 (about 4 lb)
+    item: Lamb Shanks
+    prep: Bone-in
+    group: 5 -> Shanks
+    qty: 4
+    unit: lb
+    section: Meat & Seafood
   - measure: 1 cup
     item: Dry Red Wine
     group: 6 -> Deglaze
@@ -93,17 +93,17 @@ ingredients:
     group: 7 -> Braising liquid
     qty: 0.25
     unit: cup
-  - measure: 4 sprigs
-    item: Fresh Thyme
-    group: 8 -> Herbs
-    qty: 4
-    unit: sprig
   - measure: 1
     item: Bay Leaves
     group: 8 -> Herbs
     qty: 1
     unit: each
     nutrition: exclude
+  - measure: 4 sprigs
+    item: Fresh Thyme
+    group: 8 -> Herbs
+    qty: 4
+    unit: sprig
 nutrition:
   computed: '2026-11-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

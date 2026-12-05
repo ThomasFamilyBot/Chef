@@ -26,16 +26,27 @@ ingredients:
     group: 1 -> Roast the garlic
     qty: 1
     unit: tsp
+  - measure: To taste
+    item: Kosher Salt
+    prep: For the cooking water
+    group: 2 -> Boil the cauliflower
+    qty: 1
+    unit: to taste
   - measure: 1 medium head (2 lb)
     item: Cauliflower
     prep: Florets and core, roughly chopped; coarse outer leaves discarded
     group: 2 -> Boil the cauliflower
     qty: 2
     unit: lb
+  - measure: 1/4-1/2 tsp
+    item: Sea Salt
+    group: 3 -> Puree
+    qty: 0.5
+    unit: tsp
   - measure: To taste
-    item: Kosher Salt
-    prep: For the cooking water
-    group: 2 -> Boil the cauliflower
+    item: Black Pepper
+    prep: Freshly ground
+    group: 3 -> Puree
     qty: 1
     unit: to taste
   - measure: 2 TBLS
@@ -49,17 +60,6 @@ ingredients:
     group: 3 -> Puree
     qty: 0.25
     unit: tsp
-  - measure: 1/4-1/2 tsp
-    item: Sea Salt
-    group: 3 -> Puree
-    qty: 0.5
-    unit: tsp
-  - measure: To taste
-    item: Black Pepper
-    prep: Freshly ground
-    group: 3 -> Puree
-    qty: 1
-    unit: to taste
   - measure: For garnish
     item: Chives
     prep: Snipped; optional

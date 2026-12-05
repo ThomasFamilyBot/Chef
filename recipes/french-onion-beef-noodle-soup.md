@@ -30,12 +30,6 @@ ingredients:
     group: 2 -> Ribs
     qty: 3
     unit: lb
-  - measure: 6
-    item: Scallions
-    prep: Whites for stock, greens thinly sliced for serving
-    group: 3 -> Aromatics (then 11 -> Serve)
-    qty: 1
-    unit: bunch
   - measure: 8 cloves
     item: Garlic
     prep: Peeled, whole
@@ -48,6 +42,12 @@ ingredients:
     group: 3 -> Aromatics
     qty: 4
     unit: oz
+  - measure: 6
+    item: Scallions
+    prep: Whites for stock, greens thinly sliced for serving
+    group: 3 -> Aromatics (then 11 -> Serve)
+    qty: 1
+    unit: bunch
   - measure: 6 pods
     item: Star Anise
     prep: 1 'star' = 1 pod
@@ -84,18 +84,18 @@ ingredients:
     group: 5 -> Wine
     qty: 1
     unit: cup
-  - measure: 12 cups
-    item: Water
-    group: 6 -> Soy and water
-    qty: 12
-    unit: cup
-    shop: false
   - measure: 1/2 cup +
     item: Soy Sauce, low sodium
     prep: Plus more to taste
     group: 6 -> Soy and water (then 9 -> Refine broth)
     qty: 0.5
     unit: cup
+  - measure: 12 cups
+    item: Water
+    group: 6 -> Soy and water
+    qty: 12
+    unit: cup
+    shop: false
   - measure: 3 TBLS
     item: Unsalted Butter
     group: 7 -> Butter

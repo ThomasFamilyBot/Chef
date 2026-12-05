@@ -19,11 +19,6 @@ ingredients:
     group: 1 -> Cheese
     qty: 0.5
     unit: cup
-  - measure: 2 large
-    item: Eggs
-    group: 2 -> Egg
-    qty: 2
-    unit: each
   - measure: To taste
     item: Kosher Salt
     group: 2 -> Egg
@@ -35,6 +30,11 @@ ingredients:
     group: 2 -> Egg
     qty: 1
     unit: to taste
+  - measure: 2 large
+    item: Eggs
+    group: 2 -> Egg
+    qty: 2
+    unit: each
 nutrition:
   computed: '2026-11-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

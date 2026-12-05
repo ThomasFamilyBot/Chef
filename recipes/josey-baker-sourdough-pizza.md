@@ -20,18 +20,18 @@ ingredients:
     group: 1 -> Levain (Friday night)
     qty: 90
     unit: g
-  - measure: 100 g (just over 1/2 cup)
-    item: Water
-    prep: Warm
-    group: 1 -> Levain (Friday night)
-    qty: 100
-    unit: g
-    shop: false
   - measure: 20 g (1 TBLS)
     item: Sourdough Starter
     prep: Your wild yeast. Fed daily at room temp, or kept in the fridge and fed 1x a month
     group: 1 -> Levain (Friday night)
     qty: 20
+    unit: g
+    shop: false
+  - measure: 100 g (just over 1/2 cup)
+    item: Water
+    prep: Warm
+    group: 1 -> Levain (Friday night)
+    qty: 100
     unit: g
     shop: false
   - measure: 400 g (3 cups)
@@ -47,17 +47,17 @@ ingredients:
     group: 2 -> Final dough (Saturday morning)
     qty: 400
     unit: g
-  - measure: 600 g (about 3 cups)
-    item: Water
-    group: 2 -> Final dough (Saturday morning)
-    qty: 600
-    unit: g
-    shop: false
   - measure: 210 g (all of it)
     item: Sourdough Preferment
     prep: The bowl you mixed Friday night!
     group: 2 -> Final dough (Saturday morning)
     qty: 210
+    unit: g
+    shop: false
+  - measure: 600 g (about 3 cups)
+    item: Water
+    group: 2 -> Final dough (Saturday morning)
+    qty: 600
     unit: g
     shop: false
   - measure: 22 g (1 heaping TBLS)
@@ -66,13 +66,6 @@ ingredients:
     group: 3 -> Salt and water (after the autolyse)
     qty: 22
     unit: g
-  - measure: 40 g (just under 1/3 cup)
-    item: Water
-    prep: That little extra bit, added with the salt
-    group: 3 -> Salt and water (after the autolyse)
-    qty: 40
-    unit: g
-    shop: false
   - measure: Optional
     item: Seeds or Spices
     prep: Any yummy additions, added with the salt
@@ -80,6 +73,13 @@ ingredients:
     qty: 1
     unit: to taste
     section: Spices & Dried Herbs
+    shop: false
+  - measure: 40 g (just under 1/3 cup)
+    item: Water
+    prep: That little extra bit, added with the salt
+    group: 3 -> Salt and water (after the autolyse)
+    qty: 40
+    unit: g
     shop: false
   - measure: A few cloves
     item: Garlic
@@ -100,18 +100,18 @@ ingredients:
     qty: 1
     unit: to taste
   - measure: As needed
+    item: Flaky Sea Salt
+    prep: Maldon, for finishing
+    group: 6 -> Toppings
+    qty: 1
+    unit: to taste
+  - measure: As needed
     item: Pizza Sauce
     prep: Make sure your sauce is all caramel-y, roasted and blended
     group: 6 -> Toppings
     qty: 1
     unit: to taste
     section: Canned & Jarred
-  - measure: As needed
-    item: Flaky Sea Salt
-    prep: Maldon, for finishing
-    group: 6 -> Toppings
-    qty: 1
-    unit: to taste
   - measure: Your choice
     item: Pizza Toppings
     prep: Prepare all your topping ingredients

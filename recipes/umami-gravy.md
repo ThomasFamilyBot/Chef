@@ -67,11 +67,6 @@ ingredients:
     group: 9 -> Flour
     qty: 0.5
     unit: cup
-  - measure: 2 tsp
-    item: Soy Sauce
-    group: 10 -> Season
-    qty: 2
-    unit: tsp
   - measure: to taste
     item: Kosher Salt
     group: 10 -> Season
@@ -82,6 +77,11 @@ ingredients:
     group: 10 -> Season
     qty: 1
     unit: to taste
+  - measure: 2 tsp
+    item: Soy Sauce
+    group: 10 -> Season
+    qty: 2
+    unit: tsp
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

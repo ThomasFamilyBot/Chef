@@ -59,12 +59,6 @@ ingredients:
     group: 5 -> Spices
     qty: 1
     unit: TBLS
-  - measure: 1 TBLS
-    item: Cocoa Powder
-    prep: Chocolate or hot cocoa mix
-    group: 5 -> Spices
-    qty: 1
-    unit: TBLS
   - measure: 1 tsp
     item: Dried Basil
     group: 5 -> Spices
@@ -85,6 +79,12 @@ ingredients:
     group: 5 -> Spices
     qty: 0.5
     unit: tsp
+  - measure: 1 TBLS
+    item: Cocoa Powder
+    prep: Chocolate or hot cocoa mix
+    group: 5 -> Spices
+    qty: 1
+    unit: TBLS
   - measure: 1/3 cup
     item: Brown Sugar
     group: 5 -> Spices
@@ -102,17 +102,17 @@ ingredients:
     qty: 1
     unit: can
     section: Canned & Jarred
+  - measure: 6 oz
+    item: Tomato Paste
+    group: 6 -> Tomatoes and liquids
+    qty: 1
+    unit: can
   - measure: 12 fl oz
     item: Beer
     prep: Ale/Stout/Porter. Best ever was an aged Anchor Celebration; Anchor is good
     group: 6 -> Tomatoes and liquids
     qty: 1
     unit: bottle
-  - measure: 6 oz
-    item: Tomato Paste
-    group: 6 -> Tomatoes and liquids
-    qty: 1
-    unit: can
   - measure: 30-32 oz
     item: Prepared Chili Beans
     group: 7 -> Beans

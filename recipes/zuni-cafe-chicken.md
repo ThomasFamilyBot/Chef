@@ -13,18 +13,6 @@ times:
 tags: [chicken, main, make-ahead]
 drive_doc_id: 1MTm2cTl239rciu6YfS-iwK44EsmjnoomzZDj9SqnD7s
 ingredients:
-  - measure: 1 small (2 3/4-3 1/2 lb)
-    item: Whole Chicken
-    prep: Fat lump inside removed; patted very dry
-    group: 1 -> Salt the chicken
-    qty: 3.5
-    unit: lb
-  - measure: 4 sprigs
-    item: Fresh Herbs
-    prep: Thyme, marjoram, rosemary or sage
-    group: 1 -> Salt the chicken
-    qty: 4
-    unit: sprig
   - measure: About 3/4 tsp per lb
     item: Sea Salt
     group: 1 -> Salt the chicken
@@ -36,6 +24,18 @@ ingredients:
     group: 1 -> Salt the chicken
     qty: 0.25
     unit: tsp
+  - measure: 4 sprigs
+    item: Fresh Herbs
+    prep: Thyme, marjoram, rosemary or sage
+    group: 1 -> Salt the chicken
+    qty: 4
+    unit: sprig
+  - measure: 1 small (2 3/4-3 1/2 lb)
+    item: Whole Chicken
+    prep: Fat lump inside removed; patted very dry
+    group: 1 -> Salt the chicken
+    qty: 3.5
+    unit: lb
   - measure: About 1 TBLS
     item: Water
     prep: For the pan juices

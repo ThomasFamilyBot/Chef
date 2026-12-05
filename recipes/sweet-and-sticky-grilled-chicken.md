@@ -13,12 +13,6 @@ times:
 tags: [chicken, main, grill]
 drive_doc_id: 1nFMoRuc20Nrtl81gsLQoN1ttsO5snwtxaJ-yz35QGoU
 ingredients:
-  - measure: 1 (3 1/2-4 lb)
-    item: Whole Chicken
-    prep: Backbone removed, halved
-    group: 1 -> Season the chicken
-    qty: 4
-    unit: lb
   - measure: About 1 tsp per lb
     item: Kosher Salt
     prep: Diamond Crystal (1/2 tsp per lb Morton)
@@ -31,6 +25,18 @@ ingredients:
     group: 1 -> Season the chicken
     qty: 1
     unit: to taste
+  - measure: 1 (3 1/2-4 lb)
+    item: Whole Chicken
+    prep: Backbone removed, halved
+    group: 1 -> Season the chicken
+    qty: 4
+    unit: lb
+  - measure: 5 cloves
+    item: Garlic
+    prep: Finely grated
+    group: 2 -> Glaze
+    qty: 5
+    unit: clove
   - measure: 1/2 cup
     item: Orange Marmalade
     prep: Or any seedless jam
@@ -38,11 +44,6 @@ ingredients:
     qty: 0.5
     unit: cup
     section: Canned & Jarred
-  - measure: 1/3 cup
-    item: Dijon Mustard
-    group: 2 -> Glaze
-    qty: 0.333
-    unit: cup
   - measure: 1/3 cup
     item: Sherry Vinegar
     prep: Or red wine vinegar
@@ -60,12 +61,11 @@ ingredients:
     group: 2 -> Glaze
     qty: 1
     unit: each
-  - measure: 5 cloves
-    item: Garlic
-    prep: Finely grated
+  - measure: 1/3 cup
+    item: Dijon Mustard
     group: 2 -> Glaze
-    qty: 5
-    unit: clove
+    qty: 0.333
+    unit: cup
   - measure: 1 TBLS, plus more for the grill
     item: Neutral Oil
     prep: Vegetable oil

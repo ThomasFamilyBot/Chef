@@ -13,6 +13,11 @@ times:
 tags: [dumplings, frozen, quick, note]
 drive_doc_id: 1tC4P0Tc3DdTTvGNR914WhBOrPlqgroLJ_HyXL8ZYRKI
 ingredients:
+  - measure: 5 tsp (1 2/3 TBLS)
+    item: Neutral Oil
+    group: 1 -> Crisp the bottoms
+    qty: 5
+    unit: tsp
   - measure: One panful
     item: Frozen Soup Dumplings
     prep: Costco; straight from the freezer
@@ -21,11 +26,6 @@ ingredients:
     unit: bag
     section: Frozen
     nutrition: exclude
-  - measure: 5 tsp (1 2/3 TBLS)
-    item: Neutral Oil
-    group: 1 -> Crisp the bottoms
-    qty: 5
-    unit: tsp
   - measure: 1/2 cup
     item: Chicken Stock
     prep: Or water

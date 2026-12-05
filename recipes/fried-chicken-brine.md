@@ -13,33 +13,17 @@ tags: [chicken, brine]
 source_doc: https://docs.google.com/document/d/1ag-jbFMvN_6J_p0Pzt9qnFF-a_zGd3ejH2hX8kSVq_Y/edit
 drive_doc_id: 1Uh3Mn8RNwK3OFCSNZ1go5YOnRLxfvlE8Dg8Z1fphcuo
 ingredients:
-  - measure: '5'
-    item: Lemon
-    prep: Halved
-    group: 1 -> Make the brine
-    qty: 5
-    unit: each
-  - measure: '12'
-    item: Bay Leaves
-    group: 1 -> Make the brine
-    qty: 12
-    unit: each
-  - measure: 1 bunch (4 oz)
-    item: Flat-Leaf Parsley
-    group: 1 -> Make the brine
-    qty: 1
-    unit: bunch
-  - measure: 1 bunch (1 oz)
-    item: Fresh Thyme
-    group: 1 -> Make the brine
-    qty: 1
-    unit: bunch
   - measure: 1 head
     item: Garlic
     prep: Halved through equator
     group: 1 -> Make the brine
     qty: 1
     unit: head
+  - measure: '12'
+    item: Bay Leaves
+    group: 1 -> Make the brine
+    qty: 12
+    unit: each
   - measure: 1/4 cup
     item: Black Peppercorns
     group: 1 -> Make the brine
@@ -51,6 +35,22 @@ ingredients:
     group: 1 -> Make the brine
     qty: 2
     unit: cup
+  - measure: '5'
+    item: Lemon
+    prep: Halved
+    group: 1 -> Make the brine
+    qty: 5
+    unit: each
+  - measure: 1 bunch (4 oz)
+    item: Flat-Leaf Parsley
+    group: 1 -> Make the brine
+    qty: 1
+    unit: bunch
+  - measure: 1 bunch (1 oz)
+    item: Fresh Thyme
+    group: 1 -> Make the brine
+    qty: 1
+    unit: bunch
   - measure: 2 gallons (32 cups; 7.57 kg / 16.7 lb by weight)
     item: Water
     group: 1 -> Make the brine

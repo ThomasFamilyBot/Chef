@@ -26,11 +26,6 @@ ingredients:
     group: 2 -> Oil
     qty: 3
     unit: TBLS
-  - measure: 1/4 cup
-    item: Brown Sugar
-    group: 3 -> Rub
-    qty: 0.25
-    unit: cup
   - measure: 2 TBLS
     item: Kosher Salt
     prep: Coarse
@@ -68,10 +63,15 @@ ingredients:
     group: 3 -> Rub
     qty: 0.25
     unit: tsp
-  - measure: 1/2-1 cup
-    item: BBQ Sauce
+  - measure: 1/4 cup
+    item: Brown Sugar
+    group: 3 -> Rub
+    qty: 0.25
+    unit: cup
+  - measure: 1/3 cup
+    item: Honey
     group: 4 -> Sauce
-    qty: 1
+    qty: 0.33
     unit: cup
   - measure: 1/4 cup (4 TBLS)
     item: Salted Butter
@@ -79,10 +79,10 @@ ingredients:
     qty: 4
     unit: TBLS
     section: Dairy & Eggs
-  - measure: 1/3 cup
-    item: Honey
+  - measure: 1/2-1 cup
+    item: BBQ Sauce
     group: 4 -> Sauce
-    qty: 0.33
+    qty: 1
     unit: cup
   - measure: 1
     item: Disposable Aluminum Pan

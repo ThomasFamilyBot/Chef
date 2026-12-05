@@ -24,6 +24,17 @@ ingredients:
     group: 2 -> Soffritto
     qty: 1
     unit: each
+  - measure: 1 tsp, plus more to taste
+    item: Sea Salt
+    group: 2 -> Soffritto (then 5 -> Finish)
+    qty: 1
+    unit: tsp
+  - measure: Several grinds
+    item: Black Pepper
+    prep: Freshly ground
+    group: 2 -> Soffritto
+    qty: 1
+    unit: to taste
   - measure: 2 medium
     item: Carrots
     prep: Chopped
@@ -36,48 +47,12 @@ ingredients:
     group: 2 -> Soffritto
     qty: 2
     unit: stalk
-  - measure: 1 tsp, plus more to taste
-    item: Sea Salt
-    group: 2 -> Soffritto (then 5 -> Finish)
-    qty: 1
-    unit: tsp
-  - measure: Several grinds
-    item: Black Pepper
-    prep: Freshly ground
-    group: 2 -> Soffritto
-    qty: 1
-    unit: to taste
   - measure: 3 cloves
     item: Garlic
     prep: Grated
     group: 3 -> Simmer
     qty: 3
     unit: clove
-  - measure: 1 (28 oz) can
-    item: Diced Tomatoes, 28 oz can
-    group: 3 -> Simmer
-    qty: 1
-    unit: can
-  - measure: 1 1/2 cups
-    item: White Beans, canned
-    prep: Or kidney beans; drained & rinsed (one 15 oz can)
-    group: 3 -> Simmer
-    qty: 1.5
-    unit: cup
-    section: Canned & Jarred
-  - measure: 1 cup
-    item: Green Beans
-    prep: Chopped
-    group: 3 -> Simmer
-    qty: 1
-    unit: cup
-    section: Produce
-  - measure: 4 cups
-    item: Vegetable Broth
-    group: 3 -> Simmer
-    qty: 4
-    unit: cup
-    section: Canned & Jarred
   - measure: 2
     item: Bay Leaves
     group: 3 -> Simmer
@@ -93,6 +68,31 @@ ingredients:
     group: 3 -> Simmer
     qty: 1
     unit: tsp
+  - measure: 1 (28 oz) can
+    item: Diced Tomatoes, 28 oz can
+    group: 3 -> Simmer
+    qty: 1
+    unit: can
+  - measure: 1 1/2 cups
+    item: White Beans, canned
+    prep: Or kidney beans; drained & rinsed (one 15 oz can)
+    group: 3 -> Simmer
+    qty: 1.5
+    unit: cup
+    section: Canned & Jarred
+  - measure: 4 cups
+    item: Vegetable Broth
+    group: 3 -> Simmer
+    qty: 4
+    unit: cup
+    section: Canned & Jarred
+  - measure: 1 cup
+    item: Green Beans
+    prep: Chopped
+    group: 3 -> Simmer
+    qty: 1
+    unit: cup
+    section: Produce
   - measure: 3/4 cup
     item: Small Pasta
     prep: Elbows, shells or orecchiette
@@ -100,17 +100,17 @@ ingredients:
     qty: 0.75
     unit: cup
     section: Pasta, Rice & Grains
+  - measure: To taste
+    item: Red Pepper Flakes
+    group: 5 -> Finish
+    qty: 1
+    unit: to taste
   - measure: 1/2 cup
     item: Flat-Leaf Parsley
     prep: Chopped
     group: 5 -> Finish
     qty: 0.5
     unit: cup
-  - measure: To taste
-    item: Red Pepper Flakes
-    group: 5 -> Finish
-    qty: 1
-    unit: to taste
   - measure: For serving
     item: Parmesan
     prep: Grated; optional

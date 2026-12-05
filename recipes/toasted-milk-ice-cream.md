@@ -34,6 +34,11 @@ ingredients:
     qty: 330
     unit: g
     nutrition: {fraction: 0.91, note: see Whole Milk}
+  - measure: 1/2 tsp
+    item: Kosher Salt
+    group: 2 -> Sugar mix
+    qty: 0.5
+    unit: tsp
   - measure: 150 g (3/4 cup)
     item: Granulated Sugar
     group: 2 -> Sugar mix
@@ -46,11 +51,6 @@ ingredients:
     qty: 0.25
     unit: tsp
     section: Baking
-  - measure: 1/2 tsp
-    item: Kosher Salt
-    group: 2 -> Sugar mix
-    qty: 0.5
-    unit: tsp
   - measure: 50 g (2 TBLS + 1 tsp)
     item: Corn Syrup
     prep: Or glucose

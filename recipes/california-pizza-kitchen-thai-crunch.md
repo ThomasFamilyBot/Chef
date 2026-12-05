@@ -13,44 +13,6 @@ times:
 tags: [salad, side, vegetarian, asian]
 drive_doc_id: 1UNVROZq-byf5ZAP9oKMJR-r6tHbceVkCFPi-4-CJcZ4
 ingredients:
-  - measure: 1/4 cup
-    item: Peanut Butter, creamy
-    group: 1 -> Make the dressing
-    qty: 0.25
-    unit: cup
-  - measure: 2 TBLS
-    item: Rice Vinegar, unseasoned
-    group: 1 -> Make the dressing
-    qty: 2
-    unit: TBLS
-  - measure: 1
-    item: Lime
-    prep: Juiced (2 TBLS)
-    group: 1 -> Make the dressing
-    qty: 1
-    unit: each
-    nutrition: {oz: 1.1, note: juice only; 2 TBLS is about 31 g}
-  - measure: 3 TBLS
-    item: Neutral Oil
-    prep: Vegetable oil
-    group: 1 -> Make the dressing
-    qty: 3
-    unit: TBLS
-  - measure: 1 TBLS
-    item: Soy Sauce
-    group: 1 -> Make the dressing
-    qty: 1
-    unit: TBLS
-  - measure: 2 TBLS
-    item: Honey
-    group: 1 -> Make the dressing
-    qty: 2
-    unit: TBLS
-  - measure: 2 1/2 TBLS
-    item: Granulated Sugar
-    group: 1 -> Make the dressing
-    qty: 2.5
-    unit: TBLS
   - measure: 2 cloves
     item: Garlic
     prep: Roughly chopped
@@ -74,6 +36,44 @@ ingredients:
     group: 1 -> Make the dressing
     qty: 0.25
     unit: tsp
+  - measure: 1/4 cup
+    item: Peanut Butter, creamy
+    group: 1 -> Make the dressing
+    qty: 0.25
+    unit: cup
+  - measure: 2 TBLS
+    item: Honey
+    group: 1 -> Make the dressing
+    qty: 2
+    unit: TBLS
+  - measure: 2 1/2 TBLS
+    item: Granulated Sugar
+    group: 1 -> Make the dressing
+    qty: 2.5
+    unit: TBLS
+  - measure: 2 TBLS
+    item: Rice Vinegar, unseasoned
+    group: 1 -> Make the dressing
+    qty: 2
+    unit: TBLS
+  - measure: 3 TBLS
+    item: Neutral Oil
+    prep: Vegetable oil
+    group: 1 -> Make the dressing
+    qty: 3
+    unit: TBLS
+  - measure: 1 TBLS
+    item: Soy Sauce
+    group: 1 -> Make the dressing
+    qty: 1
+    unit: TBLS
+  - measure: 1
+    item: Lime
+    prep: Juiced (2 TBLS)
+    group: 1 -> Make the dressing
+    qty: 1
+    unit: each
+    nutrition: {oz: 1.1, note: juice only; 2 TBLS is about 31 g}
   - measure: 2 TBLS + 1/2 cup
     item: Cilantro
     prep: 2 TBLS leaves for the dressing; 1/2 cup loosely packed, chopped, for the salad
@@ -104,6 +104,12 @@ ingredients:
     group: 3 -> Combine the veggies
     qty: 1
     unit: each
+  - measure: 2 medium
+    item: Scallions
+    prep: White & green parts, thinly sliced
+    group: 3 -> Combine the veggies
+    qty: 2
+    unit: each
   - measure: 1 cup
     item: Edamame, shelled
     prep: Cooked (from frozen)
@@ -111,12 +117,6 @@ ingredients:
     qty: 1
     unit: cup
     section: Frozen
-  - measure: 2 medium
-    item: Scallions
-    prep: White & green parts, thinly sliced
-    group: 3 -> Combine the veggies
-    qty: 2
-    unit: each
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

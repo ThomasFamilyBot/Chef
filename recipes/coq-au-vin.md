@@ -13,43 +13,12 @@ tags: [chicken, french, main]
 source_doc: https://docs.google.com/document/d/13eyqMwNNr623inlu8zkVxiRAvXSjin50d1TX8HQmnYI/edit
 drive_doc_id: 1IKoDTjNk41E7-b7m4It9ReCLU5icuHfFqztOnLf_yN4
 ingredients:
-  - measure: 1 bottle + 1 cup
-    item: Dry Red Wine
-    prep: Pinot. 1 bottle in the marinade, 1 cup for the pearl onion pan
-    group: 1 -> Large bowl (then 10 -> Wine reduction)
-    qty: 2
-    unit: bottle
-    section: Beverages, Beer & Wine
   - measure: "2"
     item: Yellow Onion
     prep: 1" dice
     group: 1 -> Large bowl
     qty: 2
     unit: each
-  - measure: "2"
-    item: Carrots
-    prep: Peeled / chopped into 1/4" slices
-    group: 1 -> Large bowl
-    qty: 2
-    unit: each
-  - measure: "1"
-    item: Celery
-    prep: Cut into 1/2" slices
-    group: 1 -> Large bowl
-    qty: 1
-    unit: stalk
-  - measure: "4"
-    item: Whole Cloves
-    group: 1 -> Large bowl
-    qty: 4
-    unit: each
-    section: Spices & Dried Herbs
-  - measure: 1 TBLS
-    item: Black Peppercorns
-    group: 1 -> Large bowl
-    qty: 1
-    unit: TBLS
-    section: Spices & Dried Herbs
   - measure: 3 cloves
     item: Garlic
     prep: Peeled & crushed
@@ -62,6 +31,37 @@ ingredients:
     group: 1 -> Large bowl
     qty: 1
     unit: cup
+  - measure: "4"
+    item: Whole Cloves
+    group: 1 -> Large bowl
+    qty: 4
+    unit: each
+    section: Spices & Dried Herbs
+  - measure: 1 TBLS
+    item: Black Peppercorns
+    group: 1 -> Large bowl
+    qty: 1
+    unit: TBLS
+    section: Spices & Dried Herbs
+  - measure: "1"
+    item: Bay Leaves
+    prep: Bouquet garni
+    group: 1 -> Large bowl
+    qty: 1
+    unit: each
+    section: Spices & Dried Herbs
+  - measure: "2"
+    item: Carrots
+    prep: Peeled / chopped into 1/4" slices
+    group: 1 -> Large bowl
+    qty: 2
+    unit: each
+  - measure: "1"
+    item: Celery
+    prep: Cut into 1/2" slices
+    group: 1 -> Large bowl
+    qty: 1
+    unit: stalk
   - measure: 1 sprig
     item: Flat-Leaf Parsley
     prep: Bouquet garni, tied together w/ the thyme & bay leaf
@@ -74,13 +74,6 @@ ingredients:
     group: 1 -> Large bowl
     qty: 2
     unit: sprig
-  - measure: "1"
-    item: Bay Leaves
-    prep: Bouquet garni
-    group: 1 -> Large bowl
-    qty: 1
-    unit: each
-    section: Spices & Dried Herbs
   - measure: 4 lb
     item: Chicken Thighs & Legs, bone-in skin-on
     prep: ~6 of each
@@ -88,6 +81,13 @@ ingredients:
     qty: 4
     unit: lb
     section: Meat & Seafood
+  - measure: 1 bottle + 1 cup
+    item: Dry Red Wine
+    prep: Pinot. 1 bottle in the marinade, 1 cup for the pearl onion pan
+    group: 1 -> Large bowl (then 10 -> Wine reduction)
+    qty: 2
+    unit: bottle
+    section: Beverages, Beer & Wine
   - measure: To taste
     item: Kosher Salt
     group: 2 -> Remove f/ Marinade (then 9 -> Prep Pearl Onions, 10 -> Wine reduction)
@@ -162,12 +162,24 @@ ingredients:
     group: 12 -> Serve
     qty: 3
     unit: TBLS
+  - measure: 1 tsp
+    item: Kosher Salt
+    group: 13 -> Polenta (optional side)
+    qty: 1
+    unit: tsp
+    section: Spices & Dried Herbs
   - measure: 1 cup
     item: Cornmeal
     group: 13 -> Polenta (optional side)
     qty: 1
     unit: cup
     section: Baking
+  - measure: 1 "knob" (optional)
+    item: Unsalted Butter
+    prep: Optional
+    group: 13 -> Polenta (optional side)
+    qty: 1
+    unit: TBLS
   - measure: 4 cups (+ or -)
     item: Water
     prep: Or stock or milk or combo
@@ -175,18 +187,6 @@ ingredients:
     qty: 4
     unit: cup
     shop: false
-  - measure: 1 tsp
-    item: Kosher Salt
-    group: 13 -> Polenta (optional side)
-    qty: 1
-    unit: tsp
-    section: Spices & Dried Herbs
-  - measure: 1 "knob" (optional)
-    item: Unsalted Butter
-    prep: Optional
-    group: 13 -> Polenta (optional side)
-    qty: 1
-    unit: TBLS
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

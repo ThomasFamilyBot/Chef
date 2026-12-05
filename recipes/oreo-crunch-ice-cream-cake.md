@@ -13,13 +13,6 @@ times:
 tags: [dessert, ice cream, cake, no-bake, make-ahead, birthday]
 drive_doc_id: 15Q6YF-xWN8HpI7ZHCKIgcR8zjSC1ogK4JTliaNY9_04
 ingredients:
-  - measure: 22 oz (one 14 oz package + about 20 more cookies)
-    item: Oreo Cookies
-    prep: Regular or Golden to match the cake; 14 oz for the crunch, 8 oz for the crust
-    group: 1 -> Crunch (then 2 -> Crust)
-    qty: 22
-    unit: oz
-    section: Nuts, Snacks & Dried Fruit
   - measure: 1 bottle (7.25 oz)
     item: Magic Shell Topping
     prep: Chocolate or vanilla to match; or homemade (see Notes)
@@ -27,6 +20,13 @@ ingredients:
     qty: 7.25
     unit: oz
     section: Baking
+  - measure: 22 oz (one 14 oz package + about 20 more cookies)
+    item: Oreo Cookies
+    prep: Regular or Golden to match the cake; 14 oz for the crunch, 8 oz for the crust
+    group: 1 -> Crunch (then 2 -> Crust)
+    qty: 22
+    unit: oz
+    section: Nuts, Snacks & Dried Fruit
   - measure: 5 TBLS
     item: Unsalted Butter
     prep: Melted
@@ -54,12 +54,6 @@ ingredients:
     qty: 6
     unit: cup
     section: Frozen
-  - measure: 2 cups
-    item: Heavy Cream
-    prep: Cold
-    group: 6 -> Whipped cream
-    qty: 2
-    unit: cup
   - measure: 3 TBLS
     item: Granulated Sugar
     group: 6 -> Whipped cream
@@ -77,6 +71,12 @@ ingredients:
     qty: 2
     unit: TBLS
     section: Baking
+  - measure: 2 cups
+    item: Heavy Cream
+    prep: Cold
+    group: 6 -> Whipped cream
+    qty: 2
+    unit: cup
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

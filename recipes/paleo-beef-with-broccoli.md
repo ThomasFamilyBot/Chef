@@ -13,30 +13,11 @@ times:
 tags: [beef, main, chinese, asian, stir-fry, weeknight, whole30, paleo]
 drive_doc_id: 1RGiiuB9MlPaghusR2hxgkiqSt0F5oG7cHp2cGW4Etg4
 ingredients:
-  - measure: 1 lb
-    item: Sirloin
-    prep: Steak (or skirt steak or boneless short ribs); sliced 1/4 inch thin
-    group: 1 -> Marinate the beef
-    qty: 1
-    unit: lb
-    section: Meat & Seafood
-  - measure: 2 TBLS + 2 TBLS
-    item: Coconut Aminos
-    prep: 2 TBLS marinade, 2 TBLS sauce
-    group: 1 -> Marinate the beef (then 5 -> Sauce combo)
-    qty: 4
-    unit: TBLS
   - measure: 1/2 tsp, plus a pinch
     item: Coarse Sea Salt
     prep: 1/2 tsp marinade, pinch with the aromatics
     group: 1 -> Marinate the beef (then 4 -> Aromatics)
     qty: 0.5
-    unit: tsp
-  - measure: 1 TBLS + 2 tsp
-    item: Toasted Sesame Oil
-    prep: 1 TBLS marinade, 2 tsp sauce
-    group: 1 -> Marinate the beef (then 5 -> Sauce combo)
-    qty: 5
     unit: tsp
   - measure: 1/4 tsp + 1/4 tsp
     item: Black Pepper
@@ -56,6 +37,25 @@ ingredients:
     group: 1 -> Marinate the beef
     qty: 0.25
     unit: tsp
+  - measure: 2 TBLS + 2 TBLS
+    item: Coconut Aminos
+    prep: 2 TBLS marinade, 2 TBLS sauce
+    group: 1 -> Marinate the beef (then 5 -> Sauce combo)
+    qty: 4
+    unit: TBLS
+  - measure: 1 TBLS + 2 tsp
+    item: Toasted Sesame Oil
+    prep: 1 TBLS marinade, 2 tsp sauce
+    group: 1 -> Marinate the beef (then 5 -> Sauce combo)
+    qty: 5
+    unit: tsp
+  - measure: 1 lb
+    item: Sirloin
+    prep: Steak (or skirt steak or boneless short ribs); sliced 1/4 inch thin
+    group: 1 -> Marinate the beef
+    qty: 1
+    unit: lb
+    section: Meat & Seafood
   - measure: 1-2 heads (about 1 lb florets)
     item: Broccoli
     prep: Broken into florets

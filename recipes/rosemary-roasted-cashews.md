@@ -20,27 +20,27 @@ ingredients:
     qty: 1.25
     unit: lb
     section: Nuts, Snacks & Dried Fruit
-  - measure: 2 TBLS
-    item: Fresh Rosemary
-    prep: Leaves, coarsely chopped
-    group: 2 -> Seasoning
-    qty: 2
-    unit: TBLS
   - measure: 1/2 tsp
     item: Cayenne
     group: 2 -> Seasoning
     qty: 0.5
     unit: tsp
   - measure: 2 tsp
-    item: Dark Brown Sugar
-    group: 2 -> Seasoning
-    qty: 2
-    unit: tsp
-  - measure: 2 tsp
     item: Kosher Salt
     group: 2 -> Seasoning
     qty: 2
     unit: tsp
+  - measure: 2 tsp
+    item: Dark Brown Sugar
+    group: 2 -> Seasoning
+    qty: 2
+    unit: tsp
+  - measure: 2 TBLS
+    item: Fresh Rosemary
+    prep: Leaves, coarsely chopped
+    group: 2 -> Seasoning
+    qty: 2
+    unit: TBLS
   - measure: 1 TBLS
     item: Unsalted Butter
     prep: Melted

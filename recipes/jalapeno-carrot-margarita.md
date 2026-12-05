@@ -37,16 +37,16 @@ ingredients:
     nutrition:
       fraction: 0.2
       note: steeped in the syrup, strained out
-  - measure: 1 cup (4-5 margs)
-    item: Silver Tequila, 100% agave
-    group: 3 -> Jalapeño tequila
-    qty: 8
-    unit: fl oz
   - measure: 1 medium
     item: Jalapeño
     group: 3 -> Jalapeño tequila
     qty: 1
     unit: each
+  - measure: 1 cup (4-5 margs)
+    item: Silver Tequila, 100% agave
+    group: 3 -> Jalapeño tequila
+    qty: 8
+    unit: fl oz
   - measure: 3 fl oz per marg
     item: Carrot Juice
     group: 4 -> Build
@@ -57,12 +57,6 @@ ingredients:
     group: 4 -> Build
     qty: 5
     unit: fl oz
-  - measure: 1/2 fl oz per marg
-    item: Cointreau
-    group: 4 -> Build
-    qty: 2.5
-    unit: fl oz
-    section: Beverages, Beer & Wine
   - measure: 1/2 fl oz per marg
     item: Lime Juice
     prep: Fresh
@@ -76,6 +70,12 @@ ingredients:
     group: 4 -> Build
     qty: 2
     unit: each
+  - measure: 1/2 fl oz per marg
+    item: Cointreau
+    group: 4 -> Build
+    qty: 2.5
+    unit: fl oz
+    section: Beverages, Beer & Wine
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

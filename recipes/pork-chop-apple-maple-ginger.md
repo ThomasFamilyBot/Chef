@@ -14,17 +14,6 @@ tags: [pork, main, grill]
 source_doc: https://docs.google.com/document/d/1-d6_EdsJERQYjadT6LOz57dy4kWgY6qvvUVVv2D7JzM/edit
 drive_doc_id: 1ZaAkl9bnc6bHOI7Sj9T8YTv4Hk5pUfBZn8u61qJi6Ss
 ingredients:
-  - measure: 1/4 cup
-    item: Maple Syrup
-    prep: 3/4 cup total in recipe
-    group: 1 -> Brine
-    qty: 0.25
-    unit: cup
-  - measure: 5 TBLS
-    item: Kosher Salt
-    group: 1 -> Brine
-    qty: 5
-    unit: TBLS
   - measure: 3 TBLS
     item: Ginger
     prep: Peeled / sliced. 5 TBLS total in recipe
@@ -37,17 +26,17 @@ ingredients:
     group: 1 -> Brine
     qty: 3
     unit: TBLS
-  - measure: 1 sprig
-    item: Fresh Sage
-    group: 1 -> Brine
-    qty: 1
-    unit: sprig
   - measure: 3/4 cup
     item: Yellow Onion
     prep: 1/4 inch rings
     group: 1 -> Brine
     qty: 0.75
     unit: cup
+  - measure: 5 TBLS
+    item: Kosher Salt
+    group: 1 -> Brine
+    qty: 5
+    unit: TBLS
   - measure: 5
     item: Bay Leaves
     prep: 6 total in recipe
@@ -60,6 +49,17 @@ ingredients:
     group: 1 -> Brine
     qty: 2
     unit: tsp
+  - measure: 1/4 cup
+    item: Maple Syrup
+    prep: 3/4 cup total in recipe
+    group: 1 -> Brine
+    qty: 0.25
+    unit: cup
+  - measure: 1 sprig
+    item: Fresh Sage
+    group: 1 -> Brine
+    qty: 1
+    unit: sprig
   - measure: 32 fl oz
     item: Water
     group: 1 -> Brine
@@ -95,6 +95,11 @@ ingredients:
     group: 4 -> Infused Oil - 2
     qty: 2
     unit: TBLS
+  - measure: 1/2 cup
+    item: Neutral Oil
+    group: 4 -> Infused Oil - 2
+    qty: 0.5
+    unit: cup
   - measure: 1 tsp
     item: Fresh Thyme
     prep: Minced
@@ -107,11 +112,6 @@ ingredients:
     group: 4 -> Infused Oil - 2
     qty: 1
     unit: tsp
-  - measure: 1/2 cup
-    item: Neutral Oil
-    group: 4 -> Infused Oil - 2
-    qty: 0.5
-    unit: cup
   - measure: 2 TBLS
     item: Unsalted Butter
     group: 5 -> Sauce - 1
@@ -129,29 +129,29 @@ ingredients:
     group: 7 -> Sauce - 3
     qty: 1
     unit: TBLS
-  - measure: 2 cups
-    item: Apple Juice
-    group: 8 -> Sauce - 4
-    qty: 2
-    unit: cup
-    section: Beverages, Beer & Wine
-  - measure: 1/2 cup
-    item: Chicken Stock
-    group: 8 -> Sauce - 4
-    qty: 0.5
-    unit: cup
-    section: Canned & Jarred
-  - measure: 3
-    item: Star Anise
-    group: 8 -> Sauce - 4
-    qty: 3
-    unit: each
   - measure: 2 TBLS
     item: Ginger
     prep: Minced. 5 TBLS total in recipe
     group: 8 -> Sauce - 4
     qty: 2
     unit: TBLS
+  - measure: 3
+    item: Star Anise
+    group: 8 -> Sauce - 4
+    qty: 3
+    unit: each
+  - measure: 1/2 cup
+    item: Chicken Stock
+    group: 8 -> Sauce - 4
+    qty: 0.5
+    unit: cup
+    section: Canned & Jarred
+  - measure: 2 cups
+    item: Apple Juice
+    group: 8 -> Sauce - 4
+    qty: 2
+    unit: cup
+    section: Beverages, Beer & Wine
   - measure: 1/2 cup
     item: Maple Syrup
     prep: 3/4 cup total in recipe

@@ -30,6 +30,7 @@ ingredients:
     unit: TBLS                            # one of the unit vocabulary below
     section: Spices & Dried Herbs         # optional; falls back to data/store_sections.yaml keywords
     shop: true                            # optional; false keeps it off shopping lists (e.g. Water)
+    storage: Spices & dried herbs         # optional; kitchen spot from data/kitchen_storage.yaml, only when its keywords get it wrong
 nutrition: null                           # or the block described in .claude/skills/nutrition/SKILL.md
 ---
 **Day 1**
@@ -47,6 +48,8 @@ Directions body must be non-empty.
 ## Mise groups (the `group` field)
 
 One bowl, one moment: everything in a bowl goes into the pot at the same time, so anything the directions add separately (the pan fat, the wine that simmers before the stock, the tomato paste, a finishing herb) is its own bowl. The full rule and the check to run before saving are in `.claude/skills/recipe-intake/SKILL.md` under "Mise groups".
+
+Inside each bowl, ingredients are listed in kitchen order (`data/kitchen_storage.yaml`), so everything kept in one spot sits together. `scripts/sort_storage.py --write <slug>` puts them in order and `validate.py` checks it. See "Kitchen order inside a bowl" in the recipe-intake skill.
 
 ## Unit vocabulary (the `unit` field)
 

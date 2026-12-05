@@ -30,12 +30,6 @@ ingredients:
     group: 3 -> Garlic
     qty: 2
     unit: clove
-  - measure: 1 (28 oz) can
-    item: Crushed Tomatoes, 28 oz can
-    prep: Or puréed; San Marzano if you can
-    group: 4 -> Tomatoes
-    qty: 1
-    unit: can
   - measure: 2 tsp, plus more
     item: Kosher Salt
     prep: 1 tsp in the sauce, 1 tsp in the breading
@@ -48,6 +42,12 @@ ingredients:
     group: 4 -> Tomatoes (then 6 -> Panko)
     qty: 1
     unit: tsp
+  - measure: 1 (28 oz) can
+    item: Crushed Tomatoes, 28 oz can
+    prep: Or puréed; San Marzano if you can
+    group: 4 -> Tomatoes
+    qty: 1
+    unit: can
   - measure: 2 large
     item: Eggs
     prep: Lightly beaten

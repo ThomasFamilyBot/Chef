@@ -11,36 +11,36 @@ times:
 tags: [brine]
 drive_doc_id: 1mlOT__7RUtw_HaktEUm0gJopKd0e27M44DIM9GcO4zE
 ingredients:
-  - measure: 1/4 cup
-    item: Kosher Salt
-    prep: Sea or kosher. Book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher
-    group: 1 -> Make the brine
-    qty: 0.25
-    unit: cup
-  - measure: 3 cups (710 g / 1.6 lb by weight)
-    item: Water
-    group: 1 -> Make the brine
-    qty: 3
-    unit: cup
-    shop: false
-  - measure: 2 cups
-    item: Apple Juice
-    group: 1 -> Make the brine
-    qty: 2
-    unit: cup
-    section: Beverages, Beer & Wine
   - measure: 10 cloves
     item: Garlic
     prep: Crushed & peeled
     group: 1 -> Make the brine
     qty: 10
     unit: clove
+  - measure: 1/4 cup
+    item: Kosher Salt
+    prep: Sea or kosher. Book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher
+    group: 1 -> Make the brine
+    qty: 0.25
+    unit: cup
   - measure: 1 TBLS
     item: Black Pepper
     prep: Coarsely ground
     group: 1 -> Make the brine
     qty: 1
     unit: TBLS
+  - measure: 2 cups
+    item: Apple Juice
+    group: 1 -> Make the brine
+    qty: 2
+    unit: cup
+    section: Beverages, Beer & Wine
+  - measure: 3 cups (710 g / 1.6 lb by weight)
+    item: Water
+    group: 1 -> Make the brine
+    qty: 3
+    unit: cup
+    shop: false
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

@@ -19,34 +19,6 @@ ingredients:
     group: 1 -> Sweet potatoes
     qty: 5
     unit: lb
-  - measure: 1 cup
-    item: Brown Sugar
-    prep: Packed
-    group: 2 -> Filling
-    qty: 1
-    unit: cup
-  - measure: 1/2 cup
-    item: Granulated Sugar
-    group: 2 -> Filling
-    qty: 0.5
-    unit: cup
-  - measure: 1/2 cup
-    item: Half and Half
-    prep: Or heavy cream, one for one
-    group: 2 -> Filling
-    qty: 0.5
-    unit: cup
-  - measure: 8 TBLS (1 stick)
-    item: Unsalted Butter
-    prep: Room temperature, plus more for the dish
-    group: 2 -> Filling
-    qty: 8
-    unit: TBLS
-  - measure: 2 tsp
-    item: Vanilla Extract
-    group: 2 -> Filling
-    qty: 2
-    unit: tsp
   - measure: 2 tsp
     item: Kosher Salt
     prep: Or ground sea salt
@@ -69,6 +41,34 @@ ingredients:
     group: 2 -> Filling
     qty: 0.5
     unit: tsp
+  - measure: 1 cup
+    item: Brown Sugar
+    prep: Packed
+    group: 2 -> Filling
+    qty: 1
+    unit: cup
+  - measure: 1/2 cup
+    item: Granulated Sugar
+    group: 2 -> Filling
+    qty: 0.5
+    unit: cup
+  - measure: 2 tsp
+    item: Vanilla Extract
+    group: 2 -> Filling
+    qty: 2
+    unit: tsp
+  - measure: 1/2 cup
+    item: Half and Half
+    prep: Or heavy cream, one for one
+    group: 2 -> Filling
+    qty: 0.5
+    unit: cup
+  - measure: 8 TBLS (1 stick)
+    item: Unsalted Butter
+    prep: Room temperature, plus more for the dish
+    group: 2 -> Filling
+    qty: 8
+    unit: TBLS
   - measure: 4 large
     item: Eggs
     prep: Lightly beaten

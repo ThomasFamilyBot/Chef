@@ -13,18 +13,6 @@ times:
 tags: [chicken, main, salad, weeknight]
 drive_doc_id: 1f3wH_vWRHn5a9Lk8g4LQq3rt15jlz-AaUj3fDYDvvbw
 ingredients:
-  - measure: 1 small head
-    item: Broccoli
-    prep: Florets only; save the stems for something else
-    group: 1 -> Broccoli
-    qty: 12
-    unit: oz
-  - measure: 7 TBLS
-    item: Olive Oil
-    prep: 2 TBLS for the broccoli, 2 TBLS for the chicken, 3 TBLS for the dressing
-    group: 1 -> Broccoli (then 3 -> Oil for the pan, 5 -> Dressing oil)
-    qty: 7
-    unit: TBLS
   - measure: To taste
     item: Kosher Salt
     group: 1 -> Broccoli (then 2 -> Chicken)
@@ -35,6 +23,18 @@ ingredients:
     group: 1 -> Broccoli (then 2 -> Chicken)
     qty: 1
     unit: to taste
+  - measure: 7 TBLS
+    item: Olive Oil
+    prep: 2 TBLS for the broccoli, 2 TBLS for the chicken, 3 TBLS for the dressing
+    group: 1 -> Broccoli (then 3 -> Oil for the pan, 5 -> Dressing oil)
+    qty: 7
+    unit: TBLS
+  - measure: 1 small head
+    item: Broccoli
+    prep: Florets only; save the stems for something else
+    group: 1 -> Broccoli
+    qty: 12
+    unit: oz
   - measure: 1
     item: Chicken Breasts, bone-in skin-on
     prep: Skin on; patted dry
@@ -42,6 +42,12 @@ ingredients:
     qty: 0.75
     unit: lb
     section: Meat & Seafood
+  - measure: 1 small clove
+    item: Garlic
+    prep: Mashed to a paste
+    group: 4 -> Dressing
+    qty: 1
+    unit: clove
   - measure: 1/2
     item: Lemon
     prep: Juice and zest
@@ -54,12 +60,12 @@ ingredients:
     qty: 0.5
     unit: tsp
     section: Canned & Jarred
-  - measure: 1 small clove
-    item: Garlic
-    prep: Mashed to a paste
-    group: 4 -> Dressing
-    qty: 1
-    unit: clove
+  - measure: 2 TBLS
+    item: Red Onion
+    prep: Diced
+    group: 6 -> Panzanella
+    qty: 2
+    unit: TBLS
   - measure: Pinch
     item: Red Pepper Flakes
     group: 6 -> Panzanella
@@ -70,12 +76,6 @@ ingredients:
     group: 6 -> Panzanella
     qty: 3
     unit: leaf
-  - measure: 2 TBLS
-    item: Red Onion
-    prep: Diced
-    group: 6 -> Panzanella
-    qty: 2
-    unit: TBLS
   - measure: 1 1/2 cups, loosely packed
     item: Crusty Italian Bread
     prep: Stale French bread, cubed

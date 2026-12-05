@@ -19,11 +19,6 @@ ingredients:
     group: 1 -> Spatchcock
     qty: 4
     unit: lb
-  - measure: 1 TBLS
-    item: Dark Brown Sugar
-    group: 2 -> Rub
-    qty: 1
-    unit: TBLS
   - measure: 2 1/2 tsp
     item: Kosher Salt
     group: 2 -> Rub
@@ -68,6 +63,11 @@ ingredients:
     group: 2 -> Rub
     qty: 2
     unit: each
+  - measure: 1 TBLS
+    item: Dark Brown Sugar
+    group: 2 -> Rub
+    qty: 1
+    unit: TBLS
   - measure: For serving
     item: Lime
     prep: Or lemon; wedges

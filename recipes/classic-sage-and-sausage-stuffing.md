@@ -40,18 +40,18 @@ ingredients:
     group: 4 -> Vegetables
     qty: 12
     unit: oz
-  - measure: 4 large stalks (12 oz)
-    item: Celery
-    prep: Finely chopped
-    group: 4 -> Vegetables
-    qty: 12
-    unit: oz
   - measure: 2 cloves
     item: Garlic
     prep: Minced or grated
     group: 4 -> Vegetables
     qty: 2
     unit: clove
+  - measure: 4 large stalks (12 oz)
+    item: Celery
+    prep: Finely chopped
+    group: 4 -> Vegetables
+    qty: 12
+    unit: oz
   - measure: 1/4 cup
     item: Fresh Sage
     prep: Minced leaves (or 2 tsp dried sage)
@@ -76,17 +76,17 @@ ingredients:
     group: 5 -> Stock (then 6 -> Egg mixture)
     qty: 4
     unit: cup
-  - measure: 3 large
-    item: Eggs
-    group: 6 -> Egg mixture
-    qty: 3
-    unit: each
   - measure: 1/4 cup
     item: Flat-Leaf Parsley
     prep: Minced; 3 TBLS for the egg mixture, 1 TBLS to finish
     group: 6 -> Egg mixture (then 7 -> Finish)
     qty: 0.25
     unit: cup
+  - measure: 3 large
+    item: Eggs
+    group: 6 -> Egg mixture
+    qty: 3
+    unit: each
 nutrition:
   computed: '2026-11-21'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

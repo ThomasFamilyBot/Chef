@@ -13,13 +13,6 @@ times:
 tags: [salad, main, chicken, cheese]
 drive_doc_id: 1Mf4LkUg33mtiE4c6aWL9IYKFjKywIeg_wvK_Q_IZzak
 ingredients:
-  - measure: 8 oz
-    item: Goat Cheese
-    prep: Log; sliced into 1 oz rounds, packed firm
-    group: 1 -> Goat cheese
-    qty: 8
-    unit: oz
-    section: Cheese & Deli
   - measure: To taste
     item: Kosher Salt
     group: 1 -> Goat cheese (then 5 -> Strawberry dressing)
@@ -31,6 +24,13 @@ ingredients:
     group: 1 -> Goat cheese (then 5 -> Strawberry dressing)
     qty: 1
     unit: to taste
+  - measure: 8 oz
+    item: Goat Cheese
+    prep: Log; sliced into 1 oz rounds, packed firm
+    group: 1 -> Goat cheese
+    qty: 8
+    unit: oz
+    section: Cheese & Deli
   - measure: 1/4 cup
     item: All-Purpose Flour
     prep: For dredging
@@ -52,17 +52,22 @@ ingredients:
     qty: 0.333
     unit: cup
     nutrition: {fraction: 0.75, note: breading; ~25% left in the bowl}
+  - measure: 1 TBLS
+    item: Honey
+    group: 5 -> Strawberry dressing
+    qty: 1
+    unit: TBLS
+  - measure: 3 TBLS
+    item: Extra-Virgin Olive Oil
+    group: 5 -> Strawberry dressing
+    qty: 3
+    unit: TBLS
   - measure: 1 cup
     item: Strawberries
     prep: Hulled, cut in chunks
     group: 5 -> Strawberry dressing
     qty: 1
     unit: cup
-  - measure: 3 TBLS
-    item: Extra-Virgin Olive Oil
-    group: 5 -> Strawberry dressing
-    qty: 3
-    unit: TBLS
   - measure: 2 tsp
     item: Lemon
     prep: Juiced (2 tsp juice)
@@ -76,16 +81,17 @@ ingredients:
     qty: 2
     unit: tsp
   - measure: 1 TBLS
-    item: Honey
-    group: 5 -> Strawberry dressing
-    qty: 1
-    unit: TBLS
-  - measure: 1 TBLS
     item: Olive Oil
     prep: For frying
     group: 6 -> Frying oil
     qty: 1
     unit: TBLS
+  - measure: 1/4 cup
+    item: Red Onion
+    prep: Thinly sliced
+    group: 7 -> Salad
+    qty: 0.25
+    unit: cup
   - measure: 12-16 cups
     item: Mixed Greens
     group: 7 -> Salad
@@ -98,19 +104,6 @@ ingredients:
     qty: 0.25
     unit: cup
     section: Produce
-  - measure: 1/4 cup
-    item: Red Onion
-    prep: Thinly sliced
-    group: 7 -> Salad
-    qty: 0.25
-    unit: cup
-  - measure: 3/4 cup
-    item: Slivered Almonds
-    prep: Toasted
-    group: 7 -> Salad
-    qty: 0.75
-    unit: cup
-    section: Nuts, Snacks & Dried Fruit
   - measure: 3 cups
     item: Berries
     prep: Raspberries, blueberries, blackberries
@@ -124,6 +117,13 @@ ingredients:
     qty: 3
     unit: cup
     section: Cheese & Deli
+  - measure: 3/4 cup
+    item: Slivered Almonds
+    prep: Toasted
+    group: 7 -> Salad
+    qty: 0.75
+    unit: cup
+    section: Nuts, Snacks & Dried Fruit
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

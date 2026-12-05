@@ -8,6 +8,9 @@ FRACTION_GLYPHS = "½⅓⅔¼¾⅛⅜⅝⅞"
 BARE_UNITS_OK = {"g", "tsp", "TBLS", "cup", "cups", "oz", "fl oz", "lb", "lbs"}
 
 
+STORAGE = load_storage()
+
+
 def check(path, sections):
     errs, warns = [], []
     try:
@@ -104,6 +107,13 @@ def check(path, sections):
         for num, name in tok.findall(r.get("body_md") or ""):
             if int(num) not in groups:
                 errs.append(f"directions refer to `{num} -> {name.strip()}` but no ingredient has group {num}")
+    # kitchen order (2026-12-05): inside each bowl, things kept in the same kitchen spot sit together
+    ings = r.get("ingredients") or []
+    try:
+        if ings and storage_order(ings, STORAGE) != list(range(len(ings))):
+            errs.append(f"ingredients are not in kitchen order inside their mise groups; run scripts/sort_storage.py --write {r['slug']}")
+    except ValueError as e:
+        errs.append(f"storage: {e} (spots are in data/kitchen_storage.yaml)")
     # a bowl holds one moment: a direction that takes only part of a bowl means the bowl is wrong
     for ln in (r.get("body_md") or "").split("\n"):
         if re.search(r"everything else (in|from) `\d+\s*->|`\d+\s*->[^`]*`[^.;]*\bexcept\b", ln, re.I):

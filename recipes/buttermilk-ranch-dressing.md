@@ -13,22 +13,6 @@ times:
 tags: [sauce, dressing, dip, make-ahead, vegetarian]
 drive_doc_id: 1bENpPpBFYUO-eV64tK1P6Hsc-sHiRCyR3GVuwn362tc
 ingredients:
-  - measure: 1 1/2 cups
-    item: Buttermilk
-    group: 1 -> Dressing
-    qty: 1.5
-    unit: cup
-  - measure: 1 cup (230 g)
-    item: Sour Cream
-    group: 1 -> Dressing
-    qty: 1
-    unit: cup
-  - measure: 1/2 cup (113 g)
-    item: Mayonnaise
-    prep: Heavy mayonnaise, such as Duke's
-    group: 1 -> Dressing
-    qty: 0.5
-    unit: cup
   - measure: 2 cloves
     item: Garlic
     prep: Minced
@@ -41,11 +25,6 @@ ingredients:
     group: 1 -> Dressing
     qty: 1
     unit: each
-  - measure: 1 tsp
-    item: Dijon Mustard
-    group: 1 -> Dressing
-    qty: 1
-    unit: tsp
   - measure: 2 tsp
     item: Dried Tarragon
     group: 1 -> Dressing
@@ -75,17 +54,38 @@ ingredients:
     group: 1 -> Dressing
     qty: 1
     unit: TBLS
-  - measure: 1 tsp
-    item: Hot Sauce
-    prep: Bottled habanero, such as Cry Baby Craig's
-    group: 1 -> Dressing
-    qty: 1
-    unit: tsp
   - measure: 2 tsp
     item: Lemon Juice
     prep: Fresh
     group: 1 -> Dressing
     qty: 2
+    unit: tsp
+  - measure: 1 1/2 cups
+    item: Buttermilk
+    group: 1 -> Dressing
+    qty: 1.5
+    unit: cup
+  - measure: 1 cup (230 g)
+    item: Sour Cream
+    group: 1 -> Dressing
+    qty: 1
+    unit: cup
+  - measure: 1/2 cup (113 g)
+    item: Mayonnaise
+    prep: Heavy mayonnaise, such as Duke's
+    group: 1 -> Dressing
+    qty: 0.5
+    unit: cup
+  - measure: 1 tsp
+    item: Dijon Mustard
+    group: 1 -> Dressing
+    qty: 1
+    unit: tsp
+  - measure: 1 tsp
+    item: Hot Sauce
+    prep: Bottled habanero, such as Cry Baby Craig's
+    group: 1 -> Dressing
+    qty: 1
     unit: tsp
 nutrition:
   computed: '2026-11-12'

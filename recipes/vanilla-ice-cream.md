@@ -15,6 +15,17 @@ tags: [dessert, vegetarian]
 source_doc: https://docs.google.com/document/d/1NB8IiBM6xn3Aa7JaFb0GUZe5zBwA984jnQQxhNOMAc8/edit
 drive_doc_id: 1mzQ0uMhj-Q9RcOCEifudTx8Go58JsjRXJD1Yhxh12x0
 ingredients:
+  - measure: 1/4 tsp
+    item: Kosher Salt
+    group: 1 -> Base
+    qty: 0.25
+    unit: tsp
+  - measure: 3/4 cup
+    item: Granulated Sugar
+    prep: Cane sugar
+    group: 1 -> Base
+    qty: 0.75
+    unit: cup
   - measure: 2 cups (1 pint)
     item: Heavy Cream
     group: 1 -> Base
@@ -25,17 +36,6 @@ ingredients:
     group: 1 -> Base
     qty: 1
     unit: cup
-  - measure: 3/4 cup
-    item: Granulated Sugar
-    prep: Cane sugar
-    group: 1 -> Base
-    qty: 0.75
-    unit: cup
-  - measure: 1/4 tsp
-    item: Kosher Salt
-    group: 1 -> Base
-    qty: 0.25
-    unit: tsp
   - measure: 1 TBLS
     item: Vanilla Extract
     prep: Added at the end

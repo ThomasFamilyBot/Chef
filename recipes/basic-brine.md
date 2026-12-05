@@ -11,18 +11,35 @@ times:
 tags: [brine]
 drive_doc_id: 175BW1vx8Iu7cbkD990IlANxXjohYb-6j8-RSi0RYeSU
 ingredients:
-  - measure: 8 cups (1.89 kg / 4.2 lb by weight)
-    item: Water
+  - measure: 8 cloves
+    item: Garlic
+    prep: Crushed & peeled
     group: 1 -> Make the brine
     qty: 8
-    unit: cup
-    shop: false
+    unit: clove
   - measure: 1/4 cup
     item: Kosher Salt
     prep: Sea or kosher. Book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher
     group: 1 -> Make the brine
     qty: 0.25
     unit: cup
+  - measure: '3'
+    item: Bay Leaves
+    prep: Preferably fresh
+    group: 1 -> Make the brine
+    qty: 3
+    unit: each
+    section: Spices & Dried Herbs
+  - measure: 1 TBLS
+    item: Black Peppercorns
+    group: 1 -> Make the brine
+    qty: 1
+    unit: TBLS
+  - measure: 1 tsp
+    item: Red Pepper Flakes
+    group: 1 -> Make the brine
+    qty: 1
+    unit: tsp
   - measure: 2 TBLS
     item: Granulated Sugar
     group: 1 -> Make the brine
@@ -34,35 +51,18 @@ ingredients:
     group: 1 -> Make the brine
     qty: 2
     unit: each
-  - measure: '3'
-    item: Bay Leaves
-    prep: Preferably fresh
-    group: 1 -> Make the brine
-    qty: 3
-    unit: each
-    section: Spices & Dried Herbs
-  - measure: 8 cloves
-    item: Garlic
-    prep: Crushed & peeled
-    group: 1 -> Make the brine
-    qty: 8
-    unit: clove
   - measure: 2 TBLS
     item: Fresh Thyme
     prep: Leaves
     group: 1 -> Make the brine
     qty: 2
     unit: TBLS
-  - measure: 1 TBLS
-    item: Black Peppercorns
+  - measure: 8 cups (1.89 kg / 4.2 lb by weight)
+    item: Water
     group: 1 -> Make the brine
-    qty: 1
-    unit: TBLS
-  - measure: 1 tsp
-    item: Red Pepper Flakes
-    group: 1 -> Make the brine
-    qty: 1
-    unit: tsp
+    qty: 8
+    unit: cup
+    shop: false
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

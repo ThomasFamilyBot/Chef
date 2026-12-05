@@ -20,48 +20,12 @@ ingredients:
     qty: 4
     unit: each
     section: International
-  - measure: 2.5 oz (about 2 TBLS)
-    item: Achiote Paste
-    prep: The paste sold in blocks (substitute in Notes)
-    group: 2 -> Marinade
-    qty: 2.5
-    unit: oz
-    section: International
-  - measure: 1-2
-    item: Chipotle Peppers in Adobo
-    prep: From a can
-    group: 2 -> Marinade
-    qty: 1.5
-    unit: each
-    section: International
   - measure: 1/2
     item: Yellow Onion
     prep: Peeled
     group: 2 -> Marinade
     qty: 0.5
     unit: each
-  - measure: 1/3 cup
-    item: Pineapple Juice
-    prep: CANNED only (fresh juice turns the chicken mushy)
-    group: 2 -> Marinade
-    qty: 0.333
-    unit: cup
-    section: Canned & Jarred
-  - measure: 1/3 cup
-    item: Orange Juice
-    group: 2 -> Marinade
-    qty: 0.333
-    unit: cup
-  - measure: 3 TBLS
-    item: Cider Vinegar
-    group: 2 -> Marinade
-    qty: 3
-    unit: TBLS
-  - measure: 3 TBLS
-    item: Olive Oil
-    group: 2 -> Marinade
-    qty: 3
-    unit: TBLS
   - measure: 6 cloves
     item: Garlic
     prep: Peeled
@@ -78,16 +42,52 @@ ingredients:
     group: 2 -> Marinade
     qty: 1
     unit: TBLS
-  - measure: 1 TBLS
-    item: Brown Sugar
-    group: 2 -> Marinade
-    qty: 1
-    unit: TBLS
   - measure: 1 tsp
     item: Kosher Salt
     group: 2 -> Marinade
     qty: 1
     unit: tsp
+  - measure: 2.5 oz (about 2 TBLS)
+    item: Achiote Paste
+    prep: The paste sold in blocks (substitute in Notes)
+    group: 2 -> Marinade
+    qty: 2.5
+    unit: oz
+    section: International
+  - measure: 1-2
+    item: Chipotle Peppers in Adobo
+    prep: From a can
+    group: 2 -> Marinade
+    qty: 1.5
+    unit: each
+    section: International
+  - measure: 1/3 cup
+    item: Pineapple Juice
+    prep: CANNED only (fresh juice turns the chicken mushy)
+    group: 2 -> Marinade
+    qty: 0.333
+    unit: cup
+    section: Canned & Jarred
+  - measure: 1 TBLS
+    item: Brown Sugar
+    group: 2 -> Marinade
+    qty: 1
+    unit: TBLS
+  - measure: 3 TBLS
+    item: Cider Vinegar
+    group: 2 -> Marinade
+    qty: 3
+    unit: TBLS
+  - measure: 3 TBLS
+    item: Olive Oil
+    group: 2 -> Marinade
+    qty: 3
+    unit: TBLS
+  - measure: 1/3 cup
+    item: Orange Juice
+    group: 2 -> Marinade
+    qty: 0.333
+    unit: cup
   - measure: 3 lb
     item: Chicken Thighs, boneless skinless
     prep: Cut in half
@@ -117,11 +117,11 @@ ingredients:
     unit: TBLS
     nutrition: exclude
   - measure: For serving
-    item: Corn Tortillas
+    item: Lime
+    prep: Wedges
     group: 6 -> Tacos
-    qty: 24
+    qty: 2
     unit: each
-    section: Bakery & Bread
     nutrition: exclude
   - measure: For serving
     item: Pico de Gallo
@@ -152,11 +152,11 @@ ingredients:
     section: Cheese & Deli
     nutrition: exclude
   - measure: For serving
-    item: Lime
-    prep: Wedges
+    item: Corn Tortillas
     group: 6 -> Tacos
-    qty: 2
+    qty: 24
     unit: each
+    section: Bakery & Bread
     nutrition: exclude
 nutrition:
   computed: '2026-11-12'

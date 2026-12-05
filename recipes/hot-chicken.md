@@ -13,13 +13,6 @@ tags: [chicken, main, southern]
 source_doc: https://docs.google.com/document/d/1ScyTTygbx9Kggap66vGopzjPvX0RoQi2PpTXZGjwoHE/edit
 drive_doc_id: 1n9184_cFVg20Q9W6JvkGwD5JEd1sE_kQGAfeXcj02-Y
 ingredients:
-  - measure: 8 pieces
-    item: Chicken Pieces, bone-in skin-on
-    prep: Legs, thighs, breast quarters, wings (4 breast quarters, 2 everything else)
-    group: 1 -> Brine
-    qty: 8
-    unit: each
-    section: Meat & Seafood
   - measure: 1 TBLS
     item: Black Pepper
     group: 1 -> Brine
@@ -33,6 +26,13 @@ ingredients:
     qty: 10
     unit: tsp
     section: Spices & Dried Herbs
+  - measure: 8 pieces
+    item: Chicken Pieces, bone-in skin-on
+    prep: Legs, thighs, breast quarters, wings (4 breast quarters, 2 everything else)
+    group: 1 -> Brine
+    qty: 8
+    unit: each
+    section: Meat & Seafood
   - measure: '4'
     item: Eggs
     group: 2 -> Egg wash
@@ -84,13 +84,6 @@ ingredients:
     qty: 2
     unit: tsp
     section: Spices & Dried Herbs
-  - measure: 2 TBLS
-    item: Brown Sugar
-    prep: Dark
-    group: 5 -> Hot oil
-    qty: 2
-    unit: TBLS
-    section: Baking
   - measure: 1 tsp
     item: Chili Powder
     group: 5 -> Hot oil
@@ -109,13 +102,13 @@ ingredients:
     qty: 1
     unit: tsp
     section: Spices & Dried Herbs
-  - measure: 1 loaf
-    item: White Bread
-    prep: For serving
-    group: 6 -> Serve
-    qty: 1
-    unit: loaf
-    section: Bakery & Bread
+  - measure: 2 TBLS
+    item: Brown Sugar
+    prep: Dark
+    group: 5 -> Hot oil
+    qty: 2
+    unit: TBLS
+    section: Baking
   - measure: 1 jar
     item: Pickles
     prep: For serving
@@ -126,6 +119,13 @@ ingredients:
     nutrition:
       fraction: 0.25
       note: for serving; 1/4 jar assumed used
+  - measure: 1 loaf
+    item: White Bread
+    prep: For serving
+    group: 6 -> Serve
+    qty: 1
+    unit: loaf
+    section: Bakery & Bread
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

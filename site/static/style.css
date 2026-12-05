@@ -68,6 +68,13 @@ table.ingredients td.item { font-weight:500; }
 .frac sup { top:-.42em; margin-right:.04em; }
 .frac sub { top:.08em; margin-left:.04em; }
 table.ingredients td.group { color:var(--muted); font-weight:500; }
+/* tap a row to strike it through (app.js strikeRows) */
+table.ingredients tbody tr { cursor:pointer; -webkit-tap-highlight-color:transparent; }
+table.ingredients tr.struck td { text-decoration:line-through; text-decoration-thickness:2px; color:var(--muted); }
+table.ingredients tr.struck td.measure { color:var(--muted); }
+.struck-bar { display:flex; justify-content:flex-end; margin:10px 2px -4px; }
+.struck-bar[hidden] { display:none; }
+.struck-bar button { background:none; border:0; padding:2px 4px; color:var(--accent); font:inherit; font-size:.9em; text-decoration:underline; cursor:pointer; }
 @media (min-width: 640px), print { table.ingredients td.measure { white-space:nowrap; } }
 @media (min-width: 640px) { table.ingredients td.group { white-space:nowrap; } table.ingredients td.item { min-width:10em; } }
 @media (max-width: 639px) { table.ingredients { font-size:.92em; } th, td { padding:6px 6px; } }
@@ -136,6 +143,7 @@ footer { text-align:center; padding:20px; }
   .recipe-head { border:0; padding:0; box-shadow:none; }
   table { border:1px solid #999; border-radius:0; box-shadow:none; page-break-inside:auto; font-size:10pt; }
   table.ingredients tr { page-break-inside:avoid; }
+  table.ingredients tr.struck td { text-decoration:none; color:#000; }
   table.ingredients td.group { white-space:nowrap; }
   table.ingredients td.item { min-width:10em; }
   table.ingredients td.measure { color:#000; }

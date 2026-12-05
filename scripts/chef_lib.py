@@ -86,6 +86,65 @@ def section_for(item, sections, explicit=None):
     return best[0] if best else "Other"
 
 
+def load_storage():
+    with open(DATA / "kitchen_storage.yaml") as f:
+        return yaml.safe_load(f)["spots"]
+
+
+def storage_for(item, section, spots, explicit=None):
+    """Kitchen spot (data/kitchen_storage.yaml) for an ingredient, given its grocery section."""
+    names = [s["name"] for s in spots]
+    if explicit:
+        if explicit not in names:
+            raise ValueError(f"unknown storage spot {explicit!r}")
+        return explicit
+    low = item.lower()
+    best = None
+    for s in spots:
+        frm = s.get("from") or []
+        if frm != "any" and section not in frm:
+            continue
+        for kw in s.get("keywords") or []:
+            k = kw.lower()
+            if re.search(r"(^|[^a-z])" + re.escape(k), low) and (best is None or len(k) > len(best[1])):
+                best = (s["name"], k)
+    if best:
+        return best[0]
+    for s in spots:
+        if section in (s.get("sections") or []):
+            return s["name"]
+    return names[-1]
+
+
+GROUP_NUM = re.compile(r"(\d+)\s*->")
+
+
+def first_group(ing):
+    m = GROUP_NUM.search(str(ing.get("group") or ""))
+    return int(m.group(1)) if m else None
+
+
+def storage_order(ingredients, spots):
+    """Indexes of `ingredients` in kitchen order: within each run of the same (first) mise group,
+    sorted by spot rank; same spot keeps the recipe's order. Bowls are never moved."""
+    rank = {s["name"]: i for i, s in enumerate(spots)}
+    sections = load_sections()
+    out, run, cur = [], [], object()
+
+    def flush():
+        out.extend(sorted(run, key=lambda i: (rank[storage_for(ingredients[i].get("item", ""),
+                   section_for(ingredients[i].get("item", ""), sections, ingredients[i].get("section")),
+                   spots, ingredients[i].get("storage"))], i)))
+
+    for i, ing in enumerate(ingredients):
+        g = first_group(ing)
+        if g != cur:
+            flush(); run, cur = [], g
+        run.append(i)
+    flush()
+    return out
+
+
 def load_recipe(path, sections=None):
     sections = sections or load_sections()
     text = pathlib.Path(path).read_text(encoding="utf-8")

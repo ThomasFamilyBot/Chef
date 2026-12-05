@@ -20,20 +20,6 @@ ingredients:
     qty: 1
     unit: lb
     section: Pasta, Rice & Grains
-  - measure: 7 1/2 cups (3 lb 12 oz)
-    item: Water
-    prep: For the beans, step 2
-    group: 2 -> Beans, step 2
-    qty: 7.5
-    unit: cup
-    shop: false
-  - measure: "2"
-    item: Whole Cloves
-    prep: Stick 1 into each onion half
-    group: 2 -> Beans, step 2
-    qty: 2
-    unit: each
-    section: Spices & Dried Herbs
   - measure: "3"
     item: Yellow Onion
     prep: 2 finely chopped. 1 peeled & halved w/ root end intact, 1 clove stuck into each half
@@ -46,6 +32,19 @@ ingredients:
     group: 2 -> Beans, step 2 (then 6 -> Onion and garlic)
     qty: 20
     unit: clove
+  - measure: "2"
+    item: Whole Cloves
+    prep: Stick 1 into each onion half
+    group: 2 -> Beans, step 2
+    qty: 2
+    unit: each
+    section: Spices & Dried Herbs
+  - measure: "1"
+    item: Bay Leaves
+    group: 2 -> Beans, step 2
+    qty: 1
+    unit: each
+    section: Spices & Dried Herbs
   - measure: 1 small
     item: Carrots
     prep: Peeled & halved
@@ -64,12 +63,6 @@ ingredients:
     group: 2 -> Beans, step 2
     qty: 1
     unit: sprig
-  - measure: "1"
-    item: Bay Leaves
-    group: 2 -> Beans, step 2
-    qty: 1
-    unit: each
-    section: Spices & Dried Herbs
   - measure: 3 oz
     item: Salt Pork
     prep: W/ skin. Cut into 3 equal pieces
@@ -77,6 +70,13 @@ ingredients:
     qty: 3
     unit: oz
     section: Meat & Seafood
+  - measure: 7 1/2 cups (3 lb 12 oz)
+    item: Water
+    prep: For the beans, step 2
+    group: 2 -> Beans, step 2
+    qty: 7.5
+    unit: cup
+    shop: false
   - measure: To taste
     item: Kosher Salt
     prep: Non measured. 2 TBLS go into the beans near the end
@@ -104,25 +104,6 @@ ingredients:
     qty: 1
     unit: cup
     section: Beverages, Beer & Wine
-  - measure: 1 TBLS
-    item: Fresh Thyme
-    prep: Chopped, for the liquid base
-    group: 8 -> Tomatoes and herbs
-    qty: 1
-    unit: TBLS
-  - measure: 15 oz (1 can)
-    item: Whole Peeled Tomatoes, 15 oz can
-    prep: Drained and chopped
-    group: 8 -> Tomatoes and herbs
-    qty: 1
-    unit: can
-    section: Canned & Jarred
-  - measure: 2 TBLS
-    item: Flat-Leaf Parsley
-    prep: Finely chopped
-    group: 8 -> Tomatoes and herbs
-    qty: 2
-    unit: TBLS
   - measure: To taste
     item: Black Pepper
     prep: Non measured
@@ -130,6 +111,25 @@ ingredients:
     qty: 1
     unit: to taste
     section: Spices & Dried Herbs
+  - measure: 15 oz (1 can)
+    item: Whole Peeled Tomatoes, 15 oz can
+    prep: Drained and chopped
+    group: 8 -> Tomatoes and herbs
+    qty: 1
+    unit: can
+    section: Canned & Jarred
+  - measure: 1 TBLS
+    item: Fresh Thyme
+    prep: Chopped, for the liquid base
+    group: 8 -> Tomatoes and herbs
+    qty: 1
+    unit: TBLS
+  - measure: 2 TBLS
+    item: Flat-Leaf Parsley
+    prep: Finely chopped
+    group: 8 -> Tomatoes and herbs
+    qty: 2
+    unit: TBLS
   - measure: 2/3 cup
     item: Dried Bread Crumbs
     group: 9 -> Casserole, step 1

@@ -31,16 +31,22 @@ ingredients:
     group: 2 -> Onion and garlic
     qty: 8
     unit: clove
+  - measure: 3/4 tsp
+    item: Red Pepper Flakes
+    group: 3 -> Tomato paste
+    qty: 0.75
+    unit: tsp
   - measure: 2 TBLS
     item: Tomato Paste
     prep: Double-concentrated
     group: 3 -> Tomato paste
     qty: 2
     unit: TBLS
-  - measure: 3/4 tsp
-    item: Red Pepper Flakes
-    group: 3 -> Tomato paste
-    qty: 0.75
+  - measure: 2 tsp Diamond Crystal (1 1/4 tsp Morton)
+    item: Kosher Salt
+    prep: For the sauce
+    group: 4 -> Tomato purée
+    qty: 2
     unit: tsp
   - measure: 2 (28 oz) cans
     item: Tomato Puree, 28 oz can
@@ -48,12 +54,6 @@ ingredients:
     qty: 2
     unit: can
     section: Canned & Jarred
-  - measure: 2 tsp Diamond Crystal (1 1/4 tsp Morton)
-    item: Kosher Salt
-    prep: For the sauce
-    group: 4 -> Tomato purée
-    qty: 2
-    unit: tsp
   - measure: 1 1/2 tsp
     item: Granulated Sugar
     group: 4 -> Tomato purée
@@ -65,13 +65,6 @@ ingredients:
     group: 5 -> Marinade
     qty: 5
     unit: clove
-  - measure: 1/3 cup
-    item: Lemon
-    prep: Juiced (about 2 lemons)
-    group: 5 -> Marinade
-    qty: 2
-    unit: each
-    nutrition: {oz: 2.8, note: 1/3 cup juice (~80 g)}
   - measure: 1/4 cup
     item: Extra-Virgin Olive Oil
     prep: For the marinade
@@ -79,30 +72,31 @@ ingredients:
     qty: 0.25
     unit: cup
     nutrition: {fraction: 0.5, note: marinade; about half clings to the cutlets}
-  - measure: 4 (about 3 lb)
-    item: Chicken Breasts, boneless skinless
-    prep: Butterflied and pounded to 1/3 inch
-    group: 6 -> Cutlets
-    qty: 3
-    unit: lb
+  - measure: 1/3 cup
+    item: Lemon
+    prep: Juiced (about 2 lemons)
+    group: 5 -> Marinade
+    qty: 2
+    unit: each
+    nutrition: {oz: 2.8, note: 1/3 cup juice (~80 g)}
   - measure: 1 1/2 tsp Diamond Crystal (1 tsp Morton), plus more
     item: Kosher Salt
     prep: 3/4 tsp per cutlet, 1/2 tsp in the egg wash, 1 tsp in the flour
     group: 6 -> Cutlets (then 7 -> Flour, 8 -> Egg wash)
     qty: 1.5
     unit: tsp
+  - measure: 4 (about 3 lb)
+    item: Chicken Breasts, boneless skinless
+    prep: Butterflied and pounded to 1/3 inch
+    group: 6 -> Cutlets
+    qty: 3
+    unit: lb
   - measure: 2 cups
     item: All-Purpose Flour
     group: 7 -> Flour
     qty: 2
     unit: cup
     nutrition: {fraction: 0.3, note: dredge flour; ~30% sticks}
-  - measure: 4 large
-    item: Eggs
-    group: 8 -> Egg wash
-    qty: 4
-    unit: each
-    nutrition: {fraction: 0.5, note: egg wash; about half coats the cutlets}
   - measure: 1 TBLS
     item: Garlic Powder
     group: 8 -> Egg wash
@@ -113,6 +107,12 @@ ingredients:
     group: 8 -> Egg wash
     qty: 1
     unit: TBLS
+  - measure: 4 large
+    item: Eggs
+    group: 8 -> Egg wash
+    qty: 4
+    unit: each
+    nutrition: {fraction: 0.5, note: egg wash; about half coats the cutlets}
   - measure: 4 cups
     item: Panko Bread Crumbs
     group: 9 -> Panko

@@ -13,24 +13,12 @@ times:
 tags: [lamb, main, roast, greek, gluten-free]
 drive_doc_id: 1zpOb0gQb0EwsU2lS_7DL4NoH8bSuBaZLTxWfLDbdFLU
 ingredients:
-  - measure: 5-6 lb
-    item: Leg of Lamb
-    prep: Bone-in roast
-    group: 1 -> Prepare the lamb
-    qty: 6
-    unit: lb
-    section: Meat & Seafood
   - measure: 10 cloves
     item: Garlic
     prep: Halved lengthwise (20 pieces)
     group: 1 -> Prepare the lamb
     qty: 10
     unit: clove
-  - measure: 2 TBLS
-    item: Olive Oil
-    group: 1 -> Prepare the lamb
-    qty: 2
-    unit: TBLS
   - measure: 1 TBLS
     item: Sea Salt
     prep: More to taste at the end
@@ -43,6 +31,24 @@ ingredients:
     group: 1 -> Prepare the lamb (then 3 -> Finish & serve)
     qty: 0.5
     unit: tsp
+  - measure: 2 TBLS
+    item: Olive Oil
+    group: 1 -> Prepare the lamb
+    qty: 2
+    unit: TBLS
+  - measure: 5-6 lb
+    item: Leg of Lamb
+    prep: Bone-in roast
+    group: 1 -> Prepare the lamb
+    qty: 6
+    unit: lb
+    section: Meat & Seafood
+  - measure: 1 cup, plus more as needed
+    item: Chicken Stock
+    prep: Broth
+    group: 2 -> Braise covered
+    qty: 1
+    unit: cup
   - measure: 4 sprigs
     item: Fresh Thyme
     group: 2 -> Braise covered
@@ -68,12 +74,6 @@ ingredients:
   - measure: 1 cup
     item: Dry White Wine
     prep: Or 1/2 cup more lemon juice + 1/2 cup more broth
-    group: 2 -> Braise covered
-    qty: 1
-    unit: cup
-  - measure: 1 cup, plus more as needed
-    item: Chicken Stock
-    prep: Broth
     group: 2 -> Braise covered
     qty: 1
     unit: cup

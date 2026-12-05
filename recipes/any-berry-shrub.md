@@ -13,6 +13,11 @@ times:
 tags: [drink, nonalcoholic, make-ahead, berries, pantry]
 drive_doc_id: 1jrgV1hemBA_zCkWZr9oDg-RVIuIxSI8iUctNErpfeDw
 ingredients:
+  - measure: 1 1/2 cups (300 g), or more
+    item: Granulated Sugar
+    group: 1 -> Macerate
+    qty: 300
+    unit: g
   - measure: 12 oz
     item: Mixed Berries
     prep: Raspberries, blackberries, blueberries or strawberries; sliced, quartered if large
@@ -20,11 +25,6 @@ ingredients:
     qty: 12
     unit: oz
     section: Produce
-  - measure: 1 1/2 cups (300 g), or more
-    item: Granulated Sugar
-    group: 1 -> Macerate
-    qty: 300
-    unit: g
   - measure: 1 cup, or more
     item: Cider Vinegar
     prep: Or red wine, white wine, white balsamic or unseasoned rice vinegar
@@ -32,20 +32,20 @@ ingredients:
     qty: 1
     unit: cup
   - measure: For serving
-    item: Club Soda
-    prep: About 6 fl oz per drink
-    group: 3 -> Serve
-    qty: 34
-    unit: fl oz
-    section: Beverages, Beer & Wine
-    nutrition: exclude
-  - measure: For serving
     item: Berries
     prep: Fresh berries and/or herb sprigs; optional garnish
     group: 3 -> Serve
     qty: 1
     unit: each
     shop: false
+    nutrition: exclude
+  - measure: For serving
+    item: Club Soda
+    prep: About 6 fl oz per drink
+    group: 3 -> Serve
+    qty: 34
+    unit: fl oz
+    section: Beverages, Beer & Wine
     nutrition: exclude
 nutrition:
   computed: '2026-11-07'

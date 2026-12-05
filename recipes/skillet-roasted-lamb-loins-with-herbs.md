@@ -13,12 +13,6 @@ times:
 tags: [lamb, main, holiday, entertaining]
 drive_doc_id: 1pJ9usWR5xR5fejLmLTPZoGa5YbwYJu8e3FZqC9HgjJc
 ingredients:
-  - measure: 3 TBLS
-    item: Extra-Virgin Olive Oil
-    prep: 2 TBLS for the herb paste, 1 TBLS for the skillet
-    group: 1 -> Herb paste (then 3 -> Brown and roast)
-    qty: 3
-    unit: TBLS
   - measure: 2 cloves
     item: Garlic
     prep: Minced
@@ -31,6 +25,12 @@ ingredients:
     group: 1 -> Herb paste
     qty: 1
     unit: each
+  - measure: 3 TBLS
+    item: Extra-Virgin Olive Oil
+    prep: 2 TBLS for the herb paste, 1 TBLS for the skillet
+    group: 1 -> Herb paste (then 3 -> Brown and roast)
+    qty: 3
+    unit: TBLS
   - measure: 1 tsp
     item: Fresh Rosemary
     prep: Minced
@@ -56,13 +56,6 @@ ingredients:
     group: 1 -> Herb paste
     qty: 1
     unit: tsp
-  - measure: 2 (about 3 lb)
-    item: Lamb Loins
-    prep: Boneless, tenderloins attached; thin layer of fat and rib apron left on; at room temperature
-    group: 2 -> Roll and tie
-    qty: 3
-    unit: lb
-    section: Meat & Seafood
   - measure: To taste
     item: Kosher Salt
     group: 2 -> Roll and tie
@@ -74,6 +67,13 @@ ingredients:
     group: 2 -> Roll and tie
     qty: 1
     unit: to taste
+  - measure: 2 (about 3 lb)
+    item: Lamb Loins
+    prep: Boneless, tenderloins attached; thin layer of fat and rib apron left on; at room temperature
+    group: 2 -> Roll and tie
+    qty: 3
+    unit: lb
+    section: Meat & Seafood
 nutrition:
   computed: '2026-11-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

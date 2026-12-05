@@ -31,6 +31,11 @@ ingredients:
     group: 1 -> Start the sauce
     qty: 3
     unit: TBLS
+  - measure: to taste
+    item: Black Pepper
+    group: 2 -> Simmer the sauce
+    qty: 1
+    unit: to taste
   - measure: 15 oz can
     item: Crushed Tomatoes, 15 oz can
     group: 2 -> Simmer the sauce
@@ -48,11 +53,6 @@ ingredients:
     group: 2 -> Simmer the sauce
     qty: 1
     unit: TBLS
-  - measure: to taste
-    item: Black Pepper
-    group: 2 -> Simmer the sauce
-    qty: 1
-    unit: to taste
   - measure: 1-1 1/2 lb
     item: Spaghetti
     prep: Or penne

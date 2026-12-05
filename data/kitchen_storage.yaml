@@ -1,0 +1,53 @@
+# Where things live in the home kitchen, in the order they are listed inside a mise group.
+# Recipes list each bowl's ingredients in this order, so everything kept in one spot
+# (all the dried spices, all the fridge jars) sits together and is fetched in one trip.
+# Nothing here is shown on the site: it only decides the order. Set 2026-12-05.
+#
+# How an ingredient finds its spot (scripts/chef_lib.py storage_for):
+#   1. a `storage:` key on the ingredient line in the recipe, if present (must be a spot name below);
+#   2. otherwise the longest `keywords` match (word start, case-insensitive) among spots whose
+#      `from` lists the ingredient's grocery section (data/store_sections.yaml), or is `any`;
+#   3. otherwise the spot whose `sections` lists the ingredient's grocery section.
+# Within one spot the recipe's existing order is kept. scripts/sort_storage.py applies it;
+# scripts/validate.py reports a recipe that is out of order.
+spots:
+  - name: Counter produce
+    from: [Produce]
+    keywords: [onion, yellow onion, red onion, white onion, sweet onion, shallot, garlic, ginger, potato, sweet potato, yam, tomato, cherry tomato, grape tomato, avocado, banana, winter squash, butternut, acorn squash, kabocha, pumpkin]
+  - name: Spices & dried herbs
+    sections: [Spices & Dried Herbs]
+    from: any
+    keywords: [chiles de árbol, chile de árbol, dried chile, dried chiles, guajillo, dried ancho]
+  - name: Pantry
+    sections: [Canned & Jarred, "Pasta, Rice & Grains", International]
+    from: any
+    keywords: [dried porcini, dried mushroom, dried shiitake]
+  - name: Baking
+    sections: [Baking]
+  - name: Oils & vinegars
+    sections: ["Oils, Vinegars & Condiments"]
+    from: any
+    keywords: [olive oil, sesame oil, vegetable oil, neutral oil, avocado oil, grapeseed oil, peanut oil, canola oil, coconut oil, vinegar, soy sauce, tamari, worcestershire, mirin, maggi, liquid aminos, coconut aminos]
+  - name: Fridge produce & herbs
+    sections: [Produce]
+    from: [Produce]
+    keywords: [mustard greens]
+  - name: Fridge meat & seafood
+    sections: [Meat & Seafood]
+  - name: Fridge dairy, eggs & cheese
+    sections: [Dairy & Eggs, Cheese & Deli]
+    from: any
+    keywords: [almond milk, oat milk, soy milk]
+  - name: Fridge condiments & jars
+    from: ["Oils, Vinegars & Condiments", Canned & Jarred, International, Produce, Other]
+    keywords: [mustard, dijon, whole grain mustard, mayonnaise, mayo, ketchup, hot sauce, sriracha, fish sauce, oyster sauce, hoisin, miso, gochujang, kochujang, ssamjang, doenjang, harissa, caper, olives, kalamata, castelvetrano, pickle, cornichon, kimchi, jam, preserves, curry paste, chili crisp, chili oil, sambal, salsa, bbq sauce, barbecue sauce, relish, dressing, anchovy paste, chipotle in adobo, horseradish, pesto, tahini, tamarind paste, yuzu, ponzu, lemongrass paste]
+  - name: Freezer
+    sections: [Frozen]
+  - name: Bread
+    sections: [Bakery & Bread]
+  - name: Nuts & dried fruit
+    sections: ["Nuts, Snacks & Dried Fruit"]
+  - name: Bar
+    sections: ["Beverages, Beer & Wine"]
+  - name: Water & everything else
+    sections: [Other, Household]

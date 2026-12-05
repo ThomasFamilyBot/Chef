@@ -17,6 +17,12 @@ times:
 tags: [lamb, main, holiday, entertaining, grill, thanksgiving-26]
 drive_doc_id: 1i5qDTgDhmSBPkePZ3-ts4XmbYnYl0OIOV2Z37m_0OoA
 ingredients:
+  - measure: 3/4 tsp
+    item: Kosher Salt
+    prep: 1/2 tsp per lb
+    group: 1 -> Salt and tie
+    qty: 0.75
+    unit: tsp
   - measure: 1 (1 1/2 lb)
     item: Lamb Loins
     prep: 1 boneless loin (24 oz); from the freezer, thawed in the fridge
@@ -25,11 +31,17 @@ ingredients:
     unit: lb
     section: Meat & Seafood
     shop: false
-  - measure: 3/4 tsp
-    item: Kosher Salt
-    prep: 1/2 tsp per lb
-    group: 1 -> Salt and tie
-    qty: 0.75
+  - measure: 1 clove
+    item: Garlic
+    prep: Minced or pressed
+    group: 2 -> Board sauce
+    qty: 1
+    unit: clove
+  - measure: 1/4 tsp, plus more for the lamb
+    item: Black Pepper
+    prep: Freshly ground
+    group: 2 -> Board sauce (then 3 -> Fire)
+    qty: 0.25
     unit: tsp
   - measure: 1/4 cup + 3 TBLS
     item: Olive Oil
@@ -50,12 +62,6 @@ ingredients:
     group: 2 -> Board sauce
     qty: 2
     unit: TBLS
-  - measure: 1 clove
-    item: Garlic
-    prep: Minced or pressed
-    group: 2 -> Board sauce
-    qty: 1
-    unit: clove
   - measure: 1/2
     item: Red Jalapeño
     prep: Chopped; or a green jalapeño or a Fresno chile, same amount
@@ -63,19 +69,6 @@ ingredients:
     qty: 0.5
     unit: each
     section: Produce
-  - measure: 1/4 tsp, plus more for the lamb
-    item: Black Pepper
-    prep: Freshly ground
-    group: 2 -> Board sauce (then 3 -> Fire)
-    qty: 0.25
-    unit: tsp
-  - measure: 2 TBLS
-    item: Extra-Virgin Olive Oil
-    prep: Only if it storms; 1 TBLS for the herb paste, 1 TBLS for the skillet
-    group: 4 -> Skillet fallback (then 5 -> Skillet fallback oil)
-    qty: 2
-    unit: TBLS
-    nutrition: exclude
   - measure: 1 clove
     item: Garlic
     prep: Only if it storms; minced
@@ -89,6 +82,13 @@ ingredients:
     group: 4 -> Skillet fallback
     qty: 0.5
     unit: each
+    nutrition: exclude
+  - measure: 2 TBLS
+    item: Extra-Virgin Olive Oil
+    prep: Only if it storms; 1 TBLS for the herb paste, 1 TBLS for the skillet
+    group: 4 -> Skillet fallback (then 5 -> Skillet fallback oil)
+    qty: 2
+    unit: TBLS
     nutrition: exclude
   - measure: 1/2 tsp
     item: Fresh Rosemary

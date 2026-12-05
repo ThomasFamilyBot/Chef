@@ -13,12 +13,6 @@ times:
 tags: [chicken, main, asian, instant-pot, weeknight]
 drive_doc_id: 1amqeQYRwtaCfW2L6Zs4ARjINoAgVSwEaDldqX3gudjE
 ingredients:
-  - measure: 2 lb
-    item: Chicken Breasts, boneless skinless
-    prep: Sliced into thin strips
-    group: 1 -> Chicken
-    qty: 2
-    unit: lb
   - measure: 1/2 tsp
     item: Black Pepper
     group: 1 -> Chicken
@@ -31,12 +25,24 @@ ingredients:
     qty: 4
     unit: tsp
     section: Baking
+  - measure: 2 lb
+    item: Chicken Breasts, boneless skinless
+    prep: Sliced into thin strips
+    group: 1 -> Chicken
+    qty: 2
+    unit: lb
   - measure: 3 TBLS
     item: Avocado Oil
     group: 2 -> Sear
     qty: 3
     unit: TBLS
     section: Oils, Vinegars & Condiments
+  - measure: 1/4 tsp
+    item: Red Pepper Flakes
+    prep: Optional
+    group: 3 -> Sauce
+    qty: 0.25
+    unit: tsp
   - measure: 1/2 cup
     item: Chicken Broth, low sodium
     group: 3 -> Sauce
@@ -64,18 +70,6 @@ ingredients:
     group: 3 -> Sauce
     qty: 0.5
     unit: tsp
-  - measure: 1/4 tsp
-    item: Red Pepper Flakes
-    prep: Optional
-    group: 3 -> Sauce
-    qty: 0.25
-    unit: tsp
-  - measure: 1 (10.8 oz) package frozen, or 4 cups fresh
-    item: Broccoli
-    prep: Florets, steamed
-    group: 4 -> Serve
-    qty: 4
-    unit: cup
   - measure: 2 TBLS
     item: Sesame Seeds
     prep: Toasted
@@ -83,6 +77,12 @@ ingredients:
     qty: 2
     unit: TBLS
     section: Spices & Dried Herbs
+  - measure: 1 (10.8 oz) package frozen, or 4 cups fresh
+    item: Broccoli
+    prep: Florets, steamed
+    group: 4 -> Serve
+    qty: 4
+    unit: cup
   - measure: 2
     item: Scallions
     prep: Sliced

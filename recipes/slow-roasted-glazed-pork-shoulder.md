@@ -50,24 +50,29 @@ ingredients:
     qty: 1
     unit: cup
     shop: false
-  - measure: 1/4 cup + 1 TBLS
-    item: Cider Vinegar
-    prep: 1/4 cup for the glaze, 1 TBLS for the salad
-    group: 4 -> Glaze (then 6 -> Salad)
-    qty: 5
-    unit: TBLS
   - measure: 1/4 cup, packed
     item: Brown Sugar
     prep: Light
     group: 4 -> Glaze
     qty: 0.25
     unit: cup
+  - measure: 1/4 cup + 1 TBLS
+    item: Cider Vinegar
+    prep: 1/4 cup for the glaze, 1 TBLS for the salad
+    group: 4 -> Glaze (then 6 -> Salad)
+    qty: 5
+    unit: TBLS
   - measure: To taste
     item: Black Pepper
     prep: Freshly ground
     group: 5 -> Finish the glaze (then 6 -> Salad)
     qty: 1
     unit: to taste
+  - measure: 1 TBLS
+    item: Olive Oil
+    group: 6 -> Salad
+    qty: 1
+    unit: TBLS
   - measure: 1 large
     item: Carrots
     prep: Peeled into thin ribbons
@@ -87,11 +92,6 @@ ingredients:
     qty: 4
     unit: cup
     section: Produce
-  - measure: 1 TBLS
-    item: Olive Oil
-    group: 6 -> Salad
-    qty: 1
-    unit: TBLS
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

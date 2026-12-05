@@ -13,6 +13,12 @@ times:
 tags: [chicken, sandwich, main, project]
 drive_doc_id: 16nBfaWHRU56lYV0B1WEMMmmrOds6NU2t6kWe0IJRbUU
 ingredients:
+  - measure: To cover, then 5% of the cabbage weight
+    item: Kosher Salt
+    prep: Plus 3 TBLS for the brine and 1 1/2 TBLS for the pickles
+    group: 1 -> Salt the cabbage (then 2 -> Ferment, 3 -> Chicken brine, 6 -> Pickle brine, 9 -> Aioli base)
+    qty: 5
+    unit: TBLS
   - measure: 1 head
     item: Green Cabbage
     prep: Julienned
@@ -21,12 +27,6 @@ ingredients:
     unit: head
     section: Produce
     nutrition: {fraction: 0.15, note: about 3 TBLS per sandwich; the rest of the head keeps}
-  - measure: To cover, then 5% of the cabbage weight
-    item: Kosher Salt
-    prep: Plus 3 TBLS for the brine and 1 1/2 TBLS for the pickles
-    group: 1 -> Salt the cabbage (then 2 -> Ferment, 3 -> Chicken brine, 6 -> Pickle brine, 9 -> Aioli base)
-    qty: 5
-    unit: TBLS
   - measure: 6% of the cabbage weight, plus 2 quarts + 3/4 cup + 1 cup
     item: Water
     prep: For the ferment, the brine, the pickles and the slurry
@@ -60,16 +60,16 @@ ingredients:
     qty: 5
     unit: lb
     section: Meat & Seafood
-  - measure: 1 1/2 cups
-    item: White Wine Vinegar
-    group: 6 -> Pickle brine
-    qty: 1.5
-    unit: cup
-    nutrition: {fraction: 0.1, note: pickling brine; ~10% absorbed}
   - measure: 3/4 cup
     item: Granulated Sugar
     group: 6 -> Pickle brine
     qty: 0.75
+    unit: cup
+    nutrition: {fraction: 0.1, note: pickling brine; ~10% absorbed}
+  - measure: 1 1/2 cups
+    item: White Wine Vinegar
+    group: 6 -> Pickle brine
+    qty: 1.5
     unit: cup
     nutrition: {fraction: 0.1, note: pickling brine; ~10% absorbed}
   - measure: 2
@@ -79,13 +79,6 @@ ingredients:
     qty: 2
     unit: each
     nutrition: {fraction: 0.7, note: 7 slices per sandwich}
-  - measure: 1 pint
-    item: Hot Sauce
-    prep: Frank's RedHot
-    group: 8 -> Buffalo sauce
-    qty: 1
-    unit: pint
-    nutrition: {fraction: 0.5, note: a liberal coat per thigh; about half the batch is used}
   - measure: 6 oz
     item: Unsalted Butter
     prep: Cold, cubed
@@ -93,12 +86,13 @@ ingredients:
     qty: 6
     unit: oz
     nutrition: {fraction: 0.5, note: see Hot Sauce}
-  - measure: 6
-    item: Egg Yolks
-    group: 9 -> Aioli base
-    qty: 6
-    unit: each
-    nutrition: {fraction: 0.33, note: aioli makes ~3 1/2 cups; 3 TBLS per sandwich is about a third}
+  - measure: 1 pint
+    item: Hot Sauce
+    prep: Frank's RedHot
+    group: 8 -> Buffalo sauce
+    qty: 1
+    unit: pint
+    nutrition: {fraction: 0.5, note: a liberal coat per thigh; about half the batch is used}
   - measure: 3 TBLS
     item: Lemon
     prep: Juiced (about 1 lemon)
@@ -106,6 +100,12 @@ ingredients:
     qty: 1
     unit: each
     nutrition: {oz: 0.5, note: 3 TBLS juice, a third used}
+  - measure: 6
+    item: Egg Yolks
+    group: 9 -> Aioli base
+    qty: 6
+    unit: each
+    nutrition: {fraction: 0.33, note: aioli makes ~3 1/2 cups; 3 TBLS per sandwich is about a third}
   - measure: 3 1/4 cups
     item: Grapeseed Oil
     group: 10 -> Aioli oil

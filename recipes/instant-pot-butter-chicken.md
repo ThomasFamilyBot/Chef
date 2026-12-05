@@ -25,25 +25,6 @@ ingredients:
     group: 2 -> Onion
     qty: 1
     unit: each
-  - measure: 2 lb
-    item: Chicken Thighs, boneless skinless
-    prep: Halved, patted dry
-    group: 3 -> Curry
-    qty: 2
-    unit: lb
-  - measure: 1 cup
-    item: Tomato Puree
-    prep: Canned
-    group: 3 -> Curry
-    qty: 1
-    unit: cup
-    section: Canned & Jarred
-  - measure: 1/2 cup
-    item: Water
-    group: 3 -> Curry
-    qty: 0.5
-    unit: cup
-    shop: false
   - measure: 1 TBLS
     item: Ginger
     prep: Freshly grated
@@ -82,6 +63,31 @@ ingredients:
     unit: tsp
     section: Spices & Dried Herbs
   - measure: 1 cup
+    item: Tomato Puree
+    prep: Canned
+    group: 3 -> Curry
+    qty: 1
+    unit: cup
+    section: Canned & Jarred
+  - measure: 2 lb
+    item: Chicken Thighs, boneless skinless
+    prep: Halved, patted dry
+    group: 3 -> Curry
+    qty: 2
+    unit: lb
+  - measure: 1/2 cup
+    item: Water
+    group: 3 -> Curry
+    qty: 0.5
+    unit: cup
+    shop: false
+  - measure: 1 tsp
+    item: Kosher Salt
+    prep: For the rice
+    group: 4 -> Rice
+    qty: 1
+    unit: tsp
+  - measure: 1 cup
     item: Basmati Rice
     group: 4 -> Rice
     qty: 1
@@ -94,12 +100,13 @@ ingredients:
     qty: 1.5
     unit: cup
     shop: false
-  - measure: 1 tsp
-    item: Kosher Salt
-    prep: For the rice
-    group: 4 -> Rice
-    qty: 1
-    unit: tsp
+  - measure: 2 TBLS
+    item: Dried Fenugreek Leaves
+    prep: Kasuri methi
+    group: 5 -> Finish
+    qty: 2
+    unit: TBLS
+    section: Spices & Dried Herbs
   - measure: 1/2 cup
     item: Coconut Cream
     prep: Canned, unsweetened (or the cream from a chilled can of full-fat coconut milk)
@@ -112,13 +119,6 @@ ingredients:
     group: 5 -> Finish
     qty: 2
     unit: TBLS
-  - measure: 2 TBLS
-    item: Dried Fenugreek Leaves
-    prep: Kasuri methi
-    group: 5 -> Finish
-    qty: 2
-    unit: TBLS
-    section: Spices & Dried Herbs
   - measure: 2 tsp
     item: Granulated Sugar
     prep: Optional

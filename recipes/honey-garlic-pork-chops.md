@@ -19,12 +19,6 @@ ingredients:
     group: 1 -> Oil
     qty: 1
     unit: TBLS
-  - measure: 2 thick bone-in or 4 thin (about 1 1/2 lb)
-    item: Pork Loin Chops, bone-in
-    prep: Or boneless
-    group: 2 -> Chops
-    qty: 1.5
-    unit: lb
   - measure: To taste
     item: Kosher Salt
     group: 2 -> Chops
@@ -35,33 +29,22 @@ ingredients:
     group: 2 -> Chops
     qty: 1
     unit: to taste
-  - measure: 2 TBLS
-    item: Unsalted Butter
-    prep: Salted works too
-    group: 3 -> Butter and garlic
-    qty: 2
-    unit: TBLS
+  - measure: 2 thick bone-in or 4 thin (about 1 1/2 lb)
+    item: Pork Loin Chops, bone-in
+    prep: Or boneless
+    group: 2 -> Chops
+    qty: 1.5
+    unit: lb
   - measure: 2 TBLS (6 cloves)
     item: Garlic
     prep: Minced
     group: 3 -> Butter and garlic
     qty: 6
     unit: clove
-  - measure: 1/4 cup
-    item: Honey
-    group: 4 -> Sauce
-    qty: 0.25
-    unit: cup
-  - measure: 1/4 cup
-    item: Water
-    group: 4 -> Sauce
-    qty: 0.25
-    unit: cup
-    shop: false
   - measure: 2 TBLS
-    item: White Vinegar
-    prep: Or cider or rice vinegar
-    group: 4 -> Sauce
+    item: Unsalted Butter
+    prep: Salted works too
+    group: 3 -> Butter and garlic
     qty: 2
     unit: TBLS
   - measure: 1/2 tsp
@@ -70,6 +53,23 @@ ingredients:
     group: 4 -> Sauce
     qty: 0.5
     unit: tsp
+  - measure: 1/4 cup
+    item: Honey
+    group: 4 -> Sauce
+    qty: 0.25
+    unit: cup
+  - measure: 2 TBLS
+    item: White Vinegar
+    prep: Or cider or rice vinegar
+    group: 4 -> Sauce
+    qty: 2
+    unit: TBLS
+  - measure: 1/4 cup
+    item: Water
+    group: 4 -> Sauce
+    qty: 0.25
+    unit: cup
+    shop: false
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

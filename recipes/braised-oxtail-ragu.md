@@ -20,12 +20,6 @@ ingredients:
     group: 1 -> Sear oil (then 6 -> Sauce Base oil)
     qty: 7
     unit: TBLS
-  - measure: 3-4 lb
-    item: Oxtail
-    group: 2 -> Oxtail
-    qty: 4
-    unit: lb
-    section: Meat & Seafood
   - measure: To taste
     item: Kosher Salt
     prep: For the sear, and probably more at the end
@@ -40,6 +34,12 @@ ingredients:
     qty: 1
     unit: to taste
     section: Spices & Dried Herbs
+  - measure: 3-4 lb
+    item: Oxtail
+    group: 2 -> Oxtail
+    qty: 4
+    unit: lb
+    section: Meat & Seafood
   - measure: 1 small
     item: Yellow Onion
     prep: Chopped
@@ -71,12 +71,6 @@ ingredients:
     group: 5 -> Braise the oxtail
     qty: 1
     unit: head
-  - measure: 1 bottle
-    item: Dry Red Wine
-    group: 5 -> Braise the oxtail
-    qty: 1
-    unit: bottle
-    section: Beverages, Beer & Wine
   - measure: 1-2 cups
     item: Beef Stock
     prep: Doc says water, "try beef stock". Tops up the braise + 3/4 cup in the sauce base
@@ -84,12 +78,25 @@ ingredients:
     qty: 2
     unit: cup
     section: Canned & Jarred
+  - measure: 1 bottle
+    item: Dry Red Wine
+    group: 5 -> Braise the oxtail
+    qty: 1
+    unit: bottle
+    section: Beverages, Beer & Wine
   - measure: 1 small
     item: Yellow Onion
     prep: Food processor (small as possible)
     group: 7 -> Sauce Base
     qty: 1
     unit: each
+  - measure: "1"
+    item: Bay Leaves
+    prep: Whole
+    group: 7 -> Sauce Base
+    qty: 1
+    unit: each
+    section: Spices & Dried Herbs
   - measure: 2 whole
     item: Carrots
     prep: Peeled, food processor (small as possible)
@@ -114,13 +121,6 @@ ingredients:
     group: 7 -> Sauce Base
     qty: 0.5
     unit: bunch
-  - measure: "1"
-    item: Bay Leaves
-    prep: Whole
-    group: 7 -> Sauce Base
-    qty: 1
-    unit: each
-    section: Spices & Dried Herbs
   - measure: 35 oz (1 can)
     item: San Marzano Tomatoes, 35 oz can
     group: 9 -> San Marzano tomatoes

@@ -20,6 +20,12 @@ ingredients:
     group: 1 -> Potatoes
     qty: 3
     unit: lb
+  - measure: 1/4 cup (est.), plus more to taste
+    item: Kosher Salt
+    prep: 1 TBLS per quart of cooking water; more to taste at the end
+    group: 1 -> Potatoes (then 4 -> Finish)
+    qty: 0.25
+    unit: cup
   - measure: To cover by 1 inch (about 4 quarts, est.)
     item: Water
     prep: Cold
@@ -27,12 +33,6 @@ ingredients:
     qty: 16
     unit: cup
     shop: false
-  - measure: 1/4 cup (est.), plus more to taste
-    item: Kosher Salt
-    prep: 1 TBLS per quart of cooking water; more to taste at the end
-    group: 1 -> Potatoes (then 4 -> Finish)
-    qty: 0.25
-    unit: cup
   - measure: 3 cups
     item: Half and Half
     prep: Heated until steaming; 2/3 whisked in, 1/3 held back to loosen at the end. Sub equal parts Whole Milk and Heavy Cream

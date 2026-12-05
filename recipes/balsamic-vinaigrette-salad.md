@@ -19,11 +19,6 @@ ingredients:
     group: 1 -> Soak the onion
     qty: 0.5
     unit: each
-  - measure: 5 TBLS
-    item: Balsamic Vinegar
-    group: 1 -> Soak the onion
-    qty: 5
-    unit: TBLS
   - measure: A little
     item: Cayenne
     group: 1 -> Soak the onion
@@ -35,14 +30,19 @@ ingredients:
     qty: 1
     unit: pinch
   - measure: 5 TBLS
-    item: Olive Oil
-    group: 2 -> Oil and maple
+    item: Balsamic Vinegar
+    group: 1 -> Soak the onion
     qty: 5
     unit: TBLS
   - measure: 2 TBLS
     item: Maple Syrup
     group: 2 -> Oil and maple
     qty: 2
+    unit: TBLS
+  - measure: 5 TBLS
+    item: Olive Oil
+    group: 2 -> Oil and maple
+    qty: 5
     unit: TBLS
   - measure: 1 bag
     item: Arugula

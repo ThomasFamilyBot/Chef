@@ -58,23 +58,17 @@ ingredients:
     group: 5 -> Spice mix
     qty: 0.25
     unit: tsp
-  - measure: 1 1/2 tsp
-    item: Harissa
-    group: 5 -> Spice mix
-    qty: 1.5
-    unit: tsp
   - measure: 1 g
     item: Saffron
     prep: Spanish is cheaper. Use legit saffron and cut the amount
     group: 5 -> Spice mix
     qty: 1
     unit: g
-  - measure: 2 (28 oz each)
-    item: Whole Plum Tomatoes, fire roasted, 28 oz can
-    prep: Chopped, with juices (or just buy 'em chopped)
-    group: 6 -> Tomatoes
-    qty: 2
-    unit: can
+  - measure: 1 1/2 tsp
+    item: Harissa
+    group: 5 -> Spice mix
+    qty: 1.5
+    unit: tsp
   - measure: 1 1/2 tsp
     item: Kosher Salt
     group: 6 -> Tomatoes
@@ -85,6 +79,12 @@ ingredients:
     group: 6 -> Tomatoes
     qty: 0.5
     unit: tsp
+  - measure: 2 (28 oz each)
+    item: Whole Plum Tomatoes, fire roasted, 28 oz can
+    prep: Chopped, with juices (or just buy 'em chopped)
+    group: 6 -> Tomatoes
+    qty: 2
+    unit: can
   - measure: 10 oz (trying 12 oz)
     item: Feta
     prep: Crumbled

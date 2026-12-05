@@ -20,6 +20,12 @@ ingredients:
     qty: 150
     unit: g
     section: Meat & Seafood
+  - measure: 2 oz (60 g)
+    item: Cherry Tomatoes
+    prep: About 6, halved
+    group: 2 -> Salad
+    qty: 60
+    unit: g
   - measure: 4 1/2 oz (125 g)
     item: Superfood Salad Mix
     prep: Organic Girl Superfood (baby kale, chard and spinach), or kale and romaine
@@ -27,30 +33,24 @@ ingredients:
     qty: 125
     unit: g
     section: Produce
-  - measure: 2 oz (60 g)
-    item: Cherry Tomatoes
-    prep: About 6, halved
-    group: 2 -> Salad
-    qty: 60
-    unit: g
   - measure: 1 1/2 oz (45 g)
     item: Cucumbers
     prep: About a 3-inch piece, with peel, sliced
     group: 2 -> Salad
     qty: 45
     unit: g
-  - measure: 2 TBLS (12.5 g)
-    item: Parmesan
-    prep: Grated or shredded
-    group: 3 -> Finish
-    qty: 2
-    unit: TBLS
   - measure: To taste
     item: Black Pepper
     prep: Freshly ground
     group: 3 -> Finish
     qty: 1
     unit: to taste
+  - measure: 2 TBLS (12.5 g)
+    item: Parmesan
+    prep: Grated or shredded
+    group: 3 -> Finish
+    qty: 2
+    unit: TBLS
 nutrition:
   computed: '2026-11-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

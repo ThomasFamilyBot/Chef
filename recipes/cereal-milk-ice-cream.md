@@ -27,6 +27,12 @@ ingredients:
     qty: 6.5
     unit: oz
     nutrition: {fraction: 0.3, note: see Cornflakes}
+  - measure: 1/2 tsp
+    item: Kosher Salt
+    prep: For the cornflakes
+    group: 3 -> Sugar mixture
+    qty: 0.5
+    unit: tsp
   - measure: 2 oz
     item: Nonfat Dry Milk Powder
     group: 3 -> Sugar mixture
@@ -41,12 +47,6 @@ ingredients:
     qty: 0.25
     unit: cup
     nutrition: {fraction: 0.3, note: see Cornflakes}
-  - measure: 1/2 tsp
-    item: Kosher Salt
-    prep: For the cornflakes
-    group: 3 -> Sugar mixture
-    qty: 0.5
-    unit: tsp
   - measure: 4 cups
     item: Whole Milk
     group: 4 -> Cereal milk
@@ -58,18 +58,18 @@ ingredients:
     group: 5 -> Cream
     qty: 1
     unit: cup
-  - measure: 1/2 cup
-    item: Granulated Sugar
-    prep: For the custard
-    group: 6 -> Custard
-    qty: 0.5
-    unit: cup
   - measure: 1/4 tsp
     item: Kosher Salt
     prep: For the custard
     group: 6 -> Custard
     qty: 0.25
     unit: tsp
+  - measure: 1/2 cup
+    item: Granulated Sugar
+    prep: For the custard
+    group: 6 -> Custard
+    qty: 0.5
+    unit: cup
   - measure: 1 tsp
     item: Vanilla Extract
     group: 6 -> Custard

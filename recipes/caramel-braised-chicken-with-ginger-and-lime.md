@@ -13,6 +13,12 @@ times:
 tags: [chicken, main, vietnamese, asian, braise, weeknight]
 drive_doc_id: 1E38Q3DVrx99mcm1f5Zb8qOpA4koDa1p0vhcMR8byOFY
 ingredients:
+  - measure: 1/4 cup
+    item: Granulated Sugar
+    prep: White
+    group: 1 -> Caramel
+    qty: 0.25
+    unit: cup
   - measure: 1/2 cup + 1 TBLS
     item: Coconut Water
     prep: 1 TBLS for the caramel, 1/2 cup for the braise
@@ -20,12 +26,6 @@ ingredients:
     qty: 9
     unit: TBLS
     section: Beverages, Beer & Wine
-  - measure: 1/4 cup
-    item: Granulated Sugar
-    prep: White
-    group: 1 -> Caramel
-    qty: 0.25
-    unit: cup
   - measure: 3 TBLS
     item: Fish Sauce
     prep: Measured out before you start the caramel

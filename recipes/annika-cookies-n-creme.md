@@ -13,21 +13,26 @@ times:
 tags: [dessert, ice-cream, kids, vegetarian, make-ahead]
 drive_doc_id: 1himUjKtDoZWecV7U6B5WcOOG3rYXD_HVpf_oRn0Z8UY
 ingredients:
+  - measure: 1/8 tsp
+    item: Kosher Salt
+    group: 1 -> Milk and sugar
+    qty: 0.125
+    unit: tsp
+  - measure: 1/2 cup
+    item: Granulated Sugar
+    group: 1 -> Milk and sugar
+    qty: 0.5
+    unit: cup
   - measure: 1 cup
     item: Whole Milk
     prep: Cold
     group: 1 -> Milk and sugar
     qty: 1
     unit: cup
-  - measure: 1/2 cup
-    item: Granulated Sugar
-    group: 1 -> Milk and sugar
-    qty: 0.5
-    unit: cup
-  - measure: 1/8 tsp
-    item: Kosher Salt
-    group: 1 -> Milk and sugar
-    qty: 0.125
+  - measure: 2 tsp
+    item: Vanilla Extract
+    group: 2 -> Cream and vanilla
+    qty: 2
     unit: tsp
   - measure: 2 cups
     item: Heavy Cream
@@ -35,11 +40,6 @@ ingredients:
     group: 2 -> Cream and vanilla
     qty: 2
     unit: cup
-  - measure: 2 tsp
-    item: Vanilla Extract
-    group: 2 -> Cream and vanilla
-    qty: 2
-    unit: tsp
   - measure: 6
     item: Double Stuf Oreos
     prep: Crushed to crumbs, then frozen

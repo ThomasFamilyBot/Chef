@@ -30,13 +30,6 @@ ingredients:
     group: 2 -> Sweat
     qty: 4
     unit: clove
-  - measure: 6 fillets
-    item: Anchovy Fillets
-    prep: Optional
-    group: 2 -> Sweat
-    qty: 6
-    unit: fillet
-    section: Canned & Jarred
   - measure: To taste
     item: Kosher Salt
     prep: Plus more for the pasta water
@@ -49,6 +42,13 @@ ingredients:
     group: 2 -> Sweat (then 4 -> Tomatoes, 5 -> Cheese mixture)
     qty: 1
     unit: to taste
+  - measure: 6 fillets
+    item: Anchovy Fillets
+    prep: Optional
+    group: 2 -> Sweat
+    qty: 6
+    unit: fillet
+    section: Canned & Jarred
   - measure: 2 TBLS
     item: Tomato Paste
     prep: Optional
@@ -73,6 +73,12 @@ ingredients:
     qty: 1.75
     unit: cup
     shop: false
+  - measure: 1 clove
+    item: Garlic
+    prep: Finely grated
+    group: 5 -> Cheese mixture
+    qty: 1
+    unit: clove
   - measure: 1 1/2 lb
     item: Fresh Mozzarella
     prep: Grated or shredded; 1 cup reserved for the top
@@ -97,12 +103,6 @@ ingredients:
     group: 5 -> Cheese mixture
     qty: 0.333
     unit: cup
-  - measure: 1 clove
-    item: Garlic
-    prep: Finely grated
-    group: 5 -> Cheese mixture
-    qty: 1
-    unit: clove
   - measure: 1 lb
     item: Lasagna Noodles
     prep: Dried, not no-boil

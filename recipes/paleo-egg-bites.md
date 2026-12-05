@@ -18,29 +18,12 @@ ingredients:
     group: 2 -> Eggs
     qty: 10
     unit: each
-  - measure: 2 cups (one bunch)
-    item: Broccoli
-    prep: Chopped
-    group: 1 -> Sauté the veg
-    qty: 1
-    unit: bunch
   - measure: "1"
     item: Yellow Onion
     prep: Chopped
     group: 1 -> Sauté the veg
     qty: 1
     unit: each
-  - measure: "1/4"
-    item: Bell Pepper
-    prep: Chopped
-    group: 1 -> Sauté the veg
-    qty: 0.25
-    unit: each
-  - measure: 1 TBLS
-    item: Olive Oil
-    group: 1 -> Sauté the veg
-    qty: 1
-    unit: TBLS
   - measure: 1 tsp
     item: Garlic Salt
     prep: 1/2 tsp for the veg, 1/2 tsp for the eggs
@@ -48,6 +31,23 @@ ingredients:
     qty: 1
     unit: tsp
     section: Spices & Dried Herbs
+  - measure: 1 TBLS
+    item: Olive Oil
+    group: 1 -> Sauté the veg
+    qty: 1
+    unit: TBLS
+  - measure: 2 cups (one bunch)
+    item: Broccoli
+    prep: Chopped
+    group: 1 -> Sauté the veg
+    qty: 1
+    unit: bunch
+  - measure: "1/4"
+    item: Bell Pepper
+    prep: Chopped
+    group: 1 -> Sauté the veg
+    qty: 0.25
+    unit: each
   - measure: 1/2 tsp
     item: Red Pepper Flakes
     group: 2 -> Eggs

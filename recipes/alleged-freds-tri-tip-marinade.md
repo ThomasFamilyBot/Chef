@@ -19,60 +19,12 @@ ingredients:
     group: 2 -> Marinate
     qty: 3
     unit: each
-  - measure: 1 1/2 cups
-    item: Brewed Dark Roast Coffee
+  - measure: 5 cloves
+    item: Garlic
+    prep: Crushed
     group: 1 -> Whisk the marinade
-    qty: 1.5
-    unit: cup
-    section: Beverages, Beer & Wine
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 1 cup
-    item: Dry Red Wine
-    group: 1 -> Whisk the marinade
-    qty: 1
-    unit: cup
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 1/2 cup
-    item: Olive Oil
-    group: 1 -> Whisk the marinade
-    qty: 0.5
-    unit: cup
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 1/3 cup
-    item: Balsamic Vinegar
-    group: 1 -> Whisk the marinade
-    qty: 0.333
-    unit: cup
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 1/3 cup
-    item: Tamari
-    group: 1 -> Whisk the marinade
-    qty: 0.333
-    unit: cup
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 1/3 cup
-    item: Worcestershire Sauce
-    group: 1 -> Whisk the marinade
-    qty: 0.333
-    unit: cup
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 2 TBLS
-    item: Molasses
-    group: 1 -> Whisk the marinade
-    qty: 2
-    unit: TBLS
+    qty: 5
+    unit: clove
     nutrition:
       fraction: 0.15
       note: marinade; ~15% assumed to cling/absorb, rest discarded
@@ -118,15 +70,6 @@ ingredients:
     nutrition:
       fraction: 0.15
       note: marinade; ~15% assumed to cling/absorb, rest discarded
-  - measure: 5 cloves
-    item: Garlic
-    prep: Crushed
-    group: 1 -> Whisk the marinade
-    qty: 5
-    unit: clove
-    nutrition:
-      fraction: 0.15
-      note: marinade; ~15% assumed to cling/absorb, rest discarded
   - measure: 1 1/2 TBLS
     item: Vegemite
     group: 1 -> Whisk the marinade
@@ -142,6 +85,63 @@ ingredients:
     qty: 0.5
     unit: TBLS
     section: International
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 2 TBLS
+    item: Molasses
+    group: 1 -> Whisk the marinade
+    qty: 2
+    unit: TBLS
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1/2 cup
+    item: Olive Oil
+    group: 1 -> Whisk the marinade
+    qty: 0.5
+    unit: cup
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1/3 cup
+    item: Balsamic Vinegar
+    group: 1 -> Whisk the marinade
+    qty: 0.333
+    unit: cup
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1/3 cup
+    item: Tamari
+    group: 1 -> Whisk the marinade
+    qty: 0.333
+    unit: cup
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1/3 cup
+    item: Worcestershire Sauce
+    group: 1 -> Whisk the marinade
+    qty: 0.333
+    unit: cup
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1 1/2 cups
+    item: Brewed Dark Roast Coffee
+    group: 1 -> Whisk the marinade
+    qty: 1.5
+    unit: cup
+    section: Beverages, Beer & Wine
+    nutrition:
+      fraction: 0.15
+      note: marinade; ~15% assumed to cling/absorb, rest discarded
+  - measure: 1 cup
+    item: Dry Red Wine
+    group: 1 -> Whisk the marinade
+    qty: 1
+    unit: cup
     nutrition:
       fraction: 0.15
       note: marinade; ~15% assumed to cling/absorb, rest discarded

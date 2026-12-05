@@ -20,6 +20,11 @@ ingredients:
     qty: 1.5
     unit: oz
     nutrition: {fraction: 0.3, note: strained out; only the juice stays in the syrup}
+  - measure: 3/4 cup
+    item: Honey
+    group: 1 -> Spicy ginger syrup
+    qty: 0.75
+    unit: cup
   - measure: 1 (1- to 1 1/4-inch) section
     item: Red Thai Chile
     prep: Fresh
@@ -27,11 +32,6 @@ ingredients:
     qty: 1
     unit: each
     section: Produce
-  - measure: 3/4 cup
-    item: Honey
-    group: 1 -> Spicy ginger syrup
-    qty: 0.75
-    unit: cup
   - measure: 1/4 cup + 1 cup
     item: Water
     prep: 1/4 cup warm for the syrup, 1 cup for the pitcher

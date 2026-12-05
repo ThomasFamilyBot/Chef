@@ -13,33 +13,33 @@ times:
 tags: [dessert, ice-cream, vegetarian, make-ahead]
 drive_doc_id: 1b5Qbih8GDOs5b6ju3AITl5N7gJ9PH6mo_j8_zVQC5hc
 ingredients:
-  - measure: 6 large
-    item: Egg Yolks
-    group: 1 -> Yolk mixture
-    qty: 6
-    unit: each
-  - measure: 1/2 cup (100 g)
-    item: Granulated Sugar
-    group: 1 -> Yolk mixture
-    qty: 0.5
-    unit: cup
-  - measure: 1/3 cup
-    item: Honey
-    prep: Flavorful
-    group: 1 -> Yolk mixture
-    qty: 0.333
-    unit: cup
-  - measure: 2 tsp
-    item: Vanilla Extract
-    group: 1 -> Yolk mixture
-    qty: 2
-    unit: tsp
   - measure: 1/4 tsp
     item: Sea Salt
     prep: Fine
     group: 1 -> Yolk mixture
     qty: 0.25
     unit: tsp
+  - measure: 1/3 cup
+    item: Honey
+    prep: Flavorful
+    group: 1 -> Yolk mixture
+    qty: 0.333
+    unit: cup
+  - measure: 1/2 cup (100 g)
+    item: Granulated Sugar
+    group: 1 -> Yolk mixture
+    qty: 0.5
+    unit: cup
+  - measure: 2 tsp
+    item: Vanilla Extract
+    group: 1 -> Yolk mixture
+    qty: 2
+    unit: tsp
+  - measure: 6 large
+    item: Egg Yolks
+    group: 1 -> Yolk mixture
+    qty: 6
+    unit: each
   - measure: 3 cups
     item: Heavy Cream
     group: 2 -> Cream

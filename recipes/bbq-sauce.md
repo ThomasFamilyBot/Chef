@@ -12,18 +12,18 @@ times:
 tags: [sauce]
 drive_doc_id: 1kIt2ZoinE7QrL4fnR8ZNFnidjV9YUzSS3Xt18P1zy3A
 ingredients:
-  - measure: 1/2 cup
-    item: Neutral Oil
-    prep: Vegetable oil
-    group: 1 -> Toast the garlic
-    qty: 0.5
-    unit: cup
   - measure: 5 cloves
     item: Garlic
     prep: Crushed & peeled
     group: 1 -> Toast the garlic
     qty: 5
     unit: clove
+  - measure: 1/2 cup
+    item: Neutral Oil
+    prep: Vegetable oil
+    group: 1 -> Toast the garlic
+    qty: 0.5
+    unit: cup
   - measure: 2 tsp
     item: Garlic Salt
     group: 2 -> Bloom the spices
@@ -41,18 +41,12 @@ ingredients:
     group: 2 -> Bloom the spices
     qty: 1
     unit: cup
-  - measure: 2 cups
-    item: Water
+  - measure: 1/4 cup
+    item: Red Pepper Jelly
     group: 3 -> Simmer the sauce
-    qty: 2
+    qty: 0.25
     unit: cup
-    shop: false
-  - measure: 2 cups
-    item: Ketchup
-    group: 3 -> Simmer the sauce
-    qty: 2
-    unit: cup
-    section: Oils, Vinegars & Condiments
+    section: Canned & Jarred
   - measure: 1/2 cup
     item: Molasses
     prep: Unsulfured blackstrap
@@ -72,18 +66,6 @@ ingredients:
     qty: 1
     unit: tsp
     section: Oils, Vinegars & Condiments
-  - measure: 1/2 cup
-    item: Yellow Mustard
-    group: 3 -> Simmer the sauce
-    qty: 0.5
-    unit: cup
-    section: Oils, Vinegars & Condiments
-  - measure: 1/4 cup
-    item: Red Pepper Jelly
-    group: 3 -> Simmer the sauce
-    qty: 0.25
-    unit: cup
-    section: Canned & Jarred
   - measure: 1/4 tsp
     item: Liquid Smoke
     group: 3 -> Simmer the sauce
@@ -91,6 +73,24 @@ ingredients:
     unit: tsp
     section: Oils, Vinegars & Condiments
     nutrition: exclude
+  - measure: 2 cups
+    item: Ketchup
+    group: 3 -> Simmer the sauce
+    qty: 2
+    unit: cup
+    section: Oils, Vinegars & Condiments
+  - measure: 1/2 cup
+    item: Yellow Mustard
+    group: 3 -> Simmer the sauce
+    qty: 0.5
+    unit: cup
+    section: Oils, Vinegars & Condiments
+  - measure: 2 cups
+    item: Water
+    group: 3 -> Simmer the sauce
+    qty: 2
+    unit: cup
+    shop: false
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

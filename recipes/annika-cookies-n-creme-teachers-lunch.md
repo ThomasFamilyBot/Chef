@@ -17,21 +17,26 @@ times:
 tags: [dessert, ice-cream, kids, vegetarian, gluten-free, make-ahead, teachers-lunch]
 drive_doc_id: 18396JVjb3SsL7REoLVpSddiIXO7pl6qkp8Xw_4EOfnM
 ingredients:
+  - measure: Pinch (a scant 1/8 tsp)
+    item: Kosher Salt
+    group: 1 -> Milk and sugar
+    qty: 0.1
+    unit: tsp
+  - measure: 1/3 cup
+    item: Granulated Sugar
+    group: 1 -> Milk and sugar
+    qty: 0.333
+    unit: cup
   - measure: 2/3 cup
     item: Whole Milk
     prep: Cold
     group: 1 -> Milk and sugar
     qty: 0.667
     unit: cup
-  - measure: 1/3 cup
-    item: Granulated Sugar
-    group: 1 -> Milk and sugar
-    qty: 0.333
-    unit: cup
-  - measure: Pinch (a scant 1/8 tsp)
-    item: Kosher Salt
-    group: 1 -> Milk and sugar
-    qty: 0.1
+  - measure: 1 1/2 tsp
+    item: Vanilla Extract
+    group: 2 -> Cream and vanilla
+    qty: 1.5
     unit: tsp
   - measure: 1 1/3 cups
     item: Heavy Cream
@@ -39,11 +44,6 @@ ingredients:
     group: 2 -> Cream and vanilla
     qty: 1.333
     unit: cup
-  - measure: 1 1/2 tsp
-    item: Vanilla Extract
-    group: 2 -> Cream and vanilla
-    qty: 1.5
-    unit: tsp
   - measure: 4
     item: Double Stuf Oreos, Gluten Free
     prep: Crushed to crumbs, then frozen. Check the pack for the certified gluten-free mark

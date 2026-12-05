@@ -18,6 +18,17 @@ tags: [beef, main, braise, french, make-ahead, holiday, project, thanksgiving-26
 techniques_skip: [medium heat, high heat, boil]
 drive_doc_id: 1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4
 ingredients:
+  - measure: To taste
+    item: Kosher Salt
+    group: 1 -> Season the ribs (then 10 -> Season to taste)
+    qty: 1
+    unit: to taste
+  - measure: To taste
+    item: Black Pepper
+    prep: Freshly ground
+    group: 1 -> Season the ribs (then 10 -> Season to taste)
+    qty: 1
+    unit: to taste
   - measure: 2 lb
     item: Beef Short Ribs, bone-in
     prep: English cut; from the freezer, thawed in the fridge
@@ -33,37 +44,12 @@ ingredients:
     unit: lb
     section: Meat & Seafood
     shop: false
-  - measure: To taste
-    item: Kosher Salt
-    group: 1 -> Season the ribs (then 10 -> Season to taste)
-    qty: 1
-    unit: to taste
-  - measure: To taste
-    item: Black Pepper
-    prep: Freshly ground
-    group: 1 -> Season the ribs (then 10 -> Season to taste)
-    qty: 1
-    unit: to taste
   - measure: 1 TBLS
     item: Neutral Oil
     prep: Vegetable or other neutral oil
     group: 2 -> Searing oil
     qty: 1
     unit: TBLS
-  - measure: 2 stalks (7 oz)
-    item: Celery
-    prep: 1/2-inch dice
-    group: 3 -> Aromatics
-    qty: 2
-    unit: stalk
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
-  - measure: 2 large (1 lb)
-    item: Carrots
-    prep: 1/2-inch dice
-    group: 3 -> Aromatics
-    qty: 1
-    unit: lb
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 1 large (14 oz)
     item: Yellow Onion
     prep: 1/2-inch dice
@@ -77,6 +63,20 @@ ingredients:
     group: 3 -> Aromatics
     qty: 5
     unit: clove
+    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+  - measure: 2 stalks (7 oz)
+    item: Celery
+    prep: 1/2-inch dice
+    group: 3 -> Aromatics
+    qty: 2
+    unit: stalk
+    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+  - measure: 2 large (1 lb)
+    item: Carrots
+    prep: 1/2-inch dice
+    group: 3 -> Aromatics
+    qty: 1
+    unit: lb
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 2 TBLS
     item: Tomato Paste
@@ -101,18 +101,18 @@ ingredients:
     group: 6 -> Stock
     qty: 1
     unit: package
+  - measure: 2
+    item: Bay Leaves
+    group: 7 -> Herbs
+    qty: 2
+    unit: each
+    nutrition: exclude
   - measure: 4 sprigs
     item: Fresh Thyme
     prep: Or 1 tsp dried thyme
     group: 7 -> Herbs
     qty: 4
     unit: sprig
-    nutrition: exclude
-  - measure: 2
-    item: Bay Leaves
-    group: 7 -> Herbs
-    qty: 2
-    unit: each
     nutrition: exclude
   - measure: 1 bottle (25.4 fl oz)
     item: Ruby Port

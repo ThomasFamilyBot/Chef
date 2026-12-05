@@ -13,6 +13,12 @@ times:
 tags: [seafood, main, appetizer, grill]
 drive_doc_id: 1dikkvZULlKYFKsSEwRkGf2H61M9tDiZ1U_hlNBX2URQ
 ingredients:
+  - measure: 1 clove
+    item: Garlic
+    prep: Minced
+    group: 1 -> Paprika paste
+    qty: 1
+    unit: clove
   - measure: 2 tsp
     item: Smoked Paprika
     group: 1 -> Paprika paste
@@ -38,24 +44,18 @@ ingredients:
     group: 1 -> Paprika paste
     qty: 1
     unit: pinch
-  - measure: 1 clove
-    item: Garlic
-    prep: Minced
-    group: 1 -> Paprika paste
-    qty: 1
-    unit: clove
-  - measure: 1, plus wedges to serve
-    item: Lemon
-    prep: Zested into the paste, juiced for the finishing sauce
-    group: 1 -> Paprika paste (then 2 -> Finishing sauce)
-    qty: 2
-    unit: each
   - measure: 1/4 cup
     item: Olive Oil
     group: 1 -> Paprika paste
     qty: 0.25
     unit: cup
     nutrition: {fraction: 0.5, note: most of the paste is a marinade that gets discarded; 2 TBLS goes into the finishing sauce}
+  - measure: 1, plus wedges to serve
+    item: Lemon
+    prep: Zested into the paste, juiced for the finishing sauce
+    group: 1 -> Paprika paste (then 2 -> Finishing sauce)
+    qty: 2
+    unit: each
   - measure: 1 lb
     item: Baby Squid
     prep: Cleaned; tubes and tentacles

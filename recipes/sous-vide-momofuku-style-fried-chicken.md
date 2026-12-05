@@ -51,13 +51,17 @@ ingredients:
     group: 3 -> Korean glaze
     qty: 2
     unit: TBLS
-  - measure: 1
-    item: Serrano Peppers
-    prep: Finely chopped
+  - measure: To taste
+    item: Black Pepper
     group: 3 -> Korean glaze
     qty: 1
-    unit: each
-    section: Produce
+    unit: to taste
+  - measure: 1 1/2 TBLS
+    item: Granulated Sugar
+    prep: For the glaze
+    group: 3 -> Korean glaze
+    qty: 1.5
+    unit: TBLS
   - measure: 1/4 cup
     item: Rice Vinegar, unseasoned
     group: 3 -> Korean glaze
@@ -80,17 +84,13 @@ ingredients:
     qty: 0.25
     unit: tsp
     section: International
-  - measure: 1 1/2 TBLS
-    item: Granulated Sugar
-    prep: For the glaze
-    group: 3 -> Korean glaze
-    qty: 1.5
-    unit: TBLS
-  - measure: To taste
-    item: Black Pepper
+  - measure: 1
+    item: Serrano Peppers
+    prep: Finely chopped
     group: 3 -> Korean glaze
     qty: 1
-    unit: to taste
+    unit: each
+    section: Produce
   - measure: 2 cups
     item: Buttermilk
     prep: For soaking half the chicken
@@ -98,6 +98,17 @@ ingredients:
     qty: 2
     unit: cup
     nutrition: {fraction: 0.15, note: soak is drained off; ~15% clings}
+  - measure: 1 TBLS
+    item: Kosher Salt
+    prep: For the dredge
+    group: 5 -> Southern dredge
+    qty: 1
+    unit: TBLS
+  - measure: 1 tsp
+    item: Garlic Powder
+    group: 5 -> Southern dredge
+    qty: 1
+    unit: tsp
   - measure: 2 cups
     item: All-Purpose Flour
     group: 5 -> Southern dredge
@@ -110,17 +121,6 @@ ingredients:
     qty: 0.5
     unit: cup
     nutrition: {fraction: 0.3, note: dredge; ~30% sticks}
-  - measure: 1 TBLS
-    item: Kosher Salt
-    prep: For the dredge
-    group: 5 -> Southern dredge
-    qty: 1
-    unit: TBLS
-  - measure: 1 tsp
-    item: Garlic Powder
-    group: 5 -> Southern dredge
-    qty: 1
-    unit: tsp
   - measure: For frying (about 2 quarts)
     item: Neutral Oil
     prep: Canola or vegetable

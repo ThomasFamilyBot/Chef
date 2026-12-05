@@ -25,16 +25,16 @@ ingredients:
     group: 2 -> Garlic
     qty: 20
     unit: clove
-  - measure: 1 TBLS + 1 tsp
-    item: Oyster Sauce
-    group: 3 -> Garlic sauce
-    qty: 4
-    unit: tsp
   - measure: 2 tsp
     item: Light Soy Sauce
     prep: Or shoyu
     group: 3 -> Garlic sauce
     qty: 2
+    unit: tsp
+  - measure: 1 TBLS + 1 tsp
+    item: Oyster Sauce
+    group: 3 -> Garlic sauce
+    qty: 4
     unit: tsp
   - measure: 2 tsp
     item: Fish Sauce

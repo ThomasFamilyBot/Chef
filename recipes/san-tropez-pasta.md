@@ -29,11 +29,6 @@ ingredients:
     group: 1 -> Cook the onion
     qty: 3
     unit: TBLS
-  - measure: 15 oz can
-    item: Crushed Tomatoes, 15 oz can
-    group: 2 -> Simmer the sauce
-    qty: 1
-    unit: can
   - measure: to taste
     item: Kosher Salt
     prep: For seasoning
@@ -46,6 +41,11 @@ ingredients:
     group: 2 -> Simmer the sauce
     qty: 1
     unit: to taste
+  - measure: 15 oz can
+    item: Crushed Tomatoes, 15 oz can
+    group: 2 -> Simmer the sauce
+    qty: 1
+    unit: can
   - measure: 1-1 1/2 lb
     item: Penne
     group: 3 -> Cook the penne

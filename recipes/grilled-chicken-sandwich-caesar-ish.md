@@ -13,22 +13,23 @@ times:
 tags: [chicken, main, grill, sandwich]
 drive_doc_id: 1JmbVfTouVroKmvC1ChMfGUgF_CFuYVi4kn1mL-Pbzrk
 ingredients:
-  - measure: 1 TBLS
-    item: Dijon Mustard
-    group: 1 -> Marinade
-    qty: 1
-    unit: TBLS
-  - measure: 2 tsp
-    item: Worcestershire Sauce
-    group: 1 -> Marinade
-    qty: 2
-    unit: tsp
   - measure: 2 cloves
     item: Garlic
     prep: Finely grated
     group: 1 -> Marinade
     qty: 2
     unit: clove
+  - measure: 2 tsp, plus more
+    item: Black Pepper
+    prep: Freshly ground
+    group: 1 -> Marinade (then 6 -> Fennel salad)
+    qty: 2
+    unit: tsp
+  - measure: 2 tsp
+    item: Worcestershire Sauce
+    group: 1 -> Marinade
+    qty: 2
+    unit: tsp
   - measure: 2 TBLS + 2 tsp
     item: Lemon
     prep: Juiced; 2 TBLS for the marinade, 2 tsp for the fennel salad
@@ -36,18 +37,22 @@ ingredients:
     qty: 1
     unit: each
     nutrition: {oz: 1.4, note: 2 TBLS + 2 tsp juice (~40 g)}
-  - measure: 2 tsp, plus more
-    item: Black Pepper
-    prep: Freshly ground
-    group: 1 -> Marinade (then 6 -> Fennel salad)
-    qty: 2
-    unit: tsp
+  - measure: 1 TBLS
+    item: Dijon Mustard
+    group: 1 -> Marinade
+    qty: 1
+    unit: TBLS
   - measure: 1/3 cup + 2 tsp, plus more for the grill
     item: Extra-Virgin Olive Oil
     prep: 1/3 cup for the marinade, 2 tsp for the salad
     group: 2 -> Marinade oil (then 6 -> Fennel salad)
     qty: 6
     unit: TBLS
+  - measure: To taste
+    item: Kosher Salt
+    group: 3 -> Special sauce (then 4 -> Chicken, 6 -> Fennel salad)
+    qty: 1
+    unit: to taste
   - measure: 6 TBLS
     item: Mayonnaise
     group: 3 -> Special sauce
@@ -60,11 +65,6 @@ ingredients:
     qty: 0.25
     unit: cup
     section: Canned & Jarred
-  - measure: To taste
-    item: Kosher Salt
-    group: 3 -> Special sauce (then 4 -> Chicken, 6 -> Fennel salad)
-    qty: 1
-    unit: to taste
   - measure: 4 large or 6 small (about 1 1/2 lb)
     item: Chicken Thighs, boneless skinless
     group: 4 -> Chicken
@@ -77,6 +77,12 @@ ingredients:
     qty: 4
     unit: each
     section: Bakery & Bread
+  - measure: 1/4 tsp
+    item: Red Pepper Flakes
+    prep: Optional
+    group: 6 -> Fennel salad
+    qty: 0.25
+    unit: tsp
   - measure: 1 medium bulb
     item: Fennel
     prep: Thinly sliced crosswise; fronds saved and chopped
@@ -90,24 +96,18 @@ ingredients:
     group: 6 -> Fennel salad
     qty: 1
     unit: cup
-  - measure: 1/4 tsp
-    item: Red Pepper Flakes
-    prep: Optional
-    group: 6 -> Fennel salad
-    qty: 0.25
-    unit: tsp
-  - measure: 1 small head
-    item: Little Gem Lettuce
-    group: 7 -> Assemble
-    qty: 1
-    unit: head
-    section: Produce
   - measure: 1 medium
     item: Tomatoes
     prep: Sliced 1/4 inch thick
     group: 7 -> Assemble
     qty: 1
     unit: each
+  - measure: 1 small head
+    item: Little Gem Lettuce
+    group: 7 -> Assemble
+    qty: 1
+    unit: head
+    section: Produce
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

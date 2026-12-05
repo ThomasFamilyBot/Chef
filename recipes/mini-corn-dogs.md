@@ -20,6 +20,11 @@ ingredients:
     qty: 2
     unit: quart
     nutrition: {fraction: 0.1, note: deep-frying oil; ~10% absorbed}
+  - measure: 1 tsp, more for seasoning
+    item: Kosher Salt
+    group: 2 -> Batter dry (then 4 -> Fry)
+    qty: 1
+    unit: tsp
   - measure: 1 cup
     item: Cornmeal
     prep: Fine
@@ -36,11 +41,6 @@ ingredients:
     group: 2 -> Batter dry
     qty: 1
     unit: TBLS
-  - measure: 1 tsp, more for seasoning
-    item: Kosher Salt
-    group: 2 -> Batter dry (then 4 -> Fry)
-    qty: 1
-    unit: tsp
   - measure: 1/2 tsp
     item: Baking Powder
     group: 2 -> Batter dry

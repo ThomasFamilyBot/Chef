@@ -13,22 +13,12 @@ tags: [vegetarian, side]
 source_doc: https://docs.google.com/spreadsheets/d/11narolYcUjZ6cMSBR7s8NNqNmyfrJPgGxpTmg1LVYL0/edit
 drive_doc_id: 1Xz7fZWKNvw_coRAa4TEvV6yyh2tNTo22iwj7iltFduU
 ingredients:
-  - measure: 3/4 gallon (96 fl oz)
-    item: White Vinegar
-    group: 1 -> Brine
-    qty: 0.75
-    unit: gallon
-    nutrition:
-      fraction: 0.3
-      note: pickling brine; ~30% assumed taken up by the pickles, rest stays in the jar
   - measure: 3/4 cup
-    item: Brown Sugar
+    item: Garlic
+    prep: Whole cloves
     group: 1 -> Brine
     qty: 0.75
     unit: cup
-    nutrition:
-      fraction: 0.3
-      note: pickling brine; ~30% assumed taken up by the pickles, rest stays in the jar
   - measure: 1/2 cup
     item: Sea Salt
     group: 1 -> Brine
@@ -37,12 +27,6 @@ ingredients:
     nutrition:
       fraction: 0.3
       note: pickling brine; ~30% assumed taken up by the pickles, rest stays in the jar
-  - measure: 3/4 cup
-    item: Garlic
-    prep: Whole cloves
-    group: 1 -> Brine
-    qty: 0.75
-    unit: cup
   - measure: 1/4 cup
     item: Mustard Seeds
     group: 1 -> Brine
@@ -79,6 +63,22 @@ ingredients:
     qty: 0.333
     unit: cup
     section: Spices & Dried Herbs
+  - measure: 3/4 cup
+    item: Brown Sugar
+    group: 1 -> Brine
+    qty: 0.75
+    unit: cup
+    nutrition:
+      fraction: 0.3
+      note: pickling brine; ~30% assumed taken up by the pickles, rest stays in the jar
+  - measure: 3/4 gallon (96 fl oz)
+    item: White Vinegar
+    group: 1 -> Brine
+    qty: 0.75
+    unit: gallon
+    nutrition:
+      fraction: 0.3
+      note: pickling brine; ~30% assumed taken up by the pickles, rest stays in the jar
   - measure: 1 gallon
     item: Water
     prep: Ice-cold

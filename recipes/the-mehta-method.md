@@ -20,6 +20,11 @@ ingredients:
     qty: 1
     unit: cup
     section: Baking
+  - measure: 1/4 tsp
+    item: Kosher Salt
+    group: 2 -> Coconut milk base
+    qty: 0.25
+    unit: tsp
   - measure: 1 cup
     item: Coconut Milk
     prep: Full-fat, canned; shake the can well
@@ -32,27 +37,22 @@ ingredients:
     group: 2 -> Coconut milk base
     qty: 0.667
     unit: cup
-  - measure: 1/4 tsp
-    item: Kosher Salt
-    group: 2 -> Coconut milk base
-    qty: 0.25
-    unit: tsp
   - measure: 4
     item: Egg Yolks
     group: 3 -> Yolks
     qty: 4
     unit: each
+  - measure: 1 TBLS
+    item: Vanilla Extract
+    group: 4 -> Cream and vanilla
+    qty: 1
+    unit: TBLS
   - measure: 2 cups
     item: Heavy Cream
     prep: Cold
     group: 4 -> Cream and vanilla
     qty: 2
     unit: cup
-  - measure: 1 TBLS
-    item: Vanilla Extract
-    group: 4 -> Cream and vanilla
-    qty: 1
-    unit: TBLS
   - measure: 4 oz
     item: Bittersweet Chocolate
     prep: Chopped
@@ -64,6 +64,12 @@ ingredients:
     group: 5 -> Chocolate shards
     qty: 1
     unit: TBLS
+  - measure: 1/4 tsp
+    item: Flaky Sea Salt
+    prep: Optional
+    group: 6 -> Caramel ribbon
+    qty: 0.25
+    unit: tsp
   - measure: 1/2 cup
     item: Dulce de Leche
     prep: Or a thick jarred caramel sauce
@@ -71,12 +77,6 @@ ingredients:
     qty: 0.5
     unit: cup
     section: Baking
-  - measure: 1/4 tsp
-    item: Flaky Sea Salt
-    prep: Optional
-    group: 6 -> Caramel ribbon
-    qty: 0.25
-    unit: tsp
 nutrition:
   computed: '2026-11-22'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

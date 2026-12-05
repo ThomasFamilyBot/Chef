@@ -30,11 +30,6 @@ ingredients:
     group: 3 -> Cook the tomatoes
     qty: 18
     unit: oz
-  - measure: 1/2 tsp
-    item: Granulated Sugar
-    group: 3 -> Cook the tomatoes
-    qty: 0.5
-    unit: tsp
   - measure: 1
     item: Dried Ancho Chile
     prep: Torn apart. Can sub 1/4 tsp of smoked paprika for ancho
@@ -44,6 +39,11 @@ ingredients:
     section: Spices & Dried Herbs
   - measure: 1/2 tsp
     item: Kosher Salt
+    group: 3 -> Cook the tomatoes
+    qty: 0.5
+    unit: tsp
+  - measure: 1/2 tsp
+    item: Granulated Sugar
     group: 3 -> Cook the tomatoes
     qty: 0.5
     unit: tsp

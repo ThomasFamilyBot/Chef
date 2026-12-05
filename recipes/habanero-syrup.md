@@ -12,17 +12,17 @@ times:
 tags: [sauce, vegetarian]
 drive_doc_id: 1Eix7W8K_U1_2rf4IAIsDWv5aVqkjZCtZ73OZnbbtxJs
 ingredients:
+  - measure: 2 cloves
+    item: Garlic
+    prep: Crushed & peeled
+    group: 1 -> Make the syrup
+    qty: 2
+    unit: clove
   - measure: 1 cup
     item: Granulated Sugar
     group: 1 -> Make the syrup
     qty: 1
     unit: cup
-  - measure: 1/2 cup
-    item: Water
-    group: 1 -> Make the syrup
-    qty: 0.5
-    unit: cup
-    shop: false
   - measure: '1'
     item: Habanero Pepper
     prep: Seeded & finely chopped
@@ -30,12 +30,12 @@ ingredients:
     qty: 1
     unit: each
     section: Produce
-  - measure: 2 cloves
-    item: Garlic
-    prep: Crushed & peeled
+  - measure: 1/2 cup
+    item: Water
     group: 1 -> Make the syrup
-    qty: 2
-    unit: clove
+    qty: 0.5
+    unit: cup
+    shop: false
   - measure: 1/4 cup
     item: Scallions
     prep: Finely chopped; about 2 whole scallions

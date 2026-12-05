@@ -24,16 +24,16 @@ ingredients:
     group: 2 -> Sauce
     qty: 4
     unit: clove
+  - measure: 1/2 tsp
+    item: Dried Oregano
+    group: 2 -> Sauce
+    qty: 0.5
+    unit: tsp
   - measure: 1/3 cup
     item: Honey
     group: 2 -> Sauce
     qty: 0.333
     unit: cup
-  - measure: 3 TBLS
-    item: Ketchup
-    group: 2 -> Sauce
-    qty: 3
-    unit: TBLS
   - measure: 1/2 cup
     item: Soy Sauce, low sodium
     group: 2 -> Sauce
@@ -44,11 +44,11 @@ ingredients:
     group: 2 -> Sauce
     qty: 1
     unit: TBLS
-  - measure: 1/2 tsp
-    item: Dried Oregano
+  - measure: 3 TBLS
+    item: Ketchup
     group: 2 -> Sauce
-    qty: 0.5
-    unit: tsp
+    qty: 3
+    unit: TBLS
   - measure: 1 TBLS
     item: Sesame Seeds
     prep: Toasted

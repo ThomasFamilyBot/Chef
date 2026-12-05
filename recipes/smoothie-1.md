@@ -18,6 +18,11 @@ ingredients:
     group: 1 -> Blend
     qty: 0.5
     unit: each
+  - measure: 1 tsp
+    item: Honey
+    group: 1 -> Blend
+    qty: 1
+    unit: tsp
   - measure: 1/3 cup
     item: Strawberries
     prep: Frozen, or fresh & hulled
@@ -36,11 +41,6 @@ ingredients:
     group: 1 -> Blend
     qty: 0.333
     unit: cup
-  - measure: 1 tsp
-    item: Honey
-    group: 1 -> Blend
-    qty: 1
-    unit: tsp
 nutrition:
   computed: '2026-11-15'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

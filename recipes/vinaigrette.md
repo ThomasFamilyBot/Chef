@@ -13,6 +13,12 @@ tags: [sauce, vegetarian]
 source_doc: https://docs.google.com/document/d/1w1XBjuG7z4ZkfOGPB52_se4VpdCM93-ejZjCp884Hws/edit
 drive_doc_id: 1jP3tiS_2bVSECkEM3rwxyeQ_mN3252Yr5Ye9XXjhD84
 ingredients:
+  - measure: 2-3 tsp
+    item: Garlic
+    prep: Minced (to taste)
+    group: 1 -> Whisk
+    qty: 3
+    unit: tsp
   - measure: 1/3 cup
     item: Champagne Vinegar
     prep: Deepa used equal parts champagne vinegar and white balsamic
@@ -25,22 +31,16 @@ ingredients:
     group: 1 -> Whisk
     qty: 0.667
     unit: cup
-  - measure: 2-3 tsp
-    item: Garlic
-    prep: Minced (to taste)
-    group: 1 -> Whisk
-    qty: 3
-    unit: tsp
-  - measure: 1 TBLS
-    item: Dijon Mustard
-    group: 1 -> Whisk
-    qty: 1
-    unit: TBLS
   - measure: 1
     item: Egg Yolks
     group: 1 -> Whisk
     qty: 1
     unit: each
+  - measure: 1 TBLS
+    item: Dijon Mustard
+    group: 1 -> Whisk
+    qty: 1
+    unit: TBLS
 nutrition:
   computed: '2026-11-02'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

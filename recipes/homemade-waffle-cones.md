@@ -29,11 +29,6 @@ ingredients:
     group: 2 -> Egg whites and cream
     qty: 0.25
     unit: cup
-  - measure: 1/2 cup
-    item: Granulated Sugar
-    group: 3 -> Sugar and flavorings
-    qty: 0.5
-    unit: cup
   - measure: 1/4 tsp
     item: Ground Cinnamon
     group: 3 -> Sugar and flavorings
@@ -44,6 +39,11 @@ ingredients:
     group: 3 -> Sugar and flavorings
     qty: 0.25
     unit: tsp
+  - measure: 1/2 cup
+    item: Granulated Sugar
+    group: 3 -> Sugar and flavorings
+    qty: 0.5
+    unit: cup
   - measure: 1 tsp
     item: Vanilla Bean Paste
     group: 3 -> Sugar and flavorings

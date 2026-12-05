@@ -59,11 +59,11 @@ ingredients:
     unit: each
     section: Household
     nutrition: exclude
-  - measure: 1 bottle (25 fl oz)
-    item: Dry Red Wine
+  - measure: 2
+    item: Bay Leaves
     group: 5 -> Braise
-    qty: 1
-    unit: bottle
+    qty: 2
+    unit: leaf
   - measure: 4 cups, plus more if needed
     item: Lamb or Chicken Stock, low sodium
     group: 5 -> Braise
@@ -85,16 +85,27 @@ ingredients:
     group: 5 -> Braise
     qty: 6
     unit: sprig
-  - measure: 2
-    item: Bay Leaves
+  - measure: 1 bottle (25 fl oz)
+    item: Dry Red Wine
     group: 5 -> Braise
-    qty: 2
-    unit: leaf
+    qty: 1
+    unit: bottle
   - measure: 3 TBLS, divided
     item: Red Wine Vinegar
     prep: To taste
     group: 6 -> Reduce the jus (then 7 -> Herb garnish)
     qty: 3
+    unit: TBLS
+  - measure: 1 small
+    item: Shallot
+    prep: Very finely minced
+    group: 7 -> Herb garnish
+    qty: 1
+    unit: each
+  - measure: 2 TBLS
+    item: Extra-Virgin Olive Oil
+    group: 7 -> Herb garnish
+    qty: 2
     unit: TBLS
   - measure: 1 cup, loosely packed
     item: Mint
@@ -108,17 +119,6 @@ ingredients:
     group: 7 -> Herb garnish
     qty: 1
     unit: bunch
-  - measure: 1 small
-    item: Shallot
-    prep: Very finely minced
-    group: 7 -> Herb garnish
-    qty: 1
-    unit: each
-  - measure: 2 TBLS
-    item: Extra-Virgin Olive Oil
-    group: 7 -> Herb garnish
-    qty: 2
-    unit: TBLS
   - measure: 2 oz (4 TBLS)
     item: Unsalted Butter
     prep: Cold, cubed

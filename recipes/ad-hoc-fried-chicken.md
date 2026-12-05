@@ -37,14 +37,6 @@ ingredients:
     unit: each
     section: Household
     nutrition: exclude
-  - measure: 6 cups (1.6 lb)
-    item: All-Purpose Flour
-    group: 4 -> Dredge
-    qty: 6
-    unit: cup
-    nutrition:
-      fraction: 0.3
-      note: dredge; ~30% of the flour mix assumed to stick
   - measure: 1/4 cup
     item: Garlic Powder
     group: 4 -> Dredge
@@ -81,11 +73,14 @@ ingredients:
     group: 4 -> Dredge
     qty: 1
     unit: tsp
-  - measure: 1 quart
-    item: Buttermilk
-    group: 5 -> Buttermilk
-    qty: 1
-    unit: quart
+  - measure: 6 cups (1.6 lb)
+    item: All-Purpose Flour
+    group: 4 -> Dredge
+    qty: 6
+    unit: cup
+    nutrition:
+      fraction: 0.3
+      note: dredge; ~30% of the flour mix assumed to stick
   - measure: To taste
     item: Kosher Salt
     prep: For seasoning the buttermilk
@@ -98,6 +93,11 @@ ingredients:
     group: 5 -> Buttermilk
     qty: 1
     unit: to taste
+  - measure: 1 quart
+    item: Buttermilk
+    group: 5 -> Buttermilk
+    qty: 1
+    unit: quart
   - measure: To taste
     item: Flaky Sea Salt
     prep: Fleur de sel or fine sea salt, for finishing
@@ -117,6 +117,15 @@ ingredients:
     qty: 1
     unit: bunch
   - measure: 2 bottles
+    item: Honey
+    prep: For serving
+    group: 8 -> Serve
+    qty: 2
+    unit: bottle
+    nutrition:
+      fraction: 0.25
+      note: served on the side; 1/4 of what's bought assumed used
+  - measure: 2 bottles
     item: BBQ Sauce
     prep: For serving
     group: 8 -> Serve
@@ -127,15 +136,6 @@ ingredients:
       note: served on the side; 1/4 of what's bought assumed used
   - measure: 2 bottles
     item: Ranch Dressing
-    prep: For serving
-    group: 8 -> Serve
-    qty: 2
-    unit: bottle
-    nutrition:
-      fraction: 0.25
-      note: served on the side; 1/4 of what's bought assumed used
-  - measure: 2 bottles
-    item: Honey
     prep: For serving
     group: 8 -> Serve
     qty: 2

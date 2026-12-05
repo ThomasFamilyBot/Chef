@@ -13,11 +13,6 @@ times:
 tags: [salad, lamb, main, greek, make-ahead]
 drive_doc_id: 1TlSYGh4AGgDKYgTlvkJjwVw9ax-gWLdLY-bIZVz0fYI
 ingredients:
-  - measure: 1 1/2-2 lb
-    item: Lamb Shanks
-    group: 1 -> Shanks
-    qty: 2
-    unit: lb
   - measure: 1 tsp, plus more while browning
     item: Kosher Salt
     group: 1 -> Shanks (then 4 -> Vinaigrette)
@@ -29,19 +24,22 @@ ingredients:
     group: 1 -> Shanks (then 4 -> Vinaigrette)
     qty: 1
     unit: to taste
+  - measure: 1 1/2-2 lb
+    item: Lamb Shanks
+    group: 1 -> Shanks
+    qty: 2
+    unit: lb
   - measure: 2 TBLS
     item: Olive Oil
     prep: For browning
     group: 2 -> Browning oil
     qty: 2
     unit: TBLS
-  - measure: 1/2 cup, plus more as needed
-    item: Water
-    prep: Or stock
+  - measure: 2 cloves
+    item: Garlic
     group: 3 -> Braise
-    qty: 0.5
-    unit: cup
-    shop: false
+    qty: 2
+    unit: clove
   - measure: 2
     item: Lemon
     prep: 1 quartered for the braise; 1 juiced for the vinaigrette
@@ -55,21 +53,18 @@ ingredients:
     qty: 1
     unit: bunch
     section: Produce
-  - measure: 2 cloves
-    item: Garlic
+  - measure: 1/2 cup, plus more as needed
+    item: Water
+    prep: Or stock
     group: 3 -> Braise
-    qty: 2
-    unit: clove
+    qty: 0.5
+    unit: cup
+    shop: false
   - measure: About 3 TBLS
     item: Extra-Virgin Olive Oil
     prep: Enough to make a vinaigrette with the lemon juice
     group: 4 -> Vinaigrette
     qty: 3
-    unit: TBLS
-  - measure: 1 TBLS
-    item: Harissa
-    group: 5 -> Harissa yogurt
-    qty: 1
     unit: TBLS
   - measure: 1/4 cup
     item: Greek Yogurt
@@ -78,6 +73,11 @@ ingredients:
     qty: 0.25
     unit: cup
     section: Dairy & Eggs
+  - measure: 1 TBLS
+    item: Harissa
+    group: 5 -> Harissa yogurt
+    qty: 1
+    unit: TBLS
   - measure: 1
     item: Cucumbers
     prep: Peeled, cut in large chunks
@@ -85,29 +85,29 @@ ingredients:
     qty: 1
     unit: each
   - measure: 1 cup
-    item: Pickled Red Onion
-    group: 6 -> Salad
-    qty: 1
-    unit: cup
-    section: Canned & Jarred
-  - measure: 1 cup
     item: Radishes
     prep: Thinly sliced
     group: 6 -> Salad
     qty: 1
     unit: cup
     section: Produce
+  - measure: About 6 cups
+    item: Mixed Greens
+    group: 6 -> Salad
+    qty: 6
+    unit: cup
   - measure: A lot (about 4 oz)
     item: Feta
     prep: Crumbled
     group: 6 -> Salad
     qty: 4
     unit: oz
-  - measure: About 6 cups
-    item: Mixed Greens
+  - measure: 1 cup
+    item: Pickled Red Onion
     group: 6 -> Salad
-    qty: 6
+    qty: 1
     unit: cup
+    section: Canned & Jarred
 nutrition:
   computed: '2026-11-07'
   basis: whole recipe, ingredients as listed, raw weights; see line notes

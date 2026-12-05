@@ -13,6 +13,18 @@ times:
 tags: [chicken, main, salad]
 drive_doc_id: 1OozILYuXxm35uLA6xZAvaaMb0x4azANWNxDKwvh6FXo
 ingredients:
+  - measure: 8 cloves
+    item: Garlic
+    prep: Finely grated
+    group: 1 -> Anchovy mayo
+    qty: 8
+    unit: clove
+  - measure: 1 1/2 tsp, plus more
+    item: Black Pepper
+    prep: Freshly ground
+    group: 1 -> Anchovy mayo (then 2 -> Chicken, 3 -> Dressing)
+    qty: 1.5
+    unit: tsp
   - measure: 8
     item: Anchovy Fillets
     prep: Mashed to a paste
@@ -20,12 +32,12 @@ ingredients:
     qty: 8
     unit: fillet
     section: Canned & Jarred
-  - measure: 8 cloves
-    item: Garlic
-    prep: Finely grated
-    group: 1 -> Anchovy mayo
-    qty: 8
-    unit: clove
+  - measure: 2 TBLS
+    item: Extra-Virgin Olive Oil
+    prep: 1 TBLS for the anchovy mayo, 1 TBLS for the dressing
+    group: 1 -> Anchovy mayo (then 3 -> Dressing)
+    qty: 2
+    unit: TBLS
   - measure: 6 TBLS
     item: Mayonnaise
     prep: 3 TBLS for the anchovy mayo, 3 TBLS for the dressing
@@ -37,34 +49,22 @@ ingredients:
     group: 1 -> Anchovy mayo (then 6 -> Serve)
     qty: 1
     unit: TBLS
-  - measure: 2 TBLS
-    item: Extra-Virgin Olive Oil
-    prep: 1 TBLS for the anchovy mayo, 1 TBLS for the dressing
-    group: 1 -> Anchovy mayo (then 3 -> Dressing)
-    qty: 2
-    unit: TBLS
-  - measure: 1 1/2 tsp, plus more
-    item: Black Pepper
-    prep: Freshly ground
-    group: 1 -> Anchovy mayo (then 2 -> Chicken, 3 -> Dressing)
-    qty: 1.5
-    unit: tsp
-  - measure: 1 (3 1/2-4 lb), or 4 chicken legs (about 3 lb)
-    item: Whole Chicken
-    group: 2 -> Chicken
-    qty: 4
-    unit: lb
-  - measure: To taste
-    item: Kosher Salt
-    group: 2 -> Chicken (then 3 -> Dressing)
-    qty: 1
-    unit: to taste
   - measure: 8 medium
     item: Shallot
     prep: Unpeeled, halved lengthwise
     group: 2 -> Chicken
     qty: 8
     unit: each
+  - measure: To taste
+    item: Kosher Salt
+    group: 2 -> Chicken (then 3 -> Dressing)
+    qty: 1
+    unit: to taste
+  - measure: 1 (3 1/2-4 lb), or 4 chicken legs (about 3 lb)
+    item: Whole Chicken
+    group: 2 -> Chicken
+    qty: 4
+    unit: lb
   - measure: 2
     item: Lemon
     prep: 1 zested and juiced for the dressing, 1 in wedges to serve

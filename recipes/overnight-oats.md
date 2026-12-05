@@ -13,6 +13,11 @@ times:
 tags: [breakfast, oats, make-ahead, vegetarian, no-cook]
 drive_doc_id: 1neKyrJLd6MHdzrIeSTZbGuyTChthJZ90addu6bu_k0g
 ingredients:
+  - measure: Pinch
+    item: Sea Salt
+    group: 1 -> Oat base
+    qty: 0.125
+    unit: tsp
   - measure: 1/2 cup
     item: Rolled Oats
     prep: Old-fashioned; not quick or steel-cut
@@ -20,22 +25,11 @@ ingredients:
     qty: 0.5
     unit: cup
     section: Pasta, Rice & Grains
-  - measure: 1 TBLS
-    item: Chia Seeds
-    group: 1 -> Oat base
-    qty: 1
-    unit: TBLS
-    section: Nuts, Snacks & Dried Fruit
   - measure: 1/2 tsp, plus more for serving
     item: Maple Syrup
     prep: Or honey
     group: 1 -> Oat base (then 3 -> Toppings)
     qty: 2
-    unit: tsp
-  - measure: Pinch
-    item: Sea Salt
-    group: 1 -> Oat base
-    qty: 0.125
     unit: tsp
   - measure: 1/4 cup
     item: Greek Yogurt
@@ -43,6 +37,12 @@ ingredients:
     group: 1 -> Oat base
     qty: 0.25
     unit: cup
+  - measure: 1 TBLS
+    item: Chia Seeds
+    group: 1 -> Oat base
+    qty: 1
+    unit: TBLS
+    section: Nuts, Snacks & Dried Fruit
   - measure: 2/3 cup
     item: Almond Milk
     prep: Unsweetened; or any milk (dairy, oat, coconut)
