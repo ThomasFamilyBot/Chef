@@ -953,6 +953,12 @@
   "pushed": "2026-12-05T15:21:55.206Z",
   "sha": "001848427f7ae8443ec1d9b3cda2587e242720e5408a222f02704d4210c57518"
  },
+ "trisket": {
+  "doc": "1cDSeh7wf1nIcUK7YWZAA272ly4w8eTSNYNM5VTqBbDc",
+  "method": "create",
+  "pushed": "2026-12-06T18:09:33.365Z",
+  "sha": "c2dc9d1aa4453bf89654e58c5cd12bdf64311a5c75857def7794ae21f48b64cc"
+ },
  "umami-gravy": {
   "doc": "1pazX7CoAdT1zjCIKytSOkeAGTENSj4MrirFRhQlAx8g",
   "method": "update",
