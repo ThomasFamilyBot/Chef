@@ -20,9 +20,9 @@ equipment:
   - name: Traeger Timberline 850 pellet grill
     detail: "Second smoker/cooker. Pellet-fed with WiFIRE app control, a built-in meat probe and Keep Warm, so it runs unattended and can cook to a meat temperature and then hold. A good choice for long low cooks when nobody is home. Added 2026-12-06."
   - name: Ovens (2)
-    detail: "Two kitchens, one oven each: the living-room kitchen and the basement kitchen, so two things can bake or roast at once at different temperatures. Ask which one when it matters. An oven here does not hold 200°F reliably (which one was not said); don't plan an unattended low hold (under ~225°F) in an oven. Use the kettle + FireBoard or the Traeger for that. Added 2026-12-06."
+    detail: "Two kitchens, one oven each: the living-room kitchen and the basement kitchen, so two things can bake or roast at once at different temperatures. The basement oven is reliable, low temperatures included: use it for low holds and anything temperature-critical. The living-room oven does not hold 200°F reliably; never plan a low hold (under ~225°F) in it. Added 2026-12-06."
   - name: Sous vide circulators (2)
-    detail: "Two immersion circulators, so two water baths can run at once (different temperatures, or one batch split across two baths). Models not recorded. Added 2026-12-06."
+    detail: "Two immersion circulators that perform the same, so either can be used and two water baths can run at once (different temperatures, or one batch split across two baths). Models don't matter. Added 2026-12-06."
   - name: KitchenAid Ice Cream Maker attachment
     detail: "2 quart freeze bowl (stand mixer attachment). One churn makes at most 2 quarts of finished ice cream; the bowl has to refreeze (KitchenAid says 24 hours) between churns."
   - name: Ice cream containers
