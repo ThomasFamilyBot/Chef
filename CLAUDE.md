@@ -10,7 +10,7 @@ Everything lives in this repo. A static site is built from it and deployed to Gi
 - **Repo:** `ThomasFamilyBot/chef` · **Site:** https://thomasfamilybot.github.io/Chef/
 - **Google account that owns everything:** ahinthomas@gmail.com (see "Google identities" below).
 - Every other household-specific value (list names, Drive folder ids, Gmail label ids, the lists web-app URL, house taste) is in `data/site.yaml`. Read it at the start of any task that touches Google, the site link, or shopping lists.
-- **Kitchen equipment** (ice cream maker size and the like) is under `equipment` in `data/site.yaml`. Read it before scaling a recipe or writing batch / churn instructions.
+- **Kitchen equipment** (ice cream maker size, the smokers and their controller, the oven's limits) is under `equipment` in `data/site.yaml`. Read it before scaling a recipe, writing batch / churn instructions, or planning a smoke, grill or long unattended cook (which cooker, what temperature it can hold, whether it can run while nobody is home). When the household mentions new specialized gear, add it there with a date.
 - **The starter keeps itself current.** Other households copy ChefBot from the public template `ThomasFamilyBot/chefbot-starter` (see `starter/README.md`). A GitHub workflow ("Update starter template") publishes a fresh scrubbed copy once a day, so there is nothing to run after a push and the template may lag by a day. Run `bash starter/ship.sh` by hand only when asked for a same-day update. New household-specific values still belong in `data/site.yaml`, and new people's names in `DENY_WORDS` in `starter/export.py`, or the nightly run fails its scrub and publishes nothing. Copies people already made are not updated; that is intended.
 <!-- household:end -->
 

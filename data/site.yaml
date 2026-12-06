@@ -10,8 +10,17 @@ site_name: Chef                  # shown in the site's top bar and page titles
 bot_name: ChefBot                # what the household calls Claude in this project
 household: the Thomas family
 house_taste: "high-protein mains, bold flavors (Korean, Italian-American, BBQ, Nashville hot), projects for weekends, sous-vide and smoker friendly, ice creams for dessert"
-# equipment: kitchen gear whose size or model changes how a recipe is scaled or written. Claude reads it; the site does not.
+# equipment: kitchen and outdoor gear whose size, model or limits change how a recipe is scaled or written
+# (batch sizes, cook temperatures, unattended stretches). Claude reads it; the site does not.
 equipment:
+  - name: Charcoal kettle with Slow 'N Sear (water reservoir)
+    detail: "The main smoker for low-and-slow. Slow 'N Sear basket with its water reservoir (fill with hot water; refill when adding fuel). The lid is sealed with binder clips. A full basket runs several hours; top it up before any unattended stretch. Wood chunks go on the lit coals. Added 2026-12-06."
+  - name: FireBoard with fan (Drive) controller
+    detail: "Fan controls the kettle's oxygen, so it holds a set pit temperature, low ones included (200-225°F), and can be left unattended. The kettle has its own exhaust hole, so the top vent can stay closed; the fan can only add air, never cool, so any extra opening lets it run hot. Pit probe at grate level, meat probe through the foil once wrapped. Set phone alerts (pit high, pit low, meat done). Can run programs (e.g. cook to a meat temperature, then drop to a hold). Added 2026-12-06."
+  - name: Traeger pellet grill
+    detail: "Second smoker/cooker; pellet-fed, so it also runs unattended. Model not recorded yet. Added 2026-12-06."
+  - name: Kitchen oven
+    detail: "Does not hold 200°F reliably; don't plan an unattended low hold (under ~225°F) in the oven. Use the kettle + FireBoard or the Traeger for that. Added 2026-12-06."
   - name: KitchenAid Ice Cream Maker attachment
     detail: "2 quart freeze bowl (stand mixer attachment). One churn makes at most 2 quarts of finished ice cream; the bowl has to refreeze (KitchenAid says 24 hours) between churns."
   - name: Ice cream containers
