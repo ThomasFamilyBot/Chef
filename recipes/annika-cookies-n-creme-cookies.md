@@ -1,5 +1,5 @@
 ---
-title: Annika Cookies n Crème Cookies
+title: Vertically Integrated Cookies and Cream
 reference:
   text: Family recipe, designed by Annika (soft and chewy method from King Arthur Baking's Cookie Chemistry)
   url: null
