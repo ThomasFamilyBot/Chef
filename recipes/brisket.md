@@ -53,7 +53,7 @@ ingredients:
     unit: tsp
     section: Spices & Dried Herbs
   - measure: 1/4 tsp
-    item: Cinnamon
+    item: Ground Cinnamon
     group: 3 -> Rub
     qty: 0.25
     unit: tsp
@@ -70,20 +70,13 @@ ingredients:
     unit: TBLS
     section: Beverages, Beer & Wine
 nutrition:
-  computed: '2026-11-02'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 6354.2
     protein_g: 420.55
     fat_g: 432.58
   lines:
-  - item: Root Beer (as Root beer)
-    amount: 36 fl oz (36 fl oz at 246 g/cup)
-    oz: 39.05
-    calories: 453.7
-    protein_g: 0.0
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Beverages, carbonated, root beer'
   - item: Brisket (as Beef brisket, whole, raw)
     amount: 5 lb (5 lb by weight)
     oz: 80.0
@@ -91,13 +84,13 @@ nutrition:
     protein_g: 417.76
     fat_g: 432.24
     source: 'USDA SR Legacy: Beef, brisket, whole, separable lean and fat, trimmed to 1/8" fat, all grades, raw'
-  - item: Coffee, coarse ground (as Coffee, ground (dry))
-    amount: 1 TBLS (1 TBLS at 80 g/cup)
-    oz: 0.18
-    calories: 0.0
+  - item: Root Beer (as Root beer)
+    amount: 36 fl oz (36 fl oz at 246 g/cup)
+    oz: 39.05
+    calories: 453.7
     protein_g: 0.0
     fat_g: 0.0
-    source: estimate
+    source: 'USDA SR Legacy: Beverages, carbonated, root beer'
   - item: 'Curing Salt (as Curing salt (Prague powder #1))'
     amount: 1 1/2 TBLS (1.5 TBLS at 292 g/cup)
     oz: 0.97
@@ -112,13 +105,6 @@ nutrition:
     protein_g: 2.41
     fat_g: 0.11
     source: 'USDA SR Legacy: Spices, garlic powder'
-  - item: Brown Sugar (as Sugar, brown)
-    amount: 2 TBLS (2 TBLS at 220 g/cup)
-    oz: 0.97
-    calories: 104.5
-    protein_g: 0.03
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Sugars, brown'
   - item: Black Pepper (as Pepper, black, ground)
     amount: 1 tsp (1 tsp at 110 g/cup)
     oz: 0.08
@@ -140,13 +126,27 @@ nutrition:
     protein_g: 0.03
     fat_g: 0.07
     source: 'USDA SR Legacy: Spices, cloves, ground'
-  - item: Cinnamon (as Cinnamon, ground)
+  - item: Ground Cinnamon (as Cinnamon, ground)
     amount: 1/4 tsp (0.25 tsp at 2.6 g each)
     oz: 0.02
     calories: 1.6
     protein_g: 0.03
     fat_g: 0.01
     source: 'USDA SR Legacy: Spices, cinnamon, ground'
+  - item: Brown Sugar (as Sugar, brown)
+    amount: 2 TBLS (2 TBLS at 220 g/cup)
+    oz: 0.97
+    calories: 104.5
+    protein_g: 0.03
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Sugars, brown'
+  - item: Coffee, coarse ground (as Coffee, ground (dry))
+    amount: 1 TBLS (1 TBLS at 80 g/cup)
+    oz: 0.18
+    calories: 0.0
+    protein_g: 0.0
+    fat_g: 0.0
+    source: estimate
   assumptions:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.

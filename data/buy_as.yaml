@@ -1,0 +1,18 @@
+# The unit the shopping list shows an item in, when the library's most-used unit isn't how you buy it.
+# Recipes can use any unit; the list converts (scripts/shop_units.py, rule in CLAUDE.md "Shopping list: one row per item").
+# Converting needs a gram weight for the unit in the item's `portions` (data/canonical_ingredients.csv).
+Unsalted Butter: stick
+Parmesan: oz
+Ginger: oz
+Fresh Thyme: bunch
+Flat-Leaf Parsley: bunch
+Fresh Rosemary: bunch
+Fresh Sage: bunch
+Fresh Oregano: bunch
+Cilantro: bunch
+Chives: bunch
+Scallions: bunch
+Radishes: bunch
+Red Onion: each
+Mixed Greens: bag
+Beer: bottle

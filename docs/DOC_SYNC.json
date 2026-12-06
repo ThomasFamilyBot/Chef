@@ -170,8 +170,8 @@
  "brisket": {
   "doc": "1Dz7HPw3v0b0Ztx4we-yPO74Erv575MbxUCZiNRQ5QE8",
   "method": "update",
-  "pushed": "2026-12-05T15:14:50.646Z",
-  "sha": "1ceaa20661598b8f4c12736122899692852fe0a73a6e678b459e91979e9f4251"
+  "pushed": "2026-12-06T20:17:15.338Z",
+  "sha": "a364bf71c8246ef086b6e251ecd94eb8bac7c096fc7d43181d2ab702429c0cbe"
  },
  "brisket-rub": {
   "doc": "1gmnaJWxEgv7vPLElTgCR8VkfrqCs5ftXJDndfLiiq5k",
@@ -260,8 +260,8 @@
  "chicken-al-pastor": {
   "doc": "1cfLRHzUUouEQzmxM_olLQZs1p8Mh2Z3AbWvH7TFU0jY",
   "method": "update",
-  "pushed": "2026-12-05T15:15:39.602Z",
-  "sha": "048877b3b06f8a070c895ed76e4268a202be783a9d62f3c6b3462dc18187bb9c"
+  "pushed": "2026-12-06T20:17:19.206Z",
+  "sha": "33115743fa0c2dcdc3a6204844f4757ef61ab369eca5e55d538884e954b5cb78"
  },
  "chicken-thighs-with-lemon": {
   "doc": "1R4ChFoZBjw8ylYikW4t4O3ElTbcael-N9InIO42w9B8",
@@ -302,8 +302,8 @@
  "classic-sage-and-sausage-stuffing": {
   "doc": "1Lq2C0PWwjCSZNBpMRsOIIj-thsFJF3YM4917JBY439I",
   "method": "update",
-  "pushed": "2026-12-05T15:15:58.280Z",
-  "sha": "b65ab8cd9050cb0c1bd1eab5448e7e2b6f9459ca21f424a84d1b4b5a898e2c01"
+  "pushed": "2026-12-06T20:17:25.171Z",
+  "sha": "a39ffa853d1fa16cdc143f93e07af5ede252cff95fe405ee61471847bd6f686d"
  },
  "classic-sweet-potato-casserole": {
   "doc": "1khMbpD-sfDz_wzVrDRz1dXTn9jf4rVC9BtspxvzNg-0",
@@ -722,14 +722,14 @@
  "red-wine-braised-beef-short-ribs": {
   "doc": "1Qqo66_Zp2beS9uZUR0PF061cIUmoMy-OeIb3ydNv9AQ",
   "method": "update",
-  "pushed": "2026-12-05T15:19:47.818Z",
-  "sha": "b809dc1d6215e9ad81107290a05c423bd9df2e63554d995e47eec311d96297d5"
+  "pushed": "2026-12-06T20:17:34.229Z",
+  "sha": "9e3be74f8e9021f4ec07e7daebcbf786063101eac67351fd80d836c0e38073d0"
  },
  "red-wine-braised-beef-short-ribs-thanksgiving-26": {
   "doc": "1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4",
   "method": "update",
-  "pushed": "2026-12-05T15:19:45.032Z",
-  "sha": "95751f24d065ec9d63a98538d9bc46ccb48f749b9fa750a3b614af0984ce7d6a"
+  "pushed": "2026-12-06T20:17:31.335Z",
+  "sha": "0e4f57dc3473c8b010ebd0a65aa06311ac12e055ecc886f97c54db46abf7d77d"
  },
  "rice-krispie-treat-ice-cream": {
   "doc": "10_DM7Fd-vZnjvERIryESrRTq-tTZMwuxSXH2e2AtpUg",
@@ -932,8 +932,8 @@
  "three-day-smoked-braised-lamb-shoulder": {
   "doc": "1o3Z3GaDsOX0tg7rH_IKzEJa8unYRjiopxjP8ZQ_CfMc",
   "method": "update",
-  "pushed": "2026-12-05T15:21:47.189Z",
-  "sha": "de7c17591e532c6d41abee2878684b57e827652a0fcc180836a7e04f6c53690b"
+  "pushed": "2026-12-06T20:17:39.019Z",
+  "sha": "eeeec3bbb052832aff0a298f4e7ad47d06b0018e553168661ebdc1f9357b9a6d"
  },
  "tini-youngers-mac-and-cheese": {
   "doc": "1b4pVtk9e9199L4wEEYmsGKH70aodFoqmHmCH_wayCf0",
@@ -1034,7 +1034,7 @@
  "zuni-spice-rub-roast-chicken": {
   "doc": "1zLfDgUzwbdRbg4OiLCf4b54Y8bcTypvmgTN0IYE_peY",
   "method": "update",
-  "pushed": "2026-12-05T15:22:36.248Z",
-  "sha": "16f8a81a99694efcc25d6ba649dadc45e995c7e034ca3632206934d8f2e0b728"
+  "pushed": "2026-12-06T20:17:43.411Z",
+  "sha": "bf19af60bf69f08f388d887785329fc7b85626277aec096844d37c8c282d02e4"
  }
 }

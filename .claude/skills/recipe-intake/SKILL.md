@@ -56,6 +56,7 @@ Columns: Measure | Ingredient | Prep | Mise Grouping. Keep it to one printed pag
 - `prep` holds the knife work and notes: `Peeled & minced`, `Removed from casing`.
 - `group` is the mise grouping and is **always filled in**. See "Mise groups" below: it has its own rule and its own check.
 - `qty`/`unit` must reflect the measure so shopping lists add correctly. Count-type things (`1 Baguette`, `3 heads Bibb Lettuce`) use `each` or a descriptive counter.
+- **Shopping list, one row per item** (rule of 2026-12-06, details in CLAUDE.md): the list adds up every line with the same `item`, converting units with the canonical `portions`. So use the library's existing spelling of the item, prefer the unit other recipes already use for it, and when a line uses a unit the item has no gram weight for (a new counter like `sprig` or `bunch`), add that portion to its canonical row with a source. `validate.py` warns when a line cannot be converted.
 - `section`: set it when the keyword fallback in `data/store_sections.yaml` would get it wrong. Valid sections are listed in that file.
 - `shop: false` for Water, and for "for serving" extras the family said not to shop.
 

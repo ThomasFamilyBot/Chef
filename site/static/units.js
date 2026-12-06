@@ -1,7 +1,7 @@
 // Unit math shared by the shopping list. House units: g, tsp, TBLS, cup, oz (weight), fl oz, lb.
 (function (global) {
   const VOL = { tsp: 1, TBLS: 3, 'fl oz': 6, cup: 48, pint: 96, quart: 192, gallon: 768 };
-  const WT = { g: 1, oz: 28.3495, lb: 453.592 };
+  const WT = { g: 1, kg: 1000, oz: 28.3495, lb: 453.592 };
   const EPS = 0.02;
 
   function family(unit) {
@@ -77,32 +77,55 @@
     return `${frac(n)} ${u}`;
   }
 
-  // entries: [{item, qty, unit, section, from}] -> merged rows
-  function merge(entries) {
+  // One row per item, in the unit you buy it in (rule: CLAUDE.md "Shopping list: one row per item").
+  // entries: [{item, qty, unit, section, from}]; units: {lowercase item: {buy, g: {unit: grams per unit}}} from recipes.json.
+  // Same kind of unit adds directly; other kinds convert through grams; what can't convert, and
+  // "to taste" / pinch / dash, follows after a plus.
+  const SMALL = ['to taste', 'pinch', 'dash'];
+  function kind(unit) { return SMALL.includes(unit) ? 'small' : family(unit).startsWith('count') ? 'count' : family(unit); }
+  function toBase(q, unit) { return unit in VOL ? q * VOL[unit] : unit in WT ? q * WT[unit] : q; }
+  function fmtPart(total, unit, units) {
+    const k = kind(unit);
+    if (k === 'volume') {
+      if (units.length === 1 && (units[0] === 'gallon' || units[0] === 'quart' || units[0] === 'pint')) { const n = total / VOL[units[0]]; return `${frac(n)} ${units[0]}${n > 1 + EPS ? 's' : ''}`; }
+      return fmtVolume(total, units.every(u => u === 'fl oz'));
+    }
+    if (k === 'weight') return fmtWeight(total, units.every(u => u === 'g'));
+    return fmtCount(total, unit);
+  }
+  function merge(entries, units) {
+    units = units || {};
     const rows = new Map();
     for (const e of entries) {
       if (e.shop === false) continue;
-      const fam = family(e.unit);
-      const key = e.item.trim().toLowerCase() + '|' + fam;
-      let r = rows.get(key);
-      if (!r) { r = { item: e.item.trim(), fam, unit: e.unit, section: e.section, total: 0, units: new Set(), from: [] }; rows.set(key, r); }
-      const q = Number(e.qty) || 0;
-      if (fam === 'volume') r.total += q * VOL[e.unit];
-      else if (fam === 'weight') r.total += q * WT[e.unit];
-      else r.total += q;
-      r.units.add(e.unit);
+      const name = e.item.trim(), k = name.toLowerCase(), u = e.unit, q = Number(e.qty) || 0;
+      const info = units[k] || { buy: u, g: {} };
+      let r = rows.get(k);
+      if (!r) { r = { item: name, buy: info.buy, bk: kind(info.buy), total: 0, approx: false, units: new Set(), left: new Map(), small: new Map(), section: e.section, from: [] }; rows.set(k, r); }
+      const ku = kind(u);
+      if (ku === 'small') r.small.set(u, (r.small.get(u) || 0) + q);
+      else if (u === r.buy || (ku === r.bk && (ku === 'volume' || ku === 'weight'))) { r.total += toBase(q, u); r.units.add(u); }
+      else if (info.g && info.g[u] && info.g[r.buy]) {
+        const n = q * info.g[u] / info.g[r.buy];   // in buy units
+        r.total += toBase(n, r.buy); r.units.add(r.buy); r.approx = true;
+      } else {
+        const lk = ku === 'count' ? u : ku;
+        const l = r.left.get(lk) || { total: 0, units: new Set(), unit: u };
+        l.total += toBase(q, u); l.units.add(u); r.left.set(lk, l);
+      }
       if (e.from && !r.from.includes(e.from)) r.from.push(e.from);
       if (!r.section || r.section === 'Other') r.section = e.section;
     }
     const out = [];
     for (const r of rows.values()) {
-      let text;
-      const us = [...r.units];
-      if (r.fam === 'volume' && us.length === 1 && (us[0] === 'gallon' || us[0] === 'quart' || us[0] === 'pint')) text = `${frac(r.total / VOL[us[0]])} ${us[0]}${r.total / VOL[us[0]] > 1 + EPS ? 's' : ''}`;
-      else if (r.fam === 'volume') text = fmtVolume(r.total, us.every(u => u === 'fl oz'));
-      else if (r.fam === 'weight') text = fmtWeight(r.total, [...r.units].every(u => u === 'g'));
-      else text = fmtCount(r.total, r.unit);
-      out.push({ item: r.item, section: r.section || 'Other', amount: text, from: r.from, key: r.item.toLowerCase() + '|' + r.fam });
+      const parts = [];
+      if (r.total > EPS || r.units.size) {
+        if (r.bk === 'count' && r.approx) parts.push('about ' + fmtCount(Math.ceil(r.total * 4 - 1e-6) / 4, r.buy));
+        else parts.push(fmtPart(r.total, r.buy, [...r.units]));
+      }
+      for (const l of r.left.values()) parts.push(fmtPart(l.total, l.unit, [...l.units]));
+      for (const u of SMALL) if (r.small.has(u)) parts.push(u === 'to taste' ? 'to taste' : fmtCount(r.small.get(u), u));
+      out.push({ item: r.item, section: r.section || 'Other', amount: parts.join(' + ') || '', from: r.from, key: r.item.toLowerCase() + '|' + (r.bk === 'count' ? 'count:' + r.buy : r.bk) });
     }
     return out;
   }

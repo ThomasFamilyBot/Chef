@@ -127,7 +127,7 @@ ingredients:
     item: Pico de Gallo
     group: 6 -> Tacos
     qty: 1
-    unit: cup
+    unit: container
     section: Cheese & Deli
     nutrition: exclude
   - measure: For serving
@@ -159,7 +159,7 @@ ingredients:
     section: Bakery & Bread
     nutrition: exclude
 nutrition:
-  computed: '2026-11-12'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 3003.2
@@ -173,20 +173,6 @@ nutrition:
     protein_g: 2.54
     fat_g: 1.39
     source: 'USDA SR Legacy: Peppers, hot chile, sun-dried'
-  - item: Achiote Paste (as Achiote paste)
-    amount: 2.5 oz (about 2 TBLS) (2.5 oz by weight)
-    oz: 2.5
-    calories: 141.8
-    protein_g: 0.0
-    fat_g: 0.0
-    source: estimate
-  - item: Chipotle Peppers in Adobo (as Chipotle peppers in adobo)
-    amount: 1-2 (1.5 each at 15 g each)
-    oz: 0.79
-    calories: 15.0
-    protein_g: 0.75
-    fat_g: 0.38
-    source: estimate
   - item: Yellow Onion (as Onion, yellow, raw)
     amount: 1/2 (0.5 each at 150 g each)
     oz: 2.65
@@ -194,34 +180,6 @@ nutrition:
     protein_g: 0.83
     fat_g: 0.07
     source: 'USDA SR Legacy: Onions, raw'
-  - item: Pineapple Juice (as Pineapple juice, canned, unsweetened)
-    amount: 1/3 cup (0.333 cup at 250 g/cup)
-    oz: 2.94
-    calories: 44.1
-    protein_g: 0.3
-    fat_g: 0.1
-    source: 'USDA SR Legacy: Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid'
-  - item: Orange Juice (as Juice, orange)
-    amount: 1/3 cup (0.333 cup at 248 g/cup)
-    oz: 2.91
-    calories: 37.2
-    protein_g: 0.58
-    fat_g: 0.17
-    source: 'USDA SR Legacy: Orange juice, raw (Includes foods for USDA''s Food Distribution Program)'
-  - item: Cider Vinegar (as Vinegar, cider)
-    amount: 3 TBLS (3 TBLS at 239 g/cup)
-    oz: 1.58
-    calories: 9.4
-    protein_g: 0.0
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Vinegar, cider'
-  - item: Olive Oil (as Olive oil)
-    amount: 3 TBLS (3 TBLS at 216 g/cup)
-    oz: 1.43
-    calories: 358.0
-    protein_g: 0.0
-    fat_g: 40.5
-    source: 'USDA SR Legacy: Oil, olive, salad or cooking'
   - item: Garlic (as Garlic, raw)
     amount: 6 cloves (6 clove at 3 g each)
     oz: 0.63
@@ -243,13 +201,6 @@ nutrition:
     protein_g: 0.27
     fat_g: 0.13
     source: 'USDA SR Legacy: Spices, oregano, dried'
-  - item: Brown Sugar (as Sugar, brown)
-    amount: 1 TBLS (1 TBLS at 220 g/cup)
-    oz: 0.49
-    calories: 52.3
-    protein_g: 0.02
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Sugars, brown'
   - item: Kosher Salt (as Salt)
     amount: 1 tsp (1 tsp at 280 g/cup)
     oz: 0.21
@@ -257,6 +208,55 @@ nutrition:
     protein_g: 0.0
     fat_g: 0.0
     source: 'USDA SR Legacy: Salt, table'
+  - item: Achiote Paste (as Achiote paste)
+    amount: 2.5 oz (about 2 TBLS) (2.5 oz by weight)
+    oz: 2.5
+    calories: 141.8
+    protein_g: 0.0
+    fat_g: 0.0
+    source: estimate
+  - item: Chipotle Peppers in Adobo (as Chipotle peppers in adobo)
+    amount: 1-2 (1.5 each at 15 g each)
+    oz: 0.79
+    calories: 15.0
+    protein_g: 0.75
+    fat_g: 0.38
+    source: estimate
+  - item: Pineapple Juice (as Pineapple juice, canned, unsweetened)
+    amount: 1/3 cup (0.333 cup at 250 g/cup)
+    oz: 2.94
+    calories: 44.1
+    protein_g: 0.3
+    fat_g: 0.1
+    source: 'USDA SR Legacy: Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid'
+  - item: Brown Sugar (as Sugar, brown)
+    amount: 1 TBLS (1 TBLS at 220 g/cup)
+    oz: 0.49
+    calories: 52.3
+    protein_g: 0.02
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Sugars, brown'
+  - item: Cider Vinegar (as Vinegar, cider)
+    amount: 3 TBLS (3 TBLS at 239 g/cup)
+    oz: 1.58
+    calories: 9.4
+    protein_g: 0.0
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Vinegar, cider'
+  - item: Olive Oil (as Olive oil)
+    amount: 3 TBLS (3 TBLS at 216 g/cup)
+    oz: 1.43
+    calories: 358.0
+    protein_g: 0.0
+    fat_g: 40.5
+    source: 'USDA SR Legacy: Oil, olive, salad or cooking'
+  - item: Orange Juice (as Juice, orange)
+    amount: 1/3 cup (0.333 cup at 248 g/cup)
+    oz: 2.91
+    calories: 37.2
+    protein_g: 0.58
+    fat_g: 0.17
+    source: 'USDA SR Legacy: Orange juice, raw (Includes foods for USDA''s Food Distribution Program)'
   - item: Chicken Thighs, boneless skinless (as Chicken Thigh (boneless, skinless))
     amount: 3 lb (3 lb by weight)
     oz: 48.0
@@ -276,17 +276,17 @@ nutrition:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.
   - Salt, pepper and 'to taste' lines counted as zero.
-  - 'Excluded as not eaten or non-food: Metal Skewers, Neutral Oil, Corn Tortillas, Pico de Gallo, Guacamole, Sour Cream,
-    Cotija, Lime.'
+  - 'Excluded as not eaten or non-food: Metal Skewers, Neutral Oil, Lime, Pico de Gallo, Guacamole, Sour Cream, Cotija, Corn
+    Tortillas.'
   excluded:
   - Metal Skewers
   - Neutral Oil
-  - Corn Tortillas
+  - Lime
   - Pico de Gallo
   - Guacamole
   - Sour Cream
   - Cotija
-  - Lime
+  - Corn Tortillas
 ---
 **Marinade**
 

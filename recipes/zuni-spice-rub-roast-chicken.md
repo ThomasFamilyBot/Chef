@@ -71,7 +71,7 @@ ingredients:
     prep: Torn
     group: 2 -> Rub
     qty: 2
-    unit: leaf
+    unit: each
   - measure: 1 TBLS
     item: Dark Brown Sugar
     group: 2 -> Rub
@@ -84,27 +84,13 @@ ingredients:
     qty: 1
     unit: each
 nutrition:
-  computed: '2026-11-02'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
-    calories: 2851.9
-    protein_g: 239.26
-    fat_g: 193.29
+    calories: 2851.8
+    protein_g: 239.25
+    fat_g: 193.28
   lines:
-  - item: Whole Chicken (as Chicken, whole, raw)
-    amount: 3-4 lb (4 lb by weight; edible yield 70%)
-    oz: 44.8
-    calories: 2730.6
-    protein_g: 236.23
-    fat_g: 191.25
-    source: 'USDA SR Legacy: Chicken, broilers or fryers, meat and skin, raw'
-  - item: Fresh Herbs (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
-    amount: 4 sprigs (recently put in 8 and was good) (8 sprig at 1 g each)
-    oz: 0.28
-    calories: 2.9
-    protein_g: 0.24
-    fat_g: 0.06
-    source: 'USDA SR Legacy: Parsley, fresh'
   - item: Kosher Salt (as Salt)
     amount: 1 TBLS (1 TBLS at 280 g/cup)
     oz: 0.62
@@ -119,13 +105,20 @@ nutrition:
     protein_g: 0.71
     fat_g: 0.22
     source: 'USDA SR Legacy: Spices, pepper, black'
-  - item: Dark Brown Sugar (as Sugar, brown)
-    amount: 1 TBLS (1 TBLS at 220 g/cup)
-    oz: 0.49
-    calories: 52.3
-    protein_g: 0.02
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Sugars, brown'
+  - item: Fresh Herbs (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
+    amount: 4 sprigs (recently put in 8 and was good) (8 sprig at 1 g each)
+    oz: 0.28
+    calories: 2.9
+    protein_g: 0.24
+    fat_g: 0.06
+    source: 'USDA SR Legacy: Parsley, fresh'
+  - item: Whole Chicken (as Chicken, whole, raw)
+    amount: 3-4 lb (4 lb by weight; edible yield 70%)
+    oz: 44.8
+    calories: 2730.6
+    protein_g: 236.23
+    fat_g: 191.25
+    source: 'USDA SR Legacy: Chicken, broilers or fryers, meat and skin, raw'
   - item: Ancho Chili Powder (as Chili powder)
     amount: 1 tsp (1 tsp at 2.7 g each)
     oz: 0.1
@@ -134,11 +127,11 @@ nutrition:
     fat_g: 0.39
     source: 'USDA SR Legacy: Spices, chili powder'
   - item: Paprika
-    amount: 1 tsp (1 tsp at 2.3 g each)
+    amount: 1 tsp (1 tsp at 108.8 g/cup)
     oz: 0.08
-    calories: 6.5
-    protein_g: 0.33
-    fat_g: 0.3
+    calories: 6.4
+    protein_g: 0.32
+    fat_g: 0.29
     source: 'USDA SR Legacy: Spices, paprika'
   - item: Dry Mustard Powder (as Mustard powder, dry)
     amount: 1 tsp (1 tsp at 2 g each)
@@ -162,12 +155,19 @@ nutrition:
     fat_g: 0.04
     source: 'USDA SR Legacy: Spices, allspice, ground'
   - item: Bay Leaves (as Bay leaf, dried)
-    amount: 2 (2 leaf at 0.6 g each)
+    amount: 2 (2 each at 0.6 g each)
     oz: 0.04
     calories: 3.8
     protein_g: 0.09
     fat_g: 0.1
     source: 'USDA SR Legacy: Spices, bay leaf'
+  - item: Dark Brown Sugar (as Sugar, brown)
+    amount: 1 TBLS (1 TBLS at 220 g/cup)
+    oz: 0.49
+    calories: 52.3
+    protein_g: 0.02
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Sugars, brown'
   - item: Lemon (as Lemon, raw)
     amount: 1 (1 each at 58 g each)
     oz: 2.05

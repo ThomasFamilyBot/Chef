@@ -361,7 +361,7 @@
       const byslug = Object.fromEntries(d.recipes.map(r => [r.slug, r]));
       for (const t of d.templates) if (s.t.includes(t.slug)) { names.push(t.name); t.items.forEach(i => entries.push({ ...i, section: i.section_resolved || i.section, from: t.name })); }
       for (const [slug, m] of Object.entries(s.r)) { const r = byslug[slug]; if (!r) continue; names.push(m > 1 ? `${r.title} ×${m}` : r.title); r.ingredients.forEach(i => entries.push({ ...i, qty: (Number(i.qty) || 0) * m, from: r.title })); }
-      const rows = Units.merge(entries);
+      const rows = Units.merge(entries, d.units);
       const order = d.sections;
       rows.sort((a, b) => (order.indexOf(a.section) - order.indexOf(b.section)) || a.item.localeCompare(b.item));
       const ck = st.checked, hide = document.getElementById('hide-checked').checked;

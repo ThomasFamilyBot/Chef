@@ -63,7 +63,7 @@ ingredients:
     item: Bay Leaves
     group: 5 -> Braise
     qty: 2
-    unit: leaf
+    unit: each
   - measure: 4 cups, plus more if needed
     item: Lamb or Chicken Stock, low sodium
     group: 5 -> Braise
@@ -142,7 +142,7 @@ ingredients:
     shop: false
     nutrition: exclude
 nutrition:
-  computed: '2026-11-02'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 7865.0
@@ -198,13 +198,13 @@ nutrition:
     protein_g: 0.0
     fat_g: 27.25
     source: 'USDA SR Legacy: Oil, vegetable, soybean, refined'
-  - item: Dry Red Wine (as Wine, red, table)
-    amount: 1 bottle (25 fl oz) (1 bottle at 746 g each)
-    oz: 26.31
-    calories: 634.2
-    protein_g: 0.53
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Alcoholic beverage, wine, table, red'
+  - item: Bay Leaves (as Bay leaf, dried)
+    amount: 2 (2 each at 0.6 g each)
+    oz: 0.04
+    calories: 3.8
+    protein_g: 0.09
+    fat_g: 0.1
+    source: 'USDA SR Legacy: Spices, bay leaf'
   - item: Lamb or Chicken Stock, low sodium (as Stock, chicken)
     amount: 4 cups, plus more if needed (4 cup at 240 g/cup)
     oz: 33.86
@@ -233,20 +233,13 @@ nutrition:
     protein_g: 0.18
     fat_g: 0.05
     source: 'USDA SR Legacy: Parsley, fresh'
-  - item: Bay Leaves (as Bay leaf, dried)
-    amount: 2 (2 leaf at 0.6 g each)
-    oz: 0.04
-    calories: 3.8
-    protein_g: 0.09
-    fat_g: 0.1
-    source: 'USDA SR Legacy: Spices, bay leaf'
-  - item: Unsalted Butter (as Butter, unsalted)
-    amount: 2 oz (4 TBLS) (2 oz by weight)
-    oz: 2.0
-    calories: 406.5
-    protein_g: 0.48
-    fat_g: 45.99
-    source: 'USDA SR Legacy: Butter, without salt'
+  - item: Dry Red Wine (as Wine, red, table)
+    amount: 1 bottle (25 fl oz) (1 bottle at 746 g each)
+    oz: 26.31
+    calories: 634.2
+    protein_g: 0.53
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Alcoholic beverage, wine, table, red'
   - item: Red Wine Vinegar (as Vinegar, wine (red / champagne / sherry / rice))
     amount: 3 TBLS, divided (3 TBLS at 239 g/cup)
     oz: 1.58
@@ -254,20 +247,6 @@ nutrition:
     protein_g: 0.02
     fat_g: 0.0
     source: 'USDA SR Legacy: Vinegar, red wine'
-  - item: Mint (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
-    amount: 1 cup, loosely packed (1 bunch at 60 g each)
-    oz: 2.12
-    calories: 21.6
-    protein_g: 1.78
-    fat_g: 0.47
-    source: 'USDA SR Legacy: Parsley, fresh'
-  - item: Flat-Leaf Parsley (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
-    amount: 1 cup, loosely packed (1 bunch at 60 g each)
-    oz: 2.12
-    calories: 21.6
-    protein_g: 1.78
-    fat_g: 0.47
-    source: 'USDA SR Legacy: Parsley, fresh'
   - item: Shallot (as Shallot, raw)
     amount: 1 small (1 each at 40 g each)
     oz: 1.41
@@ -282,6 +261,27 @@ nutrition:
     protein_g: 0.0
     fat_g: 27.0
     source: 'USDA SR Legacy: Oil, olive, salad or cooking'
+  - item: Mint (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
+    amount: 1 cup, loosely packed (1 bunch at 60 g each)
+    oz: 2.12
+    calories: 21.6
+    protein_g: 1.78
+    fat_g: 0.47
+    source: 'USDA SR Legacy: Parsley, fresh'
+  - item: Flat-Leaf Parsley (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
+    amount: 1 cup, loosely packed (1 bunch at 60 g each)
+    oz: 2.12
+    calories: 21.6
+    protein_g: 1.78
+    fat_g: 0.47
+    source: 'USDA SR Legacy: Parsley, fresh'
+  - item: Unsalted Butter (as Butter, unsalted)
+    amount: 2 oz (4 TBLS) (2 oz by weight)
+    oz: 2.0
+    calories: 406.5
+    protein_g: 0.48
+    fat_g: 45.99
+    source: 'USDA SR Legacy: Butter, without salt'
   assumptions:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.

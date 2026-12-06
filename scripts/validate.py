@@ -164,6 +164,20 @@ def main(argv):
         for pr in load_pairings():
             if len(pr) != 3 or pr[0] not in slugs or pr[1] not in slugs:
                 print(f"ERROR pairings.yaml: bad pair {pr}"); bad += 1
+        # shopping list: one row per item; warn on any line that cannot be converted to its item's buy unit
+        from shop_units import gaps
+        for (item, unit, buy), where in sorted(gaps(load_all(sections), load_templates()).items()):
+            print(f"WARN  shopping list: {item}: '{unit}' cannot convert to '{buy}' ({', '.join(where)}); add a {unit} portion to its canonical row or an entry in data/buy_as.yaml")
+        from shop_units import item_units, family as ufam
+        from align_shop_units import count_in
+        uu = item_units(load_all(sections), load_templates())
+        for r in load_all(sections):
+            for ing in r.get("ingredients") or []:
+                info = uu.get(str(ing.get("item", "")).strip().lower())
+                if not info or ing.get("shop") is False or ing.get("unit") == info["buy"] or ufam(info["buy"]) != "count" or ufam(ing.get("unit")) == "small":
+                    continue
+                if count_in(ing.get("measure"), info["buy"]) is not None:
+                    print(f"WARN  {r['slug']}.md: {ing['item']}: the measure gives a count ({ing['measure']!r}) but qty/unit is {ing.get('qty')} {ing.get('unit')}; run scripts/align_shop_units.py --write")
         _, aerrs = load_answers(slugs)
         for e in aerrs:
             print(f"ERROR answers/{e}"); bad += 1

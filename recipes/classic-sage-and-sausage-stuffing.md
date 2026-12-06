@@ -38,8 +38,9 @@ ingredients:
     item: Yellow Onion
     prep: Finely chopped
     group: 4 -> Vegetables
-    qty: 12
-    unit: oz
+    qty: 1
+    unit: each
+    nutrition: {oz: 12, note: weight from the measure}
   - measure: 2 cloves
     item: Garlic
     prep: Minced or grated
@@ -50,8 +51,9 @@ ingredients:
     item: Celery
     prep: Finely chopped
     group: 4 -> Vegetables
-    qty: 12
-    unit: oz
+    qty: 4
+    unit: stalk
+    nutrition: {oz: 12, note: weight from the measure}
   - measure: 1/4 cup
     item: Fresh Sage
     prep: Minced leaves (or 2 tsp dried sage)
@@ -88,7 +90,7 @@ ingredients:
     qty: 3
     unit: each
 nutrition:
-  computed: '2026-11-21'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 6259.9
@@ -117,19 +119,13 @@ nutrition:
     fat_g: 168.74
     source: 'USDA SR Legacy: Pork sausage, link/patty, unprepared'
   - item: Yellow Onion (as Onion, yellow, raw)
-    amount: 1 large (12 oz) (12 oz by weight)
+    amount: 1 large (12 oz) (override 12 oz)
     oz: 12.0
     calories: 136.1
     protein_g: 3.74
     fat_g: 0.34
     source: 'USDA SR Legacy: Onions, raw'
-  - item: Celery (as Celery, raw)
-    amount: 4 large stalks (12 oz) (12 oz by weight)
-    oz: 12.0
-    calories: 47.6
-    protein_g: 2.35
-    fat_g: 0.58
-    source: 'USDA SR Legacy: Celery, raw'
+    note: weight from the measure
   - item: Garlic (as Garlic, raw)
     amount: 2 cloves (2 clove at 3 g each)
     oz: 0.21
@@ -137,6 +133,14 @@ nutrition:
     protein_g: 0.38
     fat_g: 0.03
     source: 'USDA SR Legacy: Garlic, raw'
+  - item: Celery (as Celery, raw)
+    amount: 4 large stalks (12 oz) (override 12 oz)
+    oz: 12.0
+    calories: 47.6
+    protein_g: 2.35
+    fat_g: 0.58
+    source: 'USDA SR Legacy: Celery, raw'
+    note: weight from the measure
   - item: Fresh Sage (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
     amount: 1/4 cup (0.25 cup at 30 g/cup)
     oz: 0.26
@@ -165,13 +169,6 @@ nutrition:
     protein_g: 6.13
     fat_g: 2.03
     source: 'USDA SR Legacy: Soup, chicken broth, ready-to-serve'
-  - item: Eggs (as Eggs, whole, raw)
-    amount: 3 large (3 each at 50 g each)
-    oz: 5.29
-    calories: 214.5
-    protein_g: 18.84
-    fat_g: 14.26
-    source: 'USDA SR Legacy: Egg, whole, raw, fresh'
   - item: Flat-Leaf Parsley (as Herbs, fresh (parsley, cilantro, basil, mint, thyme, rosemary, sage))
     amount: 1/4 cup (0.25 cup at 30 g/cup)
     oz: 0.26
@@ -179,6 +176,13 @@ nutrition:
     protein_g: 0.22
     fat_g: 0.06
     source: 'USDA SR Legacy: Parsley, fresh'
+  - item: Eggs (as Eggs, whole, raw)
+    amount: 3 large (3 each at 50 g each)
+    oz: 5.29
+    calories: 214.5
+    protein_g: 18.84
+    fat_g: 14.26
+    source: 'USDA SR Legacy: Egg, whole, raw, fresh'
   assumptions:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.

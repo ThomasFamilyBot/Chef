@@ -41,9 +41,9 @@ ingredients:
     item: Yellow Onion
     prep: 1/2-inch dice
     group: 3 -> Aromatics
-    qty: 14
-    unit: oz
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+    qty: 1
+    unit: each
+    nutrition: {oz: 14, fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 5 cloves
     item: Garlic
     prep: Smashed
@@ -62,9 +62,9 @@ ingredients:
     item: Carrots
     prep: 1/2-inch dice
     group: 3 -> Aromatics
-    qty: 1
-    unit: lb
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+    qty: 2
+    unit: each
+    nutrition: {oz: 16, fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 2 TBLS
     item: Tomato Paste
     group: 4 -> Tomato paste
@@ -116,20 +116,13 @@ ingredients:
     qty: 0.5
     unit: tsp
 nutrition:
-  computed: '2026-11-21'
+  computed: '2026-12-06'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 4569.7
     protein_g: 254.47
     fat_g: 265.57
   lines:
-  - item: Beef Short Ribs, bone-in (as Beef short ribs, bone-in, raw)
-    amount: 5 lb (5 lb by weight; edible yield 60%)
-    oz: 48.0
-    calories: 3197.8
-    protein_g: 237.84
-    fat_g: 249.41
-    source: 'USDA SR Legacy: Beef, chuck, short ribs, boneless, separable lean and fat, trimmed to 0" fat, all grades, raw'
   - item: Kosher Salt (as Salt)
     amount: 'To taste (to taste: counted as 0)'
     oz: 0.0
@@ -144,6 +137,13 @@ nutrition:
     protein_g: 0.0
     fat_g: 0.0
     source: 'USDA SR Legacy: Spices, pepper, black'
+  - item: Beef Short Ribs, bone-in (as Beef short ribs, bone-in, raw)
+    amount: 5 lb (5 lb by weight; edible yield 60%)
+    oz: 48.0
+    calories: 3197.8
+    protein_g: 237.84
+    fat_g: 249.41
+    source: 'USDA SR Legacy: Beef, chuck, short ribs, boneless, separable lean and fat, trimmed to 0" fat, all grades, raw'
   - item: Neutral Oil (as Vegetable / neutral oil)
     amount: 1 TBLS (1 TBLS at 218 g/cup)
     oz: 0.48
@@ -151,24 +151,8 @@ nutrition:
     protein_g: 0.0
     fat_g: 13.62
     source: 'USDA SR Legacy: Oil, vegetable, soybean, refined'
-  - item: Celery (as Celery, raw)
-    amount: 2 stalks (7 oz) (2 stalk at 40 g each; 20% consumed)
-    oz: 0.56
-    calories: 2.2
-    protein_g: 0.11
-    fat_g: 0.03
-    source: 'USDA SR Legacy: Celery, raw'
-    note: strained out of the sauce; only what cooks into the liquid is counted
-  - item: Carrots (as Carrots, raw)
-    amount: 2 large (1 lb) (1 lb by weight; 20% consumed)
-    oz: 3.2
-    calories: 37.2
-    protein_g: 0.84
-    fat_g: 0.22
-    source: 'USDA SR Legacy: Carrots, raw'
-    note: strained out of the sauce; only what cooks into the liquid is counted
   - item: Yellow Onion (as Onion, yellow, raw)
-    amount: 1 large (14 oz) (14 oz by weight; 20% consumed)
+    amount: 1 large (14 oz) (override 14 oz; 20% consumed)
     oz: 2.8
     calories: 31.8
     protein_g: 0.87
@@ -182,6 +166,22 @@ nutrition:
     protein_g: 0.19
     fat_g: 0.02
     source: 'USDA SR Legacy: Garlic, raw'
+    note: strained out of the sauce; only what cooks into the liquid is counted
+  - item: Celery (as Celery, raw)
+    amount: 2 stalks (7 oz) (2 stalk at 40 g each; 20% consumed)
+    oz: 0.56
+    calories: 2.2
+    protein_g: 0.11
+    fat_g: 0.03
+    source: 'USDA SR Legacy: Celery, raw'
+    note: strained out of the sauce; only what cooks into the liquid is counted
+  - item: Carrots (as Carrots, raw)
+    amount: 2 large (1 lb) (override 16 oz; 20% consumed)
+    oz: 3.2
+    calories: 37.2
+    protein_g: 0.84
+    fat_g: 0.22
+    source: 'USDA SR Legacy: Carrots, raw'
     note: strained out of the sauce; only what cooks into the liquid is counted
   - item: Tomato Paste (as Tomato paste)
     amount: 2 TBLS (2 TBLS at 264 g/cup)
@@ -231,10 +231,10 @@ nutrition:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.
   - Salt, pepper and 'to taste' lines counted as zero.
-  - 'Excluded as not eaten or non-food: Fresh Thyme, Bay Leaves.'
+  - 'Excluded as not eaten or non-food: Bay Leaves, Fresh Thyme.'
   excluded:
-  - Fresh Thyme
   - Bay Leaves
+  - Fresh Thyme
 ---
 **Sear the ribs**
 

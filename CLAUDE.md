@@ -67,6 +67,18 @@ Inside a bowl, ingredients kept in the same place in the kitchen are listed toge
 
 Why: asked for on 2026-12-05, so the cook stands in one place per spot while gathering a bowl. The whole library was re-sorted that day.
 
+## Shopping list: one row per item, whatever the units
+
+Every ingredient with the same `item` name is one row on the shopping list, with one amount, in the unit you buy it in. Rule set 2026-12-06 (the list showed Kosher Salt on several rows: tsp, grams, "to taste").
+
+- **The unit you buy it in** is the item's most-used kind of unit across the library (volume, weight, or a count like cloves or bunches), unless `data/buy_as.yaml` names one (butter by the stick, Parmesan by the ounce, herbs by the bunch).
+- **Amounts convert before they add up:** volume with volume and weight with weight always; across kinds (cups of onion into onions, sprigs into bunches) with the gram weights in the `portions` column of `data/canonical_ingredients.csv`. `scripts/shop_units.py` works this out at build time; the list page (`Units.merge` in `site/static/units.js`) applies it.
+- **"To taste", pinches and dashes always show,** after a plus ("3 TBLS + to taste + 2 pinches"). The household chose this.
+- **A part that cannot be converted yet** also shows after a plus. That is a gap to fix: `validate.py` warns, naming the item and unit, and the fix is a portion weight (with its source) in the canonical table, or an entry in `data/buy_as.yaml`. Shopping-template lines ("1 bottle" of a staple) may stay after a plus and are not warned about.
+- **Keep names identical** for the same thing you buy (see "Canonical item names" in the recipe-intake skill). Different products keep different names (Fresh Thyme and Dried Thyme, a 15 oz and a 28 oz can).
+- Only `qty`/`unit` feed the list; the `measure` the cook reads never has to change for this.
+- **When the measure already says how many to buy** ("1 large (14 oz)" onion, "4 stalks (12 oz)" celery), `qty`/`unit` say it too (1 each, 4 stalk), so the list shows 1 onion rather than an average-weight guess. The stated weight moves to `nutrition: {oz: ...}` so calories don't change. `scripts/align_shop_units.py --write` does this; `validate.py` warns when a line needs it.
+
 ## Recipe pages: tap to strike through
 
 Tapping an ingredient row on a recipe page puts a line through it; tapping again removes it. It is a place-keeper, not a checklist: no checkboxes. Lines are kept on that phone for 12 hours after the last tap (a "Clear lines" link shows while any are struck) and never print. Tapping an item's name when it has a photo or notes card opens the card instead. Code: `strikeRows` in `site/static/app.js`. Added 2026-12-05.
