@@ -132,24 +132,20 @@
     - day: Before Tuesday (shop)
       steps:
         - "Tap \"Add to shopping list\" below. Also buy 1 cup extra Half and Half for Friday's reheat, and 1 pear for the salad instead of the berries (December). Neither change is on the list."
-        - "Also buy 3 foil pans with lids (half-size, one deep enough for the ribs and their sauce) a stack of microwave-safe paper bowls or plates for warm-ups at school, and 2 quart containers with lids for the ice cream (a disposable one for school, one for your goddaughter)."
+        - "Also buy 3 foil pans with lids (half-size, one deep enough for the ribs and their sauce) a stack of microwave-safe paper bowls or plates for warm-ups at school."
         - "Gluten-free label checks in the store: chicken stock, white miso (rice miso, not barley/mugi), tamari, tomato paste."
         - "Buy the mushrooms Tuesday or Wednesday and keep them in a paper bag in the fridge until Thursday."
     - day: Tuesday, Dec 8 (short ribs, about 5 hours, mostly hands-off)
       steps:
         - "Make the short ribs start to finish: sear, braise 2 to 3 hours at 300°F, strain and reduce the sauce. Make the port syrup on the stove while they braise."
         - "Cool, then put the ribs and their sauce straight into a foil pan, lid on, and refrigerate. The recipe says they keep 5 days, so Friday is day 3."
-    - day: Wednesday, Dec 9
+    - day: Thursday, Dec 10 (bourguignon and purée, about 2 hours)
       steps:
-        - "Put the KitchenAid freeze bowl in the freezer. It needs 24 hours before Thursday's churn."
-    - day: Thursday, Dec 10 (bourguignon, purée and ice cream, about 2 1/2 hours)
-      steps:
-        - "Start the mushroom bourguignon (about 1 3/4 hours). Make it all the way through the cornstarch slurry, but hold back the parsley."
+        - "Start the mushroom bourguignon (about 1 3/4 hours). Make it all the way through the cornstarch slurry, but hold back the parsley. It can also be made any day from Monday, Dec 7: it keeps up to 4 days in the fridge."
         - "While its sauce reduces (the 25-minute stretch), peel and cut the potatoes for the purée."
         - "After you strain the bourguignon sauce, wash the fine-mesh strainer (the purée needs it), then put the potatoes on to cook while the pearl onions braise."
         - "Finish the purée as written, including the reserved third of the half and half. Spread it in a foil pan, press plastic wrap onto the surface, put the foil lid on and refrigerate."
         - "Cool the bourguignon, then move it into a foil pan, lid on, and refrigerate. Wash and dry the greens."
-        - "Ice cream (about 25 minutes of work, any time Thursday): make the base and chill it at least 1 hour, freeze the cookie crumbs and chunks, churn, fold, swirl, and freeze overnight. Thursday gives the crunchiest cookies on Friday. It fills two quart containers: the disposable one goes to school (nothing comes home to wash), the other to your goddaughter. If regular Oreos are in the house, keep them well away (see the recipe's Notes)."
     - day: Friday, Dec 11 (oven reheat in the foil pans, 8:45 to 10:30)
       note: "No pots to wash: everything reheats in the foil pans it travels in. Oven 325°F, lids on. Aim for 165°F in the center of each. Times from the fridge are estimates, so go by the thermometer."
       steps:
@@ -174,4 +170,5 @@
     - slug: balsamic-vinaigrette-salad
       note: 1 pear instead of berries; dressed at school
     - slug: annika-cookies-n-creme-teachers-lunch
-      note: "Thursday; gluten-free Oreos, full batch (two quarts: one for school, one for your goddaughter)"
+      note: "Made Dec 7 and in the freezer; one quart for school, one for your goddaughter"
+      shop: false
