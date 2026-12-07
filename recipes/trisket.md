@@ -105,7 +105,7 @@ nutrition:
 - Smoke unwrapped: 3-3 1/2 hours, to 160-165°F internal with a dark mahogany bark.
 - Wrapped in foil: about 2 hours more, to 203-205°F and probe tender.
 - Optional unwrapped finish: 10 minutes, if the bark is soft.
-- Rest: 45 minutes (30 at a pinch), down to about 140-150°F.
+- Rest in its juices, foil opened up: 45 minutes (30 at a pinch), down to about 140-150°F. 15-20 minutes if it has been holding at 170°F.
 - About 6 1/2-7 hours from cold meat to slicing. Start 7 1/2 hours before you want to eat, so there is slack.
 
 **Trim**
@@ -136,13 +136,14 @@ nutrition:
 
 **Rest**
 
-- Tent the tri-tip loosely in foil (in the 2026 video it rests in the opened foil with its juices). Don't wrap it tight, or it keeps cooking.
-- Rest 45 minutes, until it is about 140-150°F inside. It can also be held longer in a dry cooler.
+- Rest it right in the foil it cooked in, sitting in its juices and tallow (as in the 2026 video). Open the foil up enough that steam escapes, not just a crack, and lay a loose tent of foil over the top. Left mostly closed, it keeps cooking and the bark goes soggy.
+- If you firmed the bark on the smoker, set the tri-tip back in the foil and pour the warm juices from the pan around it.
+- Rest 45 minutes (30 at a pinch), until it is about 140-150°F inside. If it was held wrapped at about 170°F for an hour or more, most of the rest has already happened: 15-20 minutes is enough.
 
 **Slice and serve**
 
 - Cut the tri-tip in two where the two grains meet, then slice each piece against its own grain. Matt likes a serrated knife.
-- Spoon the reserved tallow and juices over the slices on the board, and serve the rest on the side as a jus.
+- Dip the slices back into the juices in the foil, or spoon the juices and tallow over them on the board. Serve the rest on the side as a jus.
 
 **Notes**
 
