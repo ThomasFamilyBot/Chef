@@ -955,9 +955,9 @@
  },
  "trisket": {
   "doc": "1cDSeh7wf1nIcUK7YWZAA272ly4w8eTSNYNM5VTqBbDc",
-  "method": "create",
-  "pushed": "2026-12-06T18:09:33.365Z",
-  "sha": "c2dc9d1aa4453bf89654e58c5cd12bdf64311a5c75857def7794ae21f48b64cc"
+  "method": "update",
+  "pushed": "2026-12-07T01:22:34.521Z",
+  "sha": "05886c811e5301b6e3845333226a0120b75f836d572fe25bbee7b59e8b65f4d1"
  },
  "umami-gravy": {
   "doc": "1pazX7CoAdT1zjCIKytSOkeAGTENSj4MrirFRhQlAx8g",
