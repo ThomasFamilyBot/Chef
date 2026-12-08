@@ -36,7 +36,7 @@ ingredients:
     section: Beverages, Beer & Wine
   - measure: 2 fl oz
     item: Pomegranate Juice
-    prep: Fresh-pressed from our homegrown pomegranates preferred (POM if not)
+    prep: Fresh-pressed from homegrown pomegranates preferred (POM if not)
     group: 2 -> Shake
     qty: 2
     unit: fl oz
@@ -132,7 +132,7 @@ nutrition:
 **Notes**
 
 - Shared by Geoff, a gentleman and aspiring cosmonaut.
-- House preference: juice our own homegrown pomegranates for this. Bottled POM (the author's pick) is the fallback. Nutrition is figured from the POM label; fresh juice is close.
+- House preference: fresh-pressed juice from homegrown pomegranates (anyone's home garden). Bottled POM (the author's pick) is the fallback. Nutrition is figured from the POM label; fresh juice is close.
 - Roll the lemons on the counter before juicing to get more juice.
 - Fizzy version: top each glass with club soda or seltzer after straining. The author advises against tonic, which changes the flavor (one commenter liked a splash anyway).
 - Simple syrup: heat equal parts sugar and water until the sugar dissolves, then cool. Keeps 2 weeks in the fridge.
