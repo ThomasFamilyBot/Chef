@@ -167,11 +167,8 @@ footer { text-align:center; padding:20px; }
 .sync { margin:4px 0 10px; min-height:1.2em; display:flex; align-items:center; gap:6px; }
 .sync .light { width:11px; height:11px; border-radius:50%; display:inline-block; flex:0 0 auto; box-shadow: 0 0 0 2px var(--card); }
 .sync.green .light { background:#2e9e5b; } .sync.yellow .light { background:#e6b422; } .sync.red .light { background:#d1352b; }
-details.pick > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; }
-details.pick > summary::-webkit-details-marker { display:none; }
-details.pick > summary::before { content:'▸'; color:var(--muted); transition: transform .15s; }
-details.pick[open] > summary::before { transform: rotate(90deg); }
-details.pick > summary h3 { margin:.9em 0 .3em; }
+details.pick > summary { margin:.9em 0 .3em; }
+details.pick > summary h3 { margin:0; }
 
 /* item details card: tap an item with a small picture or "i" marker on the list or a recipe page */
 button.item-link { font:inherit; color:inherit; background:none; border:0; padding:0; margin:0; text-align:left; cursor:pointer; text-decoration:underline dotted var(--accent); text-underline-offset:3px; }
@@ -207,7 +204,7 @@ dialog.item-card::backdrop { background:rgba(15,13,12,.55); }
 .menu .schedule h3 { margin:.9em 0 .1em; font-size:1em; }
 .menu .schedule p { margin:.1em 0 .2em; }
 
-/* collapsible menus: crossed drumsticks = expand, one drumstick = collapse */
+/* expand/collapse everywhere: crossed drumsticks = expand, one drumstick = collapse */
 .menu-fold > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px; }
 .menu-fold > summary::-webkit-details-marker { display:none; }
 .menu-fold > summary:focus-visible { outline:2px solid var(--accent); outline-offset:4px; border-radius:8px; }
@@ -216,7 +213,12 @@ dialog.item-card::backdrop { background:rgba(15,13,12,.55); }
 .legs { width:40px; height:40px; flex:0 0 auto; transition: transform .15s ease; }
 .legs g { transform-origin:16px 16px; transition: transform .25s ease, opacity .25s ease; }
 .legs .leg-v { transform: rotate(-90deg); }
-.menu-fold[open] .legs .leg-v { transform: rotate(0deg); opacity:0; }
-.menu-fold > summary:hover .legs { transform: scale(1.08); }
+details[open] > summary .legs .leg-v { transform: rotate(0deg); opacity:0; }
+.menu-fold > summary:hover .legs, summary.fold:hover .legs { transform: scale(1.08); }
+/* text-size toggles (Shop pickers, Past dinners, Line items): the same crossed/one drumstick, sized like the old ▸ */
+summary.fold { list-style:none; cursor:pointer; display:flex; align-items:center; gap:8px; }
+summary.fold::-webkit-details-marker { display:none; }
+summary.fold:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:6px; }
+.legs.legs-sm { width:1.25em; height:1.25em; }
 .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 @media (prefers-reduced-motion: reduce) { .legs g { transition:none; } }

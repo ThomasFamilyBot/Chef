@@ -57,7 +57,7 @@
     <tbody><tr><td>{{ n.totals.calories|round|int }}</td><td>{{ '%.1f'|format(n.totals.protein_g) }} g</td><td>{{ '%.1f'|format(n.totals.fat_g) }} g</td></tr></tbody>
   </table>
   <p class="muted small">Whole recipe as listed. Basis: {{ n.basis }}. Computed {{ n.computed }}.</p>
-  <details class="no-print"><summary>Line items & assumptions</summary>
+  <details class="no-print"><summary class="fold"><svg class="legs legs-sm" viewBox="0 0 32 32" aria-hidden="true"><g class="leg-v"><use href="#drumstick-sm"/></g><g class="leg-h"><use href="#drumstick-sm"/></g></svg>Line items & assumptions</summary>
   <div class="scroll"><table class="nut-lines small">
     <thead><tr><th>Ingredient</th><th>Amount</th><th>oz</th><th>Cal</th><th>Protein</th><th>Fat</th><th>Source</th></tr></thead>
     <tbody>{% for l in n.lines %}
