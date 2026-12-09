@@ -275,6 +275,7 @@ nutrition:
 
 **Notes**
 
+- Port syrup: at 185°F it took about 2 hours to reduce at home (December 2026). Use about 195°F (steady small bubbles, never a rolling boil), and a wide pan if you have one. The reading climbs toward the end as the sugar concentrates; that is normal, but turn the heat down for the last 10 to 15 minutes.
 - Getting it into the oven (searing, aromatics, wine and stock, back into the pot) took about 1 hour 15 minutes at home in December 2026, longer than the source's times suggest. Plan the start time from that.
 - Make ahead: the ribs keep in their finished sauce, in an airtight container in the fridge, for up to 5 days. Reheat gently.
 - Flanken-cut ribs also work if each slab is about 2 inches thick; cut between the bones into portions.
