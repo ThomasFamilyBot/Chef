@@ -1,19 +1,19 @@
 ---
-question: "One bone-in center-cut pork chop (0.8 lb) for dinner tonight, cooked indoors: I have the Very Basic Brine, Four Seasons and habanero syrup. Sous vide is an option."
+question: "One bone-in center-cut pork chop (0.8 lb) for dinner tonight, cooked indoors: I have the Basic Brine, Four Seasons and habanero syrup. Sous vide is an option."
 asked: 2026-12-09
-summary: Brine it 2 1/2 hours, sous vide at 140°F, then sear hard in cast iron with a salt-free spice crust and brush on habanero syrup off the heat.
+summary: Brine it about 2 1/2–4 hours, sous vide at 140°F, then sear hard in cast iron with a salt-free spice crust and brush on habanero syrup off the heat.
 picks:
   - title: Brined, sous vide, spice-crusted pork chop with habanero syrup
     time: 15 min active, about 4 1/2 hr total (mostly hands-off)
-    why: The short brine seasons the chop and the brine's apple and garlic come through. Sous vide at 140°F makes it juicy from edge to edge, and a fast sear in smoking cast iron gives it a crust indoors. The habanero syrup goes on last, so it glazes instead of burning.
+    why: The short brine seasons the chop with the brine's lemon, thyme, garlic and a little chile. Sous vide at 140°F makes it juicy from edge to edge, and a fast sear in smoking cast iron gives it a crust indoors. The habanero syrup goes on last, so it glazes instead of burning.
 ---
 ## Timeline (for a 7:00 dinner)
 
 | Time | Step |
 |---|---|
-| **2:30** | Put the chop in a zip bag with enough cold [Very Basic Brine](r/very-basic-brine.html) to cover it. Keep it in the fridge. |
+| **2:30** | Put the chop in a zip bag with enough cold [Basic Brine](r/basic-brine.html) to cover it. Keep it in the fridge. |
 | **4:45** | Fill the water bath and set the circulator to **140°F**. |
-| **5:00** | Take the chop out of the brine and pat it dry (no need to rinse). Add **no salt**, because the brine already seasoned it. Black pepper is optional, and so is a smashed garlic clove or a thyme sprig. Wrap the bone tip in a paper towel so it doesn't poke through the bag, then seal the bag. |
+| **5:00** | Take the chop out of the brine and pat it dry (no need to rinse). Add **no salt**, because the brine already seasoned it. Black pepper is optional, and so is a thyme sprig, which matches the brine. Wrap the bone tip in a paper towel so it doesn't poke through the bag, then seal the bag. |
 | **5:15** | Put the bag in the bath once it's at 140°F. It's ready from about 6:15 and holds well until about 9:00. |
 | **6:30** | Mix the rub (below). Set out the [habanero syrup](r/habanero-syrup.html) so it warms a little. Turn the hood fan on. |
 | **6:40** | Take the chop out of the bag and pat it **very** dry. Rub it on all sides. |
@@ -32,7 +32,7 @@ picks:
 
 ## Things that matter
 
-- **Brine 2–3 hours, no longer.** Grilled chops can brine overnight, but a long brine before sous vide makes the pork taste diluted and gives it a ham-like texture. If the brine was made with Morton salt rather than Diamond Crystal, it's about twice as salty: brine 1 1/2–2 hours.
+- **Brine 2 1/2–4 hours, no longer.** The Basic Brine is mild (1/4 cup salt in 8 cups of water), so anywhere in that range works. Grilled chops can brine overnight, but a long brine before sous vide makes the pork taste diluted and gives it a ham-like texture. If the brine was made with Morton salt rather than Diamond Crystal, it's almost twice as salty: keep it to 2–3 hours. (The [Very Basic Brine](r/very-basic-brine.html) is stronger: 2–3 hours, or 1 1/2–2 with Morton.)
 - **The brine must be cold** (under 40°F), and the chop stays in the fridge while it brines. Throw out the brine afterward.
 - **Doneness:** 140°F is juicy and pink with a meaty bite. 135°F is rosier and a bit softer. Hold 1–4 hours; past 4 hours the meat starts to turn mushy.
 - **Never put the syrup on in the pan.** It's mostly sugar and burns in seconds in a smoking skillet.
