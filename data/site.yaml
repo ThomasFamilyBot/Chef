@@ -27,6 +27,8 @@ equipment:
     detail: "2 quart freeze bowl (stand mixer attachment). One churn makes at most 2 quarts of finished ice cream; the bowl has to refreeze (KitchenAid says 24 hours) between churns."
   - name: Ice cream containers
     detail: "Quart size. Write packing steps for quart containers (a 1 1/2 quart batch goes into 2 of them), not pints or one big tub."
+  - name: Cuisipro Deluxe Food Mill
+    detail: "Stainless food mill, about 12 cups capacity, with hooks that sit it over a pot or bowl. Three discs: 2 mm (fine: strains seeds and skins from tomatoes, berries, smooth purees), 3 mm (medium: riced potatoes), 4 mm (coarse: applesauce, rustic sauces and soups). Mill soft, cooked food only; raw or hard food can jam it. Dishwasher-safe. Added 2026-12-08."
 
 # --- GitHub
 repo: ThomasFamilyBot/chef       # owner/repository
