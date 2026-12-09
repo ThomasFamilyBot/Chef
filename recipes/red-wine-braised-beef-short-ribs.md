@@ -275,6 +275,7 @@ nutrition:
 
 **Notes**
 
+- Getting it into the oven (searing, aromatics, wine and stock, back into the pot) took about 1 hour 15 minutes at home in December 2026, longer than the source's times suggest. Plan the start time from that.
 - Make ahead: the ribs keep in their finished sauce, in an airtight container in the fridge, for up to 5 days. Reheat gently.
 - Flanken-cut ribs also work if each slab is about 2 inches thick; cut between the bones into portions.
 - Celery: 7 oz turned out to be about 5 stalks, not the 2 the source implies (weighed at home, December 2026). Go by the weight if your stalks are big.
