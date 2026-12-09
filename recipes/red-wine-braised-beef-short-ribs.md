@@ -51,13 +51,13 @@ ingredients:
     qty: 5
     unit: clove
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
-  - measure: 2 stalks (7 oz)
+  - measure: 5 stalks (7 oz)
     item: Celery
     prep: 1/2-inch dice
     group: 3 -> Aromatics
-    qty: 2
+    qty: 5
     unit: stalk
-    nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
+    nutrition: {oz: 7, fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 2 large (1 lb)
     item: Carrots
     prep: 1/2-inch dice
@@ -116,12 +116,12 @@ ingredients:
     qty: 0.5
     unit: tsp
 nutrition:
-  computed: '2026-12-06'
+  computed: '2026-12-09'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
-    calories: 4569.7
-    protein_g: 254.47
-    fat_g: 265.57
+    calories: 4573.1
+    protein_g: 254.63
+    fat_g: 265.61
   lines:
   - item: Kosher Salt (as Salt)
     amount: 'To taste (to taste: counted as 0)'
@@ -168,11 +168,11 @@ nutrition:
     source: 'USDA SR Legacy: Garlic, raw'
     note: strained out of the sauce; only what cooks into the liquid is counted
   - item: Celery (as Celery, raw)
-    amount: 2 stalks (7 oz) (2 stalk at 40 g each; 20% consumed)
-    oz: 0.56
-    calories: 2.2
-    protein_g: 0.11
-    fat_g: 0.03
+    amount: 5 stalks (7 oz) (override 7 oz; 20% consumed)
+    oz: 1.4
+    calories: 5.6
+    protein_g: 0.27
+    fat_g: 0.07
     source: 'USDA SR Legacy: Celery, raw'
     note: strained out of the sauce; only what cooks into the liquid is counted
   - item: Carrots (as Carrots, raw)
@@ -277,6 +277,7 @@ nutrition:
 
 - Make ahead: the ribs keep in their finished sauce, in an airtight container in the fridge, for up to 5 days. Reheat gently.
 - Flanken-cut ribs also work if each slab is about 2 inches thick; cut between the bones into portions.
+- Celery: 7 oz turned out to be about 5 stalks, not the 2 the source implies (weighed at home, December 2026). Go by the weight if your stalks are big.
 - Serve with mashed potatoes, polenta or crusty bread. Off the bone and shredded into the sauce, it also dresses fresh tagliatelle or pappardelle.
 - Readers on the recipe page suggest making the port syrup a day ahead and adding it to taste, since the full amount can be sweet. It keeps in a jar in the fridge, and the reduction can be stopped and restarted without harm.
 - The 180-190°F target for the port is ours; the source says only "a very gentle simmer".
