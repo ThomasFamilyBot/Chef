@@ -40,9 +40,14 @@
   <a href="{{ base }}index.html">Recipes</a>
   <a href="{{ base }}shop.html">List <span id="nav-count" class="pill"></span></a>
   <a href="{{ base }}menus.html">Menus</a>
-  <a href="{{ base }}ask.html">Ask</a>
-  <a href="{{ base }}nutrition.html">Nutrition</a>
-  {% if site and site.submission_email %}<a href="{{ base }}contribute.html">Send a recipe</a>{% endif %}
+  <details class="nav-more" id="nav-more">
+    <summary class="fold"><svg class="legs legs-sm" viewBox="0 0 32 32" aria-hidden="true"><g class="leg-v"><use href="#drumstick-sm"/></g><g class="leg-h"><use href="#drumstick-sm"/></g></svg>Resources</summary>
+    <div class="nav-panel">
+      <a href="{{ base }}ask.html">Ask</a>
+      <a href="{{ base }}nutrition.html">Nutrition</a>
+      {% if site and site.submission_email %}<a href="{{ base }}contribute.html">Send a recipe</a>{% endif %}
+    </div>
+  </details>
   <button id="theme-toggle" class="no-print" title="Light / dark" aria-label="Toggle dark mode">☾</button>
 </nav>
 <main class="wrap">

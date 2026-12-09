@@ -17,6 +17,12 @@ a { color: var(--accent); }
 /* nav */
 .nav { display:flex; gap:18px; align-items:center; padding:10px 16px; background:var(--nav); position:sticky; top:0; z-index:5; white-space:nowrap; overflow-x:auto; }
 .nav a { text-decoration:none; color:var(--nav-ink); font-weight:500; white-space:nowrap; flex:0 0 auto; }
+/* nav "Resources": collapsed by default; the panel is fixed under the nav because the nav scrolls sideways (overflow would clip it) */
+.nav-more { flex:0 0 auto; }
+.nav-more > summary { color:var(--nav-ink); font-weight:500; gap:5px; }
+.nav-panel { position:fixed; top:var(--nav-h, 50px); left:var(--more-left, 16px); z-index:6; display:flex; flex-direction:column; min-width:170px; background:var(--nav); border-radius:0 0 10px 10px; box-shadow:0 6px 16px rgba(0,0,0,.3); padding:4px 0; }
+.nav-panel a { padding:10px 18px; }
+.nav-panel a:hover, .nav-panel a:focus-visible { background:rgba(255,255,255,.08); }
 #theme-toggle { margin-left:4px; padding:2px 8px; font-size:1em; line-height:1; background:transparent; border:1px solid rgba(255,255,255,.35); color:var(--nav-ink); border-radius:999px; cursor:pointer; }
 .nav .brand { font-family: Fraunces, Georgia, serif; font-weight:700; font-size:1.3em; color:var(--amber); margin-right:auto; display:inline-flex; align-items:center; gap:6px; }
 .brand-icon { width:24px; height:24px; filter: invert(1) hue-rotate(180deg) brightness(1.3); }

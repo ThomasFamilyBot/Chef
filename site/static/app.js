@@ -131,6 +131,17 @@
     b.addEventListener('click', () => { const dark = document.documentElement.getAttribute('data-theme') === 'dark'; if (dark) document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', 'dark'); try { localStorage.setItem('chef.theme', dark ? 'light' : 'dark'); } catch {} apply(); });
     apply();
   })();
+  (function () {   // nav "Resources" menu: line the panel up under its label; close on outside tap or Esc
+    const d = document.getElementById('nav-more'); if (!d) return;
+    const place = () => { const r = d.querySelector('summary').getBoundingClientRect(), p = d.querySelector('.nav-panel');
+      const w = p.offsetWidth || 170, left = Math.max(8, Math.min(r.left - 12, window.innerWidth - w - 8));
+      document.documentElement.style.setProperty('--more-left', left + 'px'); };
+    d.addEventListener('toggle', () => { if (d.open) place(); });
+    window.addEventListener('resize', () => { if (d.open) place(); });
+    document.querySelector('nav.nav').addEventListener('scroll', () => { d.open = false; });
+    document.addEventListener('click', e => { if (d.open && !d.contains(e.target)) d.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+  })();
   function setNavHeight() { const n = document.querySelector('nav.nav'); if (n) document.documentElement.style.setProperty('--nav-h', n.offsetHeight + 'px'); }
   window.addEventListener('load', setNavHeight); window.addEventListener('resize', setNavHeight); setNavHeight();
 
