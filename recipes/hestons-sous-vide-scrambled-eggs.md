@@ -10,7 +10,7 @@ times:
   cook: 15
   rest: null
   total: 30
-tags: [breakfast, eggs, sous vide]
+tags: [breakfast, eggs, sous-vide]
 drive_doc_id: 1jTQPNntKMoWTo6DObBHpP6RUF8MR404HI76y5TO7C6I
 ingredients:
   - measure: To taste

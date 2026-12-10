@@ -10,7 +10,7 @@ times:
   cook: null
   rest: 420
   total: 480
-tags: [dessert, ice cream, cake, no-bake, make-ahead, birthday]
+tags: [dessert, ice-cream, cake, no-bake, make-ahead, birthday]
 drive_doc_id: 15Q6YF-xWN8HpI7ZHCKIgcR8zjSC1ogK4JTliaNY9_04
 ingredients:
   - measure: 1 bottle (7.25 oz)
