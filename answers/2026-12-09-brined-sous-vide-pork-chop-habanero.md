@@ -6,6 +6,9 @@ picks:
   - title: Brined, sous vide, spice-crusted pork chop with habanero syrup
     time: 15 min active, about 4 1/2 hr total (mostly brining)
     why: The short brine seasons the chop with the brine's lemon, thyme, garlic and a little chile. Sous vide at 140°F makes it juicy from edge to edge, and a fast sear in smoking cast iron gives it a crust indoors. The habanero syrup goes on last, so it glazes instead of burning.
+library:
+  - slug: weeknight-pork-chop
+    why: This answer, saved as a recipe, with make-ahead freezing notes.
 ---
 ## Timeline (for a 7:00 dinner)
 
