@@ -45,6 +45,18 @@ code { background:var(--soft); padding:0 4px; border-radius:4px; font-size:.9em;
 .btn.small { font-size:.82em; padding:4px 10px; }
 .tag { display:inline-block; font-size:.75em; font-weight:600; padding:1px 9px; border-radius:999px; background:var(--soft); color:var(--ink); margin:2px 4px 2px 0; }
 .tags { margin: 4px 0 10px; }
+.tag-head { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 8px; align-items:center; }
+.tag-row:empty { display:none; }
+.tag-toggle { white-space:nowrap; align-self:start; }
+.tag-more { margin-top:4px; }
+/* phones: exactly two rows (proteins, courses); each scrolls sideways instead of wrapping */
+@media (max-width: 639px) {
+  .tag-row { display:flex; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch;
+             -webkit-mask-image:linear-gradient(to right, #000 88%, transparent); mask-image:linear-gradient(to right, #000 88%, transparent); }
+  .tag-row::-webkit-scrollbar { display:none; }
+  .tag-row .tag { flex:0 0 auto; }
+  .tag-toggle { align-self:center; }
+}
 .filters { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin:4px 0 8px; }
 .filters select { font:inherit; font-size:.95em; padding:4px 8px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
 .filters label.have { display:flex; gap:6px; align-items:center; flex:1 1 260px; }

@@ -154,11 +154,32 @@
       const tags = new Map();
       d.recipes.forEach(r => (r.tags || []).forEach(t => tags.set(t, (tags.get(t) || 0) + 1)));
       const box = document.getElementById('tags');
-      [...tags.entries()].sort((a, b) => b[1] - a[1]).slice(0, 24).forEach(([t, n]) => {
-        const s = document.createElement('button'); s.className = 'tag btn'; s.textContent = `${t} (${n})`;
-        s.onclick = () => { active = active === t ? null : t; box.querySelectorAll('.tag').forEach(x => x.classList.toggle('on', x.textContent.startsWith(active + ' ('))); apply(); };
-        box.appendChild(s);
-      });
+      // Row 1: animal proteins. Row 2: courses. Everything else sits behind "More tags".
+      const PROTEINS = ['chicken', 'pork', 'beef', 'lamb', 'turkey', 'seafood', 'eggs'];
+      const COURSES = ['main', 'side', 'dessert', 'breakfast', 'salad', 'appetizer', 'soup', 'sauce', 'drink', 'snack', 'bread'];
+      const byCount = (a, b) => b[1] - a[1];
+      const pick = names => names.filter(t => tags.has(t)).map(t => [t, tags.get(t)]).sort(byCount);
+      const shown = new Set([...PROTEINS, ...COURSES]);
+      const rest = [...tags.entries()].filter(([t]) => !shown.has(t)).sort(byCount).slice(0, 30);
+      const chip = ([t, n]) => {
+        const s = document.createElement('button'); s.className = 'tag btn'; s.dataset.tag = t; s.textContent = `${t} (${n})`;
+        s.onclick = () => { active = active === t ? null : t; box.querySelectorAll('.tag').forEach(x => x.classList.toggle('on', x.dataset.tag === active)); apply(); };
+        return s;
+      };
+      const row = (list, cls, label) => { const el = document.createElement('div'); el.className = cls; if (label) el.setAttribute('aria-label', label); list.forEach(x => el.appendChild(chip(x))); return el; };
+      const head = document.createElement('div'); head.className = 'tag-head';
+      const rows = document.createElement('div'); rows.className = 'tag-rows';
+      rows.appendChild(row(pick(PROTEINS), 'tag-row', 'Protein tags'));
+      rows.appendChild(row(pick(COURSES), 'tag-row', 'Course tags'));
+      head.appendChild(rows);
+      const more = row(rest, 'tag-more', 'More tags'); more.id = 'tag-more'; more.hidden = true;
+      if (rest.length) {
+        const tog = document.createElement('button'); tog.className = 'btn small tag-toggle'; tog.setAttribute('aria-controls', 'tag-more'); tog.setAttribute('aria-expanded', 'false');
+        const setTog = open => { more.hidden = !open; tog.setAttribute('aria-expanded', String(open)); tog.textContent = open ? 'Fewer ▴' : 'More ▾'; };
+        tog.onclick = () => setTog(more.hidden); setTog(false);
+        head.appendChild(tog);
+      }
+      box.appendChild(head); box.appendChild(more);
       apply();
     });
     const fTime = document.getElementById('f-time'), fCourse = document.getElementById('f-course'), fProt = document.getElementById('f-protein'), fHave = document.getElementById('f-have');
