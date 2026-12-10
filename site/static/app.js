@@ -133,14 +133,20 @@
   })();
   (function () {   // nav "Resources" menu: line the panel up under its label; close on outside tap or Esc
     const d = document.getElementById('nav-more'); if (!d) return;
-    const place = () => { const r = d.querySelector('summary').getBoundingClientRect(), p = d.querySelector('.nav-panel');
+    // The nav scrolls sideways, and iPhone Safari clips anything inside a scrolling box, even position:fixed.
+    // So the panel is moved out to <body> and shown/hidden by hand (without JS it stays inside <details> and still works).
+    const p = d.querySelector('.nav-panel'); p.id = 'nav-panel'; p.classList.add('no-print'); document.body.appendChild(p);
+    const sum = d.querySelector('summary'); sum.setAttribute('aria-controls', 'nav-panel');
+    const place = () => { const r = sum.getBoundingClientRect();
       const w = p.offsetWidth || 170, left = Math.max(8, Math.min(r.left - 12, window.innerWidth - w - 8));
       document.documentElement.style.setProperty('--more-left', left + 'px'); };
-    d.addEventListener('toggle', () => { if (d.open) place(); });
+    const sync = () => { p.hidden = !d.open; if (d.open) { setNavHeight(); place(); } };
+    sync();
+    d.addEventListener('toggle', sync);
     window.addEventListener('resize', () => { if (d.open) place(); });
     document.querySelector('nav.nav').addEventListener('scroll', () => { d.open = false; });
-    document.addEventListener('click', e => { if (d.open && !d.contains(e.target)) d.open = false; });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); } });
+    document.addEventListener('click', e => { if (d.open && !d.contains(e.target) && !p.contains(e.target)) d.open = false; });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && d.open) { d.open = false; sum.focus(); } });
   })();
   function setNavHeight() { const n = document.querySelector('nav.nav'); if (n) document.documentElement.style.setProperty('--nav-h', n.offsetHeight + 'px'); }
   window.addEventListener('load', setNavHeight); window.addEventListener('resize', setNavHeight); setNavHeight();
