@@ -81,7 +81,7 @@ Every ingredient with the same `item` name is one row on the shopping list, with
 
 ## When asked to add items to someone's shopping list ("add these to my list", often a photo of the whiteboard)
 
-- Lists live in the Google Sheet behind `lists_api` (`docs/SHARED_LISTS.md`), one per name in `lists:` of `data/site.yaml`. "My list" means the asker's own (Ahin → `Ahin`).
+- Lists live in the Google Sheet behind `lists_api` (`docs/SHARED_LISTS.md`), one per name in `lists:` of `data/site.yaml`. "My list" means the asker's own list.
 - Run `python3 scripts/list_add.py --list <Name> "Section:Item" ...`, with the library's spelling of the item (grep `recipes/`) and a section from `data/store_sections.yaml`. It keeps everything already on the list and prints the result to confirm.
 - The session's network allows `script.google.com` and `script.googleusercontent.com` (household allowed them 2026-12-10), so call the API from the shell. Do not use Chrome or the Sheets connector (it is refused on this sheet). If the shell is ever refused again, say so and only then fall back to the shopping page in Chrome.
 
