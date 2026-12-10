@@ -1,10 +1,10 @@
 ---
 question: "One bone-in center-cut pork chop (0.8 lb) for dinner tonight, cooked indoors: I have the Basic Brine, Four Seasons and habanero syrup. Sous vide is an option."
 asked: 2026-12-09
-summary: Brine it about 2 1/2–4 hours, sous vide at 140°F, then sear hard in cast iron with a salt-free spice crust and brush on habanero syrup off the heat.
+summary: Brine it about 2 1/2–4 hours, sous vide at 140°F for about an hour, then sear hard in cast iron with a salt-free spice crust and brush on habanero syrup off the heat.
 picks:
   - title: Brined, sous vide, spice-crusted pork chop with habanero syrup
-    time: 15 min active, about 4 1/2 hr total (mostly hands-off)
+    time: 15 min active, about 4 1/2 hr total (mostly brining)
     why: The short brine seasons the chop with the brine's lemon, thyme, garlic and a little chile. Sous vide at 140°F makes it juicy from edge to edge, and a fast sear in smoking cast iron gives it a crust indoors. The habanero syrup goes on last, so it glazes instead of burning.
 ---
 ## Timeline (for a 7:00 dinner)
@@ -12,14 +12,14 @@ picks:
 | Time | Step |
 |---|---|
 | **2:30** | Put the chop in a zip bag with enough cold [Basic Brine](r/basic-brine.html) to cover it. Keep it in the fridge. |
-| **4:45** | Fill the water bath and set the circulator to **140°F**. |
-| **5:00** | Take the chop out of the brine and pat it dry (no need to rinse). Add **no salt**, because the brine already seasoned it. Black pepper is optional, and so is a thyme sprig, which matches the brine. Wrap the bone tip in a paper towel so it doesn't poke through the bag, then seal the bag. |
-| **5:15** | Put the bag in the bath once it's at 140°F. It's ready from about 6:15 and holds well until about 9:00. |
-| **6:30** | Mix the rub (below). Set out the [habanero syrup](r/habanero-syrup.html) so it warms a little. Turn the hood fan on. |
-| **6:40** | Take the chop out of the bag and pat it **very** dry. Rub it on all sides. |
-| **6:42** | Heat a little neutral oil in cast iron on your hottest burner until it smokes. Sear the chop about 45–60 seconds a side until deep brown. Hold it fat-edge down with tongs for 30–60 seconds. If you like, add 1 TBLS butter for the last 30 seconds and spoon it over. |
-| **6:47** | Take the chop out of the pan and **then** brush on a thin coat of habanero syrup. Rest it 2–3 minutes on a rack. |
-| **~6:55** | Slice it off the bone and drizzle on a little more syrup. Bring extra syrup to the table. |
+| **5:30** | Fill the water bath and set the circulator to **140°F**. |
+| **5:45** | Take the chop out of the brine and pat it dry (no need to rinse). If it has already had 4 hours in the brine, take it out then instead and keep the bag in the fridge until 6:00. Add **no salt**, because the brine already seasoned it. Black pepper is optional, and so is a thyme sprig, which matches the brine. Wrap the bone tip in a paper towel so it doesn't poke through the bag, then seal the bag. |
+| **6:00** | Put the bag in the bath once it's at 140°F. A chop 1–1 1/4 inches thick needs about 50 minutes to come up to temperature. If it's thicker, give it until 7:00 and eat about 10 minutes later. |
+| **6:35** | Mix the rub (below). Set out the [habanero syrup](r/habanero-syrup.html) so it warms a little. Turn the hood fan on. |
+| **6:50** | Take the chop out of the bag and pat it **very** dry. Rub it on all sides. |
+| **6:52** | Heat a little neutral oil in cast iron on your hottest burner until it smokes. Sear the chop about 45–60 seconds a side until deep brown. Hold it fat-edge down with tongs for 30–60 seconds. If you like, add 1 TBLS butter for the last 30 seconds and spoon it over. |
+| **6:57** | Take the chop out of the pan and **then** brush on a thin coat of habanero syrup. Rest it 2–3 minutes on a rack. |
+| **7:00** | Slice it off the bone and drizzle on a little more syrup. Bring extra syrup to the table. |
 
 ## Rub (no salt, for one chop)
 
