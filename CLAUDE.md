@@ -79,6 +79,12 @@ Every ingredient with the same `item` name is one row on the shopping list, with
 - Only `qty`/`unit` feed the list; the `measure` the cook reads never has to change for this.
 - **When the measure already says how many to buy** ("1 large (14 oz)" onion, "4 stalks (12 oz)" celery), `qty`/`unit` say it too (1 each, 4 stalk), so the list shows 1 onion rather than an average-weight guess. The stated weight moves to `nutrition: {oz: ...}` so calories don't change. `scripts/align_shop_units.py --write` does this; `validate.py` warns when a line needs it.
 
+## When asked to add items to someone's shopping list ("add these to my list", often a photo of the whiteboard)
+
+- Lists live in the Google Sheet behind `lists_api` (`docs/SHARED_LISTS.md`), one per name in `lists:` of `data/site.yaml`. "My list" means the asker's own (Ahin → `Ahin`).
+- Run `python3 scripts/list_add.py --list <Name> "Section:Item" ...`, with the library's spelling of the item (grep `recipes/`) and a section from `data/store_sections.yaml`. It keeps everything already on the list and prints the result to confirm.
+- The session's network allows `script.google.com` and `script.googleusercontent.com` (household allowed them 2026-12-10), so call the API from the shell. Do not use Chrome or the Sheets connector (it is refused on this sheet). If the shell is ever refused again, say so and only then fall back to the shopping page in Chrome.
+
 ## Recipe pages: tap to strike through
 
 Tapping an ingredient row on a recipe page puts a line through it; tapping again removes it. It is a place-keeper, not a checklist: no checkboxes. Lines are kept on that phone for 12 hours after the last tap (a "Clear lines" link shows while any are struck) and never print. Tapping an item's name when it has a photo or notes card opens the card instead. Code: `strikeRows` in `site/static/app.js`. Added 2026-12-05.
