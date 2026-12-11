@@ -41,9 +41,9 @@ ingredients:
     unit: TBLS
     section: International
     nutrition: {fraction: 0.1, note: brine is discarded; ~10% absorbed}
-  - measure: 3 cloves
+  - measure: 6 cloves
     item: Garlic
-    prep: Smashed, for the brine; plus 3 minced for the aioli
+    prep: 'Divided: 3 smashed, 3 minced'
     group: 4 -> Brine aromatics (then 9 -> Aioli base)
     qty: 6
     unit: clove
@@ -141,13 +141,20 @@ ingredients:
     unit: each
     section: Bakery & Bread
 nutrition:
-  computed: '2026-11-07'
+  computed: '2026-12-11'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 9721.0
     protein_g: 522.22
     fat_g: 712.42
   lines:
+  - item: Kosher Salt (as Salt)
+    amount: To cover, then 5% of the cabbage weight (5 TBLS at 280 g/cup)
+    oz: 3.09
+    calories: 0.0
+    protein_g: 0.0
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Salt, table'
   - item: Green Cabbage (as Cabbage, green, raw)
     amount: 1 head (1 head at 908 g each; 15% consumed)
     oz: 4.8
@@ -156,13 +163,6 @@ nutrition:
     fat_g: 0.13
     source: 'USDA SR Legacy: Cabbage, raw'
     note: about 3 TBLS per sandwich; the rest of the head keeps
-  - item: Kosher Salt (as Salt)
-    amount: To cover, then 5% of the cabbage weight (5 TBLS at 280 g/cup)
-    oz: 3.09
-    calories: 0.0
-    protein_g: 0.0
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Salt, table'
   - item: Water
     amount: 6% of the cabbage weight, plus 2 quarts + 3/4 cup + 1 cup (12 cup at 237 g/cup)
     oz: 100.32
@@ -170,13 +170,6 @@ nutrition:
     protein_g: 0.0
     fat_g: 0.0
     source: 'USDA SR Legacy: Water, bottled, generic'
-  - item: Chicken Thighs, boneless skin-on (as Chicken thigh, boneless skin-on, raw)
-    amount: 5 lb (5 lb by weight)
-    oz: 80.0
-    calories: 3900.8
-    protein_g: 472.88
-    fat_g: 209.76
-    source: 'USDA SR Legacy: Chicken, broilers or fryers, breast, meat and skin, raw'
   - item: Palm Sugar (as Palm sugar)
     amount: 1 1/2 TBLS (1.5 TBLS at 220 g/cup; 10% consumed)
     oz: 0.07
@@ -186,28 +179,19 @@ nutrition:
     source: 'USDA SR Legacy: Sugars, brown'
     note: brine is discarded; ~10% absorbed
   - item: Garlic (as Garlic, raw)
-    amount: 3 cloves (6 clove at 3 g each)
+    amount: 6 cloves (6 clove at 3 g each)
     oz: 0.63
     calories: 26.8
     protein_g: 1.14
     fat_g: 0.09
     source: 'USDA SR Legacy: Garlic, raw'
-  - item: Cucumbers (as Cucumber, raw)
-    amount: 2 (2 each at 301 g each; 70% consumed)
-    oz: 14.86
-    calories: 63.2
-    protein_g: 2.74
-    fat_g: 0.46
-    source: 'USDA SR Legacy: Cucumber, with peel, raw'
-    note: 7 slices per sandwich
-  - item: White Wine Vinegar (as Vinegar, white wine)
-    amount: 1 1/2 cups (1.5 cup at 239 g/cup; 10% consumed)
-    oz: 1.26
-    calories: 6.8
-    protein_g: 0.01
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Vinegar, red wine'
-    note: pickling brine; ~10% absorbed
+  - item: Chicken Thighs, boneless skin-on (as Chicken thigh, boneless skin-on, raw)
+    amount: 5 lb (5 lb by weight)
+    oz: 80.0
+    calories: 3900.8
+    protein_g: 472.88
+    fat_g: 209.76
+    source: 'USDA SR Legacy: Chicken, broilers or fryers, breast, meat and skin, raw'
   - item: Granulated Sugar (as Sugar, granulated)
     amount: 3/4 cup (0.75 cup at 200 g/cup; 10% consumed)
     oz: 0.53
@@ -216,14 +200,22 @@ nutrition:
     fat_g: 0.0
     source: 'USDA SR Legacy: Sugars, granulated'
     note: pickling brine; ~10% absorbed
-  - item: Hot Sauce (as Hot sauce)
-    amount: 1 pint (1 pint at 226 g/cup; 50% consumed)
-    oz: 7.97
-    calories: 24.9
-    protein_g: 1.16
-    fat_g: 0.84
-    source: 'USDA SR Legacy: Sauce, ready-to-serve, pepper or hot'
-    note: a liberal coat per thigh; about half the batch is used
+  - item: White Wine Vinegar (as Vinegar, white wine)
+    amount: 1 1/2 cups (1.5 cup at 239 g/cup; 10% consumed)
+    oz: 1.26
+    calories: 6.8
+    protein_g: 0.01
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Vinegar, red wine'
+    note: pickling brine; ~10% absorbed
+  - item: Cucumbers (as Cucumber, raw)
+    amount: 2 (2 each at 301 g each; 70% consumed)
+    oz: 14.86
+    calories: 63.2
+    protein_g: 2.74
+    fat_g: 0.46
+    source: 'USDA SR Legacy: Cucumber, with peel, raw'
+    note: 7 slices per sandwich
   - item: Unsalted Butter (as Butter, unsalted)
     amount: 6 oz (6 oz by weight; 50% consumed)
     oz: 3.0
@@ -232,14 +224,14 @@ nutrition:
     fat_g: 68.98
     source: 'USDA SR Legacy: Butter, without salt'
     note: see Hot Sauce
-  - item: Egg Yolks (as Egg yolk, raw)
-    amount: 6 (6 each at 17 g each; 33% consumed)
-    oz: 1.19
-    calories: 108.4
-    protein_g: 5.34
-    fat_g: 8.93
-    source: 'USDA SR Legacy: Egg, yolk, raw, fresh'
-    note: aioli makes ~3 1/2 cups; 3 TBLS per sandwich is about a third
+  - item: Hot Sauce (as Hot sauce)
+    amount: 1 pint (1 pint at 226 g/cup; 50% consumed)
+    oz: 7.97
+    calories: 24.9
+    protein_g: 1.16
+    fat_g: 0.84
+    source: 'USDA SR Legacy: Sauce, ready-to-serve, pepper or hot'
+    note: a liberal coat per thigh; about half the batch is used
   - item: Lemon (as Lemon, raw)
     amount: 3 TBLS (override 0.5 oz)
     oz: 0.5
@@ -248,6 +240,14 @@ nutrition:
     fat_g: 0.04
     source: 'USDA SR Legacy: Lemons, raw, without peel'
     note: 3 TBLS juice
+  - item: Egg Yolks (as Egg yolk, raw)
+    amount: 6 (6 each at 17 g each; 33% consumed)
+    oz: 1.19
+    calories: 108.4
+    protein_g: 5.34
+    fat_g: 8.93
+    source: 'USDA SR Legacy: Egg, yolk, raw, fresh'
+    note: aioli makes ~3 1/2 cups; 3 TBLS per sandwich is about a third
   - item: Grapeseed Oil (as Vegetable / neutral oil)
     amount: 3 1/4 cups (3.25 cup at 218 g/cup; 33% consumed)
     oz: 8.25
@@ -263,14 +263,6 @@ nutrition:
     protein_g: 0.98
     fat_g: 0.89
     source: 'USDA SR Legacy: Spices, paprika'
-  - item: Cornstarch
-    amount: 1 cup (1 cup at 128 g/cup; 50% consumed)
-    oz: 2.26
-    calories: 243.8
-    protein_g: 0.17
-    fat_g: 0.03
-    source: 'USDA SR Legacy: Cornstarch'
-    note: dredge; about half sticks
   - item: Neutral Oil (as Vegetable / neutral oil)
     amount: For frying (about 2 quarts) (2 quart at 218 g/cup; 10% consumed)
     oz: 6.15
@@ -279,6 +271,14 @@ nutrition:
     fat_g: 174.4
     source: 'USDA SR Legacy: Oil, vegetable, soybean, refined'
     note: frying oil; ~10% absorbed
+  - item: Cornstarch
+    amount: 1 cup (1 cup at 128 g/cup; 50% consumed)
+    oz: 2.26
+    calories: 243.8
+    protein_g: 0.17
+    fat_g: 0.03
+    source: 'USDA SR Legacy: Cornstarch'
+    note: dredge; about half sticks
   - item: Brioche Buns (as Brioche / burger buns)
     amount: 6 (6 each at 60 g each)
     oz: 12.7
