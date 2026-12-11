@@ -7,10 +7,10 @@ reference:
 serves: 10 as a side
 servings: 10
 times:
-  prep: 25
-  cook: 12
+  prep: 40
+  cook: 5
   rest: null
-  total: 35
+  total: 45
 tags: [salad, side, vegetarian, gluten-free, holiday, make-ahead]
 drive_doc_id: 1aS1uKRfPNKjpSRYlsb6OCW0GduhRr0PjJFRsi2yoDkg
 ingredients:
