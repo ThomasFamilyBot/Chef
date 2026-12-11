@@ -97,6 +97,10 @@ table.ingredients tr.struck td.measure { color:var(--muted); }
 @media (min-width: 640px), print { table.ingredients td.measure { white-space:nowrap; } }
 @media (min-width: 640px) { table.ingredients td.group { white-space:nowrap; } table.ingredients td.item { min-width:10em; } }
 @media (max-width: 639px) { table.ingredients { font-size:.92em; } th, td { padding:6px 6px; } }
+/* fitted column widths (fitColumns in app.js): --ws for this screen, --wp for a printed page */
+table.ingredients.fit-screen { table-layout:fixed; }
+table.ingredients.fit-screen col { width:var(--ws); }
+table.ingredients.fit-screen td, table.ingredients.fit-screen th { white-space:normal; min-width:0; width:auto; overflow-wrap:normal; }
 .scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:6px 0; }
 .scroll table { min-width:560px; }
 .directions ul { padding-left:1.2em; } .directions li { margin:3px 0; }
@@ -178,6 +182,12 @@ footer { text-align:center; padding:20px; }
   ul.checklist li.custom input::placeholder { color:transparent; }
   .shop-layout { display:block; }
   @page { margin: 0.6in; }
+  /* print has its own fitted widths; without them, the browser's own layout */
+  table.ingredients:not(.fit-print) { table-layout:auto; }
+  table.ingredients:not(.fit-print) col { width:auto; }
+  table.ingredients.fit-print { table-layout:fixed; }
+  table.ingredients.fit-print col { width:var(--wp); }
+  table.ingredients.fit-print td, table.ingredients.fit-print th { white-space:normal; min-width:0; width:auto; }
 }
 
 /* list switch + sync status */

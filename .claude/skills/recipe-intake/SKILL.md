@@ -50,10 +50,14 @@ Abbreviations, exactly these: `g`, `tsp`, `TBLS`, `cup`, `oz`, `fl oz`, `lb`. Al
 
 ## 4. Ingredient table
 
-Columns: Measure | Ingredient | Prep | Mise Grouping. Keep it to one printed page: merge trivial lines, keep prep notes short. Order ingredients in the order they are used, or grouped by component when the recipe has sub-recipes (sauce, rub, dough).
+Columns: Measure | Ingredient | Prep | Mise Grouping. Keep it to one printed page: merge trivial lines, keep cells short. Order ingredients in the order they are used, or grouped by component when the recipe has sub-recipes (sauce, rub, dough).
 
+**Short cells (rule of 2026-12-11, "Ingredient table layout" in CLAUDE.md).** Column widths are fitted automatically per recipe; short cells are what make that work.
+
+- `measure` is the amount to measure out: the total when divided, parts joined with `+` (`1 tsp + to taste`, `1 cup + 2 TBLS`), at most a short count or size in parentheses. No alternatives, other brands' amounts or history.
 - `item` is the **shopping name**: Title Case, no prep words, no quantity words. `Yellow Onion` not `chopped yellow onion`. Match names already used in other recipes (grep `recipes/` for the word first) so the shopping list merges them.
-- `prep` holds the knife work and notes: `Peeled & minced`, `Removed from casing`.
+- `prep` is what the cook does to it before it goes in the bowl, or which kind to pick, as a short phrase: `Peeled & minced`, `Removed from casing`, `Rice miso (not barley)`. Divided: `Divided: 2 TBLS, 1 TBLS`, parts in bowl order. Aim for 40 characters; the validator warns past 60.
+- **Why, substitutions, alternatives, sourcing, label checks, what the original says, Doc history: a bullet in the recipe's `**Notes**`** at the end of the directions (`- Tamari: regular soy sauce has wheat.`), not in the table. Move the words; never drop them. A legacy family doc's wording moves as written.
 - `group` is the mise grouping and is **always filled in**. See "Mise groups" below: it has its own rule and its own check.
 - `qty`/`unit` must reflect the measure so shopping lists add correctly. Count-type things (`1 Baguette`, `3 heads Bibb Lettuce`) use `each` or a descriptive counter.
 - **Shopping list, one row per item** (rule of 2026-12-06, details in CLAUDE.md): the list adds up every line with the same `item`, converting units with the canonical `portions`. So use the library's existing spelling of the item, prefer the unit other recipes already use for it, and when a line uses a unit the item has no gram weight for (a new counter like `sprig` or `bunch`), add that portion to its canonical row with a source. `validate.py` warns when a line cannot be converted.

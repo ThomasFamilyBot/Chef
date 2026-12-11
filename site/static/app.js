@@ -272,7 +272,144 @@
     });
   }
 
-  function recipePage() { updateNav(); strikeRows(); }
+  function recipePage() { updateNav(); strikeRows(); fitColumns(); }
+
+  /* ---------- recipe page: column widths that make the ingredient table shortest ----------
+     Rule of 2026-12-11 ("Ingredient table layout" in CLAUDE.md). Every layout the columns could take is
+     scored by the lines the table would run to, measured with the real fonts; the shortest wins, and on a
+     tie the one with fewer wrapped cells. No column is narrower than its longest word. Done twice: once
+     for this screen's width (again on resize) and once for a printed page, so each gets its own widths.
+     scripts/chef_lib.py fit_columns does the same for the Google Docs. */
+  const PRINT_W = 699;           // Letter, 0.6in margins (@page in style.css): 7.3in at 96px/in, less the table border
+  const PRINT_PT = 10;           // table font size in print
+  function fitColumns() {
+    const table = document.querySelector('table.ingredients');
+    if (!table || !table.tHead || !table.tBodies[0] || !table.tBodies[0].rows.length) return;
+    const cv = document.createElement('canvas').getContext('2d');
+    const cellsOf = tr => [...tr.cells];
+    const grid = [cellsOf(table.tHead.rows[0])].concat([...table.tBodies[0].rows].map(cellsOf));
+    const ncol = grid[0].length;
+    if (grid.some(r => r.length !== ncol)) return;
+    // a cell as the widths of the pieces a line can break after: words, and the parts of a hyphenated word
+    // ("Extra-" "Virgin"). Fraction digits (<sup>/<sub> in .frac) are measured at their small size.
+    // The photo/notes marker after an item counts on screen only (it does not print).
+    const FRAC = 0.68;   // .frac sup/sub font-size in style.css
+    const measure = (cell, sizePx, screen) => {
+      const s = getComputedStyle(cell), font = px => `${s.fontStyle} ${s.fontWeight} ${px}px ${s.fontFamily}`;
+      const segs = [];
+      const walk = node => node.childNodes.forEach(n => {
+        if (n.nodeType === 3) segs.push([n.nodeValue, (n.parentElement.closest('sup, sub') ? FRAC : 1)]);
+        else if (n.nodeType === 1 && !n.classList.contains('cam')) walk(n);
+      });
+      walk(cell);
+      cv.font = font(sizePx); const sp = cv.measureText(' ').width;
+      const ws = [], gap = [];
+      let cur = 0, open = false, pendingGap = 0;
+      const push = () => { if (open) { ws.push(cur); gap.push(ws.length > 1 ? pendingGap : 0); } cur = 0; open = false; };
+      for (const [text, scale] of segs) {
+        cv.font = font(sizePx * scale);
+        for (const piece of text.split(/(\s+|(?<=-)(?=[^-\s]))/)) {
+          if (!piece) continue;
+          if (/^\s+$/.test(piece)) { push(); pendingGap = sp; continue; }
+          cur += cv.measureText(piece).width; open = true;
+          if (/-$/.test(piece)) { push(); pendingGap = 0; }
+        }
+      }
+      push();
+      if (screen && ws.length && cell.querySelector('.cam')) ws[ws.length - 1] += 1.25 * sizePx;
+      return { ws, gap };
+    };
+    const solve = (cells, width, pad) => {
+      const SAFE = 1;   // a pixel of slack per cell for rounding
+      const one = c => c.ws.reduce((a, b, k) => a + b + (k ? c.gap[k] : 0), 0) + SAFE;
+      const lines = (c, w) => {
+        if (!c.ws.length) return 1;
+        let n = 1, x = c.ws[0];
+        for (let k = 1; k < c.ws.length; k++) { const add = c.gap[k] + c.ws[k]; if (x + add <= w - SAFE) x += add; else { n++; x = c.ws[k]; } }
+        return n;
+      };
+      // narrowest width at which a cell runs to at most k lines: always the width of some run of its words
+      const widthFor = (c, k) => {
+        const runs = [];
+        for (let a = 0; a < c.ws.length; a++) { let x = c.ws[a]; runs.push(x + SAFE); for (let b = a + 1; b < c.ws.length; b++) { x += c.gap[b] + c.ws[b]; runs.push(x + SAFE); } }
+        runs.sort((a, b) => a - b);
+        let lo = 0, hi = runs.length - 1;
+        while (lo < hi) { const mid = (lo + hi) >> 1; if (lines(c, runs[mid]) <= k) hi = mid; else lo = mid + 1; }
+        return runs[lo];
+      };
+      const cols = [...Array(ncol).keys()];
+      const minW = cols.map(i => Math.max(...cells.map(r => Math.max(0, ...r[i].ws))) + SAFE);
+      const maxW = cols.map(i => Math.max(...cells.map(r => one(r[i]))));
+      const inner = width - ncol * pad;
+      if (minW.reduce((a, b) => a + b, 0) > inner) return null;
+      // the widest column takes what is left; the others try the widths at which some cell fits on 1, 2 or 3 lines
+      const rest = maxW.indexOf(Math.max(...maxW));
+      const others = cols.filter(i => i !== rest);
+      const within = (i, list) => [...new Set(list)].filter(w => w >= minW[i] && w <= maxW[i]).sort((a, b) => a - b);
+      const cand1 = others.map(i => within(i, [minW[i], ...cells.map(r => one(r[i]))]));
+      const cand = others.map(i => within(i, [minW[i], ...cells.flatMap(r => r[i].ws.length ? [1, 2, 3].map(k => widthFor(r[i], k)) : [])]));
+      const score = w => {
+        w[rest] = inner - others.reduce((s, i) => s + w[i], 0);
+        if (w[rest] < minW[rest]) return Infinity;
+        let rowLines = 0, cellLines = 0;
+        for (const r of cells) { let m = 0; for (const i of cols) { const n = lines(r[i], w[i]); cellLines += n; if (n > m) m = n; } rowLines += m; }
+        return rowLines * 10000 + cellLines;   // shortest table first; then the fewest wrapped cells
+      };
+      // 1) every combination of one-line widths
+      let best = null;
+      const w = new Array(ncol).fill(0);
+      const walk = k => {
+        if (k === others.length) { const sc = score(w); if (!best || sc < best.sc) best = { sc, w: w.slice() }; return; }
+        for (const x of cand1[k]) { w[others[k]] = x; walk(k + 1); }
+      };
+      walk(0);
+      if (!best || best.sc === Infinity) return null;
+      // 2) then move two columns at a time through all their widths until nothing gets shorter
+      for (let improved = true; improved;) {
+        improved = false;
+        for (let a = 0; a < others.length; a++) for (let b = a + 1; b < others.length; b++) {
+          const t = best.w.slice();
+          for (const x of cand[a]) for (const y of cand[b]) {
+            t[others[a]] = x; t[others[b]] = y;
+            const sc = score(t);
+            if (sc < best.sc) { best = { sc, w: t.slice() }; improved = true; }
+          }
+        }
+      }
+      return best.w.map(x => (100 * (x + pad) / width).toFixed(2) + '%');
+    };
+    const padOf = cell => { const s = getComputedStyle(cell); return parseFloat(s.paddingLeft) + parseFloat(s.paddingRight); };
+    let cg = table.querySelector('colgroup');
+    if (!cg) { cg = document.createElement('colgroup'); for (let i = 0; i < ncol; i++) cg.appendChild(document.createElement('col')); table.insertBefore(cg, table.firstChild); }
+    const cols = [...cg.children];
+    const printPx = PRINT_PT * 96 / 72;
+    const fitPrint = () => {   // print padding is 3px 6px (style.css)
+      const ws = solve(grid.map(r => r.map(c => measure(c, r === grid[0] ? printPx * 0.95 : printPx, false))), PRINT_W, 12);
+      if (ws) { cols.forEach((col, i) => col.style.setProperty('--wp', ws[i])); table.classList.add('fit-print'); }
+    };
+    const screen = () => {
+      table.classList.remove('fit-screen');
+      const width = table.clientWidth;
+      const pad = padOf(grid[1][0]);
+      const ws = solve(grid.map(r => r.map(c => measure(c, parseFloat(getComputedStyle(c).fontSize), true))), width, pad);
+      if (!ws) return;
+      const before = table.offsetHeight;
+      cols.forEach((col, i) => col.style.setProperty('--ws', ws[i]));
+      table.classList.add('fit-screen');
+      if (table.offsetHeight > before) table.classList.remove('fit-screen');   // never worse than the browser's own layout
+    };
+    const run = () => { try { screen(); } catch (e) { table.classList.remove('fit-screen'); } };
+    // measure only once the exact fonts in the table have loaded (a fallback font measures narrower)
+    const fonts = [...new Set(grid.flat().map(c => { const s = getComputedStyle(c); return `${s.fontStyle} ${s.fontWeight} 16px ${s.fontFamily}`; }))];
+    const ready = document.fonts && document.fonts.load
+      ? Promise.all(fonts.map(f => document.fonts.load(f).catch(() => null))).then(() => document.fonts.ready) : Promise.resolve();
+    ready.then(() => {
+      try { fitPrint(); } catch (e) { table.classList.remove('fit-print'); }
+      run();
+      let t, lastW = window.innerWidth;
+      window.addEventListener('resize', () => { if (window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(t); t = setTimeout(run, 150); });
+    });
+  }
 
   /* ---------- recipe page: tap an ingredient row to strike it through, tap again to undo ----------
      A place-keeper while gathering, not a checklist: no boxes. Kept on this phone for 12 hours after

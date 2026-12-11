@@ -8,6 +8,7 @@ import markdown
 from chef_lib import load_recipe, load_techniques, frac_text, frac_html
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from build import find_techniques
+from fit_columns import doc_widths
 
 def t(v):
     return "—" if v is None else f"{v} min"
@@ -25,9 +26,12 @@ def render(path):
         refhtml = e(ref["text"])
     title_html = f'<a href="{e(ref["url"])}">{e(r["title"])}</a>' if ref.get("url") else e(r["title"])
     tm = r.get("times") or {}
+    # column widths that make the table shortest (fit_columns.py); Docs keeps a cell's width:Npt as a fixed column width
+    cw = [f' style="width:{w}pt"' for w in doc_widths(r["ingredients"])]
     rows = "".join(
-        f"<tr><td>{fx(i['measure'])}</td><td>{e(i['item'])}</td><td>{fx(i.get('prep') or '')}</td><td>{e(i.get('group') or '')}</td></tr>"
+        f"<tr><td{cw[0]}>{fx(i['measure'])}</td><td{cw[1]}>{e(i['item'])}</td><td{cw[2]}>{fx(i.get('prep') or '')}</td><td{cw[3]}>{e(i.get('group') or '')}</td></tr>"
         for i in r["ingredients"])
+    head = "".join(f"<td{w}><b>{h}</b></td>" for w, h in zip(cw, ("Measure", "Ingredient", "Prep", "Mise Grouping")))
     body = frac_html(markdown.markdown(r["body_md"], extensions=["sane_lists"]), gap="&nbsp;", span=False)
     techs = find_techniques(r["body_md"], load_techniques(), r.get("techniques_skip"))
     if techs:
@@ -51,7 +55,7 @@ def render(path):
 <p>Serves: {fx(r['serves'])}</p>
 <p>Prep: {t(tm.get('prep'))} &nbsp;|&nbsp; Cook: {t(tm.get('cook'))} &nbsp;|&nbsp; Rest: {t(tm.get('rest'))} &nbsp;|&nbsp; Total: {t(tm.get('total'))}</p>
 <table border="1" cellpadding="4" style="border-collapse:collapse">
-<tr><td><b>Measure</b></td><td><b>Ingredient</b></td><td><b>Prep</b></td><td><b>Mise Grouping</b></td></tr>
+<tr>{head}</tr>
 {rows}
 </table>
 <p></p>

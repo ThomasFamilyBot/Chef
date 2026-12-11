@@ -15,24 +15,24 @@ drive_doc_id: 1VPvcltMqOxHFIHMsppwBIht7irP3EOrdrsZ7ZS4AIqs
 ingredients:
   - measure: 1/4 cup
     item: Extra-Virgin Olive Oil
-    prep: Divided, 2 TBLS each (the second 2 TBLS heats in the pot before the carrots and shallot)
+    prep: "Divided: 2 TBLS, 2 TBLS"
     group: 1 -> Water and oil (then 3 -> Oil)
     qty: 0.25
     unit: cup
-  - measure: 1/4 cup (then 4 1/2 cups)
+  - measure: 4 3/4 cups
     item: Water
     group: 1 -> Water and oil (then 7 -> Braising liquid)
-    prep: 1/4 cup to steam the mushrooms; 4 1/2 cups for the braising liquid
+    prep: "Divided: 1/4 cup, 4 1/2 cups"
     qty: 4.75
     unit: cup
     shop: false
-  - measure: 1 tsp, plus more to taste
+  - measure: 1 tsp + to taste
     item: Kosher Salt
-    prep: Diamond Crystal (ATK calls for 1/2 tsp table salt)
+    prep: Diamond Crystal
     group: 2 -> Mushrooms (then 11 -> Season to taste)
     qty: 1
     unit: tsp
-  - measure: 1/4 tsp, plus more to taste
+  - measure: 1/4 tsp + to taste
     item: Black Pepper
     prep: Freshly ground
     group: 2 -> Mushrooms (then 11 -> Season to taste)
@@ -40,7 +40,7 @@ ingredients:
     unit: tsp
   - measure: 2 1/2 lb
     item: Portobello Mushrooms
-    prep: Caps only (stems removed), cut into 1-inch pieces
+    prep: Caps only, cut into 1-inch pieces
     group: 2 -> Mushrooms
     qty: 2.5
     unit: lb
@@ -66,9 +66,9 @@ ingredients:
     qty: 4
     unit: clove
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
-  - measure: 1 cup plus 2 TBLS
+  - measure: 1 cup + 2 TBLS
     item: Dry Red Wine
-    prep: 1 cup to deglaze; 2 TBLS to finish
+    prep: "Divided: 1 cup, 2 TBLS"
     group: 6 -> Deglaze (then 9 -> Pearl onions and wine)
     qty: 1.125
     unit: cup
@@ -79,13 +79,13 @@ ingredients:
     unit: TBLS
   - measure: 2 TBLS
     item: Tamari
-    prep: "Gluten-free, in place of ATK's soy sauce (regular soy sauce has wheat)"
+    prep: Gluten-free
     group: 7 -> Braising liquid
     qty: 2
     unit: TBLS
   - measure: 2 TBLS
     item: White Miso
-    prep: "Gluten-free: check the label. Rice miso is fine; barley (mugi) miso is not"
+    prep: Rice miso (not barley)
     group: 7 -> Braising liquid
     qty: 2
     unit: TBLS
@@ -119,7 +119,7 @@ ingredients:
     section: Frozen
   - measure: 1 TBLS
     item: Cornstarch
-    prep: Stirred into 2 TBLS cold water. Our gluten-free stand-in for ATK's 3 TBLS flour
+    prep: Stirred into 2 TBLS cold water
     group: 10 -> Slurry
     qty: 1
     unit: TBLS
@@ -307,6 +307,10 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 - Heat in the first stages, made explicit on 2026-12-10 after a first cook: ATK says to bring the water and oil "to simmer over medium-high heat" and keeps the heat there; "simmer" describes the water, not the burner. Cooked at a gentle simmer, the mushrooms take far too long to release their liquid and brown.
 - **Gluten-free changes are ours, not ATK's, and not yet tested.** ATK stirs 3 TBLS all-purpose flour into the vegetables after the garlic, cooks it 30 seconds, then adds the wine, and uses regular soy sauce. Here the flour is left out, tamari replaces the soy sauce, and a cornstarch slurry thickens the stew at the end. Without the flour, the sauce will look thinner than "heavy cream" during the 25-minute reduction; that is expected, and the slurry fixes it at the end.
 - For a gluten-free guest, also check the labels on the miso and the tomato paste, and use a clean strainer, spoons and board. If anything else on the table has gluten (bread, croutons), keep it on its own plate.
+- Kosher Salt: ATK calls for 1/2 tsp table salt.
+- Tamari: in place of ATK's soy sauce (regular soy sauce has wheat).
+- White Miso: check the label. Rice miso is fine; barley (mugi) miso is not.
+- Cornstarch: our gluten-free stand-in for ATK's 3 TBLS flour.
 - **Make ahead (our advice, not ATK's):** finish everything through the slurry, but leave out the parsley. Cool, then refrigerate in an airtight container for up to 4 days. Rewarm covered over low heat, stirring gently, until hot through. A cornstarch sauce can loosen a little on reheating; if it does, simmer it for a minute with a teaspoon of cornstarch stirred into a little cold water. Add the parsley just before serving.
 - Fresh pearl onions instead of frozen (our adaptation, not ATK's): use the same 1 cup (about 20). Peel them: 1 minute in boiling water, then cold water, trim the root end and squeeze off the skin. Optional but worth it: brown them in a skillet with a little olive oil over medium heat, shaking the pan, until spotty gold, 5 to 8 minutes. Add them at "Finish the braise" where the thawed onions go, and expect 25 to 35 minutes instead of 20; they're done when a paring knife slides in with no crunch at the center.
 - Frozen pearl onions: thaw them as written (overnight in the fridge, or 5 minutes in a colander under cold water) and pat them dry. Browning them is optional; they take a little color in 3 to 5 minutes in a hot skillet with oil, but they're already soft, so handle them gently and dry them well first or the oil spatters.

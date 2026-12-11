@@ -91,6 +91,13 @@ def check(path, sections):
             errs.append(f"{where}: item has stray whitespace")
         if item and item[:1].islower():
             warns.append(f"{where}: item should be Title Case ({item!r})")
+        # short cells (CLAUDE.md "Ingredient table layout", 2026-12-11): why/swaps/sourcing/history go to Notes
+        prep = str(ing.get("prep") or "")
+        if len(prep) > 60:
+            warns.append(f"{where}: prep is {len(prep)} characters (aim for 40, at most 60); move the why, swaps, sourcing or history to a Notes bullet: {prep[:70]!r}")
+        mes = str(ing.get("measure") or "")
+        if re.search(r"\bor\b|\bplus more\b", mes):
+            warns.append(f"{where}: measure holds an alternative or 'plus more' ({mes!r}); write parts with '+' ('1 tsp + to taste') and alternatives in Notes")
     # mise groups: numbered 1..N consecutively, every body reference `N -> Name` must exist
     tok = re.compile(r"(\d+)\s*->\s*([^(),`\n]+)")
     groups = {}

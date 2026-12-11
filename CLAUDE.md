@@ -89,6 +89,20 @@ Every ingredient with the same `item` name is one row on the shopping list, with
 
 Tapping an ingredient row on a recipe page puts a line through it; tapping again removes it. It is a place-keeper, not a checklist: no checkboxes. Lines are kept on that phone for 12 hours after the last tap (a "Clear lines" link shows while any are struck) and never print. Tapping an item's name when it has a photo or notes card opens the card instead. Code: `strikeRows` in `site/static/app.js`. Added 2026-12-05.
 
+## Ingredient table layout: short cells, fitted columns
+
+The ingredient table should read as well organized and print tight. Rule set 2026-12-11, after a printed page gave Prep a sliver of the width and ran its notes 6–8 lines per row. Two halves:
+
+**Layout (automatic; nothing to do per recipe).** Each recipe's columns are sized for the width they are shown at: this screen (refitted on resize), a printed page, and the Google Doc. Of every layout the columns could take, the one where the table runs to the fewest lines wins; on a tie, the one with fewer wrapped cells. No column is narrower than its longest word. On a screen it is never worse than the browser's own layout; on a phone that is too narrow for four columns' longest words, the browser's layout stays. Widths differ recipe to recipe; that is intended. Code: `fitColumns` in `site/static/app.js`; `scripts/fit_columns.py` for the Docs (Arial widths in `scripts/arial_widths.json`).
+
+**Content (what each cell holds).** Short cells are what let the layout work:
+
+- **Measure:** the amount to measure out. The total when an ingredient is divided. `+` joins parts: `1 tsp + to taste`, `1 cup + 2 TBLS`. A short count or size in parentheses is fine when it helps at the store or the board (`2 oz (about 1 1/4 cups)`, `1 large (14 oz)`). Not here: alternatives (`or 4 chicken legs`), other brands' amounts (`1 tsp Morton`), history.
+- **Ingredient:** the shopping name, unchanged (see the shopping-list rule).
+- **Prep:** what the cook does to it before it goes in the bowl, or which kind to pick, in a short phrase: `Peeled, sliced 1/4 inch thick`, `Rice miso (not barley)`. Divided: `Divided: 2 TBLS, 2 TBLS`, the parts in bowl order. Aim for 40 characters; `validate.py` warns past 60.
+- **Mise Grouping:** as in "Mise groups", with bowl names of one to three words.
+- **Everything else goes to Notes:** why, substitutions and alternatives, sourcing, label checks, what the original recipe says, Doc history. One bullet per ingredient in the recipe's **Notes** section (made at the end of the directions if there is none): `- Kosher Salt: ATK calls for 1/2 tsp table salt.` Words move, they are not cut, and the family's own wording stays theirs. If Notes already says it, don't say it twice.
+
 ## When the family edits a Google Doc and says "doc updated, update the app"
 
 Follow `.claude/skills/drive-sync/SKILL.md`: find the recipe by the doc id, read the doc, update the recipe file, recompute nutrition, rebuild.
