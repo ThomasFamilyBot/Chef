@@ -129,3 +129,4 @@ Robuchon-style purée: really, butter disguised as potatoes. You need a potato r
 
 - Cultured butter gives a subtle tang that regular butter won't. With unsalted butter, expect to add more salt at the end.
 - No half and half: use equal parts Whole Milk and Heavy Cream.
+- The sieve is optional. A food mill on its finest disc is smooth enough (tried at home, December 2026): the potatoes balled up in the fine-mesh strainer instead of passing through. Don't keep working them in the strainer; potato gets gluey as it's worked and cools. If you do sieve, go while they're piping hot, a big spoonful at a time, swiping across the mesh with a flat bench scraper and scraping the underside often.
