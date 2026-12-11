@@ -284,7 +284,7 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 
 - Pour in the 1 cup of wine from `6 -> Deglaze` and scrape up the browned bits.
 - In the bowl, whisk the miso, tamari and tomato paste into the 4 1/2 cups water until smooth (`7 -> Braising liquid`), then pour it into the pot and stir. Miso dropped straight into the pot clumps.
-- Add the thyme, bay leaves and porcini from `8 -> Herbs and porcini`. Bring to a boil over high heat, then turn it down to a vigorous simmer (about 205°F, lots of bubbles). Cook, stirring and scraping the bottom now and then, until the liquid has reduced by roughly half, about 25 minutes.
+- Add the thyme, bay leaves and porcini from `8 -> Herbs and porcini`. Bring to a boil over high heat, then turn it down to a vigorous simmer: steady medium bubbles across the whole surface, not a churning boil. A thermometer reads about 210-212°F here, the same as a boil, so go by the bubbles and by how fast it's reducing. Cook, stirring and scraping the bottom now and then, until the liquid has reduced by roughly half, about 25 minutes. If it has barely dropped after 15 minutes, turn the burner up a notch.
 
 **Strain**
 
@@ -302,6 +302,7 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 
 **Notes**
 
+- The reduction temperature: an earlier version of this page said "about 205°F" for the vigorous simmer. That was our number and it was off; a liquid bubbling that hard reads about 210-212°F (corrected 2026-12-10).
 - Order (ours, 2026-12-10): ATK adds the second 2 TBLS oil together with the carrots and shallot, and whisks the miso and tomato paste in the pot. Here the oil heats first and the miso is whisked into the water in its bowl.
 - Heat in the first stages, made explicit on 2026-12-10 after a first cook: ATK says to bring the water and oil "to simmer over medium-high heat" and keeps the heat there; "simmer" describes the water, not the burner. Cooked at a gentle simmer, the mushrooms take far too long to release their liquid and brown.
 - **Gluten-free changes are ours, not ATK's, and not yet tested.** ATK stirs 3 TBLS all-purpose flour into the vegetables after the garlic, cooks it 30 seconds, then adds the wine, and uses regular soy sauce. Here the flour is left out, tamari replaces the soy sauce, and a cornstarch slurry thickens the stew at the end. Without the flour, the sauce will look thinner than "heavy cream" during the 25-minute reduction; that is expected, and the slurry fixes it at the end.
