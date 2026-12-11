@@ -157,13 +157,13 @@
         - "8:40 Start checking with the thermometer: bourguignon first (about 40 minutes), purée next (40 to 45), ribs last (45 to 60). Stir the rest of the half and half into the purée if it looks stiff; if it looks greasy, whisk it hard right in the pan with a splash of hot half and half. If the bourguignon is thin, stir in 1 tsp cornstarch mixed with 2 tsp cold water and give it 5 more minutes. Stir the parsley into the bourguignon once it's hot."
         - "Once all three read 165°F (about 9:00): turn the oven down to 200°F and leave the pans in, lids on, until packing. Keep a little of the hot half and half back."
         - "9:45 Stir the purée; if it has tightened during the hold, stir in a splash of hot half and half. Lid back on."
-        - "9:45 Salad: slice the apples, toss them with a squeeze of lemon so they don't brown, and add them to the fennel and celery. Shave the Parmesan. Dressing, hazelnuts, fronds and Parmesan each in their own container. Everything salad goes into the cold cooler."
+        - "9:45 Salad: slice the apples, toss them with a squeeze of lemon so they don't brown, and add them to the fennel and celery. Shave the Parmesan. Chop 1/2 cup honey-roasted peanuts. Dressing, peanuts, fronds and Parmesan each in their own container. Everything salad goes into the cold cooler."
         - "10:00 Fill the hot cooler with hot tap water and let it sit 10 minutes to warm it, then empty and dry it."
         - "10:15 Pack the hot cooler: pans out of the oven, lids tight, wrapped in towels, more towels stuffed in the gaps. Oven off."
         - "10:25 Pack the cold cooler last: ice cream straight from the freezer, ice packs around it, salad containers on top."
         - "10:30 Leave: hot cooler, cold cooler, and the bag of spoons, bowls and labels."
         - "11:00 At drop-off: ice cream into the school freezer (ice packs won't keep it firm until 12:35). Salad containers into the fridge if there is one. The hot cooler stays closed until lunch."
-        - "12:30 at school: a quick microwave top-up for each plate (below). Toss the salad with the dressing, fold in the fronds and hazelnuts, and top with the Parmesan (NYT says to dress it no more than an hour before serving). Afterwards, leftovers go into the fridge within an hour or so, not out on the table all afternoon."
+        - "12:30 at school: a quick microwave top-up for each plate (below). Toss the salad with the dressing, fold in the fronds, top with the Parmesan, and scatter the honey-roasted peanuts over last (NYT says to dress it no more than an hour before serving). Afterwards, leftovers go into the fridge within an hour or so, not out on the table all afternoon."
         - "Microwave top-up (foil can't go in): spoon each person's plate into a microwave-safe paper bowl or plate, cover loosely, and heat at 50% power for 1 to 2 minutes, until steaming, stirring the purée and bourguignon between rounds. Half power keeps the short ribs tender and stops the purée's butter from separating."
   items:
     - slug: red-wine-braised-beef-short-ribs
@@ -173,7 +173,7 @@
     - slug: food-52-pommes-puree-mashed-potatoes
       note: Thursday; reheated Friday in the oven with extra half and half
     - slug: fennel-apple-salad-with-hazelnuts
-      note: Thursday prep, dressed at school; the full recipe serves 10, half is plenty for 4 to 5
+      note: Thursday prep, dressed at school; honey-roasted peanuts instead of hazelnuts
     - slug: annika-cookies-n-creme-teachers-lunch
       note: "Made Dec 7 and in the freezer; one quart for school, one for your goddaughter"
       shop: false

@@ -169,6 +169,7 @@ NYT's 5-star fennel-apple salad (3,400+ ratings), all crunch: fennel, Granny Smi
 **Notes**
 
 - Our change: toasted hazelnuts in place of NYT's 1/2 cup toasted walnuts. Hazelnuts with fennel, Parmesan and crisp fruit is a classic (Food52's Juicy Crunchy Trifecta Salad and Tasting Table's apple, radish and fennel salad both use them). Toasted slivered almonds work too.
+- Honey-roasted peanuts (used for a school lunch, December 2026): the same 1/2 cup, coarsely chopped, no toasting. Add them last, right before serving, because the honey coating goes soft and sticky in the dressing. They're salted, so taste before adding the last of the salt. For a gluten-free table, check the label: some brands use wheat starch.
 - From NYT: the dressing can be made a day ahead and kept in the fridge, but don't dress the salad until an hour before serving.
 - Making it ahead (our advice, not NYT's): slice the fennel and celery up to a day ahead and keep them in an airtight container in the fridge with a damp paper towel on top. Slice the apples last. If they'll wait more than a few minutes before they're dressed, toss them with a squeeze of lemon so they don't brown.
 - Parmigiano-Reggiano is made with animal rennet. For a strict vegetarian, look for a hard cheese labeled vegetarian (microbial or vegetable rennet), or leave the cheese off a portion.
