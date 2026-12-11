@@ -15,13 +15,13 @@ drive_doc_id: 1VPvcltMqOxHFIHMsppwBIht7irP3EOrdrsZ7ZS4AIqs
 ingredients:
   - measure: 1/4 cup
     item: Extra-Virgin Olive Oil
-    prep: Divided, 2 TBLS each
-    group: 1 -> Water and oil (then 3 -> Carrots and shallot)
+    prep: Divided, 2 TBLS each (the second 2 TBLS heats in the pot before the carrots and shallot)
+    group: 1 -> Water and oil (then 3 -> Oil)
     qty: 0.25
     unit: cup
   - measure: 1/4 cup (then 4 1/2 cups)
     item: Water
-    group: 1 -> Water and oil (then 6 -> Braising liquid)
+    group: 1 -> Water and oil (then 7 -> Braising liquid)
     prep: 1/4 cup to steam the mushrooms; 4 1/2 cups for the braising liquid
     qty: 4.75
     unit: cup
@@ -29,13 +29,13 @@ ingredients:
   - measure: 1 tsp, plus more to taste
     item: Kosher Salt
     prep: Diamond Crystal (ATK calls for 1/2 tsp table salt)
-    group: 2 -> Mushrooms (then 10 -> Season to taste)
+    group: 2 -> Mushrooms (then 11 -> Season to taste)
     qty: 1
     unit: tsp
   - measure: 1/4 tsp, plus more to taste
     item: Black Pepper
     prep: Freshly ground
-    group: 2 -> Mushrooms (then 10 -> Season to taste)
+    group: 2 -> Mushrooms (then 11 -> Season to taste)
     qty: 0.25
     unit: tsp
   - measure: 2 1/2 lb
@@ -48,102 +48,95 @@ ingredients:
   - measure: 1 large
     item: Shallot
     prep: Chopped
-    group: 3 -> Carrots and shallot
+    group: 4 -> Carrots and shallot
     qty: 1
     unit: each
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 2
     item: Carrots
     prep: Peeled, sliced 1/4 inch thick
-    group: 3 -> Carrots and shallot
+    group: 4 -> Carrots and shallot
     qty: 2
     unit: each
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 4 cloves
     item: Garlic
     prep: Smashed and peeled
-    group: 4 -> Garlic
+    group: 5 -> Garlic
     qty: 4
     unit: clove
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 1 cup plus 2 TBLS
     item: Dry Red Wine
     prep: 1 cup to deglaze; 2 TBLS to finish
-    group: 5 -> Deglaze (then 8 -> Pearl onions and wine)
+    group: 6 -> Deglaze (then 9 -> Pearl onions and wine)
     qty: 1.125
     unit: cup
   - measure: 1 TBLS
     item: Tomato Paste
-    group: 6 -> Braising liquid
+    group: 7 -> Braising liquid
     qty: 1
     unit: TBLS
   - measure: 2 TBLS
     item: Tamari
     prep: "Gluten-free, in place of ATK's soy sauce (regular soy sauce has wheat)"
-    group: 6 -> Braising liquid
+    group: 7 -> Braising liquid
     qty: 2
     unit: TBLS
   - measure: 2 TBLS
     item: White Miso
     prep: "Gluten-free: check the label. Rice miso is fine; barley (mugi) miso is not"
-    group: 6 -> Braising liquid
+    group: 7 -> Braising liquid
     qty: 2
     unit: TBLS
     section: International
   - measure: 2
     item: Bay Leaves
-    group: 7 -> Herbs and porcini
+    group: 8 -> Herbs and porcini
     qty: 2
     unit: each
     nutrition: exclude
   - measure: 1 oz
     item: Dried Porcini Mushrooms
     prep: Rinsed
-    group: 7 -> Herbs and porcini
+    group: 8 -> Herbs and porcini
     qty: 1
     unit: oz
     section: Produce
     nutrition: {fraction: 0.2, note: strained out of the sauce; only what cooks into the liquid is counted}
   - measure: 6 sprigs
     item: Fresh Thyme
-    group: 7 -> Herbs and porcini
+    group: 8 -> Herbs and porcini
     qty: 6
     unit: sprig
     nutrition: exclude
   - measure: 1 cup
     item: Pearl Onions
     prep: Frozen, thawed
-    group: 8 -> Pearl onions and wine
+    group: 9 -> Pearl onions and wine
     qty: 1
     unit: cup
     section: Frozen
   - measure: 1 TBLS
     item: Cornstarch
     prep: Stirred into 2 TBLS cold water. Our gluten-free stand-in for ATK's 3 TBLS flour
-    group: 9 -> Slurry
+    group: 10 -> Slurry
     qty: 1
     unit: TBLS
   - measure: 1/4 cup
     item: Flat-Leaf Parsley
     prep: Minced
-    group: 11 -> Parsley
+    group: 12 -> Parsley
     qty: 0.25
     unit: cup
 nutrition:
-  computed: '2026-12-04'
+  computed: '2026-12-10'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 1185.0
     protein_g: 35.0
     fat_g: 60.67
   lines:
-  - item: Water
-    amount: 1/4 cup (then 4 1/2 cups) (4.75 cup at 237 g/cup)
-    oz: 39.71
-    calories: 0.0
-    protein_g: 0.0
-    fat_g: 0.0
-    source: 'USDA SR Legacy: Water, bottled, generic'
   - item: Extra-Virgin Olive Oil (as Olive oil)
     amount: 1/4 cup (0.25 cup at 216 g/cup)
     oz: 1.9
@@ -151,13 +144,13 @@ nutrition:
     protein_g: 0.0
     fat_g: 54.0
     source: 'USDA SR Legacy: Oil, olive, salad or cooking'
-  - item: Portobello Mushrooms (as Mushrooms, portabella)
-    amount: 2 1/2 lb (2.5 lb by weight)
-    oz: 40.0
-    calories: 249.6
-    protein_g: 23.92
-    fat_g: 3.96
-    source: 'USDA SR Legacy: Mushrooms, portabella, raw'
+  - item: Water
+    amount: 1/4 cup (then 4 1/2 cups) (4.75 cup at 237 g/cup)
+    oz: 39.71
+    calories: 0.0
+    protein_g: 0.0
+    fat_g: 0.0
+    source: 'USDA SR Legacy: Water, bottled, generic'
   - item: Kosher Salt (as Salt)
     amount: 1 tsp, plus more to taste (1 tsp at 280 g/cup)
     oz: 0.21
@@ -172,14 +165,13 @@ nutrition:
     protein_g: 0.06
     fat_g: 0.02
     source: 'USDA SR Legacy: Spices, pepper, black'
-  - item: Carrots (as Carrots, raw)
-    amount: 2 (2 each at 61 g each; 20% consumed)
-    oz: 0.86
-    calories: 10.0
-    protein_g: 0.23
-    fat_g: 0.06
-    source: 'USDA SR Legacy: Carrots, raw'
-    note: strained out of the sauce; only what cooks into the liquid is counted
+  - item: Portobello Mushrooms (as Mushrooms, portabella)
+    amount: 2 1/2 lb (2.5 lb by weight)
+    oz: 40.0
+    calories: 249.6
+    protein_g: 23.92
+    fat_g: 3.96
+    source: 'USDA SR Legacy: Mushrooms, portabella, raw'
   - item: Shallot (as Shallot, raw)
     amount: 1 large (1 each at 40 g each; 20% consumed)
     oz: 0.28
@@ -187,6 +179,14 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.01
     source: 'USDA SR Legacy: Shallots, raw'
+    note: strained out of the sauce; only what cooks into the liquid is counted
+  - item: Carrots (as Carrots, raw)
+    amount: 2 (2 each at 61 g each; 20% consumed)
+    oz: 0.86
+    calories: 10.0
+    protein_g: 0.23
+    fat_g: 0.06
+    source: 'USDA SR Legacy: Carrots, raw'
     note: strained out of the sauce; only what cooks into the liquid is counted
   - item: Garlic (as Garlic, raw)
     amount: 4 cloves (4 clove at 3 g each; 20% consumed)
@@ -203,20 +203,6 @@ nutrition:
     protein_g: 0.19
     fat_g: 0.0
     source: 'USDA SR Legacy: Alcoholic beverage, wine, table, red'
-  - item: White Miso (as Miso)
-    amount: 2 TBLS (2 TBLS at 275 g/cup)
-    oz: 1.21
-    calories: 68.1
-    protein_g: 4.4
-    fat_g: 2.07
-    source: 'USDA SR Legacy: Miso'
-  - item: Tamari (as Soy sauce)
-    amount: 2 TBLS (2 TBLS at 255 g/cup)
-    oz: 1.12
-    calories: 16.9
-    protein_g: 2.6
-    fat_g: 0.18
-    source: 'USDA SR Legacy: Soy sauce made from soy and wheat (shoyu)'
   - item: Tomato Paste (as Tomato paste)
     amount: 1 TBLS (1 TBLS at 264 g/cup)
     oz: 0.58
@@ -225,6 +211,20 @@ nutrition:
     fat_g: 0.08
     source: 'USDA SR Legacy: Tomato products, canned, paste, without salt added (Includes foods for USDA''s Food Distribution
       Program)'
+  - item: Tamari (as Soy sauce)
+    amount: 2 TBLS (2 TBLS at 255 g/cup)
+    oz: 1.12
+    calories: 16.9
+    protein_g: 2.6
+    fat_g: 0.18
+    source: 'USDA SR Legacy: Soy sauce made from soy and wheat (shoyu)'
+  - item: White Miso (as Miso)
+    amount: 2 TBLS (2 TBLS at 275 g/cup)
+    oz: 1.21
+    calories: 68.1
+    protein_g: 4.4
+    fat_g: 2.07
+    source: 'USDA SR Legacy: Miso'
   - item: Dried Porcini Mushrooms (as Mushrooms, porcini, dried)
     amount: 1 oz (1 oz by weight; 20% consumed)
     oz: 0.2
@@ -258,10 +258,10 @@ nutrition:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.
   - Salt, pepper and 'to taste' lines counted as zero.
-  - 'Excluded as not eaten or non-food: Fresh Thyme, Bay Leaves.'
+  - 'Excluded as not eaten or non-food: Bay Leaves, Fresh Thyme.'
   excluded:
-  - Fresh Thyme
   - Bay Leaves
+  - Fresh Thyme
 ---
 Gluten-free as written here (see Notes for what we changed from ATK). Vegan too, so everyone at the table can eat it. Serve over pommes purée.
 
@@ -276,14 +276,15 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 
 **Brown the vegetables** (still medium-high)
 
-- Add the carrots, shallot and the remaining 2 TBLS oil from `3 -> Carrots and shallot` and cook, stirring often, until they start to brown, 3 to 4 minutes. Their moisture lifts some of the fond; turn down to medium if the bottom starts to blacken.
-- Add the garlic from `4 -> Garlic` and cook 1 minute.
+- Add the remaining 2 TBLS oil from `3 -> Oil` to the pot and let it heat until it shimmers, about 30 seconds.
+- Add the carrots and shallot from `4 -> Carrots and shallot` and cook, stirring often, until they start to brown, 3 to 4 minutes. Their moisture lifts some of the fond; turn down to medium if the bottom starts to blacken.
+- Add the garlic from `5 -> Garlic` and cook 1 minute.
 
 **Build the sauce**
 
-- Pour in the 1 cup of wine from `5 -> Deglaze` and scrape up the browned bits.
-- Whisk in everything from `6 -> Braising liquid` (the miso, tamari, tomato paste and 4 1/2 cups water) until the miso dissolves.
-- Add the thyme, bay leaves and porcini from `7 -> Herbs and porcini`. Bring to a boil over high heat, then turn it down to a vigorous simmer (about 205°F, lots of bubbles). Cook, stirring and scraping the bottom now and then, until the liquid has reduced by roughly half, about 25 minutes.
+- Pour in the 1 cup of wine from `6 -> Deglaze` and scrape up the browned bits.
+- In the bowl, whisk the miso, tamari and tomato paste into the 4 1/2 cups water until smooth (`7 -> Braising liquid`), then pour it into the pot and stir. Miso dropped straight into the pot clumps.
+- Add the thyme, bay leaves and porcini from `8 -> Herbs and porcini`. Bring to a boil over high heat, then turn it down to a vigorous simmer (about 205°F, lots of bubbles). Cook, stirring and scraping the bottom now and then, until the liquid has reduced by roughly half, about 25 minutes.
 
 **Strain**
 
@@ -291,16 +292,17 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 
 **Finish the braise**
 
-- Return the 2 cups of sauce to the pot. Stir in the pearl onions and the 2 TBLS wine from `8 -> Pearl onions and wine`, along with the browned mushrooms and any juice in their bowl.
+- Return the 2 cups of sauce to the pot. Stir in the pearl onions and the 2 TBLS wine from `9 -> Pearl onions and wine`, along with the browned mushrooms and any juice in their bowl.
 - Cover and cook over low heat (a bare simmer, 180-190°F) until the onions are tender, about 20 minutes, stirring now and then.
 
 **Thicken and season**
 
-- Bring the stew to a simmer (185-205°F). Stir the slurry from `9 -> Slurry` again (cornstarch settles) and stir in half of it. Simmer 1 minute: cornstarch only thickens once the sauce is simmering. Add more slurry, a little at a time with a minute of simmering in between, until the sauce coats the back of a spoon like heavy cream. You may not need it all.
-- Season with salt and pepper (`10 -> Season to taste`). Stir in the parsley from `11 -> Parsley` and serve.
+- Bring the stew to a simmer (185-205°F). Stir the slurry from `10 -> Slurry` again (cornstarch settles) and stir in half of it. Simmer 1 minute: cornstarch only thickens once the sauce is simmering. Add more slurry, a little at a time with a minute of simmering in between, until the sauce coats the back of a spoon like heavy cream. You may not need it all.
+- Season with salt and pepper (`11 -> Season to taste`). Stir in the parsley from `12 -> Parsley` and serve.
 
 **Notes**
 
+- Order (ours, 2026-12-10): ATK adds the second 2 TBLS oil together with the carrots and shallot, and whisks the miso and tomato paste in the pot. Here the oil heats first and the miso is whisked into the water in its bowl.
 - Heat in the first stages, made explicit on 2026-12-10 after a first cook: ATK says to bring the water and oil "to simmer over medium-high heat" and keeps the heat there; "simmer" describes the water, not the burner. Cooked at a gentle simmer, the mushrooms take far too long to release their liquid and brown.
 - **Gluten-free changes are ours, not ATK's, and not yet tested.** ATK stirs 3 TBLS all-purpose flour into the vegetables after the garlic, cooks it 30 seconds, then adds the wine, and uses regular soy sauce. Here the flour is left out, tamari replaces the soy sauce, and a cornstarch slurry thickens the stew at the end. Without the flour, the sauce will look thinner than "heavy cream" during the 25-minute reduction; that is expected, and the slurry fixes it at the end.
 - For a gluten-free guest, also check the labels on the miso and the tomato paste, and use a clean strainer, spoons and board. If anything else on the table has gluten (bread, croutons), keep it on its own plate.
