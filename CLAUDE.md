@@ -149,6 +149,14 @@ Tapping an item with a small picture marker (photo) or a small "i" (notes only) 
 
 Follow `.claude/skills/drive-export/SKILL.md`. A recipe's Google Doc is updated **in place**, so its link never changes: when `docs_api` is set in `data/site.yaml`, `python3 scripts/push_docs.py --stale` does every Doc that is out of date in one command, on the computer. Replacing a Doc (new link, old one to the trash) is the last resort.
 
+**A Doc reported as "edited" may not have been.** `push_docs.py` skips a Doc whose modified time is newer than its last push, and that includes changes ChefBot made itself outside `push_docs.py`. Before calling it a family edit or running drive-sync, check:
+
+1. **Did anything change?** Export the Doc as plain text (Drive `download_file_content`, `text/plain`) and compare it with the recipe file, and with the file as it was at the Doc's last modified time (`git log -p -- recipes/<slug>.md`). Differences that are only later repo changes not yet pushed are not edits.
+2. **Who changed it?** Compare the Doc's revisions (`list_file_revisions`: times and names) with the recipe's commits. A revision in the same minute as a ChefBot commit making the same change is ChefBot's.
+3. If nothing in the Doc is missing from the recipe, push it in place with `--force` and say why. Only a real family change goes through drive-sync first. If unsure, show the person the difference and ask.
+
+Why: on 2026-12-11 the Pomegranate Gin Cocktail Doc was skipped as hand-edited; its text matched the recipe before that day's retrofit word for word, and its last change was ChefBot's own on 2026-12-07.
+
 ## Library-wide changes (a new rule, a rename, a format change: anything that touches many recipes)
 
 Do them in this order. The aim is that nothing recipe-sized ever passes through the conversation.

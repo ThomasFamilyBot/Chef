@@ -145,7 +145,7 @@ def main():
     verb = "would push" if a.dry_run else "pushed"
     print(f"{verb} {len(done)}" + (": " + ", ".join(done) if len(done) <= 12 else ""))
     if skipped:
-        print(f"skipped {len(skipped)} edited by hand since the last push (sync them into the recipe with drive-sync, or --force):")
+        print(f"skipped {len(skipped)} changed since the last push. Check before syncing: did the text actually change, and was it ChefBot (CLAUDE.md, \"A Doc reported as edited may not have been\")? Then drive-sync, or --force:")
         print("\n".join("  " + x for x in skipped))
     if failed:
         print(f"FAILED {len(failed)}:")
