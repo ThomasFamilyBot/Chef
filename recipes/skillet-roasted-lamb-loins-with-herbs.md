@@ -27,7 +27,7 @@ ingredients:
     unit: each
   - measure: 3 TBLS
     item: Extra-Virgin Olive Oil
-    prep: 2 TBLS for the herb paste, 1 TBLS for the skillet
+    prep: 'Divided: 2 TBLS paste, 1 TBLS skillet'
     group: 1 -> Herb paste (then 3 -> Brown and roast)
     qty: 3
     unit: TBLS
@@ -69,7 +69,7 @@ ingredients:
     unit: to taste
   - measure: 2 (about 3 lb)
     item: Lamb Loins
-    prep: Boneless, tenderloins attached; thin layer of fat and rib apron left on; at room temperature
+    prep: Boneless, tenderloins attached; at room temperature
     group: 2 -> Roll and tie
     qty: 3
     unit: lb
@@ -182,3 +182,4 @@ nutrition:
 
 - The printout's right edge is cut off, including the doneness temperature in the roasting step; 125-130°F pulled, 130-135°F after resting, is the house medium-rare target.
 - Originally appeared in Food & Wine, March 2008.
+- Lamb Loins: thin layer of fat and rib apron left on.

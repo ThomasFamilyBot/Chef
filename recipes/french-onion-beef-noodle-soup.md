@@ -44,7 +44,7 @@ ingredients:
     unit: oz
   - measure: 6
     item: Scallions
-    prep: Whites for stock, greens thinly sliced for serving
+    prep: 'Divided: whites, greens thinly sliced'
     group: 3 -> Aromatics (then 11 -> Serve)
     qty: 1
     unit: bunch
@@ -115,7 +115,6 @@ ingredients:
     unit: TBLS
   - measure: 18 oz
     item: Dried Ramen Noodles
-    prep: 30 oz if you can find fresh
     group: 10 -> Noodles
     qty: 18
     unit: oz
@@ -298,3 +297,7 @@ Allow 3 hours for the cook. Stays warm for ~2 hours after finished without extra
 
 - Thinly slice scallion greens.
 - Cook noodles. Have individuals combine noodles and soup in a bowl. Top with scallions. Add soy & vinegar to taste.
+
+**Notes**
+
+- Dried Ramen Noodles: 30 oz if you can find fresh.

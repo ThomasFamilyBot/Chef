@@ -16,7 +16,7 @@ ingredients:
   - measure: 4-5 lb
     item: Pork Belly
     prep: Skin and top fat layer trimmed off; 1 1/2-inch cubes
-    group: 1 -> Cube the pork belly
+    group: 1 -> Pork belly
     qty: 5
     unit: lb
     section: Meat & Seafood

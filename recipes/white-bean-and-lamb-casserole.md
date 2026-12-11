@@ -22,7 +22,7 @@ ingredients:
     section: Pasta, Rice & Grains
   - measure: "3"
     item: Yellow Onion
-    prep: 2 finely chopped. 1 peeled & halved w/ root end intact, 1 clove stuck into each half
+    prep: 'Divided: 1 halved & clove-studded, 2 finely chopped'
     group: 2 -> Beans, step 2 (then 6 -> Onion and garlic)
     qty: 3
     unit: each
@@ -79,15 +79,15 @@ ingredients:
     shop: false
   - measure: To taste
     item: Kosher Salt
-    prep: Non measured. 2 TBLS go into the beans near the end
+    prep: 2 TBLS in the beans near the end
     group: 3 -> Salt the beans (then 5 -> Brown the lamb)
     qty: 1
     unit: to taste
     section: Spices & Dried Herbs
-  - measure: 1/2 cup (8 TBLS = 4 fl oz)
+  - measure: 1/2 cup (8 TBLS)
     item: Extra-Virgin Olive Oil
-    prep: 4 TBLS to brown the lamb, 1 TBLS in the dish, 3 TBLS drizzled on top
-    group: 4 -> Oil for the lamb (then 9 -> Casserole, step 1)
+    prep: 4 TBLS lamb, 1 TBLS dish, 3 TBLS top
+    group: 4 -> Lamb oil (then 9 -> Casserole, step 1)
     qty: 0.5
     unit: cup
   - measure: 1 1/2 lb (boneless)
@@ -370,3 +370,7 @@ nutrition:
 - Adjust oven temp to maintain bare simmer (180-190°F) and don't get fooled by bubbling liquid (might be less liquid than you think).
 - Preheat broiler (element 500-550°F+, dish 3-4 inches from the element) and crisp the top. Likely < 5 min, can take as long as 15.
 - Truffle salt for topping.
+
+**Notes**
+
+- Yellow Onion: for the beans, peel 1 and halve it with the root end intact, 1 clove stuck into each half.

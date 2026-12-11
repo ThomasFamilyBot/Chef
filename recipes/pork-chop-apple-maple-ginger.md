@@ -16,13 +16,13 @@ drive_doc_id: 1ZaAkl9bnc6bHOI7Sj9T8YTv4Hk5pUfBZn8u61qJi6Ss
 ingredients:
   - measure: 3 TBLS
     item: Ginger
-    prep: Peeled / sliced. 5 TBLS total in recipe
+    prep: Peeled / sliced
     group: 1 -> Brine
     qty: 3
     unit: TBLS
   - measure: 3 TBLS
     item: Garlic
-    prep: Crushed. 4 TBLS total in recipe
+    prep: Crushed
     group: 1 -> Brine
     qty: 3
     unit: TBLS
@@ -39,19 +39,16 @@ ingredients:
     unit: TBLS
   - measure: 5
     item: Bay Leaves
-    prep: 6 total in recipe
     group: 1 -> Brine
     qty: 5
     unit: each
   - measure: 2 tsp
     item: Black Peppercorns
-    prep: 1 2/3 TBLS total in recipe
     group: 1 -> Brine
     qty: 2
     unit: tsp
   - measure: 1/4 cup
     item: Maple Syrup
-    prep: 3/4 cup total in recipe
     group: 1 -> Brine
     qty: 0.25
     unit: cup
@@ -79,19 +76,18 @@ ingredients:
     unit: TBLS
   - measure: 1 TBLS
     item: Black Peppercorns
-    prep: Whole or ground. 1 2/3 TBLS total in recipe
+    prep: Whole or ground
     group: 3 -> Infused Oil - 1
     qty: 1
     unit: TBLS
   - measure: 1
     item: Bay Leaves
-    prep: 6 total in recipe
     group: 3 -> Infused Oil - 1
     qty: 1
     unit: each
   - measure: 2 TBLS
     item: Shallot
-    prep: Minced. 6 TBLS total in recipe
+    prep: Minced
     group: 4 -> Infused Oil - 2
     qty: 2
     unit: TBLS
@@ -119,19 +115,19 @@ ingredients:
     unit: TBLS
   - measure: 1/4 cup
     item: Shallot
-    prep: Minced. 6 TBLS total in recipe
+    prep: Minced
     group: 6 -> Sauce - 2
     qty: 0.25
     unit: cup
   - measure: 1 TBLS
     item: Garlic
-    prep: Minced. 4 TBLS total in recipe
+    prep: Minced
     group: 7 -> Sauce - 3
     qty: 1
     unit: TBLS
   - measure: 2 TBLS
     item: Ginger
-    prep: Minced. 5 TBLS total in recipe
+    prep: Minced
     group: 8 -> Sauce - 4
     qty: 2
     unit: TBLS
@@ -154,7 +150,6 @@ ingredients:
     section: Beverages, Beer & Wine
   - measure: 1/2 cup
     item: Maple Syrup
-    prep: 3/4 cup total in recipe
     group: 9 -> Sauce - 5
     qty: 0.5
     unit: cup
@@ -419,3 +414,7 @@ nutrition:
     - 14 oz bone-in chop = 11 oz meat = 368 cal + 64.6
     - 1 TBLS oil = 120 cal
     - 1/3 cup sauce = 233 cal, 0.6 protein, 46.4 carb, 5.5 g fat
+
+**Notes**
+
+- Total in the whole recipe: Ginger 5 TBLS, Garlic 4 TBLS, Shallot 6 TBLS, Maple Syrup 3/4 cup, Bay Leaves 6, Black Peppercorns 1 2/3 TBLS.

@@ -16,18 +16,18 @@ ingredients:
   - measure: 2 cloves
     item: Garlic
     prep: Minced
-    group: 1 -> Sauté the garlic and parsley
+    group: 1 -> Garlic and parsley
     qty: 2
     unit: clove
   - measure: 1/4 cup
     item: Olive Oil
-    group: 1 -> Sauté the garlic and parsley
+    group: 1 -> Garlic and parsley
     qty: 0.25
     unit: cup
   - measure: 1/4 cup
     item: Flat-Leaf Parsley
-    prep: Chopped (doc just says "1/4"; assuming cup)
-    group: 1 -> Sauté the garlic and parsley
+    prep: Chopped
+    group: 1 -> Garlic and parsley
     qty: 0.25
     unit: cup
   - measure: to taste
@@ -58,7 +58,7 @@ ingredients:
     section: Canned & Jarred
   - measure: 1-1 1/2 lb
     item: Spaghetti
-    group: 3 -> Cook the pasta and toss
+    group: 3 -> Pasta
     qty: 1.5
     unit: lb
 nutrition:
@@ -151,3 +151,7 @@ nutrition:
 **Cook the pasta and toss**
 
 - Cook the spaghetti and toss with the sauce.
+
+**Notes**
+
+- Flat-Leaf Parsley: the doc just says "1/4"; assuming cup.

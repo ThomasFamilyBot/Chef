@@ -15,14 +15,14 @@ drive_doc_id: 15Q6YF-xWN8HpI7ZHCKIgcR8zjSC1ogK4JTliaNY9_04
 ingredients:
   - measure: 1 bottle (7.25 oz)
     item: Magic Shell Topping
-    prep: Chocolate or vanilla to match; or homemade (see Notes)
+    prep: Chocolate or vanilla, to match
     group: 1 -> Crunch
     qty: 7.25
     unit: oz
     section: Baking
-  - measure: 22 oz (one 14 oz package + about 20 more cookies)
+  - measure: 22 oz (one 14 oz package + about 20)
     item: Oreo Cookies
-    prep: Regular or Golden to match the cake; 14 oz for the crunch, 8 oz for the crust
+    prep: 'Regular or Golden, to match; divided: 14 oz, 8 oz'
     group: 1 -> Crunch (then 2 -> Crust)
     qty: 22
     unit: oz
@@ -49,7 +49,7 @@ ingredients:
     section: Baking
   - measure: 1 1/2 quarts (6 cups)
     item: Chocolate Ice Cream
-    prep: Or cookies and cream; softened 10 minutes
+    prep: Softened 10 minutes
     group: 5 -> Second layer
     qty: 6
     unit: cup
@@ -66,7 +66,7 @@ ingredients:
     unit: tsp
   - measure: 2 TBLS
     item: Instant Vanilla Pudding Mix
-    prep: Stabilizer so the cream holds in the freezer; optional
+    prep: Optional
     group: 6 -> Whipped cream
     qty: 2
     unit: TBLS
@@ -197,3 +197,5 @@ nutrition:
 - Homemade Magic Shell: melt 8 oz chopped chocolate (or white chocolate) with 1/3 cup refined coconut oil; use while warm and pourable.
 - Keeps 1 week in the freezer, wrapped once the cream is set.
 - Nutrition counts everything, including the whole bottle of Magic Shell, as eaten.
+- Chocolate Ice Cream: or cookies and cream.
+- Instant Vanilla Pudding Mix: a stabilizer so the cream holds in the freezer.

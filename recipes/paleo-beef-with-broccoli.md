@@ -13,9 +13,9 @@ times:
 tags: [beef, main, chinese, asian, stir-fry, weeknight, whole30, paleo]
 drive_doc_id: 1RGiiuB9MlPaghusR2hxgkiqSt0F5oG7cHp2cGW4Etg4
 ingredients:
-  - measure: 1/2 tsp, plus a pinch
+  - measure: 1/2 tsp + a pinch
     item: Coarse Sea Salt
-    prep: 1/2 tsp marinade, pinch with the aromatics
+    prep: 'Divided: 1/2 tsp, pinch'
     group: 1 -> Marinate the beef (then 4 -> Aromatics)
     qty: 0.5
     unit: tsp
@@ -27,7 +27,6 @@ ingredients:
     unit: tsp
   - measure: 1 tsp
     item: Arrowroot Powder
-    prep: Or sweet potato starch
     group: 1 -> Marinate the beef
     qty: 1
     unit: tsp
@@ -51,7 +50,7 @@ ingredients:
     unit: tsp
   - measure: 1 lb
     item: Sirloin
-    prep: Steak (or skirt steak or boneless short ribs); sliced 1/4 inch thin
+    prep: Steak, sliced 1/4 inch thin
     group: 1 -> Marinate the beef
     qty: 1
     unit: lb
@@ -70,7 +69,6 @@ ingredients:
     shop: false
   - measure: 1 1/2 TBLS
     item: Ghee
-    prep: Or cooking fat of your choice
     group: 3 -> Ghee
     qty: 1.5
     unit: TBLS
@@ -225,3 +223,6 @@ nutrition:
 - The baking soda in the marinade tenderizes the beef (velveting), so a lean cut stays silky.
 - Good for make-ahead meals.
 - Source's own estimate: 273 calories per serving.
+- Arrowroot Powder: or sweet potato starch.
+- Sirloin: or skirt steak or boneless short ribs.
+- Ghee: or cooking fat of your choice.

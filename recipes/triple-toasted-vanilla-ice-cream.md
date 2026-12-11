@@ -17,14 +17,14 @@ ingredients:
   - measure: 30 g
     item: Nonfat Dry Milk Powder
     prep: Skim; toasted in step 1
-    group: 1 -> Toast the milk powder (then 3 -> Yolk blend)
+    group: 1 -> Milk powder (then 3 -> Yolk blend)
     qty: 30
     unit: g
     section: Baking
   - measure: 1
     item: Vanilla Bean
-    prep: Toasted in step 2; or 2 tsp vanilla extract and skip the toasting
-    group: 2 -> Toast the vanilla bean (then 3 -> Yolk blend)
+    prep: Toasted in step 2
+    group: 2 -> Vanilla bean (then 3 -> Yolk blend)
     qty: 1
     unit: each
   - measure: 1/2 tsp (1.5 g)
@@ -34,13 +34,12 @@ ingredients:
     unit: tsp
   - measure: 90 g (about 7 TBLS)
     item: Granulated Sugar
-    prep: "Split: 40 g for the yolk blend, 50 g for the caramel"
+    prep: 'Divided: 40 g yolk blend, 50 g caramel'
     group: 3 -> Yolk blend (then 4 -> Caramel sugar)
     qty: 90
     unit: g
   - measure: 30 g
     item: Dextrose Powder
-    prep: Or 40 g light corn syrup, or 40 g sugar
     group: 3 -> Yolk blend
     qty: 30
     unit: g
@@ -185,3 +184,5 @@ nutrition:
 - Strain the base through a fine-mesh sieve after the steep, then put the vanilla pod back in for the chill. Toasted milk powder never fully dissolves, so a little grain in the warm base is normal and the overnight rest softens it. Still grainy the next day: fish out the pod and blend 10 seconds before churning.
 - Ice bath: ice plus cold water up to the level of the custard, stirring every few minutes, 15 to 20 minutes, until the base is 70°F or below. Without ice: strain into a wide, shallow dish, leave it on the counter 20 to 30 minutes until it stops steaming, then refrigerate.
 - If the caramel seizes: don't blend or chip at it. Put the pan back over medium-low heat and stir, scraping the bottom, until it melts back in, 5 to 10 minutes. If the yolks are already in, keep it under 180°F and strain out anything still hard at the end.
+- Vanilla Bean: or 2 tsp vanilla extract and skip the toasting.
+- Dextrose Powder: or 40 g light corn syrup, or 40 g sugar.

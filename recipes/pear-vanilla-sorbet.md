@@ -15,7 +15,7 @@ drive_doc_id: 1N9onhBxsNbcqdwGdiF3-a1gBUNaSajSvMdm26FEMllE
 ingredients:
   - measure: 1
     item: Vanilla Bean
-    prep: Split and scraped; or 1 tsp vanilla extract
+    prep: Split and scraped
     group: 1 -> Vanilla syrup
     qty: 1
     unit: each
@@ -44,7 +44,6 @@ ingredients:
     unit: tsp
   - measure: 2 TBLS (40 g)
     item: Corn Syrup
-    prep: Or agave nectar
     group: 3 -> Sweeteners
     qty: 2
     unit: TBLS
@@ -140,3 +139,5 @@ nutrition:
 
 - Wait until the pears are properly ripe; a brown paper bag with an apple speeds that up.
 - NYT's own estimate: 185 calories per serving.
+- Vanilla Bean: or 1 tsp vanilla extract.
+- Corn Syrup: or agave nectar.

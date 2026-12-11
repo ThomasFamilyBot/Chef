@@ -39,9 +39,9 @@ ingredients:
     group: 1 -> Egg mixture
     qty: 2
     unit: TBLS
-  - measure: 2 TBLS + 2 TBLS
+  - measure: 4 TBLS
     item: Unsalted Butter
-    prep: 2 TBLS melted and kept warm for the eggs; 2 TBLS softened for the brown butter
+    prep: 'Divided: 2 TBLS melted, 2 TBLS softened'
     group: 2 -> Melted butter (then 3 -> Brown butter)
     qty: 4
     unit: TBLS

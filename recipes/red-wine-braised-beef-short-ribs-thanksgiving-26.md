@@ -31,14 +31,14 @@ ingredients:
     unit: to taste
   - measure: 2 lb
     item: Beef Short Ribs, bone-in
-    prep: English cut; from the freezer, thawed in the fridge
+    prep: English cut; thawed in the fridge
     group: 1 -> Season the ribs
     qty: 2
     unit: lb
     shop: false
   - measure: 2 lb
     item: Beef Short Ribs, boneless
-    prep: Boneless chuck short ribs, cut into chunks about the size of the bone-in pieces (roughly 3 inches); from the freezer, thawed in the fridge
+    prep: Cut into 3-inch chunks; thawed
     group: 1 -> Season the ribs
     qty: 2
     unit: lb
@@ -91,7 +91,7 @@ ingredients:
     unit: bottle
   - measure: 4 cups
     item: Chicken Stock
-    prep: Store-bought, or a homemade beef or chicken stock that sets like jelly (then skip the gelatin)
+    prep: Store-bought
     group: 6 -> Stock
     qty: 4
     unit: cup
@@ -116,7 +116,7 @@ ingredients:
     nutrition: exclude
   - measure: 1 bottle (25.4 fl oz)
     item: Ruby Port
-    prep: An inexpensive one; a standard 750 mL bottle
+    prep: An inexpensive one
     group: 8 -> Port syrup
     qty: 1
     unit: bottle
@@ -124,7 +124,7 @@ ingredients:
     nutrition: {fraction: 0.35, note: reduced to a syrup; the alcohol cooks off and the sugar stays, about a third of the calories}
   - measure: 1/2 tsp
     item: Cornstarch
-    prep: Stirred into 1 tsp water; optional, only if the sauce is thin
+    prep: Stirred into 1 tsp water; optional
     group: 9 -> Slurry
     qty: 0.5
     unit: tsp
@@ -300,3 +300,6 @@ nutrition:
 - Make it Monday to Wednesday. The ribs keep in their finished sauce, in an airtight container in the fridge, for up to 5 days. Rewarm gently on the stove on Thursday; the oven stays free.
 - Readers on the recipe page suggest making the port syrup a day ahead and adding it to taste, since the full amount can be sweet. It keeps in a jar in the fridge, and the reduction can be stopped and restarted without harm.
 - The 180-190°F target for the port is ours; the source says only "a very gentle simmer".
+- Beef Short Ribs, boneless: chuck short ribs, cut into chunks about the size of the bone-in pieces (roughly 3 inches).
+- Chicken Stock: or a homemade beef or chicken stock that sets like jelly (then skip the gelatin).
+- Ruby Port: a standard 750 mL bottle.

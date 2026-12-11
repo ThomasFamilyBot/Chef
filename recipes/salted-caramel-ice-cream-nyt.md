@@ -15,7 +15,7 @@ drive_doc_id: 109g3SZJEXVZ--ettN1VhVufv3-rn9f5LTzFdZUNZvv4
 ingredients:
   - measure: 1 1/4 cups
     item: Granulated Sugar
-    prep: 3/4 cup for the caramel, 1/2 cup for the custard
+    prep: 'Divided: 3/4 cup caramel, 1/2 cup custard'
     group: 1 -> Caramel (then 2 -> Cream and milk)
     qty: 1.25
     unit: cup

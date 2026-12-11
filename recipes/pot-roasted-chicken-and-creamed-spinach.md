@@ -29,12 +29,12 @@ ingredients:
     nutrition: exclude
   - measure: 2 tsp (est.)
     item: Dried Thyme
-    prep: Or a small bunch of dried herb sprigs (thyme, rosemary, oregano); for the cavity
+    prep: For the cavity
     group: 1 -> Chicken
     qty: 2
     unit: tsp
     nutrition: exclude
-  - measure: 2 tsp (est.), plus more for the spinach
+  - measure: 2 tsp (est.) + more for spinach
     item: Kosher Salt
     prep: Inside the cavity and all over the bird
     group: 1 -> Chicken (then 6 -> Cream and cheese)
@@ -53,9 +53,9 @@ ingredients:
     group: 1 -> Chicken
     qty: 3.75
     unit: lb
-  - measure: 8 TBLS (1 stick, est.) + 2 TBLS (est.)
+  - measure: 10 TBLS (est.)
     item: Unsalted Butter
-    prep: 8 TBLS soft, for the breast; 2 TBLS for the spinach
+    prep: 'Divided: 8 TBLS soft, 2 TBLS'
     group: 1 -> Chicken (then 3 -> Spinach fat)
     qty: 10
     unit: TBLS
@@ -95,7 +95,6 @@ ingredients:
     unit: to taste
   - measure: 3/4 cup (est.)
     item: Heavy Cream
-    prep: Double cream in the original
     group: 6 -> Cream and cheese
     qty: 0.75
     unit: cup
@@ -248,3 +247,6 @@ nutrition:
 - Built from a 60-second reel: the steps and ingredients are from what he says and what the video shows. He gives no quantities, so every amount marked (est.) is ChefBot's estimate, as are the serves and the time to get the color.
 - The two temperatures are his: the oven display shows 250°C for the first stage, and he says about 100°C for about 25 minutes for the second.
 - The reel is a paid partnership with Le Creuset; he uses a large oval cast iron casserole.
+- Dried Thyme: or a small bunch of dried herb sprigs (thyme, rosemary, oregano).
+- Unsalted Butter: the 8 TBLS (1 stick) is for the breast, the 2 TBLS for the spinach.
+- Heavy Cream: double cream in the original.

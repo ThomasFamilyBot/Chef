@@ -50,7 +50,7 @@ ingredients:
     group: 1 -> Sauce
     qty: 5
     unit: dash
-  - measure: 1/4 cup, plus up to 2 TBLS more
+  - measure: 1/4 cup + up to 2 TBLS
     item: Water
     prep: Filtered; enough to make it pourable
     group: 1 -> Sauce

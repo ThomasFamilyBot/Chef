@@ -22,7 +22,6 @@ ingredients:
     unit: g
   - measure: 20 g (1 TBLS)
     item: Sourdough Starter
-    prep: Your wild yeast. Fed daily at room temp, or kept in the fridge and fed 1x a month
     group: 1 -> Levain (Friday night)
     qty: 20
     unit: g
@@ -36,14 +35,12 @@ ingredients:
     shop: false
   - measure: 400 g (3 cups)
     item: Bread Flour
-    prep: Bran and germ are gone, just the endosperm. Not the same as pastry/cake flour
     group: 2 -> Final dough (Saturday morning)
     qty: 400
     unit: g
     section: Baking
   - measure: 400 g (3 cups)
     item: Whole Wheat Flour
-    prep: More whole grain = chewier, denser, more flavorful crust
     group: 2 -> Final dough (Saturday morning)
     qty: 400
     unit: g
@@ -76,7 +73,6 @@ ingredients:
     shop: false
   - measure: 40 g (just under 1/3 cup)
     item: Water
-    prep: That little extra bit, added with the salt
     group: 3 -> Salt and water (after the autolyse)
     qty: 40
     unit: g
@@ -95,7 +91,7 @@ ingredients:
     unit: to taste
   - measure: As needed
     item: Polenta
-    prep: Table flour (GF) for stretching. Rice flour or potato starch also work
+    prep: Table flour (GF), for stretching
     group: 5 -> Table flour
     qty: 1
     unit: to taste
@@ -300,3 +296,11 @@ The Josey Baker Bread method of making sourdough pizza. www.joseybakerbread.com,
 - STARTER: your wild yeast.
 - SOURDOUGH/PREFERMENT: bigger version of starter that adds flavor and power to dough.
 - PROOF: the dough is sitting around in a ball waiting to get chopped and baked.
+
+**Notes**
+
+- Sourdough Starter: your wild yeast. Fed daily at room temp, or kept in the fridge and fed 1x a month.
+- Bread Flour: bran and germ are gone, just the endosperm. Not the same as pastry/cake flour.
+- Whole Wheat Flour: more whole grain = chewier, denser, more flavorful crust.
+- Water: the 40 g is that little extra bit, added with the salt.
+- Polenta: rice flour or potato starch also work.

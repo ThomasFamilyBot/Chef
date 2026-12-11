@@ -25,8 +25,8 @@ ingredients:
     unit: to taste
   - measure: 7 TBLS
     item: Olive Oil
-    prep: 2 TBLS for the broccoli, 2 TBLS for the chicken, 3 TBLS for the dressing
-    group: 1 -> Broccoli (then 3 -> Oil for the pan, 5 -> Dressing oil)
+    prep: 'Divided: 2 TBLS, 2 TBLS, 3 TBLS'
+    group: 1 -> Broccoli (then 3 -> Pan oil, 5 -> Dressing oil)
     qty: 7
     unit: TBLS
   - measure: 1 small head

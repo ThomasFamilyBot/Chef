@@ -31,12 +31,12 @@ ingredients:
     group: 2 -> Sugar
     qty: 0.75
     unit: cup
-  - measure: 1/2 tsp, more or less to taste
+  - measure: 1/2 tsp, to taste
     item: Kosher Salt
     group: 3 -> Lime and salt
     qty: 0.5
     unit: tsp
-  - measure: 1 tsp, more or less to taste
+  - measure: 1 tsp, to taste
     item: Lime
     prep: Juiced (1 tsp juice)
     group: 3 -> Lime and salt

@@ -140,13 +140,12 @@ ingredients:
     qty: 2
     unit: TBLS
     nutrition: {fraction: 0.3, note: see Heavy Cream}
-  - measure: 1 tsp
+  - measure: 1 tsp + to taste
     item: Kosher Salt
-    prep: For the Voodoo sauce, plus more for the hash
     group: 6 -> Voodoo seasoning (then 9 -> Hash sauce)
     qty: 1
     unit: tsp
-  - measure: 1 tsp, plus more
+  - measure: 1 tsp + to taste
     item: Black Pepper
     prep: Freshly ground
     group: 6 -> Voodoo seasoning (then 9 -> Hash sauce)

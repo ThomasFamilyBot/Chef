@@ -21,7 +21,7 @@ ingredients:
     unit: oz
   - measure: 2 cloves
     item: Garlic
-    prep: Peeled & crushed (or 2 tsp of garlic paste)
+    prep: Peeled & crushed
     group: 2 -> Kimchi Butter
     qty: 2
     unit: clove
@@ -32,7 +32,7 @@ ingredients:
     unit: tsp
   - measure: 2
     item: Scallions
-    prep: Thin matchsticks. Half goes in the pan, half on top
+    prep: 'Thin matchsticks. Divided: half, half'
     group: 2 -> Kimchi Butter (then 5 -> Plate)
     qty: 2
     unit: each
@@ -58,7 +58,7 @@ ingredients:
   - measure: 1 TBLS
     item: Grapeseed Oil
     prep: Or any flavorless oil
-    group: 3 -> Oil for the eggs
+    group: 3 -> Egg oil
     qty: 1
     unit: TBLS
   - measure: pinch
@@ -229,3 +229,7 @@ From "A Splash of Soy" p. 130. We haven't made a ton from it, but Jenn likes it.
 **Plate**
 
 - Top each pasta bowl with seaweed, remaining scallions, and fried eggs. Dust with parm and serve with lime wedges.
+
+**Notes**
+
+- Garlic: or 2 tsp of garlic paste.

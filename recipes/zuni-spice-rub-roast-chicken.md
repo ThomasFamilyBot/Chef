@@ -25,7 +25,7 @@ ingredients:
     group: 1 -> Salt the chicken
     qty: 1
     unit: TBLS
-  - measure: 4 sprigs (recently put in 8 and was good)
+  - measure: 4 sprigs
     item: Fresh Herbs
     prep: Thyme, marjoram, rosemary or sage
     group: 1 -> Salt the chicken
@@ -202,3 +202,7 @@ nutrition:
 - After 30 min (total cooking time): check to see if it's done (thigh 175-185°F on the probe). If not, flip chicken and give it another 10 min. Keep flipping every 10 min until done.
 - To finish: pour off clear fat. Add 1 TBLS of water to pan and swirl. Pour juices from pan onto chicken (extra points for slashing the skin between the thighs and breast so the juice gets to the meat).
 - If desired, squeeze lemon before serving.
+
+**Notes**
+
+- Fresh Herbs: recently put in 8 and was good.

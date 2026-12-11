@@ -21,13 +21,11 @@ ingredients:
     unit: tsp
   - measure: 1/3 cup
     item: Champagne Vinegar
-    prep: Deepa used equal parts champagne vinegar and white balsamic
     group: 1 -> Whisk
     qty: 0.333
     unit: cup
   - measure: 2/3 cup
     item: Olive Oil
-    prep: Deepa did a mix that was 1/3 walnut and 2/3 olive
     group: 1 -> Whisk
     qty: 0.667
     unit: cup

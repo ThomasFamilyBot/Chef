@@ -38,7 +38,7 @@ ingredients:
     unit: head
   - measure: 5 1/2 cups
     item: Water
-    prep: Hot; used in three parts (1/2 cup, 4 1/2 cups, 1/2 cup)
+    prep: 'Hot. Divided: 1/2 cup, 4 1/2 cups, 1/2 cup'
     group: 3 -> Stew the cauliflower (then 4 -> Simmer, 5 -> Thin the soup)
     qty: 5.5
     unit: cup

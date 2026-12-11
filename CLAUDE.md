@@ -103,6 +103,8 @@ The ingredient table should read as well organized and print tight. Rule set 202
 - **Mise Grouping:** as in "Mise groups", with bowl names of one to three words.
 - **Everything else goes to Notes:** why, substitutions and alternatives, sourcing, label checks, what the original recipe says, Doc history. One bullet per ingredient in the recipe's **Notes** section (made at the end of the directions if there is none): `- Kosher Salt: ATK calls for 1/2 tsp table salt.` Words move, they are not cut, and the family's own wording stays theirs. If Notes already says it, don't say it twice.
 
+The library was brought to this rule on 2026-12-11 (133 recipes, 313 cells, 134 Notes bullets, 25 bowls renamed). To do it again: `scripts/cell_view.py --list` / `<slug>...` shows the cells that break it; `scripts/apply_cells.py` applies a JSON spec and refuses any recipe where a word would vanish or another field would move.
+
 ## When the family edits a Google Doc and says "doc updated, update the app"
 
 Follow `.claude/skills/drive-sync/SKILL.md`: find the recipe by the doc id, read the doc, update the recipe file, recompute nutrition, rebuild.

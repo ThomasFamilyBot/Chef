@@ -311,7 +311,7 @@
         for (const piece of text.split(/(\s+|(?<=-)(?=[^-\s]))/)) {
           if (!piece) continue;
           if (/^\s+$/.test(piece)) { push(); pendingGap = sp; continue; }
-          cur += cv.measureText(piece).width; open = true;
+          cur += cv.measureText(piece).width + (scale < 1 ? 0.04 * FRAC * sizePx : 0); open = true;   // + the .04em margin on sup/sub
           if (/-$/.test(piece)) { push(); pendingGap = 0; }
         }
       }

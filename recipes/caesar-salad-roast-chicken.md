@@ -19,7 +19,7 @@ ingredients:
     group: 1 -> Anchovy mayo
     qty: 8
     unit: clove
-  - measure: 1 1/2 tsp, plus more
+  - measure: 1 1/2 tsp + to taste
     item: Black Pepper
     prep: Freshly ground
     group: 1 -> Anchovy mayo (then 2 -> Chicken, 3 -> Dressing)
@@ -34,17 +34,17 @@ ingredients:
     section: Canned & Jarred
   - measure: 2 TBLS
     item: Extra-Virgin Olive Oil
-    prep: 1 TBLS for the anchovy mayo, 1 TBLS for the dressing
+    prep: 'Divided: 1 TBLS, 1 TBLS'
     group: 1 -> Anchovy mayo (then 3 -> Dressing)
     qty: 2
     unit: TBLS
   - measure: 6 TBLS
     item: Mayonnaise
-    prep: 3 TBLS for the anchovy mayo, 3 TBLS for the dressing
+    prep: 'Divided: 3 TBLS, 3 TBLS'
     group: 1 -> Anchovy mayo (then 3 -> Dressing)
     qty: 6
     unit: TBLS
-  - measure: 1 TBLS, plus more for serving
+  - measure: 1 TBLS + more to serve
     item: Dijon Mustard
     group: 1 -> Anchovy mayo (then 6 -> Serve)
     qty: 1
@@ -60,14 +60,14 @@ ingredients:
     group: 2 -> Chicken (then 3 -> Dressing)
     qty: 1
     unit: to taste
-  - measure: 1 (3 1/2-4 lb), or 4 chicken legs (about 3 lb)
+  - measure: 1 (3 1/2-4 lb)
     item: Whole Chicken
     group: 2 -> Chicken
     qty: 4
     unit: lb
   - measure: 2
     item: Lemon
-    prep: 1 zested and juiced for the dressing, 1 in wedges to serve
+    prep: 1 zested and juiced, 1 in wedges
     group: 3 -> Dressing (then 6 -> Serve)
     qty: 2
     unit: each
@@ -222,3 +222,7 @@ nutrition:
 **Serve**
 
 - Cut the remaining lemon into wedges. Carve the chicken and arrange it with the shallots and lemon wedges. Serve with the salad and more mustard alongside.
+
+**Notes**
+
+- Whole Chicken: or 4 chicken legs (about 3 lb).

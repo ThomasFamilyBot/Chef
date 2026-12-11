@@ -47,7 +47,7 @@ ingredients:
     shop: false
   - measure: 2-4
     item: Pork Chops
-    prep: Thick cut. Or whatever you're brining (chops, breasts, whole chicken)
+    prep: Thick cut
     group: 3 -> Brine the chops
     qty: 4
     unit: each
@@ -122,3 +122,7 @@ nutrition:
 
 - Rinse brine off with water.
 - Pork Chop: roast at 350°F, sear (pan surface 450-500°F) at 130°F internal, pull at 140°F (rest to 145°F).
+
+**Notes**
+
+- Pork Chops: or whatever you're brining (chops, breasts, whole chicken).

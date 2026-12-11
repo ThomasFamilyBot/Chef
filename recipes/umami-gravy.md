@@ -14,9 +14,9 @@ tags: [turkey, sauce, thanksgiving, make-ahead, pasta-sauce]
 source_doc: https://docs.google.com/document/d/1rwN95utkxSydFvLOpnX-QnBCz8UoGv7kOoGqoHb0N5A/edit
 drive_doc_id: 1pazX7CoAdT1zjCIKytSOkeAGTENSj4MrirFRhQlAx8g
 ingredients:
-  - measure: 2 TBLS
+  - measure: 2 TBLS + ~2 tsp if needed
     item: Neutral Oil
-    prep: Veg oil. Plus ~2 tsp more if needed for the onions
+    prep: Veg oil
     group: 1 -> Oil
     qty: 2
     unit: TBLS

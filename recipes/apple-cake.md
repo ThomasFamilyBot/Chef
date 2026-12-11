@@ -72,7 +72,7 @@ ingredients:
     unit: each
   - measure: 1/4 cup
     item: Orange Juice
-    prep: OJ (juice the zested orange if you like)
+    prep: OJ, or juice of the zested orange
     group: 5 -> Wet Ingredients
     qty: 0.25
     unit: cup
@@ -101,13 +101,13 @@ ingredients:
   - measure: ~1 TBLS
     item: Unsalted Butter
     prep: Plus a little flour, for greasing the pan
-    group: 1 -> Heat oven and prep the pan
+    group: 1 -> Pan
     qty: 1
     unit: TBLS
   - measure: 1 round
     item: Parchment Paper
     prep: Cut to fit the 10" pan
-    group: 1 -> Heat oven and prep the pan
+    group: 1 -> Pan
     qty: 1
     unit: each
     section: Household
@@ -115,7 +115,7 @@ ingredients:
   - measure: '1'
     item: 10" Round Baking Pan
     prep: Equipment
-    group: 1 -> Heat oven and prep the pan
+    group: 1 -> Pan
     qty: 1
     unit: each
     shop: false

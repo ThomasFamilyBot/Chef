@@ -24,7 +24,7 @@ ingredients:
     group: 2 -> Soffritto
     qty: 1
     unit: each
-  - measure: 1 tsp, plus more to taste
+  - measure: 1 tsp + to taste
     item: Sea Salt
     group: 2 -> Soffritto (then 5 -> Finish)
     qty: 1
@@ -75,7 +75,7 @@ ingredients:
     unit: can
   - measure: 1 1/2 cups
     item: White Beans, canned
-    prep: Or kidney beans; drained & rinsed (one 15 oz can)
+    prep: Drained & rinsed (one 15 oz can)
     group: 3 -> Simmer
     qty: 1.5
     unit: cup
@@ -280,3 +280,4 @@ nutrition:
 - Swaps: fennel for celery, zucchini or yellow squash for green beans, farro or barley for pasta. Add spinach or kale near the end.
 - Keeps up to 4 days. If making ahead, cook the pasta separately so it doesn't swell in the soup.
 - Nutrition counts 1/4 cup Parmesan for serving.
+- White Beans: or kidney beans.

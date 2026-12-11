@@ -13,7 +13,7 @@ times:
 tags: [drink, cocktail, gin, holiday]
 drive_doc_id: 13CMbvjBkyHaVn5JjTIpbNKWnn2Nv0FAMXuzMnIDMyjM
 ingredients:
-  - measure: 20 seeds (about 2 TBLS), or more
+  - measure: 20+ seeds (about 2 TBLS)
     item: Pomegranate Seeds
     prep: At least 10 per glass
     group: 1 -> Glasses
@@ -36,7 +36,7 @@ ingredients:
     section: Beverages, Beer & Wine
   - measure: 2 fl oz
     item: Pomegranate Juice
-    prep: Ideally fresh-pressed from SLO home-garden pomegranates (POM if not)
+    prep: Fresh-pressed, or POM
     group: 2 -> Shake
     qty: 2
     unit: fl oz

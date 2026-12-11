@@ -16,7 +16,7 @@ drive_doc_id: 1cDSeh7wf1nIcUK7YWZAA272ly4w8eTSNYNM5VTqBbDc
 ingredients:
   - measure: About 2 TBLS (est.)
     item: Meat Church Holy Cow Seasoning
-    prep: Or Meat Church Garlic & Jalapeño BLANCO (2026 video); season liberally, like a brisket
+    prep: Season liberally, like a brisket
     group: 1 -> Tri-tip & seasoning
     qty: 2
     unit: TBLS
@@ -24,7 +24,7 @@ ingredients:
     nutrition: exclude
   - measure: 3 lb
     item: Tri-Tip
-    prep: Prime if you can (choice at least); trimmed of hard fat, silver skin and the back fat cap
+    prep: 'Trimmed: hard fat, silver skin, back fat cap'
     group: 1 -> Tri-tip & seasoning
     qty: 3
     unit: lb
@@ -38,7 +38,7 @@ ingredients:
     nutrition: exclude
   - measure: 1/2 cup (est.)
     item: Cider Vinegar
-    prep: In a spray bottle, for spritzing (2026 video; optional)
+    prep: In a spray bottle
     group: 3 -> Spritz
     qty: 0.5
     unit: cup
@@ -47,7 +47,6 @@ ingredients:
       note: spritz; most drips off
   - measure: 4 TBLS
     item: Beef Tallow
-    prep: Or 4 TBLS Unsalted Butter (2021 video)
     group: 4 -> Wrap
     qty: 4
     unit: TBLS
@@ -170,3 +169,7 @@ nutrition:
 - The seasoning amount and the spritz amount are estimates; Matt seasons "to taste" and doesn't measure.
 - A 3 lb tri-tip feeds about four, and costs much less than a whole packer brisket.
 - Grilled the classic California way, a tri-tip comes off at about 135°F. This takes it about 70 degrees further, like a brisket.
+- Meat Church Holy Cow Seasoning: or Meat Church Garlic & Jalapeño BLANCO (2026 video).
+- Tri-Tip: prime if you can (choice at least).
+- Cider Vinegar: for spritzing (2026 video; optional).
+- Beef Tallow: or 4 TBLS Unsalted Butter (2021 video).

@@ -18,16 +18,16 @@ ingredients:
     group: 1 -> Pasta
     qty: 1
     unit: lb
-  - measure: 4 TBLS, plus more for drizzling
+  - measure: 4 TBLS + more to drizzle
     item: Extra-Virgin Olive Oil
-    prep: 2 TBLS to start, 2 TBLS to finish
-    group: 2 -> Butter and oil (then 6 -> Finishing butter and oil)
+    prep: 'Divided: 2 TBLS, 2 TBLS'
+    group: 2 -> Butter and oil (then 6 -> Finish)
     qty: 5
     unit: TBLS
   - measure: 4 TBLS
     item: Unsalted Butter
-    prep: 2 TBLS to start, 2 TBLS to finish
-    group: 2 -> Butter and oil (then 6 -> Finishing butter and oil)
+    prep: 'Divided: 2 TBLS, 2 TBLS'
+    group: 2 -> Butter and oil (then 6 -> Finish)
     qty: 4
     unit: TBLS
   - measure: 2

@@ -27,7 +27,7 @@ ingredients:
     qty: 440
     unit: g
     nutrition: {fraction: 0.91, note: 770 g of dairy goes in and 700 g comes out of the strainer}
-  - measure: 330 g (1 1/3 cups), plus more as needed
+  - measure: 330 g (1 1/3 cups) + as needed
     item: Heavy Cream
     prep: 35%
     group: 1 -> Infused dairy
@@ -54,13 +54,13 @@ ingredients:
   - measure: 50 g (2 TBLS + 1 tsp)
     item: Corn Syrup
     prep: Or glucose
-    group: 3 -> Corn syrup and yolks
+    group: 3 -> Syrup and yolks
     qty: 50
     unit: g
     section: Baking
   - measure: 100 g (about 5 large)
     item: Egg Yolks
-    group: 3 -> Corn syrup and yolks
+    group: 3 -> Syrup and yolks
     qty: 5
     unit: each
   - measure: 2 tsp

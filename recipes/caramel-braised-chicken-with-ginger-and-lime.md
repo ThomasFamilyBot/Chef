@@ -21,7 +21,7 @@ ingredients:
     unit: cup
   - measure: 1/2 cup + 1 TBLS
     item: Coconut Water
-    prep: 1 TBLS for the caramel, 1/2 cup for the braise
+    prep: 'Divided: 1 TBLS, 1/2 cup'
     group: 1 -> Caramel (then 3 -> Coconut water)
     qty: 9
     unit: TBLS
@@ -64,7 +64,7 @@ ingredients:
     unit: each
   - measure: 2
     item: Lime
-    prep: 1 TBLS grated zest and 1 TBLS juice, plus wedges to serve
+    prep: 1 TBLS grated zest + 1 TBLS juice; wedges to serve
     group: 6 -> Finish (then 7 -> Serve)
     qty: 2
     unit: each

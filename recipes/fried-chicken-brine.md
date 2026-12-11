@@ -51,7 +51,7 @@ ingredients:
     group: 1 -> Make the brine
     qty: 1
     unit: bunch
-  - measure: 2 gallons (32 cups; 7.57 kg / 16.7 lb by weight)
+  - measure: 2 gallons (32 cups)
     item: Water
     group: 1 -> Make the brine
     qty: 2
@@ -59,7 +59,7 @@ ingredients:
     shop: false
   - measure: '1'
     item: Stockpot
-    prep: Equipment, big enough for 2 gallons plus the chicken
+    prep: Big enough for 2 gallons + the chicken
     group: 1 -> Make the brine
     qty: 1
     unit: each
@@ -144,3 +144,7 @@ nutrition:
 **Chill**
 
 - Chill before using, refrigerate for up to 3 days.
+
+**Notes**
+
+- Water: 7.57 kg / 16.7 lb by weight.

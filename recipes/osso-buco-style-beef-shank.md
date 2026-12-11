@@ -13,12 +13,12 @@ times:
 tags: [beef, braise, main, italian, make-ahead, winter]
 drive_doc_id: 1yRYZzn7H5_-D-hQeUXA11Mt0Y8MkSwFiO2LJX6RQZ-4
 ingredients:
-  - measure: Pinch, plus about 1 tsp
+  - measure: Pinch + about 1 tsp
     item: Kosher Salt
     group: 1 -> Season the shanks (then 4 -> Vegetables)
     qty: 1
     unit: to taste
-  - measure: Pinch, plus about 1 tsp
+  - measure: Pinch + about 1 tsp
     item: Black Pepper
     group: 1 -> Season the shanks (then 4 -> Vegetables)
     qty: 1
@@ -72,7 +72,7 @@ ingredients:
     unit: cup
   - measure: 2 cups
     item: Beef Stock
-    prep: 1 cup to deglaze (or dry white wine), 1 cup for the braise
+    prep: 'Divided: 1 cup deglaze, 1 cup braise'
     group: 5 -> Deglaze (then 6 -> Braise)
     qty: 2
     unit: cup
@@ -222,3 +222,4 @@ nutrition:
 
 - 375°F is hot for a braise; if the liquid is bubbling hard when you check at an hour, drop the oven to 325°F and give it an extra 30 minutes.
 - Nutrition: flour at the house dredge rate (30%); shank at about 70% edible after the bone (USDA has only a lean-only raw record for shank, so the marrow isn't counted).
+- Beef Stock: dry white wine can stand in for the 1 cup that deglazes.

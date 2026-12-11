@@ -29,9 +29,8 @@ ingredients:
     group: 2 -> Chops
     qty: 1
     unit: to taste
-  - measure: 2 thick bone-in or 4 thin (about 1 1/2 lb)
+  - measure: About 1 1/2 lb
     item: Pork Loin Chops, bone-in
-    prep: Or boneless
     group: 2 -> Chops
     qty: 1.5
     unit: lb
@@ -60,7 +59,6 @@ ingredients:
     unit: cup
   - measure: 2 TBLS
     item: White Vinegar
-    prep: Or cider or rice vinegar
     group: 4 -> Sauce
     qty: 2
     unit: TBLS
@@ -171,3 +169,5 @@ nutrition:
 - Garlic swaps: 2 TBLS minced = 3/4 tsp garlic powder or 1 1/2 tsp granulated garlic, added with the honey and water.
 - Thin or boneless chops cook faster. If the sauce stays thin, a little cornstarch slurry fixes it.
 - Source's own estimate: 405 calories per serving.
+- Pork Loin Chops: 2 thick bone-in or 4 thin; or boneless.
+- White Vinegar: or cider or rice vinegar.

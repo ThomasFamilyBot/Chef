@@ -52,7 +52,6 @@ ingredients:
     section: Spices & Dried Herbs
   - measure: 1 TBLS + 1 tsp
     item: Chili Powder
-    prep: Doc says 4 tsp
     group: 1 -> Bag it
     qty: 4
     unit: tsp
@@ -72,7 +71,7 @@ ingredients:
     unit: each
   - measure: "1"
     item: Orange
-    prep: Cut into quarters, squeeze juice in, then the orange goes in too
+    prep: Quartered; squeeze in, then add the pieces
     group: 1 -> Bag it
     qty: 1
     unit: each
@@ -84,7 +83,7 @@ ingredients:
     section: Meat & Seafood
   - measure: 12 fl oz
     item: Beer
-    prep: Trying a Lagunitas IPA. NOT boiling it first. About a cup of liquid into the bag
+    prep: IPA
     group: 1 -> Bag it
     qty: 12
     unit: fl oz
@@ -199,3 +198,8 @@ Trying a Lagunitas IPA. NOT boiling it first. About a cup of liquid into the bag
 **Sous vide**
 
 - Sous vide at 165°F (74°C) for 12 to 24 hours.
+
+**Notes**
+
+- Chili Powder: the Doc says 4 tsp.
+- Beer: trying a Lagunitas IPA. NOT boiling it first. About a cup of liquid into the bag.

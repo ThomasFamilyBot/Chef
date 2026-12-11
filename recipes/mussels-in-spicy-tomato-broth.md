@@ -20,19 +20,19 @@ ingredients:
     unit: TBLS
   - measure: 7 cloves
     item: Garlic
-    prep: 6 smashed for the broth, 1 grated for the mayo
+    prep: 'Divided: 6 smashed broth, 1 grated mayo'
     group: 2 -> Aromatics (then 6 -> Garlic-ginger mayo)
     qty: 7
     unit: clove
   - measure: 1 (3-inch) piece
     item: Ginger
-    prep: Peeled; thinly sliced, with a 1/2-inch nub saved for the mayo
+    prep: Peeled, thinly sliced; 1/2-inch nub saved for mayo
     group: 2 -> Aromatics (then 6 -> Garlic-ginger mayo)
     qty: 3
     unit: TBLS
   - measure: 1 heart
     item: Celery
-    prep: Thinly sliced crosswise (about 1 1/4 cups); 1/4 cup plus the leaves saved for serving
+    prep: Sliced crosswise (1 1/4 cups); 1/4 cup + leaves to serve
     group: 2 -> Aromatics (then 7 -> Serve)
     qty: 4
     unit: stalk
@@ -45,7 +45,7 @@ ingredients:
     section: International
   - measure: 1/4 cup + 1 TBLS
     item: Soy Sauce, low sodium
-    prep: 1/4 cup for the broth, 1 TBLS for the mayo
+    prep: 'Divided: 1/4 cup broth, 1 TBLS mayo'
     group: 3 -> Broth (then 6 -> Garlic-ginger mayo)
     qty: 5
     unit: TBLS
@@ -68,7 +68,7 @@ ingredients:
     unit: can
   - measure: 4 lb
     item: Mussels
-    prep: Rinsed, debearded; discard any open ones that don't close when tapped
+    prep: Rinsed, debearded
     group: 5 -> Mussels
     qty: 4
     unit: lb

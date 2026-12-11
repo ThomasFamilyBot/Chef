@@ -15,7 +15,7 @@ drive_doc_id: 1RGmWuU0dAO_6qrY6XIw9CeKtq6mAvBs5j47_Ka65IG0
 ingredients:
   - measure: 1 (3 lb) roast
     item: Eye of Round Roast
-    prep: Trimmed of fat and silver skin; sliced 1/8-1/4 inch thick with the grain
+    prep: Trimmed of fat and silver skin; sliced
     group: 1 -> Slice the beef
     qty: 3
     unit: lb

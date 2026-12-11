@@ -19,7 +19,7 @@ ingredients:
     unit: clove
   - measure: 1/4 cup
     item: Kosher Salt
-    prep: Sea or kosher. Book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher
+    prep: Sea or kosher
     group: 1 -> Make the brine
     qty: 0.25
     unit: cup
@@ -154,3 +154,4 @@ nutrition:
 - **Then strain it.** Once it has steeped overnight, strain out the lemon, garlic, herbs and spices. Left in, the lemon pith turns the brine bitter after a day or two and the garlic keeps getting stronger.
 - **Storage:** strained and covered, it keeps up to 1 week in the fridge, or up to 3 months frozen. Thaw it in the fridge.
 - **Once raw meat has been in it, throw it out.** Never reuse brine or save it for later.
+- Kosher Salt: the book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher.

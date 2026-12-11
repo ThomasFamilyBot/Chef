@@ -15,7 +15,7 @@ drive_doc_id: 1LSRHjvytbuspWb0TOorLI2UPQ-2okX8HyEJfqx-GA4A
 ingredients:
   - measure: 3/4 cup
     item: Granulated Sugar
-    prep: Divided; 1/2 cup for the caramel, 1/4 cup with the yolks
+    prep: 'Divided: 1/2 cup, 1/4 cup'
     group: 1 -> Caramel sugar (then 4 -> Yolks)
     qty: 0.75
     unit: cup

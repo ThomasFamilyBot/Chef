@@ -25,15 +25,14 @@ ingredients:
     qty: 0.5
     unit: cup
     section: Pasta, Rice & Grains
-  - measure: 1/2 tsp, plus more for serving
+  - measure: 1/2 tsp + more to serve
     item: Maple Syrup
-    prep: Or honey
     group: 1 -> Oat base (then 3 -> Toppings)
     qty: 2
     unit: tsp
   - measure: 1/4 cup
     item: Greek Yogurt
-    prep: Whole milk; optional (skip for dairy-free)
+    prep: Whole milk; optional
     group: 1 -> Oat base
     qty: 0.25
     unit: cup
@@ -45,13 +44,13 @@ ingredients:
     section: Nuts, Snacks & Dried Fruit
   - measure: 2/3 cup
     item: Almond Milk
-    prep: Unsweetened; or any milk (dairy, oat, coconut)
+    prep: Unsweetened
     group: 2 -> Milk
     qty: 0.667
     unit: cup
   - measure: As you like
     item: Toppings
-    prep: Fresh fruit, nuts, granola, nut butter, chia jam (see the variations)
+    prep: Fresh fruit, nuts, granola, nut butter, chia jam
     group: 3 -> Toppings
     qty: 1
     unit: each
@@ -137,3 +136,6 @@ nutrition:
 - The ratio: 1/2 cup oats to 2/3 cup milk to 1 TBLS chia; add 1/4 cup Greek yogurt for extra-creamy, higher-protein oats.
 - Meal prep: line up a jar per serving with everything but the milk, then add and stir the milk one jar at a time so the chia doesn't clump.
 - One jar is about 1 1/2 cups. Nutrition is the base only (with yogurt); toppings aren't counted.
+- Maple Syrup: or honey.
+- Greek Yogurt: skip for dairy-free.
+- Almond Milk: or any milk (dairy, oat, coconut).

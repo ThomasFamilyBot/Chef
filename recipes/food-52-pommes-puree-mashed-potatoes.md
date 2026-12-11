@@ -20,9 +20,9 @@ ingredients:
     group: 1 -> Potatoes
     qty: 3
     unit: lb
-  - measure: 1/4 cup (est.), plus more to taste
+  - measure: 1/4 cup (est.) + to taste
     item: Kosher Salt
-    prep: 1 TBLS per quart of cooking water; more to taste at the end
+    prep: 1 TBLS per quart of cooking water
     group: 1 -> Potatoes (then 4 -> Finish)
     qty: 0.25
     unit: cup
@@ -35,13 +35,13 @@ ingredients:
     shop: false
   - measure: 3 cups
     item: Half and Half
-    prep: Heated until steaming; 2/3 whisked in, 1/3 held back to loosen at the end. Sub equal parts Whole Milk and Heavy Cream
+    prep: 'Heated until steaming. Divided: 2/3, 1/3'
     group: 2 -> Half and Half (then 4 -> Finish)
     qty: 3
     unit: cup
   - measure: 8 oz (2 sticks)
     item: Cultured Butter
-    prep: Cold, cut into small cubes. Salted preferred (Beurre d'Isigny); unsalted or regular butter works
+    prep: Cold, cut into small cubes; salted preferred
     group: 3 -> Butter
     qty: 8
     unit: oz
@@ -130,3 +130,4 @@ Robuchon-style purée: really, butter disguised as potatoes. You need a potato r
 - Cultured butter gives a subtle tang that regular butter won't. With unsalted butter, expect to add more salt at the end.
 - No half and half: use equal parts Whole Milk and Heavy Cream.
 - The sieve is optional. A food mill on its finest disc is smooth enough (tried at home, December 2026): the potatoes balled up in the fine-mesh strainer instead of passing through. Don't keep working them in the strainer; potato gets gluey as it's worked and cools. If you do sieve, go while they're piping hot, a big spoonful at a time, swiping across the mesh with a flat bench scraper and scraping the underside often.
+- Cultured Butter: Beurre d'Isigny; unsalted or regular butter works.

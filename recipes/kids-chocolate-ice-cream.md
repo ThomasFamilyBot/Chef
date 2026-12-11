@@ -16,7 +16,7 @@ drive_doc_id: 10huuqeim85hJIp8AdCcOODOXVXQXv_SntoZnUAh7e54
 ingredients:
   - measure: 1/4 cup
     item: Dutch Process Cocoa Powder
-    prep: Sifted if lumpy. Original uses natural unsweetened cocoa
+    prep: Sifted if lumpy
     group: 1 -> Cream and cocoa
     qty: 0.25
     unit: cup
@@ -27,7 +27,7 @@ ingredients:
     unit: cup
   - measure: 3 oz
     item: Semisweet Chocolate
-    prep: Chopped. Original uses 6 oz of 60% dark and no milk chocolate
+    prep: Chopped
     group: 2 -> Chopped chocolate
     qty: 3
     unit: oz
@@ -39,7 +39,7 @@ ingredients:
     unit: oz
   - measure: "4"
     item: Egg Yolks
-    prep: Beaten. Original uses 3; the 4th is for a richer custard
+    prep: Beaten
     group: 4 -> Yolks
     qty: 4
     unit: each
@@ -181,3 +181,9 @@ nutrition:
 - 2 2/3 cups cream, 1/3 cup cocoa, 4 oz semisweet chocolate, 4 oz milk chocolate, 5 yolks, 2 cups milk, 1 cup sugar, a generous 1/8 tsp salt, 2/3 tsp vanilla. Same method.
 - About 6 cups of base, roughly 1 1/3 to 1 2/3 quarts churned (estimate; first tried for the soccer team, November 2026).
 - One freeze bowl: give it 24 hours in the freezer between churns.
+
+**Notes**
+
+- Dutch Process Cocoa Powder: original uses natural unsweetened cocoa.
+- Semisweet Chocolate: original uses 6 oz of 60% dark and no milk chocolate.
+- Egg Yolks: original uses 3; the 4th is for a richer custard.

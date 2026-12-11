@@ -21,12 +21,12 @@ ingredients:
     unit: TBLS
   - measure: 2
     item: Egg Whites
-    group: 2 -> Egg whites and cream
+    group: 2 -> Whites and cream
     qty: 2
     unit: each
   - measure: 1/4 cup
     item: Heavy Cream
-    group: 2 -> Egg whites and cream
+    group: 2 -> Whites and cream
     qty: 0.25
     unit: cup
   - measure: 1/4 tsp

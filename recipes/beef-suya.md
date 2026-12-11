@@ -39,9 +39,9 @@ ingredients:
     group: 1 -> Spice mix
     qty: 1
     unit: tsp
-  - measure: 3/4 tsp + 1 tsp
+  - measure: 1 3/4 tsp
     item: Kosher Salt
-    prep: 3/4 tsp in the spice mix, 1 tsp on the beef
+    prep: 'Divided: 3/4 tsp, 1 tsp'
     group: 1 -> Spice mix (then 3 -> Season the beef)
     qty: 1.75
     unit: tsp
@@ -67,7 +67,7 @@ ingredients:
   - measure: 3 TBLS
     item: Grapeseed Oil
     prep: Or another neutral oil
-    group: 2 -> Oil for the paste
+    group: 2 -> Paste oil
     qty: 3
     unit: TBLS
     section: Oils, Vinegars & Condiments
@@ -86,7 +86,7 @@ ingredients:
     unit: each
     shop: false
     nutrition: exclude
-  - measure: 1 TBLS, plus wedges to serve
+  - measure: 1 TBLS + wedges to serve
     item: Lime Juice
     prep: Fresh
     group: 5 -> Lime juice

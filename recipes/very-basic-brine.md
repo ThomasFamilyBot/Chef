@@ -19,7 +19,7 @@ ingredients:
     unit: clove
   - measure: 1/4 cup
     item: Kosher Salt
-    prep: Sea or kosher. Book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher
+    prep: Sea or kosher
     group: 1 -> Make the brine
     qty: 0.25
     unit: cup
@@ -104,3 +104,4 @@ nutrition:
 - **Then strain it.** Once it has steeped overnight, strain out the garlic and pepper so the brine stays the same strength from day to day.
 - **Storage:** strained and covered, it keeps up to 1 week in the fridge. The apple juice can start to ferment after that (a fizzy or sour smell means throw it out). It also freezes for up to 3 months; thaw it in the fridge.
 - **Once raw meat has been in it, throw it out.** Never reuse brine or save it for later.
+- Kosher Salt: the book gives volume only; 1/4 cup is about 35 g Diamond Crystal or 60 g Morton kosher.

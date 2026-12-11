@@ -25,13 +25,13 @@ ingredients:
     unit: tsp
   - measure: 2 TBLS
     item: Brown Sugar
-    prep: Light muscovado; or maple syrup
+    prep: Light muscovado
     group: 1 -> Toss the apples
     qty: 2
     unit: TBLS
   - measure: 8 cups (about 6 large, 2 lb)
     item: Apples
-    prep: Tart & firm (Granny Smith, Jonagold); peeled, cored, 1-inch dice
+    prep: Tart & firm; peeled, cored, 1-inch dice
     group: 1 -> Toss the apples
     qty: 2
     unit: lb
@@ -107,3 +107,4 @@ nutrition:
 - Use apples that are tart and hold their shape when baked: Granny Smith or Jonagold.
 - Swap or add spices: cardamom, allspice, ginger or nutmeg, a little at a time.
 - Keeps about 3 days in an airtight container in the fridge.
+- Brown Sugar: or maple syrup.

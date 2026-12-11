@@ -21,19 +21,17 @@ ingredients:
     section: Beverages, Beer & Wine
   - measure: 1 fl oz
     item: Cocchi Americano
-    prep: Or Luxardo Bitter Bianco for more bite
     group: 1 -> Stir
     qty: 1
     unit: fl oz
     section: Beverages, Beer & Wine
   - measure: 1 fl oz
     item: Dry Vermouth
-    prep: Or Lillet Blanc, slightly sweeter
     group: 1 -> Stir
     qty: 1
     unit: fl oz
     section: Beverages, Beer & Wine
-  - measure: Ice cubes, plus 1 large cube
+  - measure: Ice cubes + 1 large cube
     item: Ice
     prep: For stirring; one large cube for the glass
     group: 1 -> Stir
@@ -120,3 +118,5 @@ nutrition:
 - A clear-colored Negroni: Cocchi Americano stands in for Campari with light citrus, floral notes and gentle bitterness; dry vermouth adds the herbal depth.
 - Frozen version: blend the spirits with crushed ice to a slush, adding another 1/2 fl oz gin to stand up to the dilution.
 - Source's own estimate: 121 calories.
+- Cocchi Americano: or Luxardo Bitter Bianco for more bite.
+- Dry Vermouth: or Lillet Blanc, slightly sweeter.

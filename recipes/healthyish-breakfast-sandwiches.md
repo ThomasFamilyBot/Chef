@@ -15,7 +15,7 @@ drive_doc_id: 1y5LWpnvuX9St3MUVdbjtUqZugxwENvzRoAtpQrSJ0gc
 ingredients:
   - measure: 1 medium
     item: Red Onion
-    prep: Trimmed, halved through the equator, peeled, separated into rings
+    prep: Trimmed, halved crosswise, peeled, in rings
     group: 1 -> Roasted onion
     qty: 1
     unit: each
@@ -36,7 +36,7 @@ ingredients:
     unit: tsp
   - measure: 2 TBLS
     item: Extra-Virgin Olive Oil
-    prep: 1 TBLS for the onion, 1 TBLS for the herb sauce
+    prep: 'Divided: 1 TBLS, 1 TBLS'
     group: 1 -> Roasted onion (then 2 -> Herb sauce)
     qty: 2
     unit: TBLS

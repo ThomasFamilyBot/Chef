@@ -26,7 +26,6 @@ ingredients:
     section: Baking
   - measure: 3 TBLS
     item: Dutch Process Cocoa Powder
-    prep: If 100% cacao, add 1/16 tsp baking soda per 3 TBLS
     group: 1 -> Make the base
     qty: 3
     unit: TBLS
@@ -172,3 +171,7 @@ nutrition:
 **Churn**
 
 - Make ice cream in your mixer. KitchenAid mixer: level 1. After ~15 min, when the ice cream appears to be set, add the 5 chopped Peeps. Right before turning off the mixer, add sugar crystals to taste (gives it a little crunch).
+
+**Notes**
+
+- Dutch Process Cocoa Powder: if 100% cacao, add 1/16 tsp baking soda per 3 TBLS.

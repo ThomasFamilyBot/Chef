@@ -21,12 +21,12 @@ ingredients:
   - measure: 36 fl oz
     item: Root Beer
     prep: Virgil's preferred
-    group: 1 -> Marinate (then 2 -> Rub and sous vide)
+    group: 1 -> Marinate (then 2 -> Sous vide)
     qty: 36
     unit: fl oz
   - measure: 1 1/2 TBLS
     item: Curing Salt
-    prep: "CHECK: if this is Prague powder #1 (pink cure), 1 1/2 TBLS is ~4x the usual 1 tsp per 5 lb. Confirm the product and amount before using"
+    prep: CHECK the amount before using (see Notes)
     group: 3 -> Rub
     qty: 1.5
     unit: TBLS
@@ -167,3 +167,7 @@ nutrition:
 
 - Combine all spices from `3 -> Rub` in bowl. Rub on brisket. Add 1/4 cup of the marinade root beer into the bag.
 - Sous vide @ 135°F for 48 hours (60 is fine).
+
+**Notes**
+
+- Curing Salt: CHECK: if this is Prague powder #1 (pink cure), 1 1/2 TBLS is ~4x the usual 1 tsp per 5 lb. Confirm the product and amount before using.

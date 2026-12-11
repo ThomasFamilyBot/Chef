@@ -86,7 +86,7 @@ ingredients:
     qty: 1
     unit: gallon
     shop: false
-  - measure: 12 (the directions say 12.5 lb)
+  - measure: '12'
     item: Cucumbers
     prep: Washed, cut into 4-6 wedges
     group: 3 -> Cut the cucumbers
@@ -204,3 +204,7 @@ nutrition:
 **Half batch (from the sheet's second column)**
 
 - 48 fl oz white vinegar, 3/8 cup brown sugar, 1/4 cup sea salt, 1/8 cup each mustard seeds, coriander seeds and fennel seeds, 1/4 tsp black pepper, 1/6 cup chiles de árbol, 6 cucumbers. (The sheet lists 0 for the garlic in the half batch; presumably halve it too.)
+
+**Notes**
+
+- Cucumbers: the directions say 12.5 lb.

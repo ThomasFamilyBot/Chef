@@ -57,7 +57,7 @@ ingredients:
     unit: lb
   - measure: 1 oz
     item: Parmesan
-    prep: Grated (heaping 1/4 cup); or Pecorino Romano
+    prep: Grated (heaping 1/4 cup)
     group: 6 -> Cheese
     qty: 1
     unit: oz
@@ -161,3 +161,4 @@ nutrition:
 
 - Adapted from Kenji's *The Wok*, after the garlic noodles Helene An created at Thanh Long in San Francisco.
 - Good with seafood: stir-fry raw, shell-on shrimp with the garlic from the start, or finish with crab, lobster, mentaiko, tobiko or ikura.
+- Parmesan: or Pecorino Romano.

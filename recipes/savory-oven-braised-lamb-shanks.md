@@ -15,7 +15,7 @@ drive_doc_id: 1_TzHuhJfnZUL9RPB21KvXn95y-SRhsqn42VkLtGCOTI
 ingredients:
   - measure: 3 TBLS
     item: Olive Oil
-    prep: 1 TBLS for the vegetables, 2 TBLS for searing
+    prep: 'Divided: 1 TBLS vegetables, 2 TBLS searing'
     group: 1 -> Oil and butter (then 4 -> Searing oil)
     qty: 3
     unit: TBLS

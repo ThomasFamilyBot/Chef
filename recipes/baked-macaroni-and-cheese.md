@@ -73,8 +73,8 @@ ingredients:
     unit: to taste
   - measure: 12 oz
     item: Cheddar Cheese
-    prep: Sharp; shredded. 3/4 into the sauce, 1/4 on top
-    group: 6 -> Cheese (then 7 -> Cheese for the top)
+    prep: 'Sharp, shredded. Divided: 3/4, 1/4'
+    group: 6 -> Cheese (then 7 -> Top cheese)
     qty: 12
     unit: oz
   - measure: 3 TBLS

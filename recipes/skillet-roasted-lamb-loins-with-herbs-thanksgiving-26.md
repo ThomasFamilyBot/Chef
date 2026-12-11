@@ -25,7 +25,7 @@ ingredients:
     unit: tsp
   - measure: 1 (1 1/2 lb)
     item: Lamb Loins
-    prep: 1 boneless loin (24 oz); from the freezer, thawed in the fridge
+    prep: Thawed in the fridge
     group: 1 -> Salt and tie
     qty: 1.5
     unit: lb
@@ -37,7 +37,7 @@ ingredients:
     group: 2 -> Board sauce
     qty: 1
     unit: clove
-  - measure: 1/4 tsp, plus more for the lamb
+  - measure: 1/4 tsp + more for the lamb
     item: Black Pepper
     prep: Freshly ground
     group: 2 -> Board sauce (then 3 -> Fire)
@@ -45,7 +45,7 @@ ingredients:
     unit: tsp
   - measure: 1/4 cup + 3 TBLS
     item: Olive Oil
-    prep: 6 TBLS for the board sauce, 1 TBLS for brushing the lamb and the grate
+    prep: 'Divided: 6 TBLS sauce, 1 TBLS brushing'
     group: 2 -> Board sauce (then 3 -> Fire)
     qty: 7
     unit: TBLS
@@ -64,7 +64,7 @@ ingredients:
     unit: TBLS
   - measure: 1/2
     item: Red Jalapeño
-    prep: Chopped; or a green jalapeño or a Fresno chile, same amount
+    prep: Chopped
     group: 2 -> Board sauce
     qty: 0.5
     unit: each
@@ -78,14 +78,14 @@ ingredients:
     nutrition: exclude
   - measure: 1 small
     item: Shallot
-    prep: Only if it storms; minced (or half a large one)
+    prep: Only if it storms; minced
     group: 4 -> Skillet fallback
     qty: 0.5
     unit: each
     nutrition: exclude
   - measure: 2 TBLS
     item: Extra-Virgin Olive Oil
-    prep: Only if it storms; 1 TBLS for the herb paste, 1 TBLS for the skillet
+    prep: 'Only if it storms; divided: 1 TBLS, 1 TBLS'
     group: 4 -> Skillet fallback (then 5 -> Skillet fallback oil)
     qty: 2
     unit: TBLS
@@ -99,7 +99,7 @@ ingredients:
     nutrition: exclude
   - measure: 1/2 tsp
     item: Fresh Marjoram
-    prep: Only if it storms; minced. Or a pinch of oregano, or leave it out
+    prep: Only if it storms; minced
     group: 4 -> Skillet fallback
     qty: 0.5
     unit: tsp
@@ -232,3 +232,5 @@ nutrition:
 - No fresh thyme: make the board sauce with 2 TBLS chopped flat-leaf parsley plus 1 tsp dried thyme, and let it sit in the oil for the whole cook. Dried thyme alone tastes dusty in a raw sauce.
 - A "poultry blend" herb pack is usually thyme, sage and rosemary, which covers this recipe.
 - Indoors, the 350°F oven is the same temperature the stuffing and the mac and cheese bake at.
+- Shallot: or half a large one.
+- Fresh Marjoram: or a pinch of oregano, or leave it out.

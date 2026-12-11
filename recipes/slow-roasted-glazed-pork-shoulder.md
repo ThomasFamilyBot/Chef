@@ -25,7 +25,7 @@ ingredients:
     group: 1 -> Rub
     qty: 1
     unit: tsp
-  - measure: 1/4 cup, plus more
+  - measure: 1/4 cup + to taste
     item: Kosher Salt
     group: 1 -> Rub (then 5 -> Finish the glaze, 6 -> Salad)
     qty: 0.25
@@ -39,7 +39,7 @@ ingredients:
     nutrition: {fraction: 0.1, note: rub is brushed off before roasting}
   - measure: 1 (7-8 lb)
     item: Pork Butt, bone-in
-    prep: Skinless bone-in pork shoulder (Boston butt or picnic)
+    prep: Skinless; Boston butt or picnic
     group: 2 -> Pork
     qty: 8
     unit: lb
@@ -58,7 +58,7 @@ ingredients:
     unit: cup
   - measure: 1/4 cup + 1 TBLS
     item: Cider Vinegar
-    prep: 1/4 cup for the glaze, 1 TBLS for the salad
+    prep: 'Divided: 1/4 cup glaze, 1 TBLS salad'
     group: 4 -> Glaze (then 6 -> Salad)
     qty: 5
     unit: TBLS

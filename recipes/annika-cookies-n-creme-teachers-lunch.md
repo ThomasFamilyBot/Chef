@@ -46,14 +46,14 @@ ingredients:
     unit: cup
   - measure: 6
     item: Double Stuf Oreos, Gluten Free
-    prep: Crushed to crumbs, then frozen. Check the pack for the certified gluten-free mark
+    prep: Crushed to crumbs, then frozen
     group: 3 -> Dark swirls
     qty: 6
     unit: each
     section: Nuts, Snacks & Dried Fruit
   - measure: 14
     item: Double Stuf Oreos, Gluten Free
-    prep: 8 broken into 2 or 3 giant pieces each, 6 chopped tiny; all frozen
+    prep: 8 broken in 2-3 giant pieces, 6 chopped tiny; frozen
     group: 4 -> Chunks
     qty: 14
     unit: each
@@ -171,3 +171,4 @@ nutrition:
 - Save a few broken cookies to put on top of each scoop.
 - One 2 quart tub or a loaf pan works in place of the two quart-size containers: layer and swirl the whole batch in it the same way, with all the crumbs.
 - For a richer, softer-scooping version, use the egg custard base from the library's Vanilla Ice Cream and keep everything about the cookies the same. It will be pale yellow, not white.
+- Double Stuf Oreos, Gluten Free: check the pack for the certified gluten-free mark.

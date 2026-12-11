@@ -66,7 +66,7 @@ ingredients:
     group: 2 -> Glaze
     qty: 0.333
     unit: cup
-  - measure: 1 TBLS, plus more for the grill
+  - measure: 1 TBLS + more for the grill
     item: Neutral Oil
     prep: Vegetable oil
     group: 3 -> Grill

@@ -31,9 +31,8 @@ ingredients:
     group: 2 -> Batter dry
     qty: 0.5
     unit: cup
-  - measure: 1/2 cup
+  - measure: 1/2 cup + for dusting
     item: All-Purpose Flour
-    prep: Plus a little for dusting if the batter won't stick
     group: 2 -> Batter dry
     qty: 0.5
     unit: cup

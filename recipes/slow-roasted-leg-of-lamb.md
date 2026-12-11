@@ -43,7 +43,7 @@ ingredients:
     qty: 6
     unit: lb
     section: Meat & Seafood
-  - measure: 1 cup, plus more as needed
+  - measure: 1 cup + more as needed
     item: Chicken Stock
     prep: Broth
     group: 2 -> Braise covered
@@ -64,7 +64,7 @@ ingredients:
     group: 2 -> Braise covered
     qty: 4
     unit: sprig
-  - measure: 1/2 cup (about 4 lemons), plus lemons for serving
+  - measure: 1/2 cup (about 4 lemons) + more to serve
     item: Lemon
     prep: Juiced; extra wedges for serving
     group: 2 -> Braise covered (then 3 -> Finish & serve)
@@ -73,7 +73,6 @@ ingredients:
     nutrition: {oz: 4.3, note: '1/2 cup lemon juice (122 g) counted; serving wedges not counted'}
   - measure: 1 cup
     item: Dry White Wine
-    prep: Or 1/2 cup more lemon juice + 1/2 cup more broth
     group: 2 -> Braise covered
     qty: 1
     unit: cup
@@ -196,3 +195,4 @@ nutrition:
 
 - The source doesn't give a doneness temperature: this is a slow braise-roast to tender, well past medium-rare (expect 190°F+ internal).
 - Fed & Fit's own estimate: 611 calories per serving.
+- Dry White Wine: or 1/2 cup more lemon juice + 1/2 cup more broth.

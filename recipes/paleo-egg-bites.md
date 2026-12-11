@@ -26,7 +26,7 @@ ingredients:
     unit: each
   - measure: 1 tsp
     item: Garlic Salt
-    prep: 1/2 tsp for the veg, 1/2 tsp for the eggs
+    prep: 'Divided: 1/2 tsp veg, 1/2 tsp eggs'
     group: 1 -> Sauté the veg (then 2 -> Eggs)
     qty: 1
     unit: tsp

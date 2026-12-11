@@ -32,7 +32,7 @@ ingredients:
     unit: oz
   - measure: 1
     item: Dried Ancho Chile
-    prep: Torn apart. Can sub 1/4 tsp of smoked paprika for ancho
+    prep: Torn apart
     group: 3 -> Cook the tomatoes
     qty: 1
     unit: each
@@ -49,7 +49,7 @@ ingredients:
     unit: tsp
   - measure: ~1/2 cup
     item: Water
-    prep: Doc doesn't give an amount; enough to get the tomatoes bubbling
+    prep: Enough to get the tomatoes bubbling
     group: 3 -> Cook the tomatoes
     qty: 0.5
     unit: cup
@@ -169,3 +169,8 @@ nutrition:
 **Finish with basil and pasta**
 
 - Stir in basil, make pasta. Toss with the pasta and serve with the parm.
+
+**Notes**
+
+- Dried Ancho Chile: can sub 1/4 tsp of smoked paprika for ancho.
+- Water: the doc doesn't give an amount.

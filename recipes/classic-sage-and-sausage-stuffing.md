@@ -16,7 +16,7 @@ drive_doc_id: 1Lq2C0PWwjCSZNBpMRsOIIj-thsFJF3YM4917JBY439I
 ingredients:
   - measure: 2 1/2 lb (about 2 loaves)
     item: White Bread
-    prep: Good sandwich bread, or soft Italian or French bread; cut into 3/4-inch dice (about 5 quarts)
+    prep: Sandwich bread, 3/4-inch dice (about 5 quarts)
     group: 1 -> Bread
     qty: 2.5
     unit: lb
@@ -56,7 +56,7 @@ ingredients:
     nutrition: {oz: 12, note: weight from the measure}
   - measure: 1/4 cup
     item: Fresh Sage
-    prep: Minced leaves (or 2 tsp dried sage)
+    prep: Minced leaves
     group: 4 -> Vegetables
     qty: 0.25
     unit: cup
@@ -74,13 +74,13 @@ ingredients:
     unit: to taste
   - measure: 4 cups
     item: Chicken Stock
-    prep: Low-sodium, chicken or turkey; half for the sausage base, half for the egg mixture
+    prep: 'Low-sodium chicken or turkey. Divided: half, half'
     group: 5 -> Stock (then 6 -> Egg mixture)
     qty: 4
     unit: cup
   - measure: 1/4 cup
     item: Flat-Leaf Parsley
-    prep: Minced; 3 TBLS for the egg mixture, 1 TBLS to finish
+    prep: 'Minced. Divided: 3 TBLS, 1 TBLS'
     group: 6 -> Egg mixture (then 7 -> Finish)
     qty: 0.25
     unit: cup
@@ -232,3 +232,5 @@ nutrition:
 - For a less meaty version the author says sage alone works. A small dish made without the sausage, with vegetable stock, covers vegetarians.
 - It also stuffs a bird. The full batch is enough for two or three large turkeys, with the rest baked in a dish.
 - Dried or fresh fruit and nuts can be folded in with the bread.
+- White Bread: good sandwich bread, or soft Italian or French bread.
+- Fresh Sage: or 2 tsp dried sage.

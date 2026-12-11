@@ -28,9 +28,9 @@ ingredients:
     group: 1 -> Season the chops
     qty: 1
     unit: to taste
-  - measure: 2 3/4-3 lb (about 4 chops, 1-1 1/2 inches thick)
+  - measure: 2 3/4-3 lb (about 4 chops)
     item: Pork Loin Chops, bone-in
-    prep: Rib chops are best; loin or boneless work
+    prep: 1-1 1/2 inches thick; rib chops best
     group: 1 -> Season the chops
     qty: 3
     unit: lb
@@ -63,7 +63,7 @@ ingredients:
     group: 2 -> Marinade
     qty: 0.25
     unit: cup
-  - measure: 2 TBLS, plus more to serve
+  - measure: 2 TBLS + more to serve
     item: Cilantro
     prep: Chopped
     group: 2 -> Marinade
@@ -237,3 +237,4 @@ nutrition:
 - No fish sauce? 2-2 1/2 tsp Worcestershire or soy sauce instead.
 - Make ahead: the marinade keeps 1-2 days; the chops can marinate up to a day. Cooked chops can be ice-bathed in the bag, refrigerated 1-2 days, and rewarmed at 130°F for 45-60 minutes.
 - Source's own estimate: 637 calories per serving.
+- Pork Loin Chops: rib chops are best; loin or boneless work.

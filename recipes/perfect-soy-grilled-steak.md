@@ -33,7 +33,6 @@ ingredients:
     unit: to taste
   - measure: 1 TBLS
     item: Honey
-    prep: Or molasses or hoisin
     group: 1 -> Marinade
     qty: 1
     unit: TBLS
@@ -47,9 +46,9 @@ ingredients:
     group: 1 -> Marinade
     qty: 0.5
     unit: each
-  - measure: 1-1 1/2 lb boneless (or 1 1/2-2 lb bone-in)
+  - measure: 1-1 1/2 lb boneless
     item: Steak
-    prep: Rib-eye, skirt or strip; or bone-in rib-eye or T-bone
+    prep: Rib-eye, skirt or strip
     group: 2 -> Steak
     qty: 1.5
     unit: lb
@@ -134,3 +133,5 @@ nutrition:
 - A marinade only needs to add flavor and help browning, so the soak while the grill heats is enough.
 - The same sauce works on burgers, boneless chicken, tuna and swordfish. Bone-in chicken: baste with it only in the last 10 minutes.
 - NYT's own estimate: 345 calories per serving.
+- Honey: or molasses or hoisin.
+- Steak: or 1 1/2-2 lb bone-in rib-eye or T-bone.

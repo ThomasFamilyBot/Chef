@@ -19,8 +19,9 @@ ingredients:
     group: 1 -> Roast
     qty: 3
     unit: lb
-  - measure: 2 tsp Diamond Crystal (1 1/4 tsp Morton)
+  - measure: 2 tsp
     item: Kosher Salt
+    prep: Diamond Crystal
     group: 1 -> Roast
     qty: 2
     unit: tsp
@@ -93,3 +94,7 @@ nutrition:
 **Do ahead**
 
 - Roast up to 3 days ahead. Cool, then chill in an airtight container.
+
+**Notes**
+
+- Kosher Salt: 1 1/4 tsp if Morton.

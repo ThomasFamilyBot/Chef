@@ -36,7 +36,7 @@ ingredients:
     nutrition: {fraction: 0.5, note: only half the pan of treats goes into the ice cream}
   - measure: 1/2 cup (100 g)
     item: Granulated Sugar
-    prep: Divided; 1/4 cup with the yolks, 1/4 cup in the pot
+    prep: 'Divided: 1/4 cup yolks, 1/4 cup pot'
     group: 4 -> Yolks (then 7 -> Milk)
     qty: 0.5
     unit: cup

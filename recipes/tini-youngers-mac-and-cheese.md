@@ -13,7 +13,7 @@ times:
 tags: [pasta, side, main, vegetarian, cheese, thanksgiving, holiday, make-ahead]
 drive_doc_id: 1b4pVtk9e9199L4wEEYmsGKH70aodFoqmHmCH_wayCf0
 ingredients:
-  - measure: 3/4 tsp, plus more for the pasta water
+  - measure: 3/4 tsp + more for the pasta water
     item: Kosher Salt
     prep: Diamond Crystal
     group: 1 -> Pasta (then 4 -> Spices)
@@ -21,7 +21,7 @@ ingredients:
     unit: tsp
   - measure: 1 lb
     item: Cavatappi
-    prep: Dried; or another hollow pasta such as elbows
+    prep: Dried
     group: 1 -> Pasta
     qty: 1
     unit: lb
@@ -74,7 +74,7 @@ ingredients:
     unit: TBLS
   - measure: 1 can (12 fl oz)
     item: Evaporated Milk
-    prep: Unsweetened; not sweetened condensed milk. Or 1 1/2 cups half and half
+    prep: Unsweetened
     group: 6 -> Evaporated milk
     qty: 1
     unit: can
@@ -243,3 +243,5 @@ nutrition:
 - Make ahead: do everything up to baking, including the cheese on top, a day in advance. Cover tightly and refrigerate. Take it out 30 minutes before baking; too cold and the cheese can separate and turn greasy. Bake as written.
 - To freeze: the same, frozen for up to 3 months. Thaw in the fridge the day before, then take it out 30 minutes before baking.
 - Leftovers keep up to 4 days in an airtight container. Reheat covered with foil, with a splash of milk to loosen the pasta.
+- Cavatappi: or another hollow pasta such as elbows.
+- Evaporated Milk: not sweetened condensed milk. Or 1 1/2 cups half and half.

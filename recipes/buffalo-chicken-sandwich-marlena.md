@@ -127,7 +127,7 @@ ingredients:
     nutrition: {fraction: 0.1, note: frying oil; ~10% absorbed}
   - measure: 1 cup
     item: Cornstarch
-    prep: Half for the dry dredge, half for the slurry
+    prep: 'Divided: 1/2 cup, 1/2 cup'
     group: 14 -> Dry dredge (then 15 -> Slurry)
     qty: 1
     unit: cup

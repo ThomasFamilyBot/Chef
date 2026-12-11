@@ -35,7 +35,7 @@ ingredients:
     group: 1 -> Blend
     qty: 0.333
     unit: cup
-  - measure: 1/3 cup (plus a splash)
+  - measure: 1/3 cup + a splash
     item: Whole Milk
     prep: Cold
     group: 1 -> Blend

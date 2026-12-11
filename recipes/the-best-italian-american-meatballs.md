@@ -25,7 +25,7 @@ ingredients:
     qty: 1
     unit: package
     section: Baking
-  - measure: 1/3 cup, plus more as needed
+  - measure: 1/3 cup + as needed
     item: Buttermilk
     group: 2 -> Panade
     qty: 0.33
@@ -59,9 +59,9 @@ ingredients:
     group: 3 -> Flavorings
     qty: 1
     unit: tsp
-  - measure: 9 g (1 TBLS Diamond Crystal)
+  - measure: 9 g (1 TBLS)
     item: Kosher Salt
-    prep: Half the volume if using table salt
+    prep: Diamond Crystal
     group: 3 -> Flavorings
     qty: 9
     unit: g
@@ -79,12 +79,12 @@ ingredients:
     unit: cup
   - measure: 3 oz (about 3/4 cup)
     item: Pancetta
-    prep: Fatty (mostly fat, not >50% lean). Finely minced; easiest nearly frozen
+    prep: Fatty; finely minced
     group: 3 -> Flavorings
     qty: 3
     unit: oz
     section: Cheese & Deli
-  - measure: 2 oz (about 1 1/4 cups), plus more for serving
+  - measure: 2 oz (about 1 1/4 cups) + more to serve
     item: Parmesan
     prep: Parmigiano-Reggiano, grated
     group: 3 -> Flavorings (then 6 -> Simmer & serve)
@@ -111,7 +111,7 @@ ingredients:
     section: Meat & Seafood
   - measure: 5 cups
     item: Tomato Sauce
-    prep: Homemade, e.g. Quick and Easy Italian-American Red Sauce
+    prep: Homemade
     group: 5 -> Sauce
     qty: 5
     unit: cup
@@ -285,3 +285,5 @@ nutrition:
 - Serious Eats pulls these at 145°F; USDA FSIS guidance for ground beef and pork is 160°F.
 - Sauce nutrition is counted in its own recipe: [Quick and Easy Italian-American Red Sauce](https://thomasfamilybot.github.io/Chef/r/quick-and-easy-italian-american-red-sauce.html).
 - Veal version: 2/3 lb each of beef, pork and veal.
+- Kosher Salt: half the volume if using table salt.
+- Pancetta: fatty (mostly fat, not >50% lean). Easiest to mince nearly frozen.

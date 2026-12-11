@@ -15,7 +15,7 @@ drive_doc_id: 1wGE9zgD_nxBtnIzevkrhLUjZV-9XYG1xx-jfDBRUc8w
 ingredients:
   - measure: 1 small (about 2 oz)
     item: Spanish Chorizo
-    prep: Dry-cured (not raw Mexican). Casing removed
+    prep: Dry-cured; casing removed
     group: 1 -> Stuff the dates
     qty: 2
     unit: oz

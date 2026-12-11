@@ -21,7 +21,7 @@ ingredients:
     section: Baking
   - measure: 2 cups (260 g)
     item: All-Purpose Flour
-    prep: 1 cup for the pre-ferment, 1 cup for the batter
+    prep: 'Divided: 1 cup, 1 cup'
     group: 1 -> Yeast and flour (then 7 -> Batter dry)
     qty: 260
     unit: g
@@ -32,32 +32,32 @@ ingredients:
     unit: cup
   - measure: 1/4 cup + 1 1/2 TBLS
     item: Water
-    prep: 1/4 cup for the pre-ferment, 1 1/2 TBLS for the syrup
+    prep: 'Divided: 1/4 cup, 1 1/2 TBLS'
     group: 2 -> Buttermilk (then 5 -> Syrup water)
     qty: 5.5
     unit: TBLS
     shop: false
-  - measure: 3/4 tsp + 1/2 tsp + 1/2 tsp
+  - measure: 1 3/4 tsp
     item: Sea Salt
-    prep: 3/4 tsp butter, 1/2 tsp syrup, 1/2 tsp batter
+    prep: 'Divided: 3/4 tsp, 1/2 tsp, 1/2 tsp'
     group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup, 7 -> Batter dry)
     qty: 1.75
     unit: tsp
   - measure: 3 TBLS + 1/3 cup (100 g)
     item: Honey
-    prep: 3 TBLS for the butter, 1/3 cup for the syrup
+    prep: 'Divided: 3 TBLS, 1/3 cup'
     group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
     qty: 8.33
     unit: TBLS
-  - measure: 2 TBLS + 1 1/2 TBLS
+  - measure: 3 1/2 TBLS
     item: Maple Syrup
-    prep: Pure; 2 TBLS for the butter, 1 1/2 TBLS for the syrup
+    prep: 'Pure. Divided: 2 TBLS, 1 1/2 TBLS'
     group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
     qty: 3.5
     unit: TBLS
-  - measure: 1/2 cup + 1/2 cup (226 g)
+  - measure: 1 cup (226 g)
     item: Unsalted Butter
-    prep: 1/2 cup softened for the butter, 1/2 cup for the syrup
+    prep: 'Divided: 1/2 cup softened, 1/2 cup'
     group: 3 -> Maple-honey butter (then 4 -> Maple-honey syrup)
     qty: 226
     unit: g
@@ -68,7 +68,7 @@ ingredients:
     unit: tsp
   - measure: 1/3 cup (67 g) + 2 TBLS
     item: Granulated Sugar
-    prep: 1/3 cup for the compote, 2 TBLS for the batter
+    prep: 'Divided: 1/3 cup, 2 TBLS'
     group: 6 -> Berry compote (then 7 -> Batter dry)
     qty: 92
     unit: g
@@ -79,7 +79,7 @@ ingredients:
     unit: tsp
   - measure: 14 oz (400 g)
     item: Mixed Berries
-    prep: Blueberries, raspberries and stemmed strawberries, cut to blueberry size
+    prep: Cut to blueberry size
     group: 6 -> Berry compote
     qty: 14
     unit: oz
@@ -272,3 +272,4 @@ nutrition:
 
 - Sam Yoo's Chinatown diner pancakes: a yeast-risen buttermilk batter cooked in individual skillets for soufflé-pancake height, drenched in buttery maple-honey syrup, topped with salted honey-maple butter (a nod to Korean honey-butter chips) and a tangy berry compote.
 - NYT's own estimate: 764 calories per serving.
+- Mixed Berries: blueberries, raspberries and stemmed strawberries.

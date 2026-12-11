@@ -15,14 +15,14 @@ drive_doc_id: 18qvXKMljR_vEqeaQFy_r0QJ6DK9XuIJ5o_e02iK1l0c
 ingredients:
   - measure: 1 TBLS + 1/3 cup
     item: Neutral Oil
-    prep: Vegetable oil; 1 TBLS on the chicken, 1/3 cup for frying
+    prep: 'Vegetable; divided: 1 TBLS, 1/3 cup'
     group: 1 -> Chicken (then 3 -> Frying oil)
     qty: 6.333
     unit: TBLS
     nutrition: {fraction: 0.3, note: shallow-frying oil; most is poured off}
   - measure: 12 oz
     item: Chicken Thighs, boneless skinless
-    prep: Or breast; patted dry, sliced 1/4 inch thick
+    prep: Patted dry, sliced 1/4 inch thick
     group: 1 -> Chicken
     qty: 12
     unit: oz
@@ -54,7 +54,7 @@ ingredients:
     unit: each
   - measure: 3
     item: Scallions
-    prep: Cut diagonally in 1-2 inch pieces; whites and greens separated
+    prep: Cut diagonally, 1-2 inch pieces; whites, greens separated
     group: 5 -> Aromatics (then 8 -> Scallion greens)
     qty: 3
     unit: each
@@ -70,7 +70,7 @@ ingredients:
     unit: TBLS
   - measure: 1/4 cup
     item: Water
-    prep: Hot; or low-sodium chicken stock
+    prep: Hot
     group: 6 -> Sauce (then 7 -> Slurry)
     qty: 0.25
     unit: cup
@@ -185,3 +185,5 @@ nutrition:
 - Thighs are harder to overcook than breast. No marinating needed.
 - Gluten-free with gluten-free soy sauce. Leftovers keep 4 days.
 - Source's own estimate: 210 calories per serving.
+- Chicken Thighs: or breast.
+- Water: or low-sodium chicken stock.

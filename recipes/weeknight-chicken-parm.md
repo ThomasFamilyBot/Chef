@@ -30,15 +30,15 @@ ingredients:
     group: 3 -> Garlic
     qty: 2
     unit: clove
-  - measure: 2 tsp, plus more
+  - measure: 2 tsp + more
     item: Kosher Salt
-    prep: 1 tsp in the sauce, 1 tsp in the breading
+    prep: 'Divided: 1 tsp sauce, 1 tsp breading'
     group: 4 -> Tomatoes (then 6 -> Panko)
     qty: 2
     unit: tsp
-  - measure: 1 tsp, plus more
+  - measure: 1 tsp + more
     item: Black Pepper
-    prep: 1/2 tsp in the sauce, 1/2 tsp in the breading
+    prep: 'Divided: 1/2 tsp sauce, 1/2 tsp breading'
     group: 4 -> Tomatoes (then 6 -> Panko)
     qty: 1
     unit: tsp
@@ -64,7 +64,7 @@ ingredients:
     nutrition: {fraction: 0.75, note: breading; ~25% left on the plate}
   - measure: 3 TBLS + 4 TBLS
     item: Parmesan
-    prep: Finely grated; 3 TBLS in the breading, 4 TBLS with the mozzarella
+    prep: 'Finely grated. Divided: 3 TBLS, 4 TBLS'
     group: 6 -> Panko (then 8 -> Cheese)
     qty: 7
     unit: TBLS

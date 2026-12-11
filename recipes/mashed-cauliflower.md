@@ -34,7 +34,7 @@ ingredients:
     unit: to taste
   - measure: 1 medium head (2 lb)
     item: Cauliflower
-    prep: Florets and core, roughly chopped; coarse outer leaves discarded
+    prep: Florets and core, roughly chopped; outer leaves discarded
     group: 2 -> Boil the cauliflower
     qty: 2
     unit: lb

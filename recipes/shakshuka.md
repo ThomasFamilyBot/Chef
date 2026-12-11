@@ -60,7 +60,6 @@ ingredients:
     unit: tsp
   - measure: 1 g
     item: Saffron
-    prep: Spanish is cheaper. Use legit saffron and cut the amount
     group: 5 -> Spice mix
     qty: 1
     unit: g
@@ -81,7 +80,7 @@ ingredients:
     unit: tsp
   - measure: 2 (28 oz each)
     item: Whole Plum Tomatoes, fire roasted, 28 oz can
-    prep: Chopped, with juices (or just buy 'em chopped)
+    prep: Chopped, with juices
     group: 6 -> Tomatoes
     qty: 2
     unit: can
@@ -239,3 +238,8 @@ nutrition:
 - Add feta, stir.
 - Switch to low, simmer (185-205°F) for however long you want (1-2 hours seems great; let the flavors condense).
 - Serve with the eggs and cilantro.
+
+**Notes**
+
+- Saffron: Spanish is cheaper. Use legit saffron and cut the amount.
+- Tomatoes: or just buy 'em chopped.

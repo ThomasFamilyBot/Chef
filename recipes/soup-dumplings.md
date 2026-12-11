@@ -15,13 +15,12 @@ drive_doc_id: 1yca8hDZghW76A0hI_l10mEN51Zaw_aMO_nMnKB2oazw
 ingredients:
   - measure: 1 TBLS + 2 tsp (5 tsp)
     item: Neutral Oil
-    prep: Doc says "5 tsp oil (1 2/3 TBLS)"
     group: 1 -> Pan-fry the bottoms
     qty: 5
     unit: tsp
   - measure: 1 package (est.)
     item: Soup Dumplings, frozen
-    prep: Not listed in the doc; store-bought, straight from the freezer
+    prep: Store-bought, straight from the freezer
     group: 1 -> Pan-fry the bottoms
     qty: 1
     unit: package
@@ -80,3 +79,8 @@ Pan-fried from frozen.
 - 1/2 cup broth OR water.
 - Cover.
 - 8 min.
+
+**Notes**
+
+- Neutral Oil: the Doc says "5 tsp oil (1 2/3 TBLS)".
+- Soup Dumplings: not listed in the Doc.

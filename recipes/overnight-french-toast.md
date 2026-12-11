@@ -13,7 +13,7 @@ times:
 tags: [breakfast, brunch, baked, make-ahead]
 drive_doc_id: 1gmgKTtsARM3mJVPZoHoimhiKXV3OdG9GVbrYN0nNMdg
 ingredients:
-  - measure: 2 TBLS, plus more for the dish
+  - measure: 2 TBLS + more for the dish
     item: Unsalted Butter
     prep: Softened
     group: 1 -> Assemble
@@ -21,7 +21,7 @@ ingredients:
     unit: TBLS
   - measure: 1 lb
     item: Brioche Loaf
-    prep: Or challah or panettone; sliced 3/4 inch thick
+    prep: Sliced 3/4 inch thick
     group: 1 -> Assemble
     qty: 1
     unit: lb

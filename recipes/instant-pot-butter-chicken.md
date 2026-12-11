@@ -39,7 +39,6 @@ ingredients:
     unit: clove
   - measure: 2 tsp
     item: Kashmiri Chili Powder
-    prep: Or another mild red chile powder
     group: 3 -> Curry
     qty: 2
     unit: tsp
@@ -109,7 +108,7 @@ ingredients:
     section: Spices & Dried Herbs
   - measure: 1/2 cup
     item: Coconut Cream
-    prep: Canned, unsweetened (or the cream from a chilled can of full-fat coconut milk)
+    prep: Canned, unsweetened
     group: 5 -> Finish
     qty: 0.5
     unit: cup
@@ -301,3 +300,4 @@ nutrition:
 **Notes**
 
 - Coconut cream: the unsweetened canned kind, not the sweet cocktail kind. Or chill a can of full-fat coconut milk 4-5 hours and scoop the cream off the top.
+- Kashmiri Chili Powder: or another mild red chile powder.

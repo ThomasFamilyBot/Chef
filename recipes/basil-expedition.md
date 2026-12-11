@@ -32,14 +32,14 @@ ingredients:
     qty: 1
     unit: each
     section: Produce
-  - measure: 1/4 cup + 1 cup
+  - measure: 1 1/4 cups
     item: Water
-    prep: 1/4 cup warm for the syrup, 1 cup for the pitcher
+    prep: 'Divided: 1/4 cup warm, 1 cup'
     group: 1 -> Spicy ginger syrup (then 4 -> Water)
     qty: 1.25
     unit: cup
     shop: false
-  - measure: 30 leaves, plus 10 sprigs to serve
+  - measure: 30 leaves + 10 sprigs
     item: Thai Basil
     prep: Fresh
     group: 2 -> Muddle (then 6 -> Serve)

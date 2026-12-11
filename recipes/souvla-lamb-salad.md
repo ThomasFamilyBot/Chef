@@ -13,7 +13,7 @@ times:
 tags: [salad, lamb, main, greek, make-ahead]
 drive_doc_id: 1TlSYGh4AGgDKYgTlvkJjwVw9ax-gWLdLY-bIZVz0fYI
 ingredients:
-  - measure: 1 tsp, plus more while browning
+  - measure: 1 tsp + more while browning
     item: Kosher Salt
     group: 1 -> Shanks (then 4 -> Vinaigrette)
     qty: 1
@@ -42,18 +42,18 @@ ingredients:
     unit: clove
   - measure: 2
     item: Lemon
-    prep: 1 quartered for the braise; 1 juiced for the vinaigrette
+    prep: 'Divided: 1 quartered, 1 juiced'
     group: 3 -> Braise (then 4 -> Vinaigrette)
     qty: 2
     unit: each
   - measure: 1 bunch
     item: Fresh Oregano
-    prep: A handful of sprigs for the braise; 1 tsp leaves for the vinaigrette
+    prep: 'Divided: handful of sprigs, 1 tsp leaves'
     group: 3 -> Braise (then 4 -> Vinaigrette)
     qty: 1
     unit: bunch
     section: Produce
-  - measure: 1/2 cup, plus more as needed
+  - measure: 1/2 cup + as needed
     item: Water
     prep: Or stock
     group: 3 -> Braise
@@ -62,7 +62,6 @@ ingredients:
     shop: false
   - measure: About 3 TBLS
     item: Extra-Virgin Olive Oil
-    prep: Enough to make a vinaigrette with the lemon juice
     group: 4 -> Vinaigrette
     qty: 3
     unit: TBLS
@@ -263,3 +262,4 @@ nutrition:
 
 - Souvla style: the original is built from leftover braised lamb, so braise a day ahead or use any leftover lamb.
 - The pickled red onion is store-bought or your own; the source gives no recipe.
+- Extra-Virgin Olive Oil: enough to make a vinaigrette with the lemon juice.

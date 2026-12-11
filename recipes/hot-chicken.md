@@ -21,14 +21,14 @@ ingredients:
     section: Spices & Dried Herbs
   - measure: 3 TBLS + 1 tsp
     item: Kosher Salt
-    prep: 2 TBLS for the chicken toss, 4 tsp (1 TBLS + 1 tsp) for the flour
+    prep: 'Divided: 2 TBLS chicken toss, 4 tsp flour'
     group: 1 -> Brine (then 3 -> Flour)
     qty: 10
     unit: tsp
     section: Spices & Dried Herbs
   - measure: 8 pieces
     item: Chicken Pieces, bone-in skin-on
-    prep: Legs, thighs, breast quarters, wings (4 breast quarters, 2 everything else)
+    prep: 4 breast quarters, 2 each legs, thighs, wings
     group: 1 -> Brine
     qty: 8
     unit: each
@@ -40,7 +40,6 @@ ingredients:
     unit: each
   - measure: 2 cups
     item: Buttermilk
-    prep: Or whole milk
     group: 2 -> Egg wash
     qty: 2
     unit: cup
@@ -54,7 +53,7 @@ ingredients:
     section: Oils, Vinegars & Condiments
   - measure: 4 cups (est.)
     item: All-Purpose Flour
-    prep: For dredging. Not in the doc's table, but it's in the directions
+    prep: For dredging
     group: 3 -> Flour
     qty: 4
     unit: cup
@@ -281,3 +280,8 @@ nutrition:
 
 - Serve w/ bread & pickles.
 - Need heat? 400°F for a minute or 2.
+
+**Notes**
+
+- Buttermilk: or whole milk.
+- All-Purpose Flour: not in the doc's table, but it's in the directions.

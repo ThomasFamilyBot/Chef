@@ -62,7 +62,7 @@ ingredients:
     section: Meat & Seafood
   - measure: 1 TBLS + 1 tsp
     item: Grapeseed Oil
-    prep: Or canola; 1 TBLS for the chicken, 1 tsp for the sauce
+    prep: 'Or canola. Divided: 1 TBLS, 1 tsp'
     group: 3 -> Sear & roast (then 4 -> Sauce)
     qty: 4
     unit: tsp

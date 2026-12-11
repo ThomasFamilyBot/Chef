@@ -75,7 +75,7 @@ ingredients:
     section: Canned & Jarred
   - measure: 4 cups
     item: Vegetable Broth
-    prep: Low sodium; or chicken broth
+    prep: Low sodium
     group: 2 -> Soup
     qty: 4
     unit: cup
@@ -86,7 +86,7 @@ ingredients:
     unit: TBLS
   - measure: 3 TBLS
     item: Flat-Leaf Parsley
-    prep: Chopped; 2 TBLS in the cheese, 1 TBLS to finish
+    prep: 'Chopped; divided: 2 TBLS cheese, 1 TBLS finish'
     group: 3 -> Cheese topping (then 5 -> Serve)
     qty: 3
     unit: TBLS
@@ -292,3 +292,4 @@ nutrition:
 - Best the day it's made; the noodles soak up broth as it sits. For leftovers, cook and store the pasta separately and add broth when reheating. Keeps 3 days.
 - Ground turkey or chicken works in place of the beef and sausage; all beef or all sausage is fine too.
 - Source's own estimate: 495 calories per serving.
+- Vegetable Broth: or chicken broth.

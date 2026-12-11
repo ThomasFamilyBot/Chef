@@ -22,13 +22,12 @@ ingredients:
     section: Meat & Seafood
   - measure: 1 cup
     item: Chicken Stock
-    prep: Or broth
     group: 1 -> Glaze broth
     qty: 1
     unit: cup
-  - measure: 4 TBLS, plus more for painting (about 1/2 cup total)
+  - measure: About 1/2 cup
     item: Ham Glaze
-    prep: Store-bought or your favorite
+    prep: 'Divided: 4 TBLS, the rest for painting'
     group: 1 -> Glaze broth (then 4 -> Glaze and finish)
     qty: 0.5
     unit: cup
@@ -103,3 +102,5 @@ nutrition:
 
 - A city ham is already cooked, so 130°F is a reheat target, not a safety one; going much higher dries it out.
 - Nutrition assumes an 8 lb bone-in half ham (about 80% edible after the bone) and about 1/2 cup of a sugar-based glaze in all; the broth is counted as served.
+- Chicken Stock: or broth.
+- Ham Glaze: store-bought or your favorite.

@@ -50,9 +50,9 @@ ingredients:
     qty: 0.25
     unit: cup
     nutrition: {fraction: 0.5, note: most of the paste is a marinade that gets discarded; 2 TBLS goes into the finishing sauce}
-  - measure: 1, plus wedges to serve
+  - measure: 1 + wedges to serve
     item: Lemon
-    prep: Zested into the paste, juiced for the finishing sauce
+    prep: 'Divided: zest into the paste, juice the rest'
     group: 1 -> Paprika paste (then 2 -> Finishing sauce)
     qty: 2
     unit: each

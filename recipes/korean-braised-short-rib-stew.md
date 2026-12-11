@@ -46,7 +46,6 @@ ingredients:
     unit: TBLS
   - measure: 1/2 cup
     item: Soy Sauce
-    prep: Momofuku Soy Sauce in the original
     group: 2 -> Braise
     qty: 0.5
     unit: cup
@@ -102,7 +101,7 @@ ingredients:
     nutrition: exclude
   - measure: For serving
     item: White Rice
-    prep: Steamed; the original gives no amount, 2 cups raw is enough for 4 to 6
+    prep: Steamed
     group: 4 -> Serve
     qty: 2
     unit: cup
@@ -247,3 +246,5 @@ nutrition:
 
 - Momofuku says this is inspired by Sun Nong Dan, a galbi spot in Los Angeles, and suggests topping it with shredded mozzarella for the full Sun Nong Dan experience.
 - The seasoned salt amount is as the original gives it. It is a blend, so don't swap in the same amount of plain salt.
+- Soy Sauce: Momofuku Soy Sauce in the original.
+- White Rice: the original gives no amount; 2 cups raw is enough for 4 to 6.

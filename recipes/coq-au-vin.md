@@ -64,7 +64,7 @@ ingredients:
     unit: stalk
   - measure: 1 sprig
     item: Flat-Leaf Parsley
-    prep: Bouquet garni, tied together w/ the thyme & bay leaf
+    prep: Tied with the thyme & bay leaf (bouquet garni)
     group: 1 -> Large bowl
     qty: 1
     unit: sprig
@@ -83,7 +83,7 @@ ingredients:
     section: Meat & Seafood
   - measure: 1 bottle + 1 cup
     item: Dry Red Wine
-    prep: Pinot. 1 bottle in the marinade, 1 cup for the pearl onion pan
+    prep: 'Pinot. Divided: 1 bottle, 1 cup'
     group: 1 -> Large bowl (then 10 -> Wine reduction)
     qty: 2
     unit: bottle
@@ -107,14 +107,14 @@ ingredients:
     unit: TBLS
   - measure: 6 TBLS
     item: Unsalted Butter
-    prep: Softened. 2 TBLS for the sear, 2 TBLS for pearl onions, the rest for the flour paste
+    prep: 'Softened. Divided: 2 TBLS, 2 TBLS, 2 TBLS'
     group: 3 -> Dutch Oven (then 9 -> Prep Pearl Onions, 11 -> Butter-flour paste)
     qty: 6
     unit: TBLS
   - measure: 1/4 cup
     item: All-Purpose Flour
-    prep: Doc says 4 TBLS. 1 TBLS over the veggies, the rest for the butter paste
-    group: 4 -> Flour for the veggies (then 11 -> Butter-flour paste)
+    prep: 'Divided: 1 TBLS, 3 TBLS'
+    group: 4 -> Veggie flour (then 11 -> Butter-flour paste)
     qty: 0.25
     unit: cup
     section: Baking
@@ -137,7 +137,7 @@ ingredients:
     qty: 4
     unit: oz
     section: Meat & Seafood
-  - measure: 12 oz (nets out to 8 oz when prepped)
+  - measure: 12 oz (8 oz prepped)
     item: White Button Mushrooms
     prep: Stems removed, halved or quartered
     group: 8 -> Mushrooms
@@ -180,7 +180,7 @@ ingredients:
     group: 13 -> Polenta (optional side)
     qty: 1
     unit: TBLS
-  - measure: 4 cups (+ or -)
+  - measure: About 4 cups
     item: Water
     prep: Or stock or milk or combo
     group: 13 -> Polenta (optional side)
@@ -476,3 +476,7 @@ Add another list for whatever you're serving the chicken with (bread, noodles, p
 - Cook 30 minutes. Stir again.
 - Cook 15+ minutes til nearly all the liquid is absorbed. Stir.
 - Voila!
+
+**Notes**
+
+- All-Purpose Flour: the Doc says 4 TBLS.

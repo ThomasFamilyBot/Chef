@@ -55,9 +55,9 @@ ingredients:
     group: 5 -> Ginger
     qty: 1
     unit: TBLS
-  - measure: 1 small head (or 1 lb riced)
+  - measure: 1 small head
     item: Cauliflower
-    prep: Florets, pulsed to rice; or frozen riced cauliflower, straight from the freezer
+    prep: Florets, pulsed to rice
     group: 6 -> Cauliflower
     qty: 1
     unit: lb
@@ -258,3 +258,4 @@ nutrition:
 - Swap the bacon for any leftover cooked protein: roast chicken, ham, char siu. No protein? Scramble more eggs.
 - 1/4 cup of Nom Nom Paleo's All-Purpose Stir-Fry Sauce can replace the coconut aminos, vinegar and fish sauce.
 - Keeps 4 days in the fridge or 2 months frozen.
+- Cauliflower: or 1 lb frozen riced cauliflower, straight from the freezer.

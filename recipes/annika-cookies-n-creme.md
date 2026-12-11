@@ -49,7 +49,7 @@ ingredients:
     section: Nuts, Snacks & Dried Fruit
   - measure: 14
     item: Double Stuf Oreos
-    prep: 8 broken into 2 or 3 giant pieces each, 6 chopped tiny; all frozen
+    prep: 8 broken in 2-3 giant pieces, 6 chopped tiny; frozen
     group: 4 -> Chunks
     qty: 14
     unit: each

@@ -19,9 +19,9 @@ ingredients:
     group: 1 -> Horseradish tartar sauce
     qty: 1
     unit: pinch
-  - measure: 1 tsp, plus more as needed
+  - measure: 1 tsp + as needed
     item: Black Pepper
-    prep: Divided across the sauce, crumbs, fish and potatoes
+    prep: 'Divided: sauce, crumbs, fish, potatoes'
     group: 1 -> Horseradish tartar sauce (then 3 -> Panko, 6 -> Fish, 7 -> Chips)
     qty: 1
     unit: tsp
@@ -55,10 +55,10 @@ ingredients:
     qty: 1
     unit: TBLS
     section: Oils, Vinegars & Condiments
-  - measure: 6 TBLS, more as needed
+  - measure: 6 TBLS + as needed
     item: Extra-Virgin Olive Oil
-    prep: 2 TBLS for the crumbs, 4 TBLS for the potatoes
-    group: 2 -> Oil for the crumbs (then 7 -> Chips)
+    prep: 'Divided: 2 TBLS, 4 TBLS'
+    group: 2 -> Crumb oil (then 7 -> Chips)
     qty: 6
     unit: TBLS
   - measure: 1 large clove
@@ -97,9 +97,9 @@ ingredients:
     qty: 1.25
     unit: cup
     nutrition: {fraction: 0.3, note: dredge flour; ~30% sticks}
-  - measure: 1 1/2 tsp, more as needed
+  - measure: 1 1/2 tsp + as needed
     item: Kosher Salt
-    prep: 1 tsp for the fish, 1/2 tsp for the potatoes
+    prep: 'Divided: 1 tsp, 1/2 tsp'
     group: 6 -> Fish (then 7 -> Chips)
     qty: 1.5
     unit: tsp

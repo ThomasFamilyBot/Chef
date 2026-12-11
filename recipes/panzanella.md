@@ -13,21 +13,21 @@ times:
 tags: [salad, side, vegetarian, italian, make-ahead]
 drive_doc_id: 1SV6yQ2rpD5nEs4HSC_HqGYR4_cYuLXOMoZujCLVbuiw
 ingredients:
-  - measure: 3/4 tsp, more to taste
+  - measure: 3/4 tsp + to taste
     item: Kosher Salt
-    prep: A pinch for the bread, 1/4 tsp for the tomatoes, 1/4 tsp for the dressing
+    prep: 'Divided: pinch, 1/4 tsp, 1/4 tsp'
     group: 1 -> Toast the bread (then 2 -> Tomatoes, 3 -> Dressing)
     qty: 0.75
     unit: tsp
-  - measure: 6 TBLS, more to taste
+  - measure: 6 TBLS + to taste
     item: Extra-Virgin Olive Oil
-    prep: 2 TBLS for the bread, 4 TBLS for the dressing
+    prep: 'Divided: 2 TBLS, 4 TBLS'
     group: 1 -> Toast the bread (then 4 -> Dressing oil)
     qty: 6
     unit: TBLS
   - measure: 4 oz (about 3 cups cubed)
     item: Crusty Italian Bread
-    prep: Ciabatta or baguette, preferably stale; 1-inch cubes
+    prep: Ciabatta or baguette, stale; 1-inch cubes
     group: 1 -> Toast the bread
     qty: 4
     unit: oz
@@ -55,15 +55,15 @@ ingredients:
     group: 2 -> Tomatoes
     qty: 1
     unit: pinch
-  - measure: 2 TBLS, more to taste
+  - measure: 2 TBLS + to taste
     item: Red Wine Vinegar
-    prep: 1 TBLS for the tomatoes, 1 TBLS for the dressing
+    prep: 'Divided: 1 TBLS, 1 TBLS'
     group: 2 -> Tomatoes (then 3 -> Dressing)
     qty: 2
     unit: TBLS
   - measure: 1 TBLS
     item: Fresh Oregano
-    prep: Chopped; or thyme, or both
+    prep: Chopped
     group: 2 -> Tomatoes
     qty: 1
     unit: TBLS
@@ -263,3 +263,4 @@ nutrition:
 
 - Built for overripe, oozing tomatoes at the height of the season.
 - NYT's own estimate: 289 calories per serving.
+- Fresh Oregano: or thyme, or both.

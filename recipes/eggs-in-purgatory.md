@@ -13,8 +13,9 @@ times:
 tags: [breakfast, brunch, eggs, vegetarian, weeknight]
 drive_doc_id: 1krifKLmBMz-EsNPyMPnMmRulWmW0cAykhbALuEDPWyY
 ingredients:
-  - measure: 1/4 cup, plus about 2 TBLS for drizzling
+  - measure: 1/4 cup + about 2 TBLS
     item: Olive Oil
+    prep: 'Divided: 1/4 cup, about 2 TBLS for drizzling'
     group: 1 -> Oil (then 5 -> Toasts, 6 -> Salad)
     qty: 6
     unit: TBLS
@@ -58,7 +59,7 @@ ingredients:
     unit: to taste
   - measure: 1
     item: Lemon
-    prep: Whole, for rubbing the toasts; then about 2 TBLS juice for the salad
+    prep: Whole for the toasts, then about 2 TBLS juice
     group: 5 -> Toasts (then 6 -> Salad)
     qty: 1
     unit: each
@@ -70,7 +71,7 @@ ingredients:
     unit: oz
   - measure: 1 bunch
     item: Swiss Chard
-    prep: Rainbow if you can; leaves stripped and torn, stems saved for another day
+    prep: Leaves stripped and torn
     group: 6 -> Salad
     qty: 1
     unit: bunch
@@ -206,3 +207,4 @@ nutrition:
 
 - Any tomatoes work; cherry tomatoes hold their shape best. Ripe beefsteaks or Romas: cut into 1-inch pieces and carry on.
 - Do ahead: the tomato sauce keeps a day in the fridge. Reheat to a simmer before adding the eggs.
+- Swiss Chard: rainbow if you can; stems saved for another day.

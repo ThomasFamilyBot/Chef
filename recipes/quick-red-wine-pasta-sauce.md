@@ -15,7 +15,7 @@ drive_doc_id: 1GKoJeIUxPj5W9nIitdDCQNIT7rVZFeZPr6TWL0f35gw
 ingredients:
   - measure: 3 TBLS
     item: Extra-Virgin Olive Oil
-    prep: Divided; 2 TBLS to start, 1 TBLS at the end
+    prep: 'Divided: 2 TBLS, 1 TBLS'
     group: 1 -> Oil (then 6 -> Finish)
     qty: 3
     unit: TBLS
@@ -45,7 +45,7 @@ ingredients:
     unit: clove
   - measure: 1 cup
     item: Dry Red Wine
-    prep: Côtes du Rhône, Cabernet or Zinfandel; added in two halves
+    prep: Côtes du Rhône, Cabernet or Zinfandel
     group: 4 -> Wine
     qty: 1
     unit: cup
@@ -73,7 +73,7 @@ ingredients:
     unit: TBLS
   - measure: 1-2 lb
     item: Whole-Wheat Pasta
-    prep: Spaghetti or penne; 1 lb serves 4, 1 1/2-2 lb serves 6-8
+    prep: Spaghetti or penne
     group: 7 -> Serve
     qty: 2
     unit: lb
@@ -192,3 +192,4 @@ nutrition:
 
 - Keeps 5 days in the fridge or 4 months frozen in zipper-lock bags.
 - Nutrition is for the sauce only; the pasta is not counted.
+- Whole-Wheat Pasta: 1 lb serves 4, 1 1/2-2 lb serves 6-8.

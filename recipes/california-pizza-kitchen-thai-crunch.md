@@ -27,7 +27,6 @@ ingredients:
     unit: TBLS
   - measure: 1 tsp
     item: Kosher Salt
-    prep: Source just says "salt"; taste and adjust
     group: 1 -> Make the dressing
     qty: 1
     unit: tsp
@@ -76,13 +75,13 @@ ingredients:
     nutrition: {oz: 1.1, note: juice only; 2 TBLS is about 31 g}
   - measure: 2 TBLS + 1/2 cup
     item: Cilantro
-    prep: 2 TBLS leaves for the dressing; 1/2 cup loosely packed, chopped, for the salad
+    prep: 'Divided: 2 TBLS leaves; 1/2 cup packed loosely, chopped'
     group: 2 -> Dressing cilantro (then 3 -> Combine the veggies)
     qty: 10
     unit: TBLS
   - measure: 4 cups
     item: Napa Cabbage
-    prep: Chopped (or a bag of shredded coleslaw mix)
+    prep: Chopped
     group: 3 -> Combine the veggies
     qty: 4
     unit: cup
@@ -277,3 +276,8 @@ Inspired by California Pizza Kitchen's Thai Crunch salad. Make it a dinner by ad
 
 - Just before serving, drizzle the dressing over the salad and toss to coat. Best eaten right away while everything is crunchy.
 - Not serving right away? Keep the dressing separate.
+
+**Notes**
+
+- Kosher Salt: the source just says "salt"; taste and adjust.
+- Napa Cabbage: or a bag of shredded coleslaw mix.

@@ -18,13 +18,13 @@ ingredients:
     group: 1 -> Lamb
     qty: 6.5
     unit: lb
-  - measure: 25 g, plus more
+  - measure: 25 g + more
     item: Kosher Salt
     prep: Diamond Crystal; weighing preferred
     group: 2 -> Dry brine (then 6 -> Reduce the jus)
     qty: 25
     unit: g
-  - measure: 2 tsp, plus more
+  - measure: 2 tsp + more
     item: Black Pepper
     group: 2 -> Dry brine (then 6 -> Reduce the jus)
     qty: 2
@@ -64,7 +64,7 @@ ingredients:
     group: 5 -> Braise
     qty: 2
     unit: each
-  - measure: 4 cups, plus more if needed
+  - measure: 4 cups + more if needed
     item: Lamb or Chicken Stock, low sodium
     group: 5 -> Braise
     qty: 4

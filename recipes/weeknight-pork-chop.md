@@ -65,7 +65,7 @@ ingredients:
     unit: pinch
   - measure: 1/4 tsp
     item: Four Seasons Blend
-    prep: No more; it's mostly salt and the brine already seasoned the chop. See Four Seasons Blend
+    prep: No more than this
     group: 3 -> Rub
     qty: 0.25
     unit: tsp
@@ -84,7 +84,7 @@ ingredients:
     group: 5 -> Baste
     qty: 1
     unit: TBLS
-  - measure: 2 TBLS, plus more to serve
+  - measure: 2 TBLS + more to serve
     item: Habanero Syrup
     prep: See Habanero Syrup; at room temperature
     group: 6 -> Glaze
@@ -226,3 +226,4 @@ nutrition:
 - **Make ahead and freeze:** brine, pat dry and vacuum-seal the chops as above (no thyme), then freeze them flat. Cook straight from frozen at 140°F: about 1 hour 45 minutes for a 1-1 1/4 inch chop, and fine up to about 4 1/2 hours. Then rub, sear and glaze as usual. Best within 1-2 months, the USDA's quality window for salted pork such as ham and bacon (plain chops keep 4-12 months). Frozen food stays safe indefinitely; only quality fades.
 - **No sous vide?** Brine the same way, then roast at 350°F until the inside reaches 130°F, sear as above and pull it at 140°F (see [Brine & Pork Chop](https://thomasfamilybot.github.io/Chef/r/brine-and-pork-chop.html)). Rub before searing and glaze at the end.
 - The [Four Seasons Blend](https://thomasfamilybot.github.io/Chef/r/four-seasons-blend.html) and [Habanero Syrup](https://thomasfamilybot.github.io/Chef/r/habanero-syrup.html) are library recipes.
+- Four Seasons Blend: no more than 1/4 tsp; it's mostly salt and the brine already seasoned the chop.

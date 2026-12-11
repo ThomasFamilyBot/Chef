@@ -50,7 +50,6 @@ ingredients:
     unit: lb
   - measure: 5 TBLS
     item: Chili Powder
-    prep: Whole Foods "blend" is strong; 4 TBLS if you want milder
     group: 5 -> Spices
     qty: 5
     unit: TBLS
@@ -109,7 +108,7 @@ ingredients:
     unit: can
   - measure: 12 fl oz
     item: Beer
-    prep: Ale/Stout/Porter. Best ever was an aged Anchor Celebration; Anchor is good
+    prep: Ale/Stout/Porter
     group: 6 -> Tomatoes and liquids
     qty: 1
     unit: bottle
@@ -339,3 +338,8 @@ nutrition:
 - Serve with the bacon, cheddar, sour cream and baguette.
 
 Tastes best 8-12 hours later.
+
+**Notes**
+
+- Chili Powder: Whole Foods "blend" is strong; 4 TBLS if you want milder.
+- Beer: best ever was an aged Anchor Celebration; Anchor is good.

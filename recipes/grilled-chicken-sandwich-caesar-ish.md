@@ -19,7 +19,7 @@ ingredients:
     group: 1 -> Marinade
     qty: 2
     unit: clove
-  - measure: 2 tsp, plus more
+  - measure: 2 tsp + more
     item: Black Pepper
     prep: Freshly ground
     group: 1 -> Marinade (then 6 -> Fennel salad)
@@ -32,7 +32,7 @@ ingredients:
     unit: tsp
   - measure: 2 TBLS + 2 tsp
     item: Lemon
-    prep: Juiced; 2 TBLS for the marinade, 2 tsp for the fennel salad
+    prep: 'Juiced. Divided: 2 TBLS, 2 tsp'
     group: 1 -> Marinade (then 6 -> Fennel salad)
     qty: 1
     unit: each
@@ -42,9 +42,9 @@ ingredients:
     group: 1 -> Marinade
     qty: 1
     unit: TBLS
-  - measure: 1/3 cup + 2 tsp, plus more for the grill
+  - measure: 1/3 cup + 2 tsp + more for the grill
     item: Extra-Virgin Olive Oil
-    prep: 1/3 cup for the marinade, 2 tsp for the salad
+    prep: 'Divided: 1/3 cup, 2 tsp'
     group: 2 -> Marinade oil (then 6 -> Fennel salad)
     qty: 6
     unit: TBLS
@@ -65,8 +65,9 @@ ingredients:
     qty: 0.25
     unit: cup
     section: Canned & Jarred
-  - measure: 4 large or 6 small (about 1 1/2 lb)
+  - measure: About 1 1/2 lb
     item: Chicken Thighs, boneless skinless
+    prep: 4 large or 6 small
     group: 4 -> Chicken
     qty: 1.5
     unit: lb

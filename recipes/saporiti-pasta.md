@@ -16,18 +16,18 @@ ingredients:
   - measure: 1 medium
     item: Yellow Onion
     prep: Finely chopped
-    group: 1 -> Sauté the bacon and onion
+    group: 1 -> Bacon and onion
     qty: 1
     unit: each
   - measure: 3 TBLS
     item: Olive Oil
-    group: 1 -> Sauté the bacon and onion
+    group: 1 -> Bacon and onion
     qty: 3
     unit: TBLS
   - measure: 4 oz
     item: Smoked Bacon
     prep: Cubed
-    group: 1 -> Sauté the bacon and onion
+    group: 1 -> Bacon and onion
     qty: 4
     unit: oz
   - measure: to taste

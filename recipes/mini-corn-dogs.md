@@ -13,14 +13,14 @@ times:
 tags: [appetizer, snack, pork, kids]
 drive_doc_id: 1ztRXUAtjVQKM5VABkYmx2n7fknrN0ubfZvrUoJH43Ro
 ingredients:
-  - measure: About 2 quarts (4 inches in the pot)
+  - measure: About 2 quarts (4 inches deep)
     item: Neutral Oil
     prep: Vegetable oil, for frying
     group: 1 -> Frying oil
     qty: 2
     unit: quart
     nutrition: {fraction: 0.1, note: deep-frying oil; ~10% absorbed}
-  - measure: 1 tsp, more for seasoning
+  - measure: 1 tsp + more for seasoning
     item: Kosher Salt
     group: 2 -> Batter dry (then 4 -> Fry)
     qty: 1

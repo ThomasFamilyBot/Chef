@@ -16,12 +16,12 @@ ingredients:
   - measure: 1 bunch
     item: Fresh Sage
     prep: Leaves only
-    group: 1 -> Melt the butter with the sage
+    group: 1 -> Butter and sage
     qty: 1
     unit: bunch
   - measure: 8 oz (2 sticks)
     item: Unsalted Butter
-    group: 1 -> Melt the butter with the sage
+    group: 1 -> Butter and sage
     qty: 8
     unit: oz
   - measure: 1/2 cup
@@ -32,7 +32,7 @@ ingredients:
     unit: cup
   - measure: 1 lb
     item: Cheese Tortellini
-    prep: Fresh or frozen; tortelloni or ravioli also work
+    prep: Fresh or frozen
     group: 2 -> Cook the pasta
     qty: 1
     unit: lb
@@ -91,3 +91,7 @@ nutrition:
 **Toss**
 
 - Toss pasta & parmesan cheese with the sage butter.
+
+**Notes**
+
+- Cheese Tortellini: tortelloni or ravioli also work.

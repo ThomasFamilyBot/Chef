@@ -52,7 +52,7 @@ ingredients:
     unit: tsp
   - measure: 1/4 cup
     item: Grapeseed Oil
-    prep: Or any neutral oil. Get more for ssam sauce
+    prep: Or any neutral oil
     group: 4 -> Ginger Scallion Sauce
     qty: 0.25
     unit: cup
@@ -86,7 +86,6 @@ ingredients:
     unit: cup
   - measure: 2 TBLS
     item: Ssamjang
-    prep: Can be hard to find. First Korean Market (4625 Geary Blvd) has it
     group: 5 -> Ssam Sauce
     qty: 2
     unit: TBLS
@@ -314,3 +313,7 @@ Less than 1 hour active time to do all the prep, but you've got to keep an eye o
 - Rub the salt-sugar mixture all over the cooked pork.
 - Put in the 500°F oven until a dark caramel crust has developed, 10-15 min.
 - Serve hot.
+
+**Notes**
+
+- Ssamjang: can be hard to find. First Korean Market (4625 Geary Blvd) has it.

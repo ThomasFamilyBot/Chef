@@ -14,7 +14,7 @@ times:
 tags: [salad, side, vegetarian, gluten-free, holiday, make-ahead]
 drive_doc_id: 1aS1uKRfPNKjpSRYlsb6OCW0GduhRr0PjJFRsi2yoDkg
 ingredients:
-  - measure: 1/2 tsp, plus more to taste
+  - measure: 1/2 tsp + to taste
     item: Sea Salt
     prep: Fine
     group: 1 -> Dressing base
@@ -26,7 +26,7 @@ ingredients:
     group: 1 -> Dressing base
     qty: 1
     unit: to taste
-  - measure: 3 TBLS, plus more to taste
+  - measure: 3 TBLS + to taste
     item: Lemon
     prep: Juiced (1 to 2 lemons)
     group: 1 -> Dressing base
@@ -40,7 +40,7 @@ ingredients:
     unit: cup
   - measure: 3 large bulbs
     item: Fennel
-    prep: Thinly sliced on a mandoline; save 1/3 cup of the fronds, roughly chopped (or use flat-leaf parsley)
+    prep: Thinly sliced; 1/3 cup fronds, roughly chopped
     group: 3 -> Vegetables (then 4 -> Fronds and hazelnuts)
     qty: 3
     unit: each
@@ -174,3 +174,4 @@ NYT's 5-star fennel-apple salad (3,400+ ratings), all crunch: fennel, Granny Smi
 - Making it ahead (our advice, not NYT's): slice the fennel and celery up to a day ahead and keep them in an airtight container in the fridge with a damp paper towel on top. Slice the apples last. If they'll wait more than a few minutes before they're dressed, toss them with a squeeze of lemon so they don't brown.
 - Parmigiano-Reggiano is made with animal rennet. For a strict vegetarian, look for a hard cheese labeled vegetarian (microbial or vegetable rennet), or leave the cheese off a portion.
 - It serves 10 as a side. Half the recipe is plenty for 4 to 5.
+- Fennel: slice on a mandoline; for the fronds you can use flat-leaf parsley.

@@ -15,13 +15,13 @@ drive_doc_id: 1mw7D3l_9vx5PUg86sxpA-nT2iZZYurcqC57POpanAM4
 ingredients:
   - measure: 1 tsp
     item: Black Pepper
-    prep: Ground; 1/2 tsp for the marinade, 1/2 tsp for the dipping sauce
+    prep: 'Ground; divided: 1/2 tsp marinade, 1/2 tsp sauce'
     group: 1 -> Marinate the beef (then 6 -> Lime dipping sauce)
     qty: 1
     unit: tsp
   - measure: 1/2 cup + 1 TBLS
     item: Neutral Oil
-    prep: Canola; 1 TBLS for the marinade, 1/4 cup per batch for the wok
+    prep: 'Canola; divided: 1 TBLS marinade, 1/4 cup per batch'
     group: 1 -> Marinate the beef (then 3 -> Wok oil)
     qty: 9
     unit: TBLS
@@ -62,7 +62,7 @@ ingredients:
     unit: TBLS
   - measure: 1 cup
     item: Red Onion
-    prep: Thinly sliced; spring onions if you can get them
+    prep: Thinly sliced
     group: 4 -> Onions
     qty: 1
     unit: cup
@@ -252,3 +252,4 @@ nutrition:
 **Notes**
 
 - Charles Phan's bò lúc lắc, the Slanted Door signature. The 7x7 page gives the sauce as one batch; split it between the two rounds of beef.
+- Red Onion: spring onions if you can get them.

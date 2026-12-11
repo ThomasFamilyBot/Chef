@@ -60,7 +60,7 @@ ingredients:
     section: Canned & Jarred
   - measure: 1 bottle
     item: BBQ Sauce
-    prep: Not listed in the doc, but "brush with sauce" is in the directions. Your favorite
+    prep: Your favorite
     group: 4 -> Finish
     qty: 1
     unit: bottle
@@ -151,3 +151,7 @@ FOR RIBS. 2 full racks of BABY BACK RIBS---must be baby backs NOT spare ribs.
 **Finish**
 
 - Remove ribs from oven--pour off most of the broth. Brush with sauce and place under broiler (element 500-550°F+, ribs 3-4 inches from it; watch continuously) until browned. OR place on outdoor grill---be careful--they are very tender and tend to fall apart. That's why I do them under the broiler!
+
+**Notes**
+
+- BBQ Sauce: not listed in the doc, but "brush with sauce" is in the directions.

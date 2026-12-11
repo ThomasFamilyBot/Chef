@@ -16,26 +16,24 @@ drive_doc_id: 1mIWghAWnuV5655o2uuoOfVVU0eRdc-ngzhE62NRVXaQ
 ingredients:
   - measure: 1 box (14.2 oz, about 3 cups)
     item: Buttermilk Mochi Pancake Mix
-    prep: Cravings by Chrissy Teigen Buttermilk Mochi Pancake & Waffle Mix
+    prep: Cravings by Chrissy Teigen
     group: 1 -> Batter
     qty: 1
     unit: box
     section: Baking
   - measure: 1 1/2 cups
     item: Whole Milk
-    prep: Or the amount your box gives for the whole box
     group: 1 -> Batter
     qty: 1.5
     unit: cup
   - measure: 3
     item: Eggs
-    prep: Or the amount your box gives for the whole box
     group: 1 -> Batter
     qty: 3
     unit: each
   - measure: 6 TBLS + 1 TBLS
     item: Unsalted Butter
-    prep: 6 TBLS melted for the batter (the box allows oil instead); 1 TBLS soft for the pan
+    prep: 'Divided: 6 TBLS melted, 1 TBLS soft'
     group: 1 -> Batter (then 2 -> Pan)
     qty: 7
     unit: TBLS
@@ -119,6 +117,9 @@ nutrition:
 - Tested by the family on 2026-11-23: 425°F was great. Before that they had always baked it at about 350°F.
 - The batter amounts in the table are what a grocery listing shows for this mix, tripled for the whole box (1 cup mix, 1/2 cup milk, 1 egg, 2 TBLS oil or butter makes 6 pancakes). The box in your hand wins.
 - Mochi mix is made from sweet rice flour, so it bakes up chewy. It can look done on top while the middle is still gummy. When in doubt, give it 2 more minutes; it also firms up as it cools.
+- Buttermilk Mochi Pancake Mix: Cravings by Chrissy Teigen Buttermilk Mochi Pancake & Waffle Mix.
+- Whole Milk and Eggs: or the amount your box gives for the whole box.
+- Unsalted Butter: the box allows oil instead of the melted butter in the batter.
 
 **Other ways to bake it**
 

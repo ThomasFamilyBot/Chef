@@ -28,7 +28,7 @@ ingredients:
     unit: cup
   - measure: 10 oz
     item: Bittersweet Chocolate
-    prep: Chopped, divided (5 & 5). Guittard 72% cacao
+    prep: 'Chopped. Divided: 5 oz, 5 oz'
     group: 2 -> Melting chocolate (then 7 -> Chocolate chips)
     qty: 10
     unit: oz
@@ -183,3 +183,7 @@ nutrition:
 **Chill and churn**
 
 - Chill the mixture thoroughly in the refrigerator, then freeze it in your ice cream maker according to manufacturer's instructions. At the end, stir in the remaining 5 oz chopped chocolate pieces.
+
+**Notes**
+
+- Bittersweet Chocolate: Guittard 72% cacao.

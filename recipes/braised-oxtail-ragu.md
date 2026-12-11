@@ -16,20 +16,18 @@ drive_doc_id: 1PhTPyin6DG0v9FMvtnigowPhENrG4FI4Z9YFxxmPtlY
 ingredients:
   - measure: 1/4 cup + 3 TBLS
     item: Olive Oil
-    prep: 1/4 cup for the Oxtail Sear, 3 TBLS for the Sauce Base
+    prep: 'Divided: 1/4 cup, 3 TBLS'
     group: 1 -> Sear oil (then 6 -> Sauce Base oil)
     qty: 7
     unit: TBLS
   - measure: To taste
     item: Kosher Salt
-    prep: For the sear, and probably more at the end
     group: 2 -> Oxtail (then 10 -> Finish the braise)
     qty: 1
     unit: to taste
     section: Spices & Dried Herbs
   - measure: To taste
     item: Black Pepper
-    prep: For the sear, and probably more at the end
     group: 2 -> Oxtail (then 10 -> Finish the braise)
     qty: 1
     unit: to taste
@@ -60,8 +58,8 @@ ingredients:
     unit: stalk
   - measure: 2 TBLS
     item: Tomato Paste
-    prep: Double concentrate. 1 TBLS for the braise, 1 TBLS for the sauce base
-    group: 4 -> Braise tomato paste (then 8 -> Stock and tomato paste)
+    prep: 'Double concentrate. Divided: 1 TBLS, 1 TBLS'
+    group: 4 -> Braise tomato paste (then 8 -> Stock and paste)
     qty: 2
     unit: TBLS
     section: Canned & Jarred
@@ -73,8 +71,8 @@ ingredients:
     unit: head
   - measure: 1-2 cups
     item: Beef Stock
-    prep: Doc says water, "try beef stock". Tops up the braise + 3/4 cup in the sauce base
-    group: 5 -> Braise the oxtail (then 8 -> Stock and tomato paste)
+    prep: 'Divided: to top up, 3/4 cup'
+    group: 5 -> Braise the oxtail (then 8 -> Stock and paste)
     qty: 2
     unit: cup
     section: Canned & Jarred
@@ -111,7 +109,7 @@ ingredients:
     unit: stalk
   - measure: 2 sprigs
     item: Fresh Thyme
-    prep: Or rosemary, OR savory. Stripped from stem (if you wouldn't eat the stem), food processor (small as possible)
+    prep: Stripped, food processor (small as possible)
     group: 7 -> Sauce Base
     qty: 2
     unit: sprig
@@ -136,7 +134,7 @@ ingredients:
     section: Baking
   - measure: 1 lb (est.)
     item: Pasta
-    prep: Amount not in the doc; whatever you're serving it on
+    prep: Whatever you're serving it on
     group: 11 -> Pasta
     qty: 1
     unit: lb
@@ -336,3 +334,10 @@ nutrition:
     - Decide when serving and boil pasta water accordingly.
 - Probably will need more salt and pepper.
 - Lasts in fridge for 4 days.
+
+**Notes**
+
+- Kosher Salt and Black Pepper: for the sear, and probably more at the end.
+- Beef Stock: the Doc says water, "try beef stock".
+- Fresh Thyme: or rosemary, OR savory. Strip from the stem if you wouldn't eat the stem.
+- Pasta: amount not in the doc.

@@ -46,7 +46,6 @@ ingredients:
     unit: TBLS
   - measure: 1 bag
     item: Arugula
-    prep: With the mixed greens, a rather loose bag's worth
     group: 3 -> Salad
     qty: 1
     unit: bag
@@ -162,3 +161,7 @@ nutrition:
 
 - Toss with arugula and mixed greens (rather loose bag).
 - Basket of berries or 1 pear, blue cheese or gorg.
+
+**Notes**
+
+- Arugula: with the mixed greens, a rather loose bag's worth.

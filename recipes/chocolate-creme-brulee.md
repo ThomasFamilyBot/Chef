@@ -62,8 +62,9 @@ ingredients:
     qty: 2
     unit: cup
     section: Dairy & Eggs
-  - measure: 1/3 cup, plus about 8 tsp for the tops
+  - measure: 1/3 cup + about 8 tsp
     item: Granulated Sugar
+    prep: 'Divided: 1/3 cup, about 8 tsp for the tops'
     group: 4 -> Yolks (then 7 -> Assembly)
     qty: 0.5
     unit: cup
@@ -75,12 +76,12 @@ ingredients:
   - measure: 3/4 cup
     item: Granulated Sugar
     prep: For the biscotti
-    group: 5 -> Biscotti eggs and sugar
+    group: 5 -> Biscotti wet
     qty: 0.75
     unit: cup
   - measure: 2
     item: Eggs
-    group: 5 -> Biscotti eggs and sugar
+    group: 5 -> Biscotti wet
     qty: 2
     unit: each
   - measure: 1/2 tsp

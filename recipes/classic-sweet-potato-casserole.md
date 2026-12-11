@@ -15,7 +15,7 @@ drive_doc_id: 1khMbpD-sfDz_wzVrDRz1dXTn9jf4rVC9BtspxvzNg-0
 ingredients:
   - measure: 5 lb
     item: Sweet Potatoes
-    prep: Whole, scrubbed (or five 16 oz cans unseasoned mashed sweet potatoes)
+    prep: Whole, scrubbed
     group: 1 -> Sweet potatoes
     qty: 5
     unit: lb
@@ -216,3 +216,4 @@ nutrition:
 - To halve it, use half of everything and an 8-by-8-inch dish.
 - Jumbo marshmallows work too: cut them into quarters.
 - Leftovers keep in the fridge up to 4 days.
+- Sweet Potatoes: or five 16 oz cans unseasoned mashed sweet potatoes.

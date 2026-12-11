@@ -41,7 +41,7 @@ ingredients:
     unit: TBLS
   - measure: 8 oz
     item: Crusty Italian Bread
-    prep: Slightly stale, open-crumbed, chewy peasant loaf (not sourdough); crusts carved off, torn into 2-3 inch chunks (about 4 cups)
+    prep: Crusts off, torn into 2-3 inch chunks
     group: 2 -> Toast the bread
     qty: 8
     unit: oz
@@ -90,13 +90,13 @@ ingredients:
     unit: TBLS
   - measure: 3 handfuls (about 3 oz)
     item: Arugula
-    prep: Or frisée or red mustard greens; washed & dried
+    prep: Washed & dried
     group: 8 -> Finish
     qty: 3
     unit: oz
   - measure: 1 (3-4 lb)
     item: Whole Chicken
-    prep: Roasted, with its pan juices (Zuni or Barbara Kafka's simplest roast chicken)
+    prep: Roasted, with its pan juices
     group: 8 -> Finish
     qty: 4
     unit: lb
@@ -244,3 +244,9 @@ nutrition:
 - When the chicken comes out of the oven, drizzle the bread with a spoonful or two of its pan juices and toss.
 - Add the greens and a drizzle of vinaigrette, fold well, and taste again.
 - Pile the salad on a platter, carve the chicken, and set the pieces on top, moistening the bread with more pan juices as needed.
+
+**Notes**
+
+- Crusty Italian Bread: slightly stale, open-crumbed, chewy peasant loaf (not sourdough); crusts carved off; about 4 cups of chunks.
+- Arugula: or frisée or red mustard greens.
+- Whole Chicken: Zuni or Barbara Kafka's simplest roast chicken.

@@ -26,7 +26,7 @@ ingredients:
     unit: to taste
   - measure: 1/4 cup + 2 1/2 TBLS
     item: Olive Oil
-    prep: 1 TBLS breadcrumbs, 1/2 TBLS broccoli, 1 TBLS chicken, 1/4 cup vinaigrette
+    prep: 'Divided: 1 TBLS, 1/2 TBLS, 1 TBLS, 1/4 cup'
     group: 1 -> Za'atar breadcrumbs (then 3 -> Spicy broccoli, 4 -> Chicken, 5 -> Pesto vinaigrette)
     qty: 6.5
     unit: TBLS
@@ -50,7 +50,7 @@ ingredients:
     unit: TBLS
   - measure: 1 TBLS + 1 1/2 tsp
     item: Umami Seasoning
-    prep: 1/2 tsp broccoli, 1 TBLS chicken, 1 tsp vinaigrette
+    prep: 'Divided: 1/2 tsp, 1 TBLS, 1 tsp'
     group: 3 -> Spicy broccoli (then 4 -> Chicken, 5 -> Pesto vinaigrette)
     qty: 4.5
     unit: tsp

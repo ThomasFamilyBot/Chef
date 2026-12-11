@@ -51,7 +51,6 @@ ingredients:
     unit: TBLS
   - measure: 1 lb
     item: Merguez Sausage
-    prep: Or other lamb sausage
     group: 4 -> Sausages
     qty: 1
     unit: lb
@@ -94,7 +93,7 @@ ingredients:
     unit: TBLS
   - measure: 1 1/2
     item: Red Jalapeño
-    prep: Fresh; or green jalapeños or Fresno chiles, same amount
+    prep: Fresh
     group: 7 -> Board Sauce
     qty: 2
     unit: each
@@ -244,3 +243,8 @@ nutrition:
 - When the meat is ready, pour the mix onto the cutting board.
 - Place meat on the oiled herbs, coat all sides. Cut immediately.
 - Roll meat in juices before serving.
+
+**Notes**
+
+- Merguez Sausage: or other lamb sausage.
+- Red Jalapeño: or green jalapeños or Fresno chiles, same amount.

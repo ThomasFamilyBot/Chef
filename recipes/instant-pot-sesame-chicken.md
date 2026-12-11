@@ -20,7 +20,7 @@ ingredients:
     unit: tsp
   - measure: 1 TBLS + 1 tsp
     item: Arrowroot Powder
-    prep: 1 TBLS for the chicken, 1 tsp for the sauce
+    prep: 'Divided: 1 TBLS chicken, 1 tsp sauce'
     group: 1 -> Chicken (then 3 -> Sauce)
     qty: 4
     unit: tsp
@@ -77,7 +77,7 @@ ingredients:
     qty: 2
     unit: TBLS
     section: Spices & Dried Herbs
-  - measure: 1 (10.8 oz) package frozen, or 4 cups fresh
+  - measure: 1 (10.8 oz) package frozen
     item: Broccoli
     prep: Florets, steamed
     group: 4 -> Serve
@@ -218,3 +218,4 @@ nutrition:
 **Notes**
 
 - Toast sesame seeds in a dry skillet over medium, stirring, until fragrant and lightly browned, about 2 minutes.
+- Broccoli: or 4 cups fresh.

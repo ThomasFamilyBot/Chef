@@ -15,7 +15,7 @@ drive_doc_id: 1B28HdE8Mde5DW5H1ewsy7v89fvk4dyuRecR5lGznKwg
 ingredients:
   - measure: 2 TBLS
     item: Olive Oil
-    group: 1 -> Oil for the pot
+    group: 1 -> Pot oil
     qty: 2
     unit: TBLS
   - measure: 1 large
@@ -111,8 +111,7 @@ ingredients:
     unit: lb
   - measure: Drizzle
     item: Olive Oil
-    prep: To keep the noodles from sticking
-    group: 7 -> Oil for the noodles
+    group: 7 -> Noodle oil
     qty: 1
     unit: TBLS
 nutrition:
@@ -290,3 +289,4 @@ nutrition:
 **Notes**
 
 - The printed version in Alison Roman's *Nothing Fancy* (p. 256) uses 1/4 cup heavy cream (not 1/3 cup) and doesn't list the 1/2 can of water in the sauce. This page follows her website version.
+- Olive Oil (drizzle): to keep the noodles from sticking.

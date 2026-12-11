@@ -47,7 +47,7 @@ ingredients:
     group: 1 -> Short ribs
     qty: 4
     unit: fl oz
-  - measure: 1/2 tsp, plus more to taste
+  - measure: 1/2 tsp + to taste
     item: Kosher Salt
     prep: For the sauce
     group: 2 -> Mint sauce

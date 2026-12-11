@@ -17,7 +17,7 @@ drive_doc_id: 1zsXuDGQxMMIlpbfAPt8ZjscgyrnZRtx027lpir7r2FE
 ingredients:
   - measure: 5 lb
     item: Whole Chicken
-    prep: Cut into 4 breast quarters, 2 legs / thighs / wings. Brined (see Fried Chicken Brine)
+    prep: 'Cut: 4 breast quarters, 2 legs / thighs / wings'
     group: 1 -> Brine the chicken
     qty: 5
     unit: lb
@@ -32,7 +32,7 @@ ingredients:
       note: deep-frying oil; ~10% assumed absorbed by the chicken, rest discarded
   - measure: 1 roll
     item: Parchment Paper
-    group: 3 -> Set up the pans
+    group: 3 -> Pans
     qty: 1
     unit: each
     section: Household
@@ -100,7 +100,7 @@ ingredients:
     unit: quart
   - measure: To taste
     item: Flaky Sea Salt
-    prep: Fleur de sel or fine sea salt, for finishing
+    prep: Fleur de sel or fine sea salt
     group: 6 -> Finishing salt
     qty: 1
     unit: to taste
@@ -330,3 +330,7 @@ nutrition:
 
 - Serve with BBQ sauce, ranch and honey on the side.
 - Need to reheat? Oven at 400°F for a minute or 2.
+
+**Notes**
+
+- Whole Chicken: brined (see Fried Chicken Brine).

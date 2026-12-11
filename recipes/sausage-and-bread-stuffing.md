@@ -20,7 +20,7 @@ ingredients:
     qty: 2
     unit: lb
     section: Bakery & Bread
-  - measure: 1 stick (8 TBLS), more for the dish
+  - measure: 1 stick (8 TBLS) + more for the dish
     item: Unsalted Butter
     prep: Half reserved for brushing the top
     group: 2 -> Butter (then 7 -> Assemble & bake)
@@ -66,7 +66,7 @@ ingredients:
     unit: TBLS
   - measure: 3 cups
     item: Turkey Stock
-    prep: Homemade, or Chicken Stock as a shortcut. 1 cup, then 2 cups
+    prep: 'Divided: 1 cup, 2 cups'
     group: 6 -> Deglaze (then 7 -> Assemble & bake)
     qty: 3
     unit: cup
@@ -202,3 +202,4 @@ nutrition:
 
 - Make ahead: assemble through the brushing step and refrigerate overnight. Bring to room temperature before baking.
 - There is no egg, so it bakes up loose rather than sliceable (a reviewer's complaint). Add 2 beaten eggs with the stock if you want it to hold together.
+- Turkey Stock: homemade, or Chicken Stock as a shortcut.

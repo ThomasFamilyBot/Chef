@@ -21,7 +21,7 @@ ingredients:
     nutrition: {fraction: 0.15, note: marinade is shaken off; ~15% clings}
   - measure: 2 TBLS + 1 tsp
     item: Kosher Salt
-    prep: 2 TBLS in the marinade, 1 tsp in the flour
+    prep: 'Divided: 2 TBLS marinade, 1 tsp flour'
     group: 1 -> Marinade (then 4 -> Dredge)
     qty: 7
     unit: tsp
@@ -56,7 +56,7 @@ ingredients:
     group: 2 -> Chicken
     qty: 3
     unit: lb
-  - measure: About 1 inch in the skillet (4 cups)
+  - measure: 4 cups (about 1 inch deep)
     item: Neutral Oil
     prep: Canola, for frying
     group: 3 -> Frying oil

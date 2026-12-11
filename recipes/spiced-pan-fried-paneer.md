@@ -15,7 +15,7 @@ drive_doc_id: 1NDlO_DDYPezs69dg4GaxVhsBavU3d17osHk06cjbRrc
 ingredients:
   - measure: 7-8 oz
     item: Paneer
-    prep: Packaged (or fresh, well chilled); sliced 1/4-1/2 inch thick, then into 1-inch pieces
+    prep: Packaged; 1/4-1/2 inch slices, 1-inch pieces
     group: 1 -> Paneer
     qty: 7.5
     unit: oz
@@ -36,7 +36,7 @@ ingredients:
     group: 2 -> Spiced oil
     qty: 0.5
     unit: tsp
-  - measure: 1/2 tsp, plus more for dusting
+  - measure: 1/2 tsp + more for dusting
     item: Paprika
     group: 2 -> Spiced oil (then 4 -> Serve)
     qty: 0.5
@@ -48,7 +48,7 @@ ingredients:
     unit: tsp
   - measure: 2 1/2 TBLS
     item: Olive Oil
-    prep: 1 TBLS for the spiced oil, 1 1/2 TBLS for the pan
+    prep: 'Divided: 1 TBLS, 1 1/2 TBLS'
     group: 2 -> Spiced oil (then 3 -> Cook the paneer)
     qty: 2.5
     unit: TBLS

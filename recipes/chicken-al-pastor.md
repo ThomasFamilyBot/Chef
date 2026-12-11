@@ -15,7 +15,7 @@ drive_doc_id: 1cfLRHzUUouEQzmxM_olLQZs1p8Mh2Z3AbWvH7TFU0jY
 ingredients:
   - measure: 4
     item: Guajillo Chiles
-    prep: Dried; stems and seeds removed (or 1 1/2 TBLS ancho chile powder)
+    prep: Dried; stems and seeds removed
     group: 1 -> Toast the chiles
     qty: 4
     unit: each
@@ -63,7 +63,7 @@ ingredients:
     section: International
   - measure: 1/3 cup
     item: Pineapple Juice
-    prep: CANNED only (fresh juice turns the chicken mushy)
+    prep: CANNED only
     group: 2 -> Marinade
     qty: 0.333
     unit: cup
@@ -330,3 +330,5 @@ nutrition:
 - Make ahead: the marinade keeps 5 days blended; the chicken can be cut 3 days ahead and marinated up to 24 hours. The marinade is thick, so you can thread the kabobs and let them keep marinating. Cooked, it keeps 5 days in the fridge; the chicken (not the pineapple) freezes 3 months.
 - Reheat sliced chicken in a skillet with a drizzle of oil over medium heat, or microwave 30 seconds then in 15-second bursts.
 - Nutrition counts the chicken, pineapple and all of the marinade (it's thick and clings, and the reserve is basted on); taco fixings aren't counted.
+- Guajillo Chiles: or 1 1/2 TBLS ancho chile powder.
+- Pineapple Juice: canned only; fresh juice turns the chicken mushy.

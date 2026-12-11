@@ -15,14 +15,14 @@ drive_doc_id: 1IOjrvACAfmS6ObyozO5kD_Kr-oLEIFzzIdFq9Y6URr4
 ingredients:
   - measure: 1 tsp (1/4 tsp per lb)
     item: Kosher Salt
-    prep: Morton coarse. Skip if using a salted bottled rub
-    group: 1 -> Prep & dry brine
+    prep: Morton coarse
+    group: 1 -> Dry brine
     qty: 1
     unit: tsp
   - measure: 1 slab (about 4 lb)
     item: St. Louis Cut Ribs
-    prep: Or spare ribs or baby backs. Membrane removed, excess fat trimmed
-    group: 1 -> Prep & dry brine
+    prep: Membrane removed, excess fat trimmed
+    group: 1 -> Dry brine
     qty: 4
     unit: lb
     section: Meat & Seafood
@@ -226,3 +226,4 @@ nutrition:
 
 - Meathead skips the Texas Crutch (foil wrap) at home; if you try it, no more than an hour, with about 1 fl oz water.
 - With a salted bottled rub, skip the salt step.
+- St. Louis Cut Ribs: or spare ribs or baby backs.

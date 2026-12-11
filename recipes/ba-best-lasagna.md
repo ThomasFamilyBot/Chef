@@ -15,13 +15,12 @@ drive_doc_id: 1cmasBYhl33Ldo0az7S3_4ahOOyXmg6YDaz01BWbP2kk
 ingredients:
   - measure: To taste
     item: Kosher Salt
-    prep: Season generously; more for the ragù and béchamel
     group: 1 -> Meatballs (then 12 -> Finish the béchamel)
     qty: 1
     unit: to taste
   - measure: To taste
     item: Black Pepper
-    prep: Freshly ground; more for the ragù and béchamel
+    prep: Freshly ground
     group: 1 -> Meatballs (then 12 -> Finish the béchamel)
     qty: 1
     unit: to taste
@@ -388,3 +387,7 @@ The ragù keeps 4 days in the fridge (or 3 months frozen) and the béchamel keep
 - Remove from the oven. Increase the oven to 425°F and move a rack to the top of the oven.
 - Remove the foil and bake on the top rack until the top is browned and crisp around the edges, 10-15 minutes longer.
 - Let sit 10 minutes before serving.
+
+**Notes**
+
+- Kosher Salt and Black Pepper: season generously; more for the ragù and béchamel.

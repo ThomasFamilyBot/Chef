@@ -15,7 +15,7 @@ drive_doc_id: 12K81hCID_83m6v3CKL_0GZhnVtWSfXmWAKFF3mmLITw
 ingredients:
   - measure: 5 1/4 oz (150 g)
     item: Roasted Chicken Breast
-    prep: Rotisserie or roasted, skin off; sliced or pulled (cooked weight)
+    prep: Skin off; sliced or pulled
     group: 1 -> Chicken
     qty: 150
     unit: g
@@ -28,7 +28,7 @@ ingredients:
     unit: g
   - measure: 4 1/2 oz (125 g)
     item: Superfood Salad Mix
-    prep: Organic Girl Superfood (baby kale, chard and spinach), or kale and romaine
+    prep: Organic Girl Superfood
     group: 2 -> Salad
     qty: 125
     unit: g
@@ -124,3 +124,5 @@ nutrition:
 - This is a double portion of chicken (the app entry was "Flipped Chicken salad w extra Chx").
 - The restaurant version also has torn mint and a black-pepper parmesan dressing. For the dressing, any creamy parmesan or Caesar-style dressing with lots of cracked pepper works; it isn't counted in the nutrition, so add about 70-80 calories per tablespoon.
 - Nutrition counts the chicken at its cooked weight. The family's app total for the same ingredients was 225 calories using a fat-free deli-style breast; plain cooked breast is higher.
+- Roasted Chicken Breast: rotisserie or roasted; weighed cooked.
+- Superfood Salad Mix: baby kale, chard and spinach; or use kale and romaine.

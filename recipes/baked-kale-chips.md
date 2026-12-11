@@ -25,7 +25,7 @@ ingredients:
     unit: TBLS
   - measure: 1 bunch
     item: Kale
-    prep: Leaves stripped from the thick stems, torn into bite-size pieces; washed & dried well
+    prep: Stemmed, torn bite-size; washed & dried well
     group: 1 -> Kale
     qty: 1
     unit: bunch

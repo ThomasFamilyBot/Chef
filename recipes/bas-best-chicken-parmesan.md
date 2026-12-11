@@ -42,9 +42,9 @@ ingredients:
     group: 3 -> Tomato paste
     qty: 2
     unit: TBLS
-  - measure: 2 tsp Diamond Crystal (1 1/4 tsp Morton)
+  - measure: 2 tsp
     item: Kosher Salt
-    prep: For the sauce
+    prep: Diamond Crystal, for the sauce
     group: 4 -> Tomato purée
     qty: 2
     unit: tsp
@@ -79,9 +79,9 @@ ingredients:
     qty: 2
     unit: each
     nutrition: {oz: 2.8, note: 1/3 cup juice (~80 g)}
-  - measure: 1 1/2 tsp Diamond Crystal (1 tsp Morton), plus more
+  - measure: 1 1/2 tsp + more
     item: Kosher Salt
-    prep: 3/4 tsp per cutlet, 1/2 tsp in the egg wash, 1 tsp in the flour
+    prep: 'Diamond Crystal. Divided: 3/4 tsp per cutlet, 1 tsp, 1/2 tsp'
     group: 6 -> Cutlets (then 7 -> Flour, 8 -> Egg wash)
     qty: 1.5
     unit: tsp
@@ -353,3 +353,4 @@ nutrition:
 **Notes**
 
 - Nutrition counts the breading, marinade and frying oil at the house partial-use rates (see the line notes).
+- Kosher Salt: with Morton, use 1 1/4 tsp for the sauce and 1 tsp in place of the 1 1/2 tsp for the cutlets.
