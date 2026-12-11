@@ -2,584 +2,584 @@
  "a-very-good-lasagna": {
   "doc": "1B28HdE8Mde5DW5H1ewsy7v89fvk4dyuRecR5lGznKwg",
   "method": "update",
-  "pushed": "2026-12-05T15:13:06.764Z",
-  "sha": "33a91e98c775fb5f94ca86c5ddab4c9dc6634a6aa05be6cee6ddb8f2081539ee"
+  "pushed": "2026-12-11T20:57:45.674Z",
+  "sha": "8001ad45293ff0778f89bd550907e62bf808e8df9db9d96889d4e7a6ede56e45"
  },
  "ad-hoc-fried-chicken": {
   "doc": "1zsXuDGQxMMIlpbfAPt8ZjscgyrnZRtx027lpir7r2FE",
   "method": "update",
-  "pushed": "2026-12-05T15:13:12.974Z",
-  "sha": "5bc0e37a2dcb8dbdaaf7ee7c0deb29d464643a40b9ce13b128b4bfdbe9dbb9c6"
+  "pushed": "2026-12-11T20:57:49.333Z",
+  "sha": "73127aeb1a4e955ffb6a4b24e15a5c7c85125ee19d49eb3ee215f9b1ada4b27f"
  },
  "alleged-freds-tri-tip-marinade": {
   "doc": "1y6osc0mUwRUWGMwz3B2l-thNRm7tBGFUSUFfOsfF6u8",
   "method": "update",
-  "pushed": "2026-12-05T15:13:15.875Z",
-  "sha": "3ad90049c5a2c343cd4288c00872acc940f620a5be434bdd92be7ce2a38466a5"
+  "pushed": "2026-12-11T20:57:53.686Z",
+  "sha": "368d2106c7e2d008b90059809d1c2b03083b4619ef52047dec21a503614e5625"
  },
  "amatriciana": {
   "doc": "13_Rfj0Q4FIs0xS1X7oUDqW7uWIyaYl9IjoN4JSRWUOo",
   "method": "update",
-  "pushed": "2026-12-05T15:13:18.869Z",
-  "sha": "1d6f37a87b080f0ce111403fefc7d3e4aa05379ec102ea27a37860502cd28643"
+  "pushed": "2026-12-11T20:57:57.554Z",
+  "sha": "267a85bb4357b9fe9ff21ee1fd01dc3233b34c5b094c2be8ac99aec45eddb7f3"
  },
  "annika-cookies-n-creme": {
   "doc": "1himUjKtDoZWecV7U6B5WcOOG3rYXD_HVpf_oRn0Z8UY",
   "method": "update",
-  "pushed": "2026-12-05T15:13:32.919Z",
-  "sha": "331c11395cfa036569563cc8019c80a0c2fa0c14c38872916872907b7965f882"
+  "pushed": "2026-12-11T20:58:12.049Z",
+  "sha": "26a87484bc2e286179a1db944041b8f370abda1add21c20d4954fd1d95339454"
  },
  "annika-cookies-n-creme-cookies": {
   "doc": "1gqJ9ZDMMBYtUJRfms1i3Q04vm8DU-l9sgN2DGJvCsGc",
   "method": "update",
-  "pushed": "2026-12-06T19:41:32.620Z",
-  "sha": "841212505e3690d3446487f945d64ec54cc1b57a85c5853ee7bef14180b1cc63"
+  "pushed": "2026-12-11T20:58:03.086Z",
+  "sha": "b4de59d825ace15ab2ffeb52518fdf2821236ca6b579c6966fb6dcbaa76813d1"
  },
  "annika-cookies-n-creme-teachers-lunch": {
   "doc": "18396JVjb3SsL7REoLVpSddiIXO7pl6qkp8Xw_4EOfnM",
   "method": "update",
-  "pushed": "2026-12-06T19:43:13.295Z",
-  "sha": "d490e2f39395e9aed1d5bb1391770847b448f5b6a690654936b5fed026557810"
+  "pushed": "2026-12-11T20:58:09.152Z",
+  "sha": "4ce6e29d5c3197866849680405b94967117d70010c4b63781383272ce7a4055b"
  },
  "any-berry-shrub": {
   "doc": "1jrgV1hemBA_zCkWZr9oDg-RVIuIxSI8iUctNErpfeDw",
   "method": "update",
-  "pushed": "2026-12-05T15:13:39.260Z",
-  "sha": "2e7f2d50d5ffa6ca2608f55ca96f481fc5a857f8d5aea0e5192d4f7f0dc420fb"
+  "pushed": "2026-12-11T20:58:15.092Z",
+  "sha": "669ac27fc7902ea1c7cfab8250a7cc9ef18d8ddb562751e0b4e24df4d2dc50e1"
  },
  "apple-cake": {
   "doc": "1zQ0t7RGSRLW9UhCQG8khs0G75Z6Mq5ZuOIoGnmdSZ7w",
   "method": "update",
-  "pushed": "2026-12-05T15:13:42.303Z",
-  "sha": "798b4b68054b6fde13693baf98d14e5840e5a781c99bfdca6703d87fad9ce4a6"
+  "pushed": "2026-12-11T20:58:18.160Z",
+  "sha": "3aebb7c09fa4c6351b0cb36105fecdf50fe8b29c87d528b5d41ae179f1fecd55"
  },
  "asian-cauliflower-fried-rice": {
   "doc": "1J0iMQ9y-xRWBuI2r7kA78JS3bVawepzgkROO4VszsCs",
   "method": "update",
-  "pushed": "2026-12-05T15:13:45.124Z",
-  "sha": "ecc207b8ca89fc8236363b34cc76bbd7cb9c1de3d5e04f33bacc0aed52d359c5"
+  "pushed": "2026-12-11T20:58:21.019Z",
+  "sha": "566f37140c427c06986ba50ecf9455f680a51efcf370e0dbf3c1aec8866e63e2"
  },
  "ba-best-lasagna": {
   "doc": "1cmasBYhl33Ldo0az7S3_4ahOOyXmg6YDaz01BWbP2kk",
   "method": "update",
-  "pushed": "2026-12-05T15:13:48.134Z",
-  "sha": "8ae1551acf8e6b5a305478d1291a3d0bcee7630797abea9d67c718dc33dfb410"
+  "pushed": "2026-12-11T20:58:24.682Z",
+  "sha": "b2b98b3ca39f1cf653cb761635da6690ba05897b0f4b79587adfa4890d106dae"
  },
  "baby-back-ribs": {
   "doc": "1E8U4sNGGkoqK6XOGerpWTbrPoCiBCHZW1OWNIvd2D1A",
   "method": "update",
-  "pushed": "2026-11-30T21:08:44.626Z",
-  "sha": "c06cc1a634783e3d99eb5d7b484906b9fe2fa148be5701a4bc7e6a15027b3afe"
+  "pushed": "2026-12-11T20:58:29.888Z",
+  "sha": "76d3ce0bc3a864d60dac755b5f88c4cafe5f0c018dda1fee108163b6d4d4a925"
  },
  "bachelor-farmer-popovers": {
   "doc": "1cPGjYdaylymZjSceddyZnSwL43tQ6vDRN-gePltkXrs",
   "method": "update",
-  "pushed": "2026-12-05T15:13:54.476Z",
-  "sha": "2b4795d821ee8f8861c4665bd30e0598bfd5d6eab97c4997a96e23b64f6dcc47"
+  "pushed": "2026-12-11T20:58:38.766Z",
+  "sha": "2a521b338f84a8f847c37c6b05eeca20a1b953dba61d3c8a87917b7e498c1abd"
  },
  "bachelor-farmer-popovers-thanksgiving-26": {
   "doc": "1ZetXaIT8t2IE07VgcnKIVyOMwZSMhcMwtpn0TzMdOjI",
   "method": "update",
-  "pushed": "2026-12-05T15:13:51.517Z",
-  "sha": "27526ec7ff1ba6e61d76c52451d81fc55f8979805f0529e1ca69b9d170c87019"
+  "pushed": "2026-12-11T20:58:32.877Z",
+  "sha": "807e07a015357a95d34a32f9736bfd413d6f055ee77790f86c87209be1ff6b73"
  },
  "baked-fish-and-chips": {
   "doc": "1Abqw_BkuT73d5sbAyVj8b2qFdb6cy4LgYmHVos9m7DA",
   "method": "update",
-  "pushed": "2026-12-05T15:13:57.126Z",
-  "sha": "d64782be24883b72835261fd77a91e435d4983359de08d0d831389620eca054e"
+  "pushed": "2026-12-11T20:58:42.750Z",
+  "sha": "d679f4770766c2329f0b9ca8afccf090c1cce456064d67782ecaad6b530eca86"
  },
  "baked-kale-chips": {
   "doc": "1yhrkIH61zRZBOqMqHb5nQbmbNquE8hBkdT4vT6xo__k",
   "method": "update",
-  "pushed": "2026-12-05T15:13:59.764Z",
-  "sha": "890ce498ba8fda1f81ef5afd592f5f513a42b4642268fc2b6228d7ca04bcc30b"
+  "pushed": "2026-12-11T20:58:46.627Z",
+  "sha": "4d3c8fba8e78d89bda7a52cafb5668ffc812cd24977b07ca36693128582e7630"
  },
  "baked-macaroni-and-cheese": {
   "doc": "1HvJPNgi-9TqA13dc7MFetODYOjVhNETs_bBh2Qne6ZQ",
   "method": "update",
-  "pushed": "2026-12-05T15:14:02.773Z",
-  "sha": "9c7fd4016cf764be7006595395c47eee36efbc92dc9c044d7885f0a936e6af3d"
+  "pushed": "2026-12-11T20:58:49.702Z",
+  "sha": "fac346c5df2b7b31091951bb21e5d666e03e5d6903026170e98c1976c6633014"
  },
  "balsamic-vinaigrette-salad": {
   "doc": "1gbG-At_t0UM1waoTjWaaMblYJW-rKBxeoVmgGWMzoz8",
   "method": "update",
-  "pushed": "2026-12-05T15:14:05.943Z",
-  "sha": "22a07c18240aecd7c94232eeaaefa0fd1dde54cd59a888ef7fb2c898b2c2e970"
+  "pushed": "2026-12-11T20:58:52.704Z",
+  "sha": "cafe420dca5aaaeb0e2a7be31d3b454960390b7fabb0e8f4c8d99b96196b1861"
  },
  "bas-best-chicken-parmesan": {
   "doc": "1ClxKtg4xjIEJbVchVJnEXDZpPMz1evm1EWjU1NNo4Tw",
   "method": "update",
-  "pushed": "2026-12-05T15:14:09.218Z",
-  "sha": "96a0fd5df431b9ca12dff54ec81d4d070ff917af3442d15c1d48eea1625ff37e"
+  "pushed": "2026-12-11T20:58:55.783Z",
+  "sha": "f80ab038c09fe16d598d3ad25f7c6bb1fed047b8804d74283133a45e1e890f19"
  },
  "basic-brine": {
   "doc": "175BW1vx8Iu7cbkD990IlANxXjohYb-6j8-RSi0RYeSU",
   "method": "update",
-  "pushed": "2026-12-05T15:14:14.644Z",
-  "sha": "752a8b903fdfb5e622f437baed81030f8674f4bc8128fd11983a04c1857d5df9"
+  "pushed": "2026-12-11T20:59:00.023Z",
+  "sha": "17fb8d2fe823b3608f979f0d9e069cd3750602f43df484ee8cf54d72133598d7"
  },
  "basil-expedition": {
   "doc": "10ZIrsJ543BQMU3PuMq2cwzqUxhSYfD2jMI5mKYKvRpA",
   "method": "update",
-  "pushed": "2026-12-05T15:14:20.035Z",
-  "sha": "01e5c045564fb4226cadd291c254933aeaadac20760a65d1243336737ed6b2c8"
+  "pushed": "2026-12-11T20:59:02.881Z",
+  "sha": "077f83b217eba8d551ca66823f51f7ad4a4651651f405974a24c4aa6be0df9a6"
  },
  "bbq-sauce": {
   "doc": "1kIt2ZoinE7QrL4fnR8ZNFnidjV9YUzSS3Xt18P1zy3A",
   "method": "update",
-  "pushed": "2026-12-05T15:14:25.304Z",
-  "sha": "d8a2c2db90928780ed40a6df2b73891bd249910acfb07b4e5cdb4157cf6d6f3f"
+  "pushed": "2026-12-11T20:59:09.138Z",
+  "sha": "c086bbd429534c23e07ddc2201d95b2d78b82d9ca51b5b659319ae731e0a84b6"
  },
  "beef-suya": {
   "doc": "1z_8yrQdbItmk-XmdXnYaIoxnsMymyvFu1V1x8qGm20I",
   "method": "update",
-  "pushed": "2026-12-05T15:14:27.989Z",
-  "sha": "7fe03095dfaaaf985f9f275cba79930a44d58b97f879bad09335389e18eafd0a"
+  "pushed": "2026-12-11T20:59:12.905Z",
+  "sha": "c1f550d9949f909e27e0646433e2534b2592df6a7c5ef80698635ab085bd399d"
  },
  "bi-rite-salted-caramel-ice-cream": {
   "doc": "1LSRHjvytbuspWb0TOorLI2UPQ-2okX8HyEJfqx-GA4A",
   "method": "update",
-  "pushed": "2026-12-05T15:14:30.617Z",
-  "sha": "b0ccb9c34f4e2a3d8f1225f0a38739dca1a157e76ef3a8c20dd994fbf32bb3ad"
+  "pushed": "2026-12-11T20:59:19.014Z",
+  "sha": "34cc16b46f122bf92c94526075693e32ee7e18f487a04d4a2e11e9823d00edad"
  },
  "blackened-swordfish-sweet-potato-crab-hash": {
   "doc": "1PVIviodT5BD9_t91o-kc6WN4QzTqz1YZcGwXJTc9Ucw",
   "method": "update",
-  "pushed": "2026-12-05T15:14:36.356Z",
-  "sha": "d75b25e609a8afc7bfd73373e56779ae2603a9557db714439caf34e9bc537037"
+  "pushed": "2026-12-11T20:59:25.890Z",
+  "sha": "49a1e574c391a2c5579f4a17028d7ad9829ccf946de6835a70745d50f9cd0531"
  },
  "bo-ssam": {
   "doc": "1ukp_1tqbtpivHYjor_cUX0X2Xqj-rkufSptEEvWTYVY",
   "method": "update",
-  "pushed": "2026-12-05T15:14:39.136Z",
-  "sha": "d9f8e29133af2f1f7a1ed25c1d8d0a0e2b50911ccc02bbe494454c35e760f16f"
+  "pushed": "2026-12-11T20:59:28.964Z",
+  "sha": "ed5b99ca45752b318335e033774656e6f997dca465616a62087b65b04b9df5bf"
  },
  "braised-oxtail-ragu": {
   "doc": "1PhTPyin6DG0v9FMvtnigowPhENrG4FI4Z9YFxxmPtlY",
   "method": "update",
-  "pushed": "2026-12-05T15:14:41.858Z",
-  "sha": "1e757c2717959d3e3ef716811b9ceb19529d95bb859a9f9adb5c989b8207635f"
+  "pushed": "2026-12-11T20:59:39.041Z",
+  "sha": "6566205d619716cc34ee948b36c5232918efd778eea7b4a92b63a13369dd550b"
  },
  "brine-and-pork-chop": {
   "doc": "1suOcnn-nb3OvJCjYOAI7ZvEr9QU1moOTaX0_S7HWWxk",
   "method": "update",
-  "pushed": "2026-12-05T15:14:44.921Z",
-  "sha": "216a46a1e51428c0c2f17820386f76569322c95584abfffcc3ff99adde1c50f5"
+  "pushed": "2026-12-11T20:59:50.501Z",
+  "sha": "fb6029ead18ee7a699a82803987eb35c9e69c3742a3028251d1725a769203b53"
  },
  "brisket": {
   "doc": "1Dz7HPw3v0b0Ztx4we-yPO74Erv575MbxUCZiNRQ5QE8",
   "method": "update",
-  "pushed": "2026-12-06T20:17:15.338Z",
-  "sha": "a364bf71c8246ef086b6e251ecd94eb8bac7c096fc7d43181d2ab702429c0cbe"
+  "pushed": "2026-12-11T21:00:04.429Z",
+  "sha": "163de68cbf9e5f311609095e224d5e4813aecefda683db6593fa443d894e48c6"
  },
  "brisket-rub": {
   "doc": "1gmnaJWxEgv7vPLElTgCR8VkfrqCs5ftXJDndfLiiq5k",
   "method": "update",
-  "pushed": "2026-11-30T21:09:56.419Z",
-  "sha": "f5d38c132e742abd7de3559ebcfc121705c121194c95f6bd7df1efb4b6121ded"
+  "pushed": "2026-12-11T20:59:58.459Z",
+  "sha": "824f0b17817df3541f11f9c9f82a3c5c96b2de27a32aff4ecc389dead42f07ba"
  },
  "bruleed-chicken-breast-vietnamese-style": {
   "doc": "1Rune1gMpjz25REUBct5oAIBqj9QRQPCsDh6rmDNzdiQ",
   "method": "update",
-  "pushed": "2026-12-05T15:14:56.075Z",
-  "sha": "e207cff88e9c5eee6b1b07f3113ed1138f0d02299db1b0c5b31ae3bd00345ff3"
+  "pushed": "2026-12-11T21:00:10.658Z",
+  "sha": "10c46928c2c1399c5617b8e8aba5cad2a091ba1fff8b921511cc428e0f8ce572"
  },
  "buffalo-chicken-sandwich-marlena": {
   "doc": "16nBfaWHRU56lYV0B1WEMMmmrOds6NU2t6kWe0IJRbUU",
   "method": "update",
-  "pushed": "2026-12-05T15:14:59.051Z",
-  "sha": "eb8822969502a5f188b00afaca6d929f3fa6beeeab254ed4e2d4d811d617da16"
+  "pushed": "2026-12-11T21:00:14.198Z",
+  "sha": "0c2c17c406e86eeb7c79f4f4882870124f11cbda594a0ab8838c7b6d3858feb7"
  },
  "burro-e-salvia": {
   "doc": "15Dkeb8fERUWEPMqtFvnUpgW0b12vvz57emfcgJs-GQ0",
   "method": "update",
-  "pushed": "2026-12-05T15:15:02.120Z",
-  "sha": "2052f32c7898d52e9cfff9b0292a198bea7e3dee9060785fbe5ee83e07eeaaac"
+  "pushed": "2026-12-11T21:00:17.174Z",
+  "sha": "f986f84de8e0df3e66f61c4e7b1ab3e72ee8229beaf1421a0619415634f60eeb"
  },
  "buttermilk-ranch-dressing": {
   "doc": "1bENpPpBFYUO-eV64tK1P6Hsc-sHiRCyR3GVuwn362tc",
   "method": "update",
-  "pushed": "2026-12-05T15:15:05.469Z",
-  "sha": "26eadcaeca98690ce857c5a2b8610ad2cc2537f61215fbc9fe3f53b9ca9a9c9e"
+  "pushed": "2026-12-11T21:00:20.281Z",
+  "sha": "f461e8f31e9e2ae81b54fd8124cd5a80aa4af52c202d9587b8b837cb62258f5b"
  },
  "caesar-salad-and-croutons": {
   "doc": "1SutSlk2QhqxCjYs2Qx4Gtwdpk-1JYntz13Cfs4cf07Q",
   "method": "update",
-  "pushed": "2026-12-05T15:15:08.266Z",
-  "sha": "d852ab3e5246393286ffe66c4448074cfe35006a101ef764b4881c52b5f4f85b"
+  "pushed": "2026-12-11T21:00:22.964Z",
+  "sha": "07154e25cf2d1c41e5a6bb35aedcb231317b76423fd608e8cfb42650553a397d"
  },
  "caesar-salad-roast-chicken": {
   "doc": "1OozILYuXxm35uLA6xZAvaaMb0x4azANWNxDKwvh6FXo",
   "method": "update",
-  "pushed": "2026-12-05T15:15:11.524Z",
-  "sha": "0a45af4f31014b881d13c8624730f854c3beba8859efb48dfab39fcf9ed481e7"
+  "pushed": "2026-12-11T21:00:29.055Z",
+  "sha": "b7e2d75102f760e1973239f8cd5e972e94ed54823e31af29d571f261358bcbfd"
  },
  "california-pizza-kitchen-thai-crunch": {
   "doc": "1UNVROZq-byf5ZAP9oKMJR-r6tHbceVkCFPi-4-CJcZ4",
   "method": "update",
-  "pushed": "2026-12-05T15:15:14.185Z",
-  "sha": "964f984c902e5cc39c43c1d2f77898d8c4f4df118a5d1303e848eb9ab80557a9"
+  "pushed": "2026-12-11T21:00:40.878Z",
+  "sha": "7f2075ba4234c1252d4d17421b1eb792aef81457cd3a0bf58aa84bef3de9bb31"
  },
  "caramel-braised-chicken-with-ginger-and-lime": {
   "doc": "1E38Q3DVrx99mcm1f5Zb8qOpA4koDa1p0vhcMR8byOFY",
   "method": "update",
-  "pushed": "2026-12-11T03:14:06.301Z",
-  "sha": "a69ee23111e855fff648893f297e0fcf68935e05cd5806f4a79184c4c7a94009"
+  "pushed": "2026-12-11T21:00:50.189Z",
+  "sha": "aad038c1b9d7339ace2ee979b2973966060a876b861780f9909641150e0b1d6b"
  },
  "carne-asada": {
   "doc": "1SIfU0n9ecbE0Dc_iRD08qzCDWsSpQBBvshn0ZuX-GY0",
   "method": "update",
-  "pushed": "2026-12-05T15:15:19.470Z",
-  "sha": "4bbc187599b3a59395e37e9873cc166e03435d70bf68a21d06be45aa58f1abba"
+  "pushed": "2026-12-11T21:00:54.314Z",
+  "sha": "f7e99184afd1db4e0229a319584f1bdb0a87b8f6f6391b109d1d2d00c221535d"
  },
  "carnitas": {
   "doc": "1uZj5lQVdi5j-nRpZds-vdieWOP55L7oWr9ZKVZVGq0k",
   "method": "update",
-  "pushed": "2026-12-05T15:15:24.584Z",
-  "sha": "d7bd4e7603967771dfa9698c77656d09a8c8f2be67ddb989f1b702d9d99fa23b"
+  "pushed": "2026-12-11T21:00:59.693Z",
+  "sha": "c821a28d74af1b732857ec9ab050104c69f3771f0b1c6645debe2e498856a1f3"
  },
  "cauliflower-soup": {
   "doc": "15uhaVay43UfhNgIBJSbo77vLlJLVnpcLRmpiqb8H2gs",
   "method": "update",
-  "pushed": "2026-12-05T15:15:27.937Z",
-  "sha": "9a18cc4b55126d8c8303b17b7c3eef575d540db25061dfb35abd9c1546b766d2"
+  "pushed": "2026-12-11T21:01:05.733Z",
+  "sha": "b2bcee727c3c4bed44685e8f53371ff85291a4237538b80fd0d06ffa5a9a442d"
  },
  "cereal-milk-ice-cream": {
   "doc": "1QTYz8UHkCFNUFVj5jrJrTt_0m0D68Z4IoJlwx4SlAm8",
   "method": "update",
-  "pushed": "2026-12-05T15:15:33.895Z",
-  "sha": "6ad6dd9d90a7e1983974d2690a4498cca2719f0f19a14f745181b10be04812af"
+  "pushed": "2026-12-11T21:01:09.832Z",
+  "sha": "92f3645c99469bcbe046c64492b8faee72ec6cfc3229d63855036e28aaad620e"
  },
  "cheesy-kimchi-linguine": {
   "doc": "1ihVGWRGl_0sfh9289QA2wbdVCuhTp8gjdyfuyum9UX0",
   "method": "update",
-  "pushed": "2026-12-05T15:15:36.632Z",
-  "sha": "c83c98818194697b9f1c97ffcb6362e02a0b9acd684483e5f6827d9a683e9eae"
+  "pushed": "2026-12-11T21:01:17.668Z",
+  "sha": "6fb0a52c686d9a359023f05aac4e157ef3c891aa14a673fab7c7e0b692b83830"
  },
  "chicken-al-pastor": {
   "doc": "1cfLRHzUUouEQzmxM_olLQZs1p8Mh2Z3AbWvH7TFU0jY",
   "method": "update",
-  "pushed": "2026-12-06T20:17:19.206Z",
-  "sha": "33115743fa0c2dcdc3a6204844f4757ef61ab369eca5e55d538884e954b5cb78"
+  "pushed": "2026-12-11T21:01:21.922Z",
+  "sha": "4853cc92567287a4b113d97a1e9855eb1b3df58449dc809775bd9f1a093173fb"
  },
  "chicken-thighs-with-lemon": {
   "doc": "1R4ChFoZBjw8ylYikW4t4O3ElTbcael-N9InIO42w9B8",
   "method": "update",
-  "pushed": "2026-12-05T15:15:42.102Z",
-  "sha": "a00515a31b2ee14d69de3e89802f3a66d70e09a0a7de2add6c0a79e9e6867f79"
+  "pushed": "2026-12-11T21:01:25.284Z",
+  "sha": "08641db555135d67fc7accd7c0034ddcf0052f46ad723b0007834404b3f772a4"
  },
  "chili": {
   "doc": "1DvV4_sDLUq-W02yEEF8QUDvyf0D33v7SHSkIiPCVbXM",
   "method": "update",
-  "pushed": "2026-12-05T15:15:44.868Z",
-  "sha": "9998d61dc02b8cd1c3c95a5bff0756bf5163e3fc6a1ebe45fd7a676cdd4873d9"
+  "pushed": "2026-12-11T21:01:28.332Z",
+  "sha": "5c1fce1d3d72c6cc60299e33b32c390e32491dbc7bfe0dcc5676743fb972cdc4"
  },
  "chocolate-and-peeps-ice-cream": {
   "doc": "1-WYyFdOsruVbuvgInxIi4i-_BCwZq3TcMzud217rczY",
   "method": "update",
-  "pushed": "2026-12-05T15:15:48.948Z",
-  "sha": "ecb10b51021c9340eefe781b4ac07d43a2f7e889aae368a1b060d6a152ff45c5"
+  "pushed": "2026-12-11T21:01:31.831Z",
+  "sha": "fb2ffa16d11376350efdff87c95b710b2b32503109e50b3046a58abae75bc247"
  },
  "chocolate-creme-brulee": {
   "doc": "1MdeiADxc-bv4n6lE2y_wB-MfZx9IJfLnlgHl9EemIrY",
   "method": "update",
-  "pushed": "2026-12-05T15:15:52.107Z",
-  "sha": "3d475a652d5c208962197c2b5197638bdca6f684186e153e7fb5b598d0501347"
+  "pushed": "2026-12-11T21:01:34.902Z",
+  "sha": "e4b56dd6eff26d44a4caa3def49f01b99d3bc3714fb27048c8f00577055adbb0"
  },
  "chorizo-filled-dates-wrapped-in-bacon": {
   "doc": "1wGE9zgD_nxBtnIzevkrhLUjZV-9XYG1xx-jfDBRUc8w",
   "method": "update",
-  "pushed": "2026-11-30T21:11:01.733Z",
-  "sha": "2a529705f35bf7c92fd9b69258b825f5e9ac04bd4ba20966f0dead043939b0e8"
+  "pushed": "2026-12-11T21:01:38.600Z",
+  "sha": "acd9f0eb6958fc0bfb76d1be9a1d7cef6b2cd0cf4300eefb325dacb8a99db51b"
  },
  "cinnamon-roasted-apples": {
   "doc": "1zZBDJMMcx8nyF9mp_0zCYNLYeFWOmOTG108r7Io2RDY",
   "method": "update",
-  "pushed": "2026-12-05T15:15:55.161Z",
-  "sha": "d4b4bd5c15d307fa87b68c1fc61d7696bc64cc77f2658a7aa6d316947c6931a3"
+  "pushed": "2026-12-11T21:01:44.060Z",
+  "sha": "f885a2e271f16fa02682d313082c15c7ba5799e4c003da7938b2ba13e6e87c88"
  },
  "classic-sage-and-sausage-stuffing": {
   "doc": "1Lq2C0PWwjCSZNBpMRsOIIj-thsFJF3YM4917JBY439I",
   "method": "update",
-  "pushed": "2026-12-06T20:17:25.171Z",
-  "sha": "a39ffa853d1fa16cdc143f93e07af5ede252cff95fe405ee61471847bd6f686d"
+  "pushed": "2026-12-11T21:01:47.418Z",
+  "sha": "12447a6e0cb66e97e63267fe358a97e41d49892958d22d60eedca213bcd05e86"
  },
  "classic-sweet-potato-casserole": {
   "doc": "1khMbpD-sfDz_wzVrDRz1dXTn9jf4rVC9BtspxvzNg-0",
   "method": "update",
-  "pushed": "2026-12-05T15:16:01.458Z",
-  "sha": "be93c56193e2f6cf9a621066acc48c932116c91629f028bd303a19ddee0a38db"
+  "pushed": "2026-12-11T21:01:50.207Z",
+  "sha": "8a1c242ac8ddbcb57d0c284e9f50b5cae521854798603b0e79466a684bf7b10a"
  },
  "copycat-arbys-sauce": {
   "doc": "1abcYY3j9Z79_rEapEJ1zqchprGWFQUeJlwi2ErQPH3I",
   "method": "update",
-  "pushed": "2026-12-11T03:14:10.085Z",
-  "sha": "8ded3f3adc313b17413663aa8ed4d26ccc433758de5e514207272d51322d1a0e"
+  "pushed": "2026-12-11T21:01:55.789Z",
+  "sha": "574077fd3603d25c5625c8fdf212e82aa10bc127b764a6af310a27c1bb21cd66"
  },
  "copycat-sweetgreen-chicken-pesto-parm-bowl": {
   "doc": "1HU-EcP3T7suYI3ngNSLOJiRGwOixAREDo5C1g4NtrcU",
   "method": "update",
-  "pushed": "2026-12-05T15:16:09.848Z",
-  "sha": "74e414ec002460b6fcc414a27956a01fceaa5c18e13e26097d90c22bf27b81d0"
+  "pushed": "2026-12-11T21:02:01.294Z",
+  "sha": "90fc164dcf2080757c914101a187ddc001efd891c95abc7a6c27d4452c1d11d8"
  },
  "coq-au-vin": {
   "doc": "1IKoDTjNk41E7-b7m4It9ReCLU5icuHfFqztOnLf_yN4",
   "method": "update",
-  "pushed": "2026-12-11T03:14:15.706Z",
-  "sha": "6fedcbc5d2450aaaf93337b42f056e43ebec3f8371431fdc17fd8b1b0d8c6287"
+  "pushed": "2026-12-11T21:02:04.952Z",
+  "sha": "f90af9a044138eba20375fd8c6e1e3b0c6dadf98a022171d9a3d9a9c83a2a9f2"
  },
  "costco-soup-dumpling-instructions": {
   "doc": "1tC4P0Tc3DdTTvGNR914WhBOrPlqgroLJ_HyXL8ZYRKI",
   "method": "update",
-  "pushed": "2026-12-05T15:16:15.117Z",
-  "sha": "aaf82aa9f70676f0632e9c338ee4546d47423b0b51f48977b17e346815fff713"
+  "pushed": "2026-12-11T21:02:08.517Z",
+  "sha": "0ca84be1bb050d0aaf3ce7a6b4dd5c563da44043e46d55a11aff8ec442c85883"
  },
  "deepas-cannellini-beans": {
   "doc": "1cIEnPgfjyufDZ2jMow25jpC0cmzhejW2LicUG8lB_vY",
   "method": "update",
-  "pushed": "2026-12-05T15:16:20.022Z",
-  "sha": "6e8af32cb62b5505bbefbfeeedc023e513ed4685fdba17e44dd70ad6bf89e26c"
+  "pushed": "2026-12-11T21:02:12.863Z",
+  "sha": "2fbfd9d1156936d5719ae832a25c75b80b68cbfd84c9fff60f90a99938288730"
  },
  "eggs-in-purgatory": {
   "doc": "1krifKLmBMz-EsNPyMPnMmRulWmW0cAykhbALuEDPWyY",
   "method": "update",
-  "pushed": "2026-12-05T15:16:25.379Z",
-  "sha": "26354474e0e072fd53a316c63c256574db58f811580668643680503decc612d6"
+  "pushed": "2026-12-11T21:02:16.018Z",
+  "sha": "30fb44236cf363ab9b9ab2e90ff3aafae7f5dcbb3161792c2fd8987675fdb027"
  },
  "fennel-apple-salad-with-hazelnuts": {
   "doc": "1aS1uKRfPNKjpSRYlsb6OCW0GduhRr0PjJFRsi2yoDkg",
   "method": "update",
-  "pushed": "2026-12-11T18:18:39.958Z",
-  "sha": "db61706f74ced5a26943d8f3e4d502161f037597ef60ff6e6553b7200dc63003"
+  "pushed": "2026-12-11T21:02:19.284Z",
+  "sha": "8dc617ed3c4140ecb272b71e3f302e29c77cb19e23540c409a15deb05c2e0f22"
  },
  "food-52-pommes-puree-mashed-potatoes": {
   "doc": "1i8lvskda0ypHZ701cUsPpVpDhKQoZuaWswhib3mPOQg",
   "method": "update",
-  "pushed": "2026-12-11T03:56:10.771Z",
-  "sha": "1c8c60f7a97763bdb839fae61d93ed391a43a5ad0727f06bf744d3d879808dcb"
+  "pushed": "2026-12-11T21:02:22.095Z",
+  "sha": "05c7f5e15a05d27c2c75ce6f66901fb95ced34f9ca8e620e960f7e62bd51c6b8"
  },
  "four-seasons-blend": {
   "doc": "1hmS6-sFBb5If_GLmZd-J5v6c6mnQ2R8P5U18DXcgMtg",
-  "method": "create",
-  "pushed": "2026-12-05T01:56:31.626Z",
-  "sha": "c48e8ec54a5820e7c0d26a11fdf55178fbc4c3aa11ae4e5b08bc1d121ffc0ef6"
+  "method": "update",
+  "pushed": "2026-12-11T21:02:24.805Z",
+  "sha": "666e00f2e2464f80247512f85afc785563c5dc69281be4252e4e9f636060db2f"
  },
  "french-onion-beef-noodle-soup": {
   "doc": "1sDk95ihrSp_QIbjwUbN8oW0NAE9W5GN75cLOKphg8cw",
   "method": "update",
-  "pushed": "2026-12-05T15:16:34.550Z",
-  "sha": "f2fa107442de6ad0d62ea60000766b19a5aec86eb1ee6e841b2ef5163156f081"
+  "pushed": "2026-12-11T21:02:30.539Z",
+  "sha": "80b1c95a07869d1e6035126ad7a9d4e6ef1df84646ce5478ffdf9eb203a0e3b8"
  },
  "fried-chicken-brine": {
   "doc": "1Uh3Mn8RNwK3OFCSNZ1go5YOnRLxfvlE8Dg8Z1fphcuo",
   "method": "update",
-  "pushed": "2026-12-05T15:16:40.332Z",
-  "sha": "e93b9e994eb6f37360e930d2cc60b2325fc7ca73629e44da210966385e3ca4ed"
+  "pushed": "2026-12-11T21:02:33.568Z",
+  "sha": "26507c3797f6bb5e06fb97b9598811c145af262c3acc07faa5c7237e61e456d2"
  },
  "fried-goat-cheese-salad": {
   "doc": "1Mf4LkUg33mtiE4c6aWL9IYKFjKywIeg_wvK_Q_IZzak",
   "method": "update",
-  "pushed": "2026-12-05T15:16:43.257Z",
-  "sha": "88855f440c2e5721961169a2db902ba7570eacbbb30eab6c3f9cd59afe87e247"
+  "pushed": "2026-12-11T21:02:46.962Z",
+  "sha": "63458cdc7b5cc51282aca6a5ee8f2ead172b7700ea70f5469be7ff5276922e01"
  },
  "garlic-noodles": {
   "doc": "1j-6q6YGqofBuqLPyV2hPUplLTyNe26qFzPwhR-0Nngc",
   "method": "update",
-  "pushed": "2026-12-05T15:16:46.418Z",
-  "sha": "c424e1e55a95147360d6bba4659c5f986e10bd81a7f699354c9d0cb602677d1c"
+  "pushed": "2026-12-11T21:02:50.104Z",
+  "sha": "30ed7eafa747be67f381cdebc59bf52e4869f4a27f2b09ad291ddf5b84a0d956"
  },
  "golden-diner-pancakes": {
   "doc": "1FNR8RAjvKkMWA0iTeQ9-yUx5rVUjwaLJ4LL34XQHjok",
   "method": "update",
-  "pushed": "2026-12-05T15:16:49.359Z",
-  "sha": "5021b4e166db82fa7c2f845953f0b20021fe62f7415c1bd74997452fff4d5c9e"
+  "pushed": "2026-12-11T21:02:53.121Z",
+  "sha": "f7305a568eeff8327779c8dd5b6f53f41316689461f7b6eeb8fa3a7361ad66e7"
  },
  "grilled-chicken-sandwich-caesar-ish": {
   "doc": "1JmbVfTouVroKmvC1ChMfGUgF_CFuYVi4kn1mL-Pbzrk",
   "method": "update",
-  "pushed": "2026-12-05T15:16:52.224Z",
-  "sha": "febb742b469327f6e7873c4774240ff1b31eff3ecc78be0bc5161bef3aba2d57"
+  "pushed": "2026-12-11T21:02:55.965Z",
+  "sha": "5fc3a1df7959d50c2a4033aa05e2b6f02ef9c49406e94ef83a0def9ff3c63caf"
  },
  "habanero-syrup": {
   "doc": "1Eix7W8K_U1_2rf4IAIsDWv5aVqkjZCtZ73OZnbbtxJs",
   "method": "update",
-  "pushed": "2026-12-05T15:16:54.491Z",
-  "sha": "5c9cdb536706890f8889527dfc43860a891f45ac3acdd404864dda64ab98ac07"
+  "pushed": "2026-12-11T21:02:58.762Z",
+  "sha": "2c4e609100d8398a451a04936369828d5f5af8297792fa5942544c3aef01ba2b"
  },
  "healthyish-breakfast-sandwiches": {
   "doc": "1y5LWpnvuX9St3MUVdbjtUqZugxwENvzRoAtpQrSJ0gc",
   "method": "update",
-  "pushed": "2026-12-05T15:17:00.174Z",
-  "sha": "5ab02000415a93203e43675314cdc2d590e416676f9bb89b0d712c92d0a71346"
+  "pushed": "2026-12-11T21:03:01.213Z",
+  "sha": "f63f2d833f9c075660c513f2766dd4bfdc2a29ff5ca24453e51f1939f2dc9f07"
  },
  "herb-crusted-leg-of-lamb": {
   "doc": "14KzdfuOdTP12aBtfzpT8KOKXN0oE3HAewqENNUZlFIo",
   "method": "update",
-  "pushed": "2026-12-05T15:17:02.708Z",
-  "sha": "22a7c662180020831c963022b9bd6164af9658149cb2ae3201933f0e7cac82d0"
+  "pushed": "2026-12-11T21:03:07.843Z",
+  "sha": "98cff5c38e6973d81d471b4f1df7d6bae6ea87b7bd69ccd7aa3157a67be5551e"
  },
  "hestons-sous-vide-scrambled-eggs": {
   "doc": "1jTQPNntKMoWTo6DObBHpP6RUF8MR404HI76y5TO7C6I",
   "method": "update",
-  "pushed": "2026-12-05T15:17:06.046Z",
-  "sha": "4ca60b3abd47094c2057edc34da23a344d30d079e9e21a73aef1b3b609007042"
+  "pushed": "2026-12-11T21:03:13.295Z",
+  "sha": "922302bfa202763fd7915bbb530213f6e3906575c3e9d1cfbd154c4c37509718"
  },
  "homemade-beef-jerky": {
   "doc": "1RGmWuU0dAO_6qrY6XIw9CeKtq6mAvBs5j47_Ka65IG0",
   "method": "update",
-  "pushed": "2026-12-05T15:17:08.122Z",
-  "sha": "337ddf2c1beebbccb70c379cd6f2e58e034734e2d4b57eb71814eadea7c6e2ad"
+  "pushed": "2026-12-11T21:03:16.310Z",
+  "sha": "63c21f62f3117936cee23d7b6a92440b7206a266a666d4d131b079e657adc21f"
  },
  "homemade-mini-corn-dogs": {
   "doc": "1mosKKtfNKf26L3-sP4ZoFqnpgx0_PsGzv90MlJN0Li8",
   "method": "update",
-  "pushed": "2026-12-05T15:17:11.156Z",
-  "sha": "3bb8063589af2304ba933a1728a658af4bf4e5dbf675fab76b04d3e6061754bc"
+  "pushed": "2026-12-11T21:03:19.268Z",
+  "sha": "8e405cb0d1f7b0bd724cc76b0ae257e9c9009ef4c94ec6a6824ca434f37e25b7"
  },
  "homemade-waffle-cones": {
   "doc": "1XJS4IrRy_-A3CXtiFxypUzbtvcCLdkji-6GdS2QPASY",
   "method": "update",
-  "pushed": "2026-12-05T15:17:14.159Z",
-  "sha": "c66acd2b2326890177670b5e1855effff0d87fe9c8df8bc639436a6531760c95"
+  "pushed": "2026-12-11T21:03:22.363Z",
+  "sha": "358ed2ae64c10f0773460ff517a118849570d37a16ad2bccd759c55de5f30d6c"
  },
  "honey-garlic-chicken": {
   "doc": "1Qj3oNMMH4XMhpE4b9bOZjN7W4inl5yTl5YCO3VSFJ6E",
   "method": "update",
-  "pushed": "2026-12-05T15:17:16.892Z",
-  "sha": "ca31cbfa8e4b69f914e83289d5d1264317b6988e2cddf641b8400f5f3ce51f23"
+  "pushed": "2026-12-11T21:03:25.637Z",
+  "sha": "ca3c56b7d3c630c06969ee9c5fb8d24068e5d2535cc794e8e29e35a5e11c2334"
  },
  "honey-garlic-pork-chops": {
   "doc": "1YyWCtAYLVV0k-iF_Bnrutw6Kd8kE7VUVKlhCGFhWYvk",
   "method": "update",
-  "pushed": "2026-12-05T15:17:19.619Z",
-  "sha": "c6d23364999fa7bca15f21f16011daaff187a0e2eeb6efa22f79e3cf2382151b"
+  "pushed": "2026-12-11T21:03:28.863Z",
+  "sha": "05808b25c04dea78c15df3e45d659171c0c1d0b86b9827d82ce7484a38a92f2e"
  },
  "hot-chicken": {
   "doc": "1n9184_cFVg20Q9W6JvkGwD5JEd1sE_kQGAfeXcj02-Y",
   "method": "update",
-  "pushed": "2026-12-05T15:17:22.150Z",
-  "sha": "86a678bd8ab91ccd10a1094ac15d0db1221554649932164302bd19be711ad524"
+  "pushed": "2026-12-11T21:03:34.335Z",
+  "sha": "eb02278890d427ac770f94e703f673b3cd42dd0ecc94a095e8d7cd2fc40766c4"
  },
  "instant-pot-beer-braised-short-ribs": {
   "doc": "1cCT8Wouh6INvj5M_oJ4K1-NMdZ7Rk7SfrO4gbFwSJFs",
   "method": "update",
-  "pushed": "2026-12-05T15:17:24.619Z",
-  "sha": "d8fd0009e56126f2add9ddc4f62bfc9221f296786daa6ffc4f88fc5324dafc87"
+  "pushed": "2026-12-11T21:03:37.143Z",
+  "sha": "75086a44308b16a4f44126d63dcd084e6b329e0d688060d305da38b08a22b08d"
  },
  "instant-pot-butter-chicken": {
   "doc": "1gvcw5sOz4JL5Nbox8fxWfStvAtLdRGHVZXyY3UnjC9Y",
   "method": "update",
-  "pushed": "2026-12-05T15:17:27.627Z",
-  "sha": "d563c9b4e67cc9b935eb7dba5524ee04ffe8af5f349e8727ac2d998268a9f8a3"
+  "pushed": "2026-12-11T21:03:42.254Z",
+  "sha": "dbc676f5dbba1c51cf74b45e3fd74dd0bf0ea793883079cb591dab42bc2667e5"
  },
  "instant-pot-sesame-chicken": {
   "doc": "1amqeQYRwtaCfW2L6Zs4ARjINoAgVSwEaDldqX3gudjE",
   "method": "update",
-  "pushed": "2026-12-05T15:17:31.340Z",
-  "sha": "fdc8f8f1a72b7823ba5c9b11e33cb55d6c93512488e56306d88936fd27393639"
+  "pushed": "2026-12-11T21:03:49.066Z",
+  "sha": "beef82485e7fdc8ed1b59a1ddd36f01dd77f1604ddad0d474c7e509c00b737a7"
  },
  "italian-turkey-sausage": {
   "doc": "1OKMOQPBlqA-ASK-iv1ywYH6OUBAojtnrxLNd5DGNkT8",
   "method": "update",
-  "pushed": "2026-12-05T15:17:34.439Z",
-  "sha": "3a53841345c166f1ee3ebf37b5e286d1dcc8a8ff01c6b93745c44559c7a7b69a"
+  "pushed": "2026-12-11T21:03:51.784Z",
+  "sha": "5b18e6c6da745cd5c2b6123690f1bc3b5caeb95856665dc9cea8b7237e9cc30e"
  },
  "jalapeno-carrot-margarita": {
   "doc": "1wJsov3vak0svW7qdY35oTjCv80aJvg2PEUUen1yhr2k",
   "method": "update",
-  "pushed": "2026-12-11T03:14:22.875Z",
-  "sha": "12575cc33a396702039ef2a32345140c53ed391b18866fd71c7dbef5a97d1ac6"
+  "pushed": "2026-12-11T21:03:57.524Z",
+  "sha": "1cfaf0710b0eb4e5d70327e263571757b328d1eaff5735a127e401b3225f0269"
  },
  "jenn-green-beans": {
   "doc": "11GpV9Emvk5Qn9YxGVeMfZltjB88ODR2Wp4WhooLpxc8",
   "method": "update",
-  "pushed": "2026-12-05T15:17:42.609Z",
-  "sha": "021ff255686b323ef14b953627eba5c5777c06cfda1c965d5aab2e4c67e5addf"
+  "pushed": "2026-12-11T21:04:00.917Z",
+  "sha": "810ffc39caab6dbd89e36557ce44f86052330486331196895659915a755f4cd7"
  },
  "josey-baker-sourdough-pizza": {
   "doc": "12dzmFKc3mkJ6Q8Azcpv-ZH6Lqcq-8VXW17E0yb-qtE0",
   "method": "update",
-  "pushed": "2026-12-05T15:17:45.619Z",
-  "sha": "6d02e733868f8edc0df99f850f3b979f63cc45effdd63432aff9ebe6550df9de"
+  "pushed": "2026-12-11T21:04:04.196Z",
+  "sha": "dd2a38dac504f252e6908c0a19abf5b6f45ef2e9b74ed07ecad993c53a8157a8"
  },
  "kerala-fried-chicken": {
   "doc": "1FMSa8UfdqYsg55GsVgI0fQxZV31PohKvAgSZuyXiH6Y",
   "method": "update",
-  "pushed": "2026-12-05T15:17:48.546Z",
-  "sha": "4af960b5b64385e65b6f82111551d69c1aaaac6a30719c7429c8bf0381448209"
+  "pushed": "2026-12-11T21:04:07.042Z",
+  "sha": "6cc6d5b87e4926870b741a9da252d73a97afa4e8d75160dbed07ec4da92b184e"
  },
  "kids-chocolate-ice-cream": {
   "doc": "10huuqeim85hJIp8AdCcOODOXVXQXv_SntoZnUAh7e54",
   "method": "update",
-  "pushed": "2026-12-05T15:17:51.023Z",
-  "sha": "72030048c4c4cf6cf350720d7fa2230875499c751ea661a8b4f2df5eb1ea3366"
+  "pushed": "2026-12-11T21:04:09.498Z",
+  "sha": "03e6c70d5267a12dbbc317561290acf09049fdfe02a88eeffc9560021f5ff2e7"
  },
  "korean-braised-short-rib-stew": {
   "doc": "10uyejwgdhpHWCdpsn3Slt3o1ZMwGYGiNyCIzQXO3Wjg",
   "method": "update",
-  "pushed": "2026-12-05T15:17:53.610Z",
-  "sha": "b5eb74ab27260982f0ef5cf9f232851d092c251d5702ac5f79d6796910d298ba"
+  "pushed": "2026-12-11T21:04:14.815Z",
+  "sha": "445c415cba356ee938f6ec44e12a32d2ca8d74608a231dfab907567ac042d191"
  },
  "lasagna-soup": {
   "doc": "1hY-TUzzpyvDClGh1uguhGSPimVgSJ7JPVryzt4Qs11w",
   "method": "update",
-  "pushed": "2026-12-05T15:17:56.286Z",
-  "sha": "70c9d7bf1fd0fdc0b406b4ed6d33ae2b477a9559ea73c336dedc018f4785fcc6"
+  "pushed": "2026-12-11T21:04:20.752Z",
+  "sha": "6cd4a652ab71fd9ff5b47249e35d5583e2267f639cb2137180c17b33398155ed"
  },
  "leg-of-lamb": {
   "doc": "1THGT1QxYreqY-pKzZw2C6bnG0xpjV58EUh145XJl08U",
   "method": "update",
-  "pushed": "2026-12-05T15:17:58.893Z",
-  "sha": "fc89ace9cc2bee2fec9dee809c662862b5cb6a82b00f09d20de3d5fe7e89238b"
+  "pushed": "2026-12-11T21:04:24.093Z",
+  "sha": "6492f101d78fc4d859904324e3dd11791844e9c6f4de4fdbba4548e2261d8448"
  },
  "mango-sorbet": {
   "doc": "1iXhBSxKuxBe6wewNgt_E_K6ZTsmHl6_DaiePY8T_0k0",
   "method": "update",
-  "pushed": "2026-12-05T15:18:04.186Z",
-  "sha": "0f24332bb9127972f33c3a4169650f98dce5dde4dcdd0b3791bda4753ae080a3"
+  "pushed": "2026-12-11T21:04:27.050Z",
+  "sha": "e526411be75eb9e1eff69c62515ba22edb011a9602078e1d58adbc8627748c15"
  },
  "mashed-cauliflower": {
   "doc": "1bACyPFcYoUPLdRuYaNl38O1I9yZnz17E_HSgI-zYwGE",
   "method": "update",
-  "pushed": "2026-12-05T15:18:06.978Z",
-  "sha": "fcbebfe255c8835a693ca38dfe5cf7fd68279a4ffe749545bd4158a9059bb294"
+  "pushed": "2026-12-11T21:04:30.396Z",
+  "sha": "71610db0fae9cb34c5329fafa6e642acabc39ac4e442ef582c8d4498fee2606b"
  },
  "meatheads-last-meal-smoked-pork-ribs": {
   "doc": "1IOjrvACAfmS6ObyozO5kD_Kr-oLEIFzzIdFq9Y6URr4",
   "method": "update",
-  "pushed": "2026-12-05T15:18:09.914Z",
-  "sha": "5c2d87a08950ab98c3b5886047e12fc5a49dac2b6bca5e82fab810d6042cbdf1"
+  "pushed": "2026-12-11T21:04:34.053Z",
+  "sha": "613e04448099e36eeb7c763e4cb557bc3e2a2ecf56aa25b514ba6e8c6acce2cc"
  },
  "meatheads-smoked-ham": {
   "doc": "1p6tP5vlSFnl_BrXC1vufwqNlzdbJOkE2ET7bIPWY30E",
   "method": "update",
-  "pushed": "2026-11-30T21:13:24.117Z",
-  "sha": "c3a2dd5ce74e31ce2bf73858e30eac02a3cb195be224debbd5aefdff07904253"
+  "pushed": "2026-12-11T21:04:36.475Z",
+  "sha": "7445741f52392bea6e13e0d716bbac140dadd1ca53cd74783983b9697c123f06"
  },
  "minestrone-soup": {
   "doc": "19CeYHaY2TJ210um4UAZTHReu0FIkDL2LkY_7R8dw6NM",
   "method": "update",
-  "pushed": "2026-12-05T15:18:12.579Z",
-  "sha": "f9d58303bef0afbe95c754d58c35e24e72aaf4a5a1db47f2742c954a4d36e886"
+  "pushed": "2026-12-11T21:04:41.307Z",
+  "sha": "4b3105b73d2dfd2d61222326763ba40e849a34a2c89aca1290f67a33c2e7373f"
  },
  "mini-corn-dogs": {
   "doc": "1ztRXUAtjVQKM5VABkYmx2n7fknrN0ubfZvrUoJH43Ro",
   "method": "update",
-  "pushed": "2026-12-05T15:18:18.116Z",
-  "sha": "cecdf411bc087b59d9d1bab1ad2f831a23ecb4af6b3806cadc201f941293fb7b"
+  "pushed": "2026-12-11T21:04:46.897Z",
+  "sha": "195dc9bd7f7c4f5e644fa4d6920bd4034035accfae768c26cdfd6b41e1a9e59d"
  },
  "mint-chocolate-chip-ice-cream": {
   "doc": "1AW-HzGNCL0tEvy-WqrfonF1fqAVMQnidDuHr_ox7sQg",
   "method": "update",
-  "pushed": "2026-12-05T15:18:21.080Z",
-  "sha": "0e581cf8a08f2edd3f5e31b4e21bd9d0f0f50fb1970a4de3491f52acd93aa900"
+  "pushed": "2026-12-11T21:04:49.931Z",
+  "sha": "fb17bd977d8e1e9a03da886292a1e1ce2fe4b9ac2dce8df0034c08ebc365baf9"
  },
  "mongolian-chicken": {
   "doc": "18qvXKMljR_vEqeaQFy_r0QJ6DK9XuIJ5o_e02iK1l0c",
   "method": "update",
-  "pushed": "2026-12-05T15:18:23.886Z",
-  "sha": "fbdf9ab392513ebf640cb36670e7656543294739449ec65e6203e5f11ffff91f"
+  "pushed": "2026-12-11T21:04:53.079Z",
+  "sha": "76446bc2008155bd8ce2618f38b734e138ee7457db1efe1410848378b90b3f4f"
  },
  "mushroom-bourguignon": {
   "doc": "1VPvcltMqOxHFIHMsppwBIht7irP3EOrdrsZ7ZS4AIqs",
@@ -590,463 +590,463 @@
  "mussels-in-spicy-tomato-broth": {
   "doc": "1JeedgZIZ9U2LO4rr6gZFStk7qpP_PXjk7SDTs2kOIgE",
   "method": "update",
-  "pushed": "2026-12-05T15:18:29.347Z",
-  "sha": "f5338d9678d77b25e313ffea833844fa96a4a4370b66652169fb73db25725e55"
+  "pushed": "2026-12-11T21:04:56.468Z",
+  "sha": "34e73ded5f2595f7f6ff07ba310077bd7f00b96068d91cd46f44537837d96b85"
  },
  "naked-ape": {
   "doc": "1pcJl5GPdaiAQ5j2QyNdmuEmgUbDUiD7IwNewInUIqaM",
   "method": "update",
-  "pushed": "2026-11-30T21:13:42.652Z",
-  "sha": "450925746a39cc00384fd5cb7b26e5c1d66b81844824c43dff75a5505c15f052"
+  "pushed": "2026-12-11T21:05:02.685Z",
+  "sha": "00b40efa161fd1767c92fc82011d79f3e7910fca594fe3e27a0fe7966d6e291d"
  },
  "oreo-crunch-ice-cream-cake": {
   "doc": "15Q6YF-xWN8HpI7ZHCKIgcR8zjSC1ogK4JTliaNY9_04",
   "method": "update",
-  "pushed": "2026-12-05T15:18:34.959Z",
-  "sha": "7611e65ebd065d383391cbe3dc92125ccb3c6910b25e89d9cd17fbcd7f134399"
+  "pushed": "2026-12-11T21:05:05.922Z",
+  "sha": "a54de0b39fea2144694f1ddccb1d878ce32d9bffe34742668a890a72ab6492c5"
  },
  "osso-buco-style-beef-shank": {
   "doc": "1yRYZzn7H5_-D-hQeUXA11Mt0Y8MkSwFiO2LJX6RQZ-4",
   "method": "update",
-  "pushed": "2026-12-05T15:18:37.648Z",
-  "sha": "22a0415e90e59672a7e2ed9da013fc54956ea8af72668ab54c5bd5b27806a4ab"
+  "pushed": "2026-12-11T21:05:08.852Z",
+  "sha": "a1c6dde656f4be7986dbff6ba85d3977b25e5afe952c4593db3b87ebc9865354"
  },
  "overnight-french-toast": {
   "doc": "1gmgKTtsARM3mJVPZoHoimhiKXV3OdG9GVbrYN0nNMdg",
   "method": "update",
-  "pushed": "2026-12-05T15:18:40.577Z",
-  "sha": "161a9232dabcb933204d5d494462d19769b16afb46a317d0d5838e1554b82d11"
+  "pushed": "2026-12-11T21:05:11.446Z",
+  "sha": "5dd14bd55708de6456d68b7d1e658e1800a217312619525a916ce66f8f0b4a88"
  },
  "overnight-oats": {
   "doc": "1neKyrJLd6MHdzrIeSTZbGuyTChthJZ90addu6bu_k0g",
   "method": "update",
-  "pushed": "2026-12-05T15:18:43.197Z",
-  "sha": "0b0254ef89778708bc4bb7955c6c63d30082e9c6cbd985d95dbdf9893dcac5d4"
+  "pushed": "2026-12-11T21:05:16.648Z",
+  "sha": "dab1c423ae4cb93e18d2e10d80f553e7d9c21356d03dba2b3e1fdc7f7f65e055"
  },
  "paleo-beef-with-broccoli": {
   "doc": "1RGiiuB9MlPaghusR2hxgkiqSt0F5oG7cHp2cGW4Etg4",
   "method": "update",
-  "pushed": "2026-12-05T15:18:48.431Z",
-  "sha": "2ebd132786bdb2aa0e5ef3df9990ce915b49365ea7da22ff933816bd0016e852"
+  "pushed": "2026-12-11T21:05:22.135Z",
+  "sha": "146bcc19e24357030f5802aefbfa5b009fa66d73349d11c95e737f150a17da57"
  },
  "paleo-egg-bites": {
   "doc": "1_NTslAdL1BYrecVsrBHrq5OlqWNqsSbCZmhQWZlrFhQ",
   "method": "update",
-  "pushed": "2026-12-05T15:18:54.190Z",
-  "sha": "f6b96675254369e39328d89c27995eebc00913485a47b6f25fd9d57e93d2f07d"
+  "pushed": "2026-12-11T21:05:26.101Z",
+  "sha": "7bb069e8ce6c8d7b657f865b424765aad10b72930667ec971e3ee836961ed162"
  },
  "pan-roasted-chicken-breast-broccoli-panzanella": {
   "doc": "1f3wH_vWRHn5a9Lk8g4LQq3rt15jlz-AaUj3fDYDvvbw",
   "method": "update",
-  "pushed": "2026-12-05T15:18:57.771Z",
-  "sha": "623ca789d4419d811dcc783ba4d961ab2465fa7d4b29aa000d3eb4bfa69ffbf2"
+  "pushed": "2026-12-11T21:05:32.360Z",
+  "sha": "de44283c3e44998d1285389c8b9c2569397406bcbc42818a854bf6a2bfe9ef74"
  },
  "panzanella": {
   "doc": "1SV6yQ2rpD5nEs4HSC_HqGYR4_cYuLXOMoZujCLVbuiw",
   "method": "update",
-  "pushed": "2026-12-05T15:19:02.797Z",
-  "sha": "88cc6cf987295e55633c75e84570fb1488ce26460eacd7ca33a4325c9b924cd9"
+  "pushed": "2026-12-11T21:05:37.632Z",
+  "sha": "c093a13c44710771c0a55cd3b31267dbd76fb7b68cdd81a1a7aa1ede2d1e7eb9"
  },
  "parmesan-fried-eggs": {
   "doc": "1t49oMDJqbUCXgTEtkLBY46wC8YmcwVHcg0445GCfRK0",
   "method": "update",
-  "pushed": "2026-12-05T15:19:07.881Z",
-  "sha": "1cfa49b236f3949d0f58e798350ef9165c5843196f6cd467ee74ae66f14a0231"
+  "pushed": "2026-12-11T21:05:43.236Z",
+  "sha": "bf74745b2a90e2b6c17cfd45052f997eabcec8bc28cf8e92ad4c3679b25e61cf"
  },
  "pasta-al-limone": {
   "doc": "1UONkiYsfRz_wRXYsma5yO70lkZgvYAIwFvN3gwriDGE",
   "method": "update",
-  "pushed": "2026-11-30T21:07:32.321Z",
-  "sha": "4ae71e3866ad52d99dc54b1590526962a6445fc8279423d77aad17c5841933f6"
+  "pushed": "2026-12-11T21:05:48.973Z",
+  "sha": "2bb39229e9f9e318c4e256eed3c7fe04cc8ace9689f401f41bbc935f48566cfa"
  },
  "pear-vanilla-sorbet": {
   "doc": "1N9onhBxsNbcqdwGdiF3-a1gBUNaSajSvMdm26FEMllE",
   "method": "update",
-  "pushed": "2026-12-05T15:19:13.430Z",
-  "sha": "0582bfdf47f4e38cae35f38f644b2fe8ba379765085905fbf72bf221a370f1d6"
+  "pushed": "2026-12-11T21:05:51.913Z",
+  "sha": "c8b30e2394d4b1ab455e7c029a7e80ae7f727ac62b3a431d13b635c7f6ac6872"
  },
  "perfect-soy-grilled-steak": {
   "doc": "1zVyUVBReYNjKL96Wx53MAhvFqZ4k1Qec-_M4u6bjrKI",
   "method": "update",
-  "pushed": "2026-12-05T15:19:16.319Z",
-  "sha": "49741fdf27a5c89af454abaa258e319dacebc5bf36bdf63ffdced5f96341bb7b"
+  "pushed": "2026-12-11T21:06:01.245Z",
+  "sha": "350c225cf9a34ac1e9f15b39d683d2ef6735d46b77287890c6dc6fb544d3c625"
  },
  "pollo-asado": {
   "doc": "1G9pStC6XQxMxad-J6hTWuvSsrUUy9EGZfwhSbsYY1po",
   "method": "update",
-  "pushed": "2026-11-30T21:14:26.943Z",
-  "sha": "6a364ea3f08c22c046c9902ac2849c0cd0af06506527c8dd520dd044eb8a0ef6"
+  "pushed": "2026-12-11T21:06:04.093Z",
+  "sha": "358927ba0a4cb899b30b171c070bf1a244835bb984ff0f2a178b4f7c7c797030"
  },
  "pork-chop-apple-maple-ginger": {
   "doc": "1ZaAkl9bnc6bHOI7Sj9T8YTv4Hk5pUfBZn8u61qJi6Ss",
   "method": "update",
-  "pushed": "2026-12-05T15:19:19.700Z",
-  "sha": "40e1a4dd887f0f4bf0d96584268d5202c32a2b2c4132cb38a7817b8d01518baf"
+  "pushed": "2026-12-11T21:06:11.979Z",
+  "sha": "43368cd6e9d0fd923809527e5db59605e284111bfef48834295adcd9699aba19"
  },
  "pot-roasted-chicken-and-creamed-spinach": {
   "doc": "1ALaccMCvX_X8qqtVL0EO5bTAOXg8rwdIeWTaXf_f8rk",
   "method": "update",
-  "pushed": "2026-12-11T03:28:19.884Z",
-  "sha": "92de7a01a9267518eee8ff079e756737910663135f2a431a7167b94a33d1a4ed"
+  "pushed": "2026-12-11T21:06:14.827Z",
+  "sha": "3113dbfcd506f36c54ab0d399a5a202cd746657522146efa8cd3ecb9df08cc58"
  },
  "proposition-chicken-double-flipped-chicken-salad": {
   "doc": "12K81hCID_83m6v3CKL_0GZhnVtWSfXmWAKFF3mmLITw",
   "method": "update",
-  "pushed": "2026-12-05T15:19:26.059Z",
-  "sha": "610eed91c6a98381c3918847c8ea2267e4cd3fd9c04c699e5747916a63b7a80a"
+  "pushed": "2026-12-11T21:06:17.909Z",
+  "sha": "25204fc37df46e3f601c7882c10855928093460b4e877cfd2817c3721cff2ece"
  },
  "pumpkin-chocolate-chip-muffins": {
   "doc": "1xQfHiBf2I-V_rmqjcpNXfnGjrOz8dFP99J8ffJWhTWo",
   "method": "update",
-  "pushed": "2026-12-05T15:19:28.383Z",
-  "sha": "81c67e7801f9820a95b98ac70e9c0459bf332ad759f719edb0bb132f6d62c6ea"
+  "pushed": "2026-12-11T21:06:21.542Z",
+  "sha": "716a8b53aeba9f4fc25709aae3c2b4a9e95a3231696f4cf38fbe8c25ad1e8382"
  },
  "puttanesca": {
   "doc": "1L-EEa2k4Foc0jnk1kxUAgUT_4GqZGGurDsE7_-kJbWI",
   "method": "update",
-  "pushed": "2026-12-05T15:19:31.528Z",
-  "sha": "f61b0021d302816eebafc3be27e3874db1a23a78b45f195c858fa9a652292f00"
+  "pushed": "2026-12-11T21:06:24.704Z",
+  "sha": "025c351c47680c1ee7f6f523cf6046afb49747607b66df7358add0536b573918"
  },
  "quattro-formaggi-pasta": {
   "doc": "1DMkx5kCrOMZwee-sZQphD9ko6g83iw7Az--ev0pAhus",
   "method": "update",
-  "pushed": "2026-11-30T21:14:47.860Z",
-  "sha": "2636a059ea7bf5ff6aa6455cc5a2fc093569d5db12d11fe85e5e045ac748ddb2"
+  "pushed": "2026-12-11T21:06:30.913Z",
+  "sha": "76a2f82e6e06c735a790756df732809d5728e13ac89bb8ff8c687d0c1f6e79b9"
  },
  "quick-and-easy-italian-american-red-sauce": {
   "doc": "1DRoXnLtn6DZA03SuAnvnf9AQhKTknHYYY-P-JsMiw04",
   "method": "update",
-  "pushed": "2026-12-05T15:19:36.473Z",
-  "sha": "4c5c118ad9089dc24b8c557b56f727d3426aebececa4f7725121c43f2a1ff67e"
+  "pushed": "2026-12-11T21:06:34.087Z",
+  "sha": "ebc7426965557ff6b4eb0a2d49c4dbefde9c9c10adeaa41fe89d988eba29f205"
  },
  "quick-red-wine-pasta-sauce": {
   "doc": "1GKoJeIUxPj5W9nIitdDCQNIT7rVZFeZPr6TWL0f35gw",
   "method": "update",
-  "pushed": "2026-12-05T15:19:41.858Z",
-  "sha": "c269b59dbf7733518c956a8b3228737aeeb1fb6ae3aa87011bf7746472b2be89"
+  "pushed": "2026-12-11T21:06:39.544Z",
+  "sha": "52b78a02155f6fc09442e418949b4c58a3668df0128a2190c1e124433a7f2e43"
  },
  "red-wine-braised-beef-short-ribs": {
   "doc": "1Qqo66_Zp2beS9uZUR0PF061cIUmoMy-OeIb3ydNv9AQ",
   "method": "update",
-  "pushed": "2026-12-09T19:52:19.238Z",
-  "sha": "315b5f9fb5f871d29a98bbeda59619c952cb34e68c1b9bdb8252df8dec86c020"
+  "pushed": "2026-12-11T21:06:45.569Z",
+  "sha": "4356529ccd1e695370aba9bb62cb780271c7ed1efdab4642f36629e323c3baf7"
  },
  "red-wine-braised-beef-short-ribs-thanksgiving-26": {
   "doc": "1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4",
   "method": "update",
-  "pushed": "2026-12-06T20:17:31.335Z",
-  "sha": "0e4f57dc3473c8b010ebd0a65aa06311ac12e055ecc886f97c54db46abf7d77d"
+  "pushed": "2026-12-11T21:06:41.728Z",
+  "sha": "2021a511a560c0e9b6024b37ec8ae51468cae157ce6602a8e6edc089040f6af3"
  },
  "rice-krispie-treat-ice-cream": {
   "doc": "10_DM7Fd-vZnjvERIryESrRTq-tTZMwuxSXH2e2AtpUg",
   "method": "update",
-  "pushed": "2026-12-05T15:19:50.893Z",
-  "sha": "1247f601452e42796e371e169b14206c4cbde34d1a39d6d3056d1876073ccd73"
+  "pushed": "2026-12-11T21:06:51.158Z",
+  "sha": "8c0fca83c4d6fe9933dc84d051a99704f5e6335bf40595cf6c02aa0cb269206c"
  },
  "roasted-sausages-with-chickpeas-and-spinach": {
   "doc": "1V2u1v8Smi97eHn6HFu6fKwkKMfy6HMBjk7aLAJk_Z5w",
   "method": "update",
-  "pushed": "2026-12-05T15:19:53.565Z",
-  "sha": "2a83c59d33de9c732d2a284832e247518c976de2f36ae41efacdee3436c7e323"
+  "pushed": "2026-12-11T21:06:56.342Z",
+  "sha": "04e97c5dfbe91cd18ba31c5503d03dd60170e7052b339dfa3508f3bc43847054"
  },
  "roasted-sweet-potatoes": {
   "doc": "1VXGP6o3B7SLSBVKeALa-QBkNRW1qeaSQwRPqsM-8V9A",
   "method": "update",
-  "pushed": "2026-12-05T15:19:56.157Z",
-  "sha": "823e779d24687d8d872acbdd4a8d9ed2656f3de85f75a0e86481a67489e19380"
+  "pushed": "2026-12-11T21:06:59.877Z",
+  "sha": "eed77475e9bbfc59f996a132da367ca6fdc4f3ee2ec8a0a19b8fa3dcd7280812"
  },
  "rosemary-roasted-cashews": {
   "doc": "1t-qgcTMHto64AA65-B4_hxVoN4YdO22hYlcq9aPmraM",
   "method": "update",
-  "pushed": "2026-12-05T15:20:01.512Z",
-  "sha": "259d8fdac2d940f2808e7ad0969417c1a4a208f6112ed0ab9161430d438ce3bb"
+  "pushed": "2026-12-11T21:07:02.441Z",
+  "sha": "2bd6571617f644be7892fcd0941b56c8cad3bb88f5bc3cae6542d86f2fa9ece8"
  },
  "salted-caramel-ice-cream-nyt": {
   "doc": "109g3SZJEXVZ--ettN1VhVufv3-rn9f5LTzFdZUNZvv4",
   "method": "update",
-  "pushed": "2026-12-05T15:20:04.529Z",
-  "sha": "4b75b5a09a3cc1615558d38cd853bb2f11e8ade4e4ecbcc2f5c6f8845547caaa"
+  "pushed": "2026-12-11T21:07:05.600Z",
+  "sha": "28a360e612b6b0baacaca963f51981acd42f0f1c1ae1ad317ab396fd582116c0"
  },
  "san-tropez-pasta": {
   "doc": "1D6QaZl3Ri8Z_7oGUu5TGKBYF740H29GCLtFNn-W3p7E",
   "method": "update",
-  "pushed": "2026-12-05T15:20:07.017Z",
-  "sha": "e298f6d0544e94a8257fbbc960fa0e8f87f1a8d534be46d86c681633428e1c36"
+  "pushed": "2026-12-11T21:07:08.402Z",
+  "sha": "a07566b4611224d9304979d796afc0ef8698c78ae9b6a0aca64cee577d1d5ab7"
  },
  "saporiti-pasta": {
   "doc": "1HFvG833Ed7puUVnas6ojRKtLHpJUyOT1N-S1j0Mhpi4",
   "method": "update",
-  "pushed": "2026-12-05T15:20:12.325Z",
-  "sha": "7d6f5e91f2dc7ccbbd4794fc773636bd4daa06a19798581a65fa86defe838737"
+  "pushed": "2026-12-11T21:07:13.916Z",
+  "sha": "8115a4cf7f47a0cc5eecbca6e4a8b77a21c74583faf91465bdb79619ddcd6f7d"
  },
  "sausage-and-bread-stuffing": {
   "doc": "17ZcnINBjFqCfAgWRNp_gG99YC_IMeC-pzakfwwit03A",
   "method": "update",
-  "pushed": "2026-12-05T15:20:15.229Z",
-  "sha": "c582f9e45f9087d1eca32c8ecd6a2153201dddbfb2567ca060422c3b7f2ad2af"
+  "pushed": "2026-12-11T21:07:16.695Z",
+  "sha": "914826bbfe5c52c8002495de1c8c90d36111f44f8af74a3da5dfb170f0ffd459"
  },
  "savory-oven-braised-lamb-shanks": {
   "doc": "1_TzHuhJfnZUL9RPB21KvXn95y-SRhsqn42VkLtGCOTI",
   "method": "update",
-  "pushed": "2026-12-05T15:20:18.178Z",
-  "sha": "0de5454b5cd47e292eb28f2d44bb0742b96a6be21a5b3ca05b12ceff4e141e94"
+  "pushed": "2026-12-11T21:07:22.050Z",
+  "sha": "aeab9e117ffb12057eb81b95a622728a432f362d3678022d136050e7b650c4a8"
  },
  "shaking-beef": {
   "doc": "1mw7D3l_9vx5PUg86sxpA-nT2iZZYurcqC57POpanAM4",
   "method": "update",
-  "pushed": "2026-12-05T15:20:21.276Z",
-  "sha": "8a58bbf0f779d49378530060cde2146dff6dfb1ef888a6983e05fb14d4af1dcc"
+  "pushed": "2026-12-11T21:07:24.987Z",
+  "sha": "285a10cf0704fc6a5def70e0672b701fe5673f5fe46b4efdb63ba916976cc078"
  },
  "shakshuka": {
   "doc": "1-n8OWYvuwB9ygAaqI254orxBzYv5I-bCwjakSWHAJ1I",
   "method": "update",
-  "pushed": "2026-12-05T15:20:33.197Z",
-  "sha": "f2fa3bb53b2e721eb6de058697d0747b068de4376de9edb4f510ebbaa143c24c"
+  "pushed": "2026-12-11T21:07:31.119Z",
+  "sha": "362138f372f42f0646416e23dff47ca833b6b945ead8ed7dcf221e3099af7e78"
  },
  "shrimp-scampi-with-linguini": {
   "doc": "1Xd7dn_HDzrwtNLRVupAIpt3keIZUkTcJXOqaST-uK7o",
   "method": "update",
-  "pushed": "2026-12-05T15:20:35.888Z",
-  "sha": "246f32acab5949365a3b311d7afddb272fe4512bb4ea86961f8f308ba5afcc02"
+  "pushed": "2026-12-11T21:07:34.574Z",
+  "sha": "7f9ea4cce0ca715eac3219ab644fe1e34b52f2aead9f6bf72096ba94d9530dfe"
  },
  "skillet-roasted-lamb-loins-with-herbs": {
   "doc": "1pJ9usWR5xR5fejLmLTPZoGa5YbwYJu8e3FZqC9HgjJc",
   "method": "update",
-  "pushed": "2026-12-05T15:20:43.812Z",
-  "sha": "c5d97267c9fc697bd923d7a89fec117d2525e17645816b322e67b11f9d4f68e3"
+  "pushed": "2026-12-11T21:07:43.053Z",
+  "sha": "f404d7e392759e85bee8e06a9177d677d80b189c4254a169dc696421d762d8d5"
  },
  "skillet-roasted-lamb-loins-with-herbs-thanksgiving-26": {
   "doc": "1i5qDTgDhmSBPkePZ3-ts4XmbYnYl0OIOV2Z37m_0OoA",
   "method": "update",
-  "pushed": "2026-12-05T15:20:41.139Z",
-  "sha": "e9e1d9757b6f1bae5bd8c193a28a428242fa7f3d5f56da7cc970374c45c97c46"
+  "pushed": "2026-12-11T21:07:37.733Z",
+  "sha": "e14d498b0de3e744aa51412be6e847cbf56e81b2c4df2dc2af5d25c350484af3"
  },
  "slow-roasted-glazed-pork-shoulder": {
   "doc": "15CDiOqOHWktHneYAoxQnYjvqJPBM3az1YzbZIpGpE_g",
   "method": "update",
-  "pushed": "2026-12-05T15:20:48.965Z",
-  "sha": "d0aa823f9e150f5bb1e6ef20be183b817315d340812e2cb4e75678a671e82ca5"
+  "pushed": "2026-12-11T21:07:46.285Z",
+  "sha": "576e650fd5af9df6bb99122e0de0aa45406875bfb3327aa5d81cc72936792289"
  },
  "slow-roasted-leg-of-lamb": {
   "doc": "1zpOb0gQb0EwsU2lS_7DL4NoH8bSuBaZLTxWfLDbdFLU",
   "method": "update",
-  "pushed": "2026-12-05T15:20:51.863Z",
-  "sha": "c9c2fbd20c3603c9466611bf780d3af24fb5fe543008e72d3fa9b78f30dd1767"
+  "pushed": "2026-12-11T21:07:51.913Z",
+  "sha": "a2943018e80fed7279c795086085019d88612009d318fe82e09673ed27755ace"
  },
  "smoked-pork-belly-burnt-ends": {
   "doc": "1nYoj01tiPAva4vcu0hHNYGBfzmQlRzEgD8wbMGcgzF0",
   "method": "update",
-  "pushed": "2026-12-05T15:20:54.735Z",
-  "sha": "d2878122d3e2337406712cbd7358d559d2399d8dd54b5925a06b25a62ae23aef"
+  "pushed": "2026-12-11T21:07:55.080Z",
+  "sha": "7283e5c9c104255b62f5599e0d623f949f43a4517de93ac9c2b2f2bb2b8dd952"
  },
  "smoothie-1": {
   "doc": "1fhtP2d2xyZQk-HweDQouWtsFRufDK28vIkYpG-IKB1M",
   "method": "update",
-  "pushed": "2026-12-05T15:20:57.410Z",
-  "sha": "347503205962465bb8c83ce55859a388e02fae1e46dd579de053ab42325301fc"
+  "pushed": "2026-12-11T21:07:57.729Z",
+  "sha": "f1679040ba229f49fa0c6ba61e20fe769db6c2dda675628b06a2c7ca61e9c755"
  },
  "snowy-negroni": {
   "doc": "1KTTKRjlxhJfbcSOVObzFebZWqb7AzW3Rr90cso5UcW8",
   "method": "update",
-  "pushed": "2026-11-30T21:16:13.626Z",
-  "sha": "e7e57d80b0fc88c2baa476bff5c33067b3ece7d35eda3e6b11b6a92108d001d8"
+  "pushed": "2026-12-11T21:08:02.493Z",
+  "sha": "0341c9a934f564b1c9cfdf85322c374d8100d8ff42df6d9127eb51c2d9af7cda"
  },
  "soup-dumplings": {
   "doc": "1yca8hDZghW76A0hI_l10mEN51Zaw_aMO_nMnKB2oazw",
   "method": "update",
-  "pushed": "2026-12-05T15:20:59.825Z",
-  "sha": "1710e000699eaf1dbb02c5dc1f28539c599583a7dc973add37cf0e483c880f27"
+  "pushed": "2026-12-11T21:08:05.533Z",
+  "sha": "90a7dd4c27ac53cb0dc7bb9471b5ff5873dadb596ed9da3a931d537b030a2d89"
  },
  "sous-vide-momofuku-style-fried-chicken": {
   "doc": "14WwYkcGDQpTd7_HlgxGsMezMWFwf3ph1YYCJz95suw4",
   "method": "update",
-  "pushed": "2026-12-05T15:21:02.574Z",
-  "sha": "7326316bde750abde59b4901ee81bf90bfce1de513028839ea5fd1490e313c11"
+  "pushed": "2026-12-11T21:08:09.052Z",
+  "sha": "5f354d95ed18e8d23674ae9b31139a90927a87dc3dde9fc89c5c5178dfac0718"
  },
  "sous-vide-pork-chops-vietnamese": {
   "doc": "1QojBQEFoKIvip2w4zqXXKpx6YUKqYu4PpLJJ918dvE0",
   "method": "update",
-  "pushed": "2026-12-05T15:21:05.449Z",
-  "sha": "ceda1b1e7672ce3f2d8cfa6bf15891b995c6c6c2e331833a9a86f15a7221e5c7"
+  "pushed": "2026-12-11T21:08:11.493Z",
+  "sha": "6f1ce89a665a1055de049b8c9d7fc711fa531233dcb48d12a563be19fc0acd3c"
  },
  "souvla-frozen-greek-yogurt": {
   "doc": "1FXQ6tc9aBFx35MOnDPKapaGoAlbYr0-nLYNbn6r5QDg",
   "method": "update",
-  "pushed": "2026-12-05T15:21:08.054Z",
-  "sha": "2dd72ee907128f3d0a9d64136cf8e420427a463480939a606619f27c1feed7ae"
+  "pushed": "2026-12-11T21:08:15.392Z",
+  "sha": "3bb53e29d384fcd810e027259ff3143c32ce1880c6c4849324d86e2e6c59ee98"
  },
  "souvla-lamb-salad": {
   "doc": "1TlSYGh4AGgDKYgTlvkJjwVw9ax-gWLdLY-bIZVz0fYI",
   "method": "update",
-  "pushed": "2026-12-05T15:21:11.047Z",
-  "sha": "3b220e5b0ff89c1da0e578a22ff372e0f0bb7e0176d1e3d2083687d7b97126b3"
+  "pushed": "2026-12-11T21:08:18.288Z",
+  "sha": "931d77a78fba1824d0751d99b8447d74738af9f85d153c93dfdb416bcf755d62"
  },
  "spice-rubbed-spatchcocked-chicken": {
   "doc": "131G0PFctqm14QNqFWY5av2SiVXN4OZpevOqeoqQ7Ma0",
   "method": "update",
-  "pushed": "2026-12-05T15:21:14.164Z",
-  "sha": "130a973e32ace6fd0f66321fb528341ede997ea387f73e51a5f9b2604796c45b"
+  "pushed": "2026-12-11T21:08:21.307Z",
+  "sha": "385a6fc68109182b5b484098e2a468efc9fd1deb49e62a75a53b70dca3819e85"
  },
  "spiced-pan-fried-paneer": {
   "doc": "1NDlO_DDYPezs69dg4GaxVhsBavU3d17osHk06cjbRrc",
   "method": "update",
-  "pushed": "2026-12-05T15:21:17.302Z",
-  "sha": "cbfea070be2a4f6179e7609888dccc0485236f6b9d9fbd84862d3a95284eaf8e"
+  "pushed": "2026-12-11T21:08:24.067Z",
+  "sha": "5a1708dac7ec38b826605251cb400a0531dd003521434ce31ed933c8d39c1e5c"
  },
  "spicy-cherry-tomato-sauce": {
   "doc": "1EyAgiFZCX36lxpoGBxlUyw2VuZcltipyzagyLI_n8XU",
   "method": "update",
-  "pushed": "2026-12-05T15:21:22.928Z",
-  "sha": "6ecbee6883a38b79d41c30f5e0a5de2c112f9f634514ddbb72a37c77b34072c1"
+  "pushed": "2026-12-11T21:08:29.741Z",
+  "sha": "c72d7f88f9fa2c23d6a8872138f6ca756d071b57b7ac4a12cc286ea905f2b663"
  },
  "spicy-grilled-calamari": {
   "doc": "1dikkvZULlKYFKsSEwRkGf2H61M9tDiZ1U_hlNBX2URQ",
   "method": "update",
-  "pushed": "2026-12-05T15:21:26.015Z",
-  "sha": "95da46f0666b9d2691da2c7d4af2a2c6c8f8b7e56a5e204abf23c6f0bd57f336"
+  "pushed": "2026-12-11T21:08:33.008Z",
+  "sha": "c48784ea31bdbe7d8831c8c206c7595536103f281e6967e81c367c2f7a75e2e4"
  },
  "super-duper-pickles": {
   "doc": "1Xz7fZWKNvw_coRAa4TEvV6yyh2tNTo22iwj7iltFduU",
   "method": "update",
-  "pushed": "2026-12-05T15:21:29.272Z",
-  "sha": "1ee8049bbfc35a8a57b6b53b60ae577472e3097936ac6774c3cac192ef026926"
+  "pushed": "2026-12-11T21:08:35.536Z",
+  "sha": "e517102d6bd69c6652754755cb000524d1166d6c43c52bffbd9309bac1233ca8"
  },
  "sweet-and-sticky-grilled-chicken": {
   "doc": "1nFMoRuc20Nrtl81gsLQoN1ttsO5snwtxaJ-yz35QGoU",
   "method": "update",
-  "pushed": "2026-12-05T15:21:32.284Z",
-  "sha": "c81f33117aa07a838ceb307114b62b70aed00784dc39eda12a83cf3d932bad13"
+  "pushed": "2026-12-11T21:08:40.768Z",
+  "sha": "b94885e97611a8c6a60fafd03c914af5f1046140e6d72cdce00c16e0f6e54c09"
  },
  "swiss-orange-chip-ice-cream": {
   "doc": "1Jwj0RycnPm2BFTb9KuIBt5US6aTQj-LNoztobvRMTz8",
   "method": "update",
-  "pushed": "2026-12-05T15:21:34.753Z",
-  "sha": "01c7e3b3b10ecd3b22738cf04dc7801b1b80acc8b76a365e6abb09c58e5dd44f"
+  "pushed": "2026-12-11T21:08:46.303Z",
+  "sha": "a943118230889282b194b48369b844945fb76978b7061ced445dddbe7377164e"
  },
  "the-best-italian-american-meatballs": {
   "doc": "1U-r5ODON1ZhEMWCQmhpeBTudE5uyCaDSP4mKzYNY19g",
   "method": "update",
-  "pushed": "2026-12-05T15:21:37.415Z",
-  "sha": "078a3defd19edfd34bebd6145cb2d699db7242852c274a3e879693de39e958f2"
+  "pushed": "2026-12-11T21:08:49.110Z",
+  "sha": "236571a23fe1878dc22bfbfe1b2146a0586874520cf857295b44b5f3d675401f"
  },
  "the-mehta-method": {
   "doc": "1QTpIHaysdG2bdkl29LnyGJYW-1GTGYu8Xe4EgzxHgRU",
   "method": "update",
-  "pushed": "2026-12-05T15:21:44.114Z",
-  "sha": "905f0da03d0ef17c39be36d6e82f99819447459d8d8831ab41199d6cf8961ae8"
+  "pushed": "2026-12-11T21:08:54.494Z",
+  "sha": "b9df075d6d8d187c7fadc9a524d5b579d72e7a08d4af17adf1833e3f9014b28e"
  },
  "three-day-smoked-braised-lamb-shoulder": {
   "doc": "1o3Z3GaDsOX0tg7rH_IKzEJa8unYRjiopxjP8ZQ_CfMc",
   "method": "update",
-  "pushed": "2026-12-06T20:17:39.019Z",
-  "sha": "eeeec3bbb052832aff0a298f4e7ad47d06b0018e553168661ebdc1f9357b9a6d"
+  "pushed": "2026-12-11T21:08:59.344Z",
+  "sha": "8dd5e0a29d5093032bdbbc2242d109d59489fab943363dfb64875c44fe3fb780"
  },
  "tini-youngers-mac-and-cheese": {
   "doc": "1b4pVtk9e9199L4wEEYmsGKH70aodFoqmHmCH_wayCf0",
   "method": "update",
-  "pushed": "2026-12-05T15:21:49.891Z",
-  "sha": "86748fee9615b6fc25856a9ee107f5e212d58476ac17ceb3489ad9f8a89391b5"
+  "pushed": "2026-12-11T21:09:05.060Z",
+  "sha": "2b7d3c1267ab4bc9a6c1cecf9f8514cf5f80c4b8b22efa9d9ae69e244f93dd1e"
  },
  "toasted-milk-ice-cream": {
   "doc": "1xk5jjUviebgD9v4kW3MxbUKnTxBoKp4YVh-duGKuZJg",
   "method": "update",
-  "pushed": "2026-12-05T15:21:52.488Z",
-  "sha": "a686c0f603b57bc554c2f7d980ead1096de9937c418fa1e42b1a2aafecb55d2b"
+  "pushed": "2026-12-11T21:09:07.706Z",
+  "sha": "07d6ec9373028cd575bcd62822939ccf0cedba4b6cab8e3fff7b6a8b14315aad"
  },
  "triple-toasted-vanilla-ice-cream": {
   "doc": "133if7bdO0r1KwEa74djnZkKJQMgWPg6YND2LAbn8sIY",
   "method": "update",
-  "pushed": "2026-12-05T15:21:55.206Z",
-  "sha": "001848427f7ae8443ec1d9b3cda2587e242720e5408a222f02704d4210c57518"
+  "pushed": "2026-12-11T21:09:11.117Z",
+  "sha": "6edf3f72c68371c7d71583abccb9ca581f5024c5e159b42f2bbe68faec53fde5"
  },
  "trisket": {
   "doc": "1cDSeh7wf1nIcUK7YWZAA272ly4w8eTSNYNM5VTqBbDc",
   "method": "update",
-  "pushed": "2026-12-07T03:59:11.400Z",
-  "sha": "d97b77885725c695315be5d8bf571a9b589015ba7c675c4129aa6f451b9101ef"
+  "pushed": "2026-12-11T21:09:14.215Z",
+  "sha": "1dfc6b6636666f2721dba76965b2071bcdaadcdbe572819a837cee5f57498e2d"
  },
  "umami-gravy": {
   "doc": "1pazX7CoAdT1zjCIKytSOkeAGTENSj4MrirFRhQlAx8g",
   "method": "update",
-  "pushed": "2026-12-05T15:21:57.373Z",
-  "sha": "bd493df1d2a54d0f31dd18af1a1681a0f06c41bd09762e89df2bdb97e9e5d7c1"
+  "pushed": "2026-12-11T21:09:17.140Z",
+  "sha": "31caae912a20924504934d6236d46a10b29cda75909034f33562211aa55435e2"
  },
  "vanilla-honey-soft-serve-ice-cream": {
   "doc": "1b5Qbih8GDOs5b6ju3AITl5N7gJ9PH6mo_j8_zVQC5hc",
   "method": "update",
-  "pushed": "2026-12-11T03:14:31.806Z",
-  "sha": "98f4bdc803e056cfa897e235e7805cc6a3532d895d8bbbfb4b86a3b069a634f5"
+  "pushed": "2026-12-11T21:09:20.134Z",
+  "sha": "7b3e5f488b7667e41bdd26100efa6972c4260f02157ae8b72615e92574e0237c"
  },
  "vanilla-ice-cream": {
   "doc": "1mzQ0uMhj-Q9RcOCEifudTx8Go58JsjRXJD1Yhxh12x0",
   "method": "update",
-  "pushed": "2026-12-11T03:14:35.032Z",
-  "sha": "bc556f9f3d9c01b1c2751eacc4c3ed10e80dc65019b3635fb581cebfaf143cbe"
+  "pushed": "2026-12-11T21:09:22.967Z",
+  "sha": "1f59d3e760453fccb9b4bff839ffdad3795433591327bd5fcdcd375a7cae9cc1"
  },
  "very-basic-brine": {
   "doc": "1mlOT__7RUtw_HaktEUm0gJopKd0e27M44DIM9GcO4zE",
   "method": "update",
-  "pushed": "2026-12-05T15:22:08.602Z",
-  "sha": "280bc5accf215fb6184f575ce44a914a4687fac569e3a1aff45d7042f552dab8"
+  "pushed": "2026-12-11T21:09:26.189Z",
+  "sha": "c1f2c57a222d6957cb649171f1aa79433004caa43e71c4d3d354e5d6d8404967"
  },
  "vinaigrette": {
   "doc": "1jP3tiS_2bVSECkEM3rwxyeQ_mN3252Yr5Ye9XXjhD84",
   "method": "update",
-  "pushed": "2026-12-05T15:22:10.935Z",
-  "sha": "bc97524fffe9b39d93ed03a45958bda134ae5531b89e8e5c7895a5bece9a24a3"
+  "pushed": "2026-12-11T21:09:29.965Z",
+  "sha": "6c3eda50af379df1f95cbae5662033b91244e630205e3c851b25932a70cc2bcc"
  },
  "vongole": {
   "doc": "1BgL1TU2_GtGuCf1bcPbqda1Gn9vdYrcASK-AKGocY8w",
   "method": "update",
-  "pushed": "2026-12-05T15:22:15.077Z",
-  "sha": "1bbd5ab4d8245acc02efe89b49215526ef86180c59c85275bde4a7bed7784936"
+  "pushed": "2026-12-11T21:09:35.639Z",
+  "sha": "8ac62c3db30bf1e56c8f0b157d4b4b8f42558416f7f5ba44db39536922b6d73f"
  },
  "ward-family-pancakes": {
   "doc": "1mIWghAWnuV5655o2uuoOfVVU0eRdc-ngzhE62NRVXaQ",
   "method": "update",
-  "pushed": "2026-11-30T21:17:45.646Z",
-  "sha": "309e9837093e42ab9feeb99dd367eb53079201eac904dd5f06c6f2f9a7f0905e"
+  "pushed": "2026-12-11T21:09:38.529Z",
+  "sha": "620d642726c281803f074ae5084bd6831eeac0eef787d4d09ec578151d0cd178"
  },
  "weeknight-chicken-parm": {
   "doc": "14NI187froW9mLzaQDYqY9zscublSOhpUBp4rqIiK5zg",
   "method": "update",
-  "pushed": "2026-12-05T15:22:18.453Z",
-  "sha": "c3eea03ff37bc102536afdc888f48f3503adf90092a5e08680346d9b903d274b"
+  "pushed": "2026-12-11T21:09:41.574Z",
+  "sha": "398b3366d7c665df09db778eb991750e75a5e5db14a61ae8540e7054ec4e9edf"
  },
  "weeknight-pork-chop": {
   "doc": "1lDb5wDM0r3qVNu-zBxDMVa_z3hFOGZcZEFhBXQTQo2A",
-  "method": "create",
-  "pushed": "2026-12-10T18:36:23.013Z",
-  "sha": "12526160ae3d72e6b7d818e6dcafc35bc45cf9e3e840e62bb650629cb73e7c63"
+  "method": "update",
+  "pushed": "2026-12-11T21:09:44.271Z",
+  "sha": "0c69b4554720e729e549f9759a57dbc4ba0052c00bdb9a3aaae852083f035b94"
  },
  "white-bean-and-lamb-casserole": {
   "doc": "1Xdp5LkeyeAvon9V21ut7_0tvBrOGnhE6zdJO-xJjYhI",
   "method": "update",
-  "pushed": "2026-12-05T15:22:21.718Z",
-  "sha": "418356bed84013723d46b7cc8a60f122f23593806dee0736d1f05067277bb540"
+  "pushed": "2026-12-11T21:09:48.207Z",
+  "sha": "82730a7ddbde750e8135dd0cd461344f78bde878986bf0b27cf967166b51170a"
  },
  "white-wine-sauce": {
   "doc": "1Rkv86rCBlIpqNTKCv1l4ikvldeDLAMX9GRfV5Azup8o",
   "method": "update",
-  "pushed": "2026-12-05T15:22:24.769Z",
-  "sha": "9da8b757cde10a7c725d40d7dd392795585d223b2c42aea14d7219c359994b33"
+  "pushed": "2026-12-11T21:09:54.312Z",
+  "sha": "3b8b6219bb4abbfcd97e45250938039f843af259cc9788751c5efff57a09de67"
  },
  "zuni-cafe-bread-salad": {
   "doc": "190MqFqTvVobkscsmaHhQjZm1Kj5zAfmNyh6Bd9MAzZI",
   "method": "update",
-  "pushed": "2026-12-05T15:22:27.877Z",
-  "sha": "32491baefce4eb7fe17f86eceb2782225542dd903f08fcd3955acb079c9d9e47"
+  "pushed": "2026-12-11T21:09:57.206Z",
+  "sha": "0f8589bb4af7318399d61f5a2c2c8937380c0258a9fa504d33a1c6530554145b"
  },
  "zuni-cafe-chicken": {
   "doc": "1MTm2cTl239rciu6YfS-iwK44EsmjnoomzZDj9SqnD7s",
   "method": "update",
-  "pushed": "2026-12-05T15:22:30.640Z",
-  "sha": "c10e8ccd84b88802ad66711c8208a2b1b9207371d3c8082ef7271d828d95428b"
+  "pushed": "2026-12-11T21:10:00.182Z",
+  "sha": "ebe545edf4096b3c501024f641a8144ffa558d60736a4a4797c6ddf7ef8e46b8"
  },
  "zuni-spice-rub-roast-chicken": {
   "doc": "1zLfDgUzwbdRbg4OiLCf4b54Y8bcTypvmgTN0IYE_peY",
   "method": "update",
-  "pushed": "2026-12-06T20:17:43.411Z",
-  "sha": "bf19af60bf69f08f388d887785329fc7b85626277aec096844d37c8c282d02e4"
+  "pushed": "2026-12-11T21:10:03.345Z",
+  "sha": "94293e32d9deb8b0d7318c921c90425e1be58ac6afe4f385c837d3415534d33b"
  }
 }
