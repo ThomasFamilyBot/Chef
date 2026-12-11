@@ -265,15 +265,18 @@ nutrition:
 ---
 Gluten-free as written here (see Notes for what we changed from ATK). Vegan too, so everyone at the table can eat it. Serve over pommes purée.
 
-**Steam and brown the mushrooms**
+**Steam and brown the mushrooms** (burner on medium-high for this whole stage, and for browning the vegetables after it)
 
-- In a large Dutch oven, bring the water and oil from `1 -> Water and oil` (1/4 cup water, 2 TBLS oil) to a simmer over medium-high heat (pan surface 375-425°F).
-- Add everything from `2 -> Mushrooms`. Cover and cook, stirring now and then, until the mushrooms have released their liquid, about 10 minutes.
-- Uncover and keep cooking, stirring now and then, until the pot is dry and a dark brown fond coats the bottom, 10 to 12 minutes more. This browning is where the beefy flavor comes from; don't cut it short. Move the mushrooms to a bowl.
+- Put the water and oil from `1 -> Water and oil` (1/4 cup water, 2 TBLS oil) in a large Dutch oven and set the burner to medium-high. Within a minute or two the water will be bubbling hard. That is what you want; don't turn it down.
+- Right away, add everything from `2 -> Mushrooms`, stir, and cover. Keep the burner on medium-high. You should hear lively bubbling the whole time; if the pot goes quiet, turn it up. Stir every few minutes.
+- After about 10 minutes the mushrooms have released their liquid: they've shrunk to about half their volume, they're soft, dark and glossy, and they're sitting in a pool of liquid when you tilt the pot. If they still look firm and the pot is mostly dry, cover and give them 2 to 3 more minutes.
+- Uncover, still on medium-high, and cook, stirring every couple of minutes, until the liquid has boiled away and the pot is dry, 10 to 12 minutes. You'll hear the bubbling turn into a sizzle, then a dark brown layer (fond) builds on the bottom of the pot. This browning is where the beefy flavor comes from; don't cut it short. If the fond goes darker than deep brown or smells scorched before the mushrooms have browned, drop to medium.
+- Pan temperatures don't help in this stage: while there's liquid in the pot, it stays at about 212°F whatever the burner is doing. Go by the cues above.
+- Move the mushrooms to a bowl.
 
-**Brown the vegetables**
+**Brown the vegetables** (still medium-high)
 
-- Add the carrots, shallot and the remaining 2 TBLS oil from `3 -> Carrots and shallot` and cook, stirring often, until they start to brown, 3 to 4 minutes.
+- Add the carrots, shallot and the remaining 2 TBLS oil from `3 -> Carrots and shallot` and cook, stirring often, until they start to brown, 3 to 4 minutes. Their moisture lifts some of the fond; turn down to medium if the bottom starts to blacken.
 - Add the garlic from `4 -> Garlic` and cook 1 minute.
 
 **Build the sauce**
@@ -298,6 +301,7 @@ Gluten-free as written here (see Notes for what we changed from ATK). Vegan too,
 
 **Notes**
 
+- Heat in the first stages, made explicit on 2026-12-10 after a first cook: ATK says to bring the water and oil "to simmer over medium-high heat" and keeps the heat there; "simmer" describes the water, not the burner. Cooked at a gentle simmer, the mushrooms take far too long to release their liquid and brown.
 - **Gluten-free changes are ours, not ATK's, and not yet tested.** ATK stirs 3 TBLS all-purpose flour into the vegetables after the garlic, cooks it 30 seconds, then adds the wine, and uses regular soy sauce. Here the flour is left out, tamari replaces the soy sauce, and a cornstarch slurry thickens the stew at the end. Without the flour, the sauce will look thinner than "heavy cream" during the 25-minute reduction; that is expected, and the slurry fixes it at the end.
 - For a gluten-free guest, also check the labels on the miso and the tomato paste, and use a clean strainer, spoons and board. If anything else on the table has gluten (bread, croutons), keep it on its own plate.
 - **Make ahead (our advice, not ATK's):** finish everything through the slurry, but leave out the parsley. Cool, then refrigerate in an airtight container for up to 4 days. Rewarm covered over low heat, stirring gently, until hot through. A cornstarch sauce can loosen a little on reheating; if it does, simmer it for a minute with a teaspoon of cornstarch stirred into a little cold water. Add the parsley just before serving.
