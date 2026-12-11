@@ -150,7 +150,7 @@ nutrition:
 **Caramel**
 
 - Have the fish sauce measured and next to the stove: once the caramel turns mahogany it goes in right away to stop the cooking.
-- In a 12-inch skillet over medium-high heat (pan surface 375-425°F), combine 1 TBLS coconut water and the sugar. Bring to a boil and cook, stirring occasionally, until golden at the edges, about 3 minutes.
+- In a 12-inch skillet, combine 1 TBLS coconut water and the sugar and set the burner to medium-high. Bring to a boil and cook, stirring occasionally, until golden at the edges, about 3 minutes.
 - Reduce to medium (300-350°F) and keep cooking, swirling the pan but not stirring, until the caramel is mahogany and gives off its first wisps, another 4-5 minutes.
 
 **Braise**

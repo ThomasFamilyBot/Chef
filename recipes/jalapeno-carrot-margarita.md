@@ -166,7 +166,7 @@ nutrition:
 
 **Cilantro simple syrup**
 
-- Water + sugar to a simmer (185-205°F) in a small saucepan over medium heat (pan surface 300-350°F). Stir to dissolve the sugar, then remove from heat.
+- Water + sugar in a small saucepan with the burner on medium; bring to a simmer (185-205°F: small bubbles breaking the surface). Stir to dissolve the sugar, then remove from heat.
 - Add the cilantro and let steep until the syrup tastes like cilantro, at least 1 hour and up to 4 hours. Strain out the cilantro when done.
 
 **Jalapeño tequila**

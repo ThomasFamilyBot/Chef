@@ -168,6 +168,12 @@ def main(argv):
         from shop_units import gaps
         for (item, unit, buy), where in sorted(gaps(load_all(sections), load_templates()).items()):
             print(f"WARN  shopping list: {item}: '{unit}' cannot convert to '{buy}' ({', '.join(where)}); add a {unit} portion to its canonical row or an entry in data/buy_as.yaml")
+        # burner vs liquid (recipe-intake skill, 2026-12-10): a pan-surface temperature never goes with a simmer or boil
+        for p2 in sorted(RECIPES.glob("*.md")):
+            body = p2.read_text(encoding="utf-8").split("\n---\n", 1)[-1]
+            for ln in body.splitlines():
+                if "pan surface" in ln.lower() and re.search(r"\b(simmer|boil)", ln, re.I):
+                    print(f"WARN  {p2.name}: 'pan surface' and simmer/boil on one line; say the burner setting and the liquid's state separately: {ln.strip()[:90]}")
         from shop_units import item_units, family as ufam
         from align_shop_units import count_in
         uu = item_units(load_all(sections), load_templates())

@@ -106,7 +106,7 @@ nutrition:
 **Make base**
 
 - Combine cream, milk, sugar, salt (`1 -> Base`).
-- Medium heat (pan surface 300-350°F), stir until sugar dissolves. Let steam, do NOT boil.
+- Burner on medium. Stir until the sugar dissolves. Let it steam (170-180°F, no bubbles), do NOT boil.
 
 **Temper egg**
 

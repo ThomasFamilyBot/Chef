@@ -133,7 +133,7 @@ nutrition:
 
 **Make the custard**
 
-- In a medium saucepan over medium heat (pan surface about 300-350°F), bring the cream to a simmer (185-205°F).
+- In a medium saucepan with the burner on medium, bring the cream to a simmer (185-205°F: small bubbles around the edge and steam rising).
 - Whisking the yolks constantly, slowly pour in half the hot cream. Scrape the custard back into the saucepan.
 - Cook over medium-low heat, stirring constantly, until thick enough to coat the back of a spoon, 180°F on a thermometer. Don't let it simmer or it can curdle.
 - Strain into a heatproof bowl and whisk in the cream cheese until completely melted.

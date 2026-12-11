@@ -111,6 +111,14 @@ Markdown. Bold step headings as paragraphs, **named, not numbered** (`**Sweat th
 
 **Temperatures for techniques.** The family cooks with infrared and probe thermometers, so vague heat words get a number on first use: "over medium-high heat (pan surface 375-425°F)", "sweat (200-250°F, no color)", "a bare simmer (180-190°F)", "fry at 325°F", "braise at 300°F until 200°F internal". Use `data/techniques.yaml` for the house targets; the site and the Google Doc also append a "Technique temperatures" box automatically for any glossary term that appears. When you can fetch a reputable technique page (Serious Eats, ThermoWorks, King Arthur, AmazingRibs, USDA FSIS), link it in the direction text; if you can't fetch, don't invent a URL.
 
+**Burner settings and liquids are two different things; say both, separately.** Rule of 2026-12-10.
+- Name the burner setting at the start of every step where it changes, and say when it stays the same across steps ("keep the burner on medium-high"). Never leave the cook to infer it from a word like "simmer".
+- "Simmer" and "boil" describe the liquid, not the burner. When a source says "bring to a simmer over medium-high heat", write it so the burner setting and what the pot should do are separate: "set the burner to medium-high; the water will bubble hard within a minute".
+- A pan-surface temperature belongs only to a dry pan (searing, toasting, browning). While there is liquid in the pan it sits at its boiling point whatever the burner does, so give a liquid temperature (simmer 185-205°F) or a visual or sound cue instead. `validate.py` warns when "pan surface" and simmer or boil share a line.
+- For each stage, give the cue that says it's working (what it looks and sounds like) and what to do if it isn't.
+
+Why: the mushroom bourguignon said "bring the water and oil to a simmer over medium-high heat (pan surface 375-425°F)". The cook read "simmer", kept the pot at a gentle simmer, and the mushrooms took far too long to release their liquid.
+
 ## 6. Times
 
 `prep`, `cook`, `rest`, `total` in whole minutes. `rest` covers brining, marinating, resting, cooling. `total` is wall-clock from start to serving (not the sum, when steps overlap or span days). Use `null` for unknown, never 0 as a placeholder.

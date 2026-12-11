@@ -426,7 +426,7 @@ Add another list for whatever you're serving the chicken with (bread, noodles, p
 
 **Cook chicken**
 
-- Heat to medium (pan surface 300-350°F). Stir in reserved marinade liquid and chicken stock. Simmer (185-205°F) until reduced by 1/3. Scrape bottom of pan for fond. 20-25 min.
+- Turn the burner to medium. Stir in reserved marinade liquid and chicken stock. Keep it at a simmer (185-205°F: small bubbles breaking the surface) until reduced by 1/3. Scrape bottom of pan for fond. 20-25 min.
 - Turn heat to low, add liquid marinade.
 - Add chicken.
 - Cover and leave 1" of open space.

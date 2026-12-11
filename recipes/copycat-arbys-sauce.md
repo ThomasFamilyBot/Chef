@@ -130,7 +130,7 @@ nutrition:
 **Make the sauce**
 
 - Combine everything in `1 -> Sauce` in a small saucepan.
-- Cook over medium-low heat (pan surface 250-300°F, a bare simmer) for 20 minutes, stirring often, especially in the last 10 minutes.
+- Set the burner to medium-low and keep the sauce at a bare simmer (180-190°F: a bubble breaking the surface every second or two) for 20 minutes, stirring often, especially in the last 10 minutes. Turn the burner down if it starts to bubble steadily.
 - The sauce thickens a little as it cools; add water a spoonful at a time to keep it pourable.
 - Cool, then store in an airtight container in the fridge. Use within 1-2 weeks.
 
