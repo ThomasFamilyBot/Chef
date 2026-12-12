@@ -311,6 +311,12 @@
   "pushed": "2026-12-11T21:01:50.207Z",
   "sha": "8a1c242ac8ddbcb57d0c284e9f50b5cae521854798603b0e79466a684bf7b10a"
  },
+ "clotted-cream": {
+  "doc": "1ZMiCOKjY-YO3ParTcyuLbFJTpFPVVcO6BGNULTNHO9Y",
+  "method": "create",
+  "pushed": "2026-12-12T04:44:30.507Z",
+  "sha": "6b7bce81b76ce76f34051d43e7f6342a7cd93c8b19340b4063c20efdad0f27bf"
+ },
  "copycat-arbys-sauce": {
   "doc": "1abcYY3j9Z79_rEapEJ1zqchprGWFQUeJlwi2ErQPH3I",
   "method": "update",
@@ -370,6 +376,12 @@
   "method": "update",
   "pushed": "2026-12-11T21:02:30.539Z",
   "sha": "80b1c95a07869d1e6035126ad7a9d4e6ef1df84646ce5478ffdf9eb203a0e3b8"
+ },
+ "fresh-mint-chip-clotted-cream-ice-cream": {
+  "doc": "1pDsFpYa3gGfr-2pxfrGt09KaiWpzrSEfXWWfNIuWBzg",
+  "method": "create",
+  "pushed": "2026-12-12T04:44:33.985Z",
+  "sha": "4dd3fe22c7cb8d11672f0ca43ac3ecf212c5de5173c3a4c714828202c51d8380"
  },
  "fried-chicken-brine": {
   "doc": "1Uh3Mn8RNwK3OFCSNZ1go5YOnRLxfvlE8Dg8Z1fphcuo",
