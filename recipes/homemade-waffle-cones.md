@@ -187,3 +187,4 @@ nutrition:
 - Use 3 TBLS of batter per cone for 8-9 smaller cones.
 - Waffle bowls: same batter; drape each hot round into a small bowl and cool it there. Double them up for a sturdier bowl.
 - Source's own estimate: 244 calories per cone.
+- Household note (2026-12-11): these overwhelm most ice creams (big cone, rich batter, cinnamon and almond). For a cone that lets the ice cream lead, use Rose Levy Beranbaum's Waffle Cones. To lighten these instead: 2 TBLS of batter per cone (Chef's Choice's own amount for this machine), no cinnamon or almond, and cook only to pale gold.
