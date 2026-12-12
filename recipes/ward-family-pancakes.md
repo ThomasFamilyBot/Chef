@@ -14,50 +14,43 @@ tags: [breakfast, pancakes, kids, vegetarian, quick, gluten-free]
 techniques_skip: [broil]
 drive_doc_id: 1mIWghAWnuV5655o2uuoOfVVU0eRdc-ngzhE62NRVXaQ
 ingredients:
-  - measure: 1 box (14.2 oz, about 3 cups)
-    item: Buttermilk Mochi Pancake Mix
-    prep: Cravings by Chrissy Teigen
-    group: 1 -> Batter
-    qty: 1
-    unit: box
-    section: Baking
   - measure: 1 1/2 cups
     item: Whole Milk
-    group: 1 -> Batter
+    group: 1 -> Liquids
     qty: 1.5
     unit: cup
   - measure: 3
     item: Eggs
-    group: 1 -> Batter
+    group: 1 -> Liquids
     qty: 3
     unit: each
   - measure: 6 TBLS + 1 TBLS
     item: Unsalted Butter
     prep: 'Divided: 6 TBLS melted, 1 TBLS soft'
-    group: 1 -> Batter (then 2 -> Pan)
+    group: 1 -> Liquids (then 3 -> Pan)
     qty: 7
     unit: TBLS
+  - measure: 1 box (14.2 oz, about 2 3/4 cups)
+    item: Buttermilk Mochi Pancake Mix
+    prep: Cravings by Chrissy Teigen
+    group: 2 -> Mochi mix
+    qty: 1
+    unit: box
+    section: Baking
   - measure: For serving
     item: Maple Syrup
-    group: 3 -> Serve
+    group: 4 -> Serve
     qty: 0.5
     unit: cup
     nutrition: exclude
 nutrition:
-  computed: '2026-11-23'
+  computed: '2026-12-12'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
     calories: 2589.8
     protein_g: 49.2
     fat_g: 109.71
   lines:
-  - item: Buttermilk Mochi Pancake Mix (as Pancake mix, buttermilk mochi (Cravings), dry)
-    amount: 1 box (14.2 oz, about 3 cups) (1 box at 402 g each)
-    oz: 14.18
-    calories: 1440.0
-    protein_g: 17.99
-    fat_g: 3.01
-    source: label + estimate
   - item: Whole Milk (as Milk, whole)
     amount: 1 1/2 cups (1.5 cup at 244 g/cup)
     oz: 12.91
@@ -79,6 +72,13 @@ nutrition:
     protein_g: 0.84
     fat_g: 80.55
     source: 'USDA SR Legacy: Butter, without salt'
+  - item: Buttermilk Mochi Pancake Mix (as Pancake mix, buttermilk mochi (Cravings), dry)
+    amount: 1 box (14.2 oz, about 2 3/4 cups) (1 box at 402 g each)
+    oz: 14.18
+    calories: 1440.0
+    protein_g: 17.99
+    fat_g: 3.01
+    source: label + estimate
   assumptions:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
   - Volume and count measures converted to grams with the portion weights recorded in the table.
@@ -90,11 +90,11 @@ nutrition:
 **Heat the oven**
 
 - Set a rack in the middle of the oven. Heat the oven to 425°F.
-- Rub the 1 TBLS soft butter from `2 -> Pan` over the bottom and sides of a rimmed half sheet pan (13 by 18 inches).
+- Rub the 1 TBLS soft butter from `3 -> Pan` over the bottom and sides of a rimmed half sheet pan (13 by 18 inches).
 
 **Make the batter**
 
-- Make the batter exactly as the box directs, using the whole box.
+- Make the batter exactly as the box directs, using the whole box. Mix the liquid ingredients first.
 - Mix until just combined. Mochi mix clumps, so whisk out the big lumps, but don't beat it.
 - Let the batter rest 5 minutes.
 
@@ -114,6 +114,7 @@ nutrition:
 
 **Notes**
 
+- 1 cup of mix is 145 g.
 - Tested by the family on 2026-11-23: 425°F was great. Before that they had always baked it at about 350°F.
 - The batter amounts in the table are what a grocery listing shows for this mix, tripled for the whole box (1 cup mix, 1/2 cup milk, 1 egg, 2 TBLS oil or butter makes 6 pancakes). The box in your hand wins.
 - Mochi mix is made from sweet rice flour, so it bakes up chewy. It can look done on top while the middle is still gummy. When in doubt, give it 2 more minutes; it also firms up as it cools.
