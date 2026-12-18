@@ -77,7 +77,8 @@ function ackText() {
  * 70 characters, which put line breaks in the middle of sentences.
  *   - blank lines separate paragraphs; inside one, a line break is kept only before a list item
  *     ("1. ", "- ") or after a short line (a sign-off, "Recipe page: ..."), so a body that was
- *     already wrapped by hand reads as whole sentences again;
+ *     already wrapped by hand reads as whole sentences again; a line that is only a link
+ *     ("Recipe page:" / link / "Printable Google Doc:" / link) is never joined to its neighbours;
  *   - __text__ is italic and underlined; links are clickable.
  */
 function plain(text) { return String(text).replace(/__(.+?)__/g, '$1'); }
@@ -90,11 +91,13 @@ function toHtml(text) {
       .replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)\]'"])/g, '<a href="$1">$1</a>');
   }
   var item = /^\s*(\d+[.)]|[-*•])\s/;
+  var url = /^\s*https?:\/\/\S+\s*$/;  // a link on a line of its own keeps that line
   var paras = String(text).replace(/\r/g, '').trim().split(/\n\s*\n/).map(function (para) {
     var lines = [];
     para.split('\n').forEach(function (line) {
       var prev = lines.length ? lines[lines.length - 1] : null;
-      if (prev !== null && prev.length >= 55 && !item.test(line) && /\S/.test(line)) {
+      if (prev !== null && prev.length >= 55 && !item.test(line) && /\S/.test(line) &&
+          !url.test(prev) && !url.test(line)) {
         lines[lines.length - 1] = prev.replace(/\s+$/, '') + ' ' + line.trim();
       } else {
         lines.push(line);

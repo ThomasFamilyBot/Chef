@@ -39,7 +39,7 @@ Validate, build, commit and push (one commit per recipe is fine; push as the hou
 
 Google Doc: if `docs_api` is set, `python3 scripts/push_docs.py <slug>` creates it and records `drive_doc_id`; commit that. If not, use the `drive-export` skill when Google Drive tools are available in this session. If neither works, send the email without the Doc line and say so in the summary.
 
-Write the email to a file and send it with `python3 scripts/inbox.py reply <thread> --state waiting|done --body-file <file> [--slug <slug>]`. Plain text, short, the sender's first name if known, signed "ChefBot". **Never wrap lines by hand:** each paragraph and each list item is one line, however long (the script sends the mail as HTML too, and Gmail's own plain-text wrapping is what broke sentences mid-line before 2026-12-18). Blank line between paragraphs. `__words__` shows as italic and underlined; links become clickable. This applies to the summary email too. No nutrition numbers and no list of assumptions in emails to senders.
+Write the email to a file and send it with `python3 scripts/inbox.py reply <thread> --state waiting|done --body-file <file> [--slug <slug>]`. Plain text, short, the sender's first name if known, signed "ChefBot". **Never wrap lines by hand:** each paragraph and each list item is one line, however long (the script sends the mail as HTML too, and Gmail's own plain-text wrapping is what broke sentences mid-line before 2026-12-18). Blank line between paragraphs. `__words__` shows as italic and underlined; links become clickable. This applies to the summary email too. No nutrition numbers and no list of assumptions in emails to senders. **Parallel formatting:** sections that do the same job look the same. Each link gets its label on one line, the link alone on the next, and a blank line before the next label (asked for 2026-12-18, when the recipe page link sat beside its label and the Google Doc link sat under its own). The same goes for the summary email's added recipes.
 
 **Question** (`--state waiting`):
 
@@ -60,8 +60,11 @@ ChefBot
 ```
 Hi <name>, <Title> is in the library.
 
-Recipe page: <site_url>r/<slug>.html
-Printable Google Doc: <doc link>
+Recipe page:
+<site_url>r/<slug>.html
+
+Printable Google Doc:
+<doc link>
 
 Anything wrong? Reply to this email and I'll fix it.
 
