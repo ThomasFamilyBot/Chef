@@ -65,12 +65,47 @@ function lastFromSender(thread) {
 function ackText() {
   var family = props().getProperty('FAMILY');
   return 'Hi, this is ChefBot, ' + (family ? family + "'s" : 'a family') + ' recipe assistant. Your email arrived.\n\n' +
-    'What happens next:\n\n' +
+    '__What happens next:__\n\n' +
     '1. I read the recipe and add it to the family library, usually within 30 minutes.\n' +
     "2. If anything is unclear, I'll email you a question. Just reply to that email.\n" +
     "3. When it's done, you'll get a link to the recipe page and a printable Google Doc.\n\n" +
     'Thank you,\nChefBot\n';
 }
+
+/**
+ * Every email goes out as HTML as well as plain text. Gmail hard-wraps plain-text mail at about
+ * 70 characters, which put line breaks in the middle of sentences.
+ *   - blank lines separate paragraphs; inside one, a line break is kept only before a list item
+ *     ("1. ", "- ") or after a short line (a sign-off, "Recipe page: ..."), so a body that was
+ *     already wrapped by hand reads as whole sentences again;
+ *   - __text__ is italic and underlined; links are clickable.
+ */
+function plain(text) { return String(text).replace(/__(.+?)__/g, '$1'); }
+
+function toHtml(text) {
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function inline(s) {
+    return esc(s)
+      .replace(/__(.+?)__/g, '<i><u>$1</u></i>')
+      .replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)\]'"])/g, '<a href="$1">$1</a>');
+  }
+  var item = /^\s*(\d+[.)]|[-*•])\s/;
+  var paras = String(text).replace(/\r/g, '').trim().split(/\n\s*\n/).map(function (para) {
+    var lines = [];
+    para.split('\n').forEach(function (line) {
+      var prev = lines.length ? lines[lines.length - 1] : null;
+      if (prev !== null && prev.length >= 55 && !item.test(line) && /\S/.test(line)) {
+        lines[lines.length - 1] = prev.replace(/\s+$/, '') + ' ' + line.trim();
+      } else {
+        lines.push(line);
+      }
+    });
+    return '<p style="margin:0 0 1em 0">' + lines.map(inline).join('<br>') + '</p>';
+  });
+  return '<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.45">' + paras.join('') + '</div>';
+}
+
+function mailOptions(text) { return {name: 'ChefBot', htmlBody: toHtml(text)}; }
 
 function move(thread, from, to) {
   if (from) thread.removeLabel(label(from));
@@ -95,7 +130,7 @@ function check() {
       if (!msg || isAuto(msg)) { move(t, null, L.done); p.setProperty('HANDLED_' + t.getId(), String(now)); return; }
       var who = addressOf(msg.getFrom()), cache = CacheService.getScriptCache();
       var n = Number(cache.get('ack_' + who) || 0);
-      if (n < 5) { msg.reply(ackText(), {name: 'ChefBot'}); cache.put('ack_' + who, String(n + 1), 21600); }
+      if (n < 5) { var ack = ackText(); msg.reply(plain(ack), mailOptions(ack)); cache.put('ack_' + who, String(n + 1), 21600); }
       move(t, null, L.todo);
       fresh++;
     });
@@ -180,7 +215,8 @@ function handle(req) {
   if (req.action === 'notify') {
     var to = p.getProperty('SUMMARY');
     if (!to) return {ok: false, error: 'no summary address'};
-    GmailApp.sendEmail(to, String(req.subject || 'ChefBot inbox'), String(req.body || ''), {name: 'ChefBot'});
+    var body = String(req.body || '');
+    GmailApp.sendEmail(to, String(req.subject || 'ChefBot inbox'), plain(body), mailOptions(body));
     return {ok: true, to: to};
   }
 
@@ -201,7 +237,7 @@ function handle(req) {
     if (!req.body) return {ok: false, error: 'empty body'};
     var msg = lastFromSender(t);
     if (!msg) return {ok: false, error: 'no sender message'};
-    msg.reply(String(req.body), {name: 'ChefBot'});
+    msg.reply(plain(req.body), mailOptions(String(req.body)));
     setState(req.state === 'waiting' ? L.waiting : L.done);
     p.setProperty('HANDLED_' + t.getId(), since);
     if (req.slug) p.setProperty('SLUG_' + t.getId(), String(req.slug));

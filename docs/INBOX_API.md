@@ -40,4 +40,4 @@ Claude sends a test email to the address and checks each step: the acknowledgeme
 
 ## Changing the script later
 
-Edit it, then **Deploy → Manage deployments → edit → Version: New version → Deploy**. The URL stays the same. The acknowledgement text is `ackText()` in the script.
+Edit it, then **Deploy → Manage deployments → edit → Version: New version → Deploy**. The URL stays the same. The acknowledgement text is `ackText()` in the script. Every email is sent as HTML as well as plain text (`toHtml()`): Gmail hard-wraps plain-text mail at about 70 characters, which split sentences mid-line. `__words__` is italic and underlined.
