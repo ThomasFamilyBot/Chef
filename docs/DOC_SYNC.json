@@ -581,6 +581,12 @@
   "pushed": "2026-12-11T21:04:36.475Z",
   "sha": "7445741f52392bea6e13e0d716bbac140dadd1ca53cd74783983b9697c123f06"
  },
+ "melman-family-latkes": {
+  "doc": "1ctTLIWq6v0AUlHhpmSpRnLGpTlK3h2xkbXLXwwL9k8E",
+  "method": "create",
+  "pushed": "2026-12-19T22:43:16.823Z",
+  "sha": "2b953e87a50f82916f2eedb3cf702057b38407dfaf0595670309a14e737b0e7f"
+ },
  "minestrone-soup": {
   "doc": "19CeYHaY2TJ210um4UAZTHReu0FIkDL2LkY_7R8dw6NM",
   "method": "update",
