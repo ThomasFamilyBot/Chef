@@ -11,6 +11,12 @@
   "pushed": "2026-12-11T20:57:49.333Z",
   "sha": "73127aeb1a4e955ffb6a4b24e15a5c7c85125ee19d49eb3ee215f9b1ada4b27f"
  },
+ "ahi-tuna-carpaccio": {
+  "doc": "18HHElGAMJ6oqPHlv02SZnMnqdPhkuHmOhZSYTvroT2E",
+  "method": "create",
+  "pushed": "2026-12-22T01:30:31.121Z",
+  "sha": "695fbc801d5f667b6f0f8f9b4ced3304d78e384546cc258ece196c1a6d57fa19"
+ },
  "alleged-freds-tri-tip-marinade": {
   "doc": "1y6osc0mUwRUWGMwz3B2l-thNRm7tBGFUSUFfOsfF6u8",
   "method": "update",
@@ -352,6 +358,12 @@
   "method": "update",
   "pushed": "2026-12-11T21:02:08.517Z",
   "sha": "0ca84be1bb050d0aaf3ce7a6b4dd5c563da44043e46d55a11aff8ec442c85883"
+ },
+ "crispy-sweet-potato-kale-salad": {
+  "doc": "1JIv6V3CoroUoWX35tpRQTnV2dXqBZf7YwHum-vIXGBc",
+  "method": "create",
+  "pushed": "2026-12-22T01:30:28.239Z",
+  "sha": "24ee22406b7574f5ef296a74b46eb0594474a49ee076fad7935dd54e798ff421"
  },
  "deepas-cannellini-beans": {
   "doc": "1cIEnPgfjyufDZ2jMow25jpC0cmzhejW2LicUG8lB_vY",
