@@ -15,7 +15,7 @@ What it does (see starter/README.md for the whole procedure, including publishin
 
 Nothing is pushed anywhere. The output directory is a plain folder, with no git history.
 """
-import re, subprocess, sys, shutil, pathlib, yaml
+import hashlib, re, subprocess, sys, shutil, pathlib, yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OVERLAY = ROOT / "starter" / "overlay"
@@ -31,7 +31,7 @@ SAMPLE_RECIPES = [
 # Tracked paths that never go into the starter (prefix match). Overlay files replace some of them.
 EXCLUDE = [
     "starter/", "recipes/", "README.md", "data/site.yaml", "data/menus.yaml", "data/pairings.yaml",
-    "data/items.yaml", "data/shopping_templates/", "site/static/items/", "site/static/launch-icon.png", "docs/DOC_MAP.md",
+    "data/items.yaml", "data/shopping_templates/", "site/static/items/", "docs/DOC_MAP.md",
     "docs/DRIVE_TRASH_LOG.md", "docs/DOC_SYNC.json", "answers/", "data/taste_lenses.yaml",
     ".github/workflows/starter.yml",
 ]
@@ -39,6 +39,12 @@ EXCLUDE = [
 STRIP_RECIPE_KEYS = ("drive_doc_id", "source_doc")
 
 TEXT_EXT = {".md", ".py", ".yaml", ".yml", ".csv", ".html", ".js", ".css", ".json", ".sh", ".gs", ".svg", ".txt", ""}
+
+# Drawn artwork that may ship although it is a binary: path -> sha256 of the exact file that was looked at.
+# Any other binary, or a changed version of one of these, still fails the scrub. Never list a photo.
+REVIEWED_BINARIES = {
+    "site/static/launch-icon.png": "512f9a800003357802ad16111189df438e7270497d43579c34b19b8b582935d6",
+}
 
 # Extra words that must never appear in an export (first names of family and friends, employers, schools).
 # The list names, emails and ids in data/site.yaml and every recipe's Google Doc id are added automatically.
@@ -185,7 +191,7 @@ def main():
             continue
         rel = p.relative_to(out)
         if not is_text(p):
-            if p.name != ".gitkeep":
+            if p.name != ".gitkeep" and REVIEWED_BINARIES.get(rel.as_posix()) != hashlib.sha256(p.read_bytes()).hexdigest():
                 hits.append(f"{rel}: binary file (photos and other binaries are not exported; check it)")
             continue
         for n, line in enumerate(p.read_text(encoding="utf-8", errors="replace").splitlines(), 1):

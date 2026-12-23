@@ -42,6 +42,7 @@ ingredients:
     group: 1 -> Marinate the beef (then 5 -> Sauce combo)
     qty: 4
     unit: TBLS
+    section: International
   - measure: 1 TBLS + 2 tsp
     item: Toasted Sesame Oil
     prep: 1 TBLS marinade, 2 tsp sauce
