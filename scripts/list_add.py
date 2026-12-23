@@ -2,8 +2,8 @@
 """Add items to a person's shared shopping list (the Google Sheet behind lists_api).
 
 Usage:
-  python3 scripts/list_add.py --list Ahin "Produce:Yellow Onion" "Household:Aleve" ["Produce:2 each:Lemon"]
-  python3 scripts/list_add.py --list Ahin --show
+  python3 scripts/list_add.py --list NAME "Produce:Yellow Onion" "Household:Aleve" ["Produce:2 each:Lemon"]
+  python3 scripts/list_add.py --list NAME --show
 
 Each item is SECTION:ITEM or SECTION:AMOUNT:ITEM. SECTION must be a name from data/store_sections.yaml.
 Items are added as custom rows; everything already on the list (recipes, checkmarks) is kept.
