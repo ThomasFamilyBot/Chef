@@ -15,6 +15,7 @@ https://thomasfamilybot.github.io/Chef/
 - **Item details**: an item with a small picture after its name has a photo. Tap the name to see the photo, notes such as brand and size, and which lists and recipes use it. Send Claude a photo of a product and say which item it is to add one.
 - **Share a list**: press **Copy share link** and text it. Whoever opens it sees the same list and can check things off on their own phone.
 - **Ask**: type a food question and press **Ask in Claude**. It opens a new Claude session with the question typed in (follow the note under the box about where to send it, if there is one, then send). ChefBot gives a quick take, asks what you're in the mood for, then researches the internet and answers with its best picks; library recipes come last, only when they compete. When you're done it asks whether to publish the answer; published answers are listed on the Ask page.
+- **Launcher** (`launch.html` on the site): a phone start page with the first shopping list, the Claude project (`project_url` in `data/site.yaml`) and recipe lookup. Open it in Safari, then Share → Add to Home Screen.
 - **Nutrition**: whole-recipe calories, protein and fat on every recipe page and Google Doc, with the line items and assumptions behind them, plus the canonical ingredient table.
 
 ## Making any change

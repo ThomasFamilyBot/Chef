@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>{{ site.bot_name or "ChefBot" }}</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="{{ site.bot_name or "ChefBot" }}">
+<meta name="theme-color" content="#c2471d">
+<link rel="apple-touch-icon" href="static/launch-icon.png">
+<link rel="icon" href="static/launch-icon.png">
+<link rel="manifest" href="launch.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Work+Sans:wght@400;500;600&display=swap">
+{# Phone launcher, meant for Add to Home Screen: list, project link, recipe lookup. Built by scripts/build.py. #}
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1614);--ink:light-dark(#1f1b18,#f3efe9);--mute:light-dark(#655d56,#b5aba2);--line:light-dark(#e3ddd5,#3b332e);--fire:light-dark(#c2471d,#a93a14);--amber:#f4a63a;--char:light-dark(#1f1b18,#0d0b0a);--field:light-dark(#fff,#2a2320)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+.in{max-width:620px;margin:auto;padding-inline:18px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--fire);color:#fff;overflow:hidden}
+header .in{position:relative;padding-top:20px;height:172px}
+h1{font:700 46px/1.05 Fraunces,Georgia,serif;margin:0}
+.grill{position:absolute;inset:auto 0 0;width:100%;height:112px;display:block}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:f 1.7s ease-in-out infinite alternate}
+.fl:nth-child(even){animation-duration:1.25s}
+@keyframes f{from{transform:scaleY(.86)}to{transform:scaleY(1.06)}}
+</style>
+<header><div class="in"><h1>{{ site.bot_name or "ChefBot" }}</h1>
+<svg class="grill" viewBox="0 0 390 112" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g fill="#f4a63a"><path class="fl" d="M30 112c-14-20 0-32 9-46 1 13 10 16 10 27 8-9 7-20 4-30 17 11 23 30 13 49z"/><path class="fl" d="M104 112c-10-14 0-24 7-34 0 10 8 12 8 20 6-7 6-15 3-22 12 8 17 22 9 36z"/><path class="fl" d="M172 112c-14-20 0-32 9-46 1 13 10 16 10 27 8-9 7-20 4-30 17 11 23 30 13 49z"/><path class="fl" d="M250 112c-10-14 0-24 7-34 0 10 8 12 8 20 6-7 6-15 3-22 12 8 17 22 9 36z"/><path class="fl" d="M312 112c-14-20 0-32 9-46 1 13 10 16 10 27 8-9 7-20 4-30 17 11 23 30 13 49z"/></g>
+<g fill="#ffe0a3"><path class="fl" d="M40 112c-5-9 1-15 6-22 3 8 12 12 6 22z"/><path class="fl" d="M182 112c-5-9 1-15 6-22 3 8 12 12 6 22z"/><path class="fl" d="M322 112c-5-9 1-15 6-22 3 8 12 12 6 22z"/></g>
+<!-- steak and corn on the grate -->
+<path d="M196 46c-4-19 17-29 40-26 17 2 34-3 41 9 6 12-4 21-19 20-22-1-57 6-62-3z" fill="#6e2a12"/><path d="M203 43c-1-12 14-18 33-15 14 2 28-2 33 5" fill="none" stroke="#f3d3b3" stroke-width="4" stroke-linecap="round"/>
+<rect x="298" y="30" width="58" height="19" rx="9.500" fill="#f7c948"/><path d="M308 31v17m9-18v19m9-19v19m9-19v19m9-18v17M299 40h56" stroke="#c98a14" stroke-width="1.500"/><path d="M300 32c-16-8-26-2-32 5 10 9 22 12 34 9z" fill="#7a9a3a"/>
+<g fill="#1f1b18"><rect y="49" width="390" height="6"/><path d="M14 55h4v9h-4zM54 55h4v9h-4zM94 55h4v9h-4zM134 55h4v9h-4zM174 55h4v9h-4zM214 55h4v9h-4zM254 55h4v9h-4zM294 55h4v9h-4zM334 55h4v9h-4zM374 55h4v9h-4z"/></g>
+</svg></div></header>
+<style>
+.go{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-block:18px 6px}
+.go a{display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:122px;padding:15px;border-radius:16px;font-weight:600;font-size:18px;line-height:1.2}
+.go a:active,.res a:active{opacity:.75}
+.go svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.go .l{background:var(--amber);color:#1f1b18}.go .p{background:var(--char);color:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.find{padding-block:16px 40px}
+.find label{display:block;font:700 26px/1.1 Fraunces,Georgia,serif;margin-bottom:10px}
+.box{position:relative}
+#q{width:100%;height:54px;font:500 17px "Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--field);border:2px solid var(--ink);border-radius:14px;padding:0 50px 0 16px;appearance:none}
+#q::placeholder{color:var(--mute)}#q::-webkit-search-cancel-button{display:none}
+#x{position:absolute;right:5px;top:5px;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:26px;cursor:pointer}
+#chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+#chips button{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:none;color:var(--ink);font:500 15px "Work Sans",system-ui,sans-serif;cursor:pointer}
+#chips button[aria-pressed=true]{background:var(--fire);border-color:var(--fire);color:#fff}
+#n{color:var(--mute);font-size:15px;margin:16px 0 0}
+.res{list-style:none;margin:6px 0 0;padding:0}
+.res a{display:block;padding:13px 0;border-bottom:1px solid var(--line);min-height:44px}
+.res b{display:block;font-weight:600;font-size:17px;line-height:1.3}.res span{color:var(--mute);font-size:14px}
+.all{display:flex;align-items:center;min-height:48px;margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+</style>
+<main class="in">
+<nav class="go" aria-label="Quick links">
+<a class="l" id="list" href="shop.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5h4l4 16h14l4-11H8.500"/><circle cx="13" cy="27" r="2"/><circle cx="23" cy="27" r="2"/></svg>{{ (site.lists or ["Household"])[0] }} shopping list</a>
+{% set project = site.project_url or "https://claude.ai/new" %}<a class="p" href="{{ project }}" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 20C3 19 2 11 8 10c1-7 15-7 16 0 6 1 5 9-1 10v7H9zM9 23h14"/></svg>{{ site.bot_name or "ChefBot" }} project</a>
+</nav>
+<section class="find">
+<label for="q">Recipe lookup</label>
+<div class="box"><input id="q" type="search" placeholder="Name or ingredients" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button id="x" aria-label="Clear search" hidden>×</button></div>
+<div id="chips" role="group" aria-label="Browse by tag"></div>
+<p id="n" aria-live="polite"></p>
+<ul class="res" id="res"></ul>
+<a class="all" href="index.html">Open the full recipe site</a>
+</section></main>
+<script>
+{
+// [slug, title, total minutes, tags, ingredients] copied from the recipe library
+const DATA={{ launch|tojson }};
+const TAGS=['main','chicken','beef','pork','pasta','weeknight','side','dessert','drink'];
+const $=i=>document.getElementById(i),q=$('q'),res=$('res'),n=$('n'),x=$('x');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g,'');
+const R=DATA.map(([s,t,m,g,i])=>({s,t,m,g,i,nt:norm(t),ng:g.map(norm),ni:i.map(norm)}));
+let tag='';
+const time=m=>!m?'':m<60?m+' min':m<1440?(m/60|0)+' hr'+(m%60?' '+m%60+' min':''):Math.round(m/144)/10+' days';
+function draw(){
+  const words=norm(q.value).split(/[\s,]+/).filter(Boolean),out=[];
+  x.hidden=!q.value;
+  for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.t===tag);
+  res.replaceChildren();
+  if(!words.length&&!tag){n.textContent='{{ launch|length }} recipes. Type to search, or tap a tag.';return}
+  for(const r of R){
+    if(tag&&!r.g.includes(tag))continue;
+    let score=0;const why=[];
+    const ok=words.every(w=>{
+      if(r.nt.includes(w)){score+=(' '+r.nt).includes(' '+w)?10:6;return true}
+      if(r.ng.some(g=>g.startsWith(w))){score+=4;return true}
+      const k=r.ni.findIndex(i=>i.includes(w));
+      if(k>=0){score+=1;if(!why.includes(r.i[k]))why.push(r.i[k]);return true}
+      return false});
+    if(ok)out.push({r,score,why});
+  }
+  out.sort((a,b)=>b.score-a.score);
+  n.textContent=out.length?out.length+(out.length===1?' recipe':' recipes'):'No match.';
+  for(const {r,why} of out){
+    const li=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');
+    a.href='r/'+encodeURIComponent(r.s)+'.html';
+    b.textContent=r.t;s.textContent=[time(r.m),why.length?'uses '+why.join(', '):r.g.slice(0,3).join(', ')].filter(Boolean).join(' · ');
+    a.append(b,s);li.append(a);res.append(li);
+  }
+}
+for(const t of TAGS){const b=document.createElement('button');b.type='button';b.dataset.t=t;b.textContent=t[0].toUpperCase()+t.slice(1);b.onclick=()=>{tag=tag===t?'':t;draw()};$('chips').append(b)}
+q.addEventListener('input',draw);
+q.addEventListener('keydown',e=>{if(e.key==='Enter')q.blur()});
+x.onclick=()=>{q.value='';draw();q.focus()};
+// keep the search when coming back from a recipe
+const KEY='chef.launch';
+const keep=()=>{try{sessionStorage.setItem(KEY,JSON.stringify({q:q.value,tag}))}catch{}};
+addEventListener('pagehide',keep);res.addEventListener('click',keep);
+try{const d=JSON.parse(sessionStorage.getItem(KEY)||'{}');q.value=d.q||'';tag=d.tag||''}catch{}
+// this button always opens the first list, whichever one was used last (same key as app.js)
+$('list').addEventListener('click',()=>{try{localStorage.setItem('chef.list',{{ (site.lists or ["Household"])[0]|tojson }})}catch{}});
+draw();
+}
+</script></body></html>

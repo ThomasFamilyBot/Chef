@@ -33,6 +33,7 @@ equipment:
 # --- GitHub
 repo: ThomasFamilyBot/chef       # owner/repository
 site_url: https://thomasfamilybot.github.io/Chef/
+project_url: "https://claude.ai/code/project/chan_01JUy74ipQn4mDf38uTfsZZm"   # the project button on launch.html (needs a Claude sign-in to open)
 
 # --- shopping lists: one list per name; these names show on the public site
 lists:

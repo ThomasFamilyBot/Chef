@@ -140,6 +140,14 @@ def main():
 
     (DIST / "index.html").write_text(env.get_template("index.html").render(base="", **ctx), encoding="utf-8")
     (DIST / "shop.html").write_text(env.get_template("shop.html").render(base="", **ctx), encoding="utf-8")
+    # phone launcher (Add to Home Screen): [slug, title, minutes, tags, ingredients] per recipe
+    launch = [[r["slug"], r["title"], (r.get("times") or {}).get("total") or 0, r.get("tags") or [],
+               sorted({str(i["item"]) for i in r.get("ingredients") or [] if i.get("item")})]
+              for r in sorted(recipes, key=lambda r: r["title"].lower())]
+    (DIST / "launch.html").write_text(env.get_template("launch.html").render(base="", launch=launch, **ctx), encoding="utf-8")
+    bot = site.get("bot_name") or "ChefBot"
+    (DIST / "launch.webmanifest").write_text(json.dumps({"name": bot, "short_name": bot, "start_url": "launch.html", "scope": "./", "display": "standalone",
+        "background_color": "#c2471d", "theme_color": "#c2471d", "icons": [{"src": "static/launch-icon.png", "sizes": "512x512", "type": "image/png"}]}), encoding="utf-8")
     (DIST / "ask.html").write_text(env.get_template("ask.html").render(base="", **ctx), encoding="utf-8")
     (DIST / "menus.html").write_text(env.get_template("menus.html").render(base="", **ctx), encoding="utf-8")
     if site.get("submission_email"):
