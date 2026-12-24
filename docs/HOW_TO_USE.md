@@ -7,6 +7,8 @@ https://thomasfamilybot.github.io/Chef/
 - **Recipes**: search by title, ingredient, or any word in the directions. Click a tag to filter. Each recipe page has a **Print** button (the ingredient table stays on one page) and a **+ Shopping list** button.
 - **Filters** on the Recipes page: total time, course, protein, and an ingredient search box (comma-separated ingredients) that ranks recipes by how many of them they use.
 - **Menus**: dinners we've cooked, with the run of show. One tap adds every library recipe on a menu to the shopping list. Recipe pages show "Pairs well with" and the menus they're on.
+- **Drinks**: every drink recipe, with filters by spirit. **My bar** lists the bottles you own and what they can make.
+- **Variations** (from the Drinks page, or **Try variations** on a drink's page): set the flavor you want, or choose a bottle and the others change to suit it. **Lock** keeps a bottle. **Start from a bottle** shows every drink that can use it. **Copy link** shares the exact build.
 - **Shopping List**: tick the recipes you're cooking (and a multiplier, e.g. ×2 for a crowd) plus any templates such as *House Staples*. Same items from different recipes are added together; the list is grouped by store section. Check items off as you shop. Checkmarks are saved on *your* phone.
 - **Status light** under the list switch: green = the shared list is in sync, yellow = saving or just updated from another phone, red = the shared sheet can't be reached (the message says why); the page keeps working from the phone's copy.
 - **Menus** and **Recipes** pickers collapse to get you to the list faster; the open/closed state is remembered on your phone.
@@ -40,6 +42,7 @@ What to say:
 - "Add 'Paper towels' to the House Staples template."
 - "Make a new shopping template called 'Taco night'."
 - "What goes with the Zuni chicken?" / "Plan a dinner for 8 on Saturday, grill, not too much work."
+- A photo of a bottle: "Add this to my bar." / "We're out of Campari." / "What can I make with this?"
 - "What should we add to the library next?"
 
 Claude will ask the reference/hyperlink questions if the source doesn't answer them, then write the file, validate it, build the site, commit and push. The site rebuilds in about a minute.

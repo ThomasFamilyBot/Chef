@@ -1,0 +1,42 @@
+# Where ChefBot looks a bottle up, in order. It stops at the first detailed evaluation of that exact bottling; nothing is merged.
+# The procedure is .claude/skills/bottle-intake/SKILL.md. 1 to 3 are the household's picks (2026-12-24); the rest were checked that day.
+# covers: which bottle types a source is used for ("all" = every type).
+# rule for adding one: a named person or standing panel tasted it, the review describes the flavor in its own words,
+#   and the site says how it handles samples and ads (or nothing suggests that brands pay for scores). Ask the household first.
+sources:
+- name: Bitters & Bottles
+  url: https://www.bittersandbottles.com/
+  covers: all
+  why: The household's first choice. Its cocktail builder has 1 to 5 flavor scores for many bottles.
+- name: San Francisco Wine Trading
+  url: https://www.sfwtc.com/all-spirits?bs=700
+  covers: all
+  why: The household's second choice. Skip a page that only repeats the producer's official tasting notes.
+- name: K&L
+  url: https://www.klwines.com/products/spirits
+  covers: all
+  why: The household's third choice. Use the signed staff reviews, not unsigned product copy.
+- name: Distiller
+  url: https://distiller.com/
+  covers: all
+  why: Reviews are signed by spirits buyers, bartenders, writers and educators, with a flavor profile per bottle. The site does not say whether brands pay.
+- name: Difford's Guide
+  url: https://www.diffordsguide.com/beer-wine-spirits
+  covers: all
+  why: Simon Difford tastes every product. Strong on vermouth, bitters and liqueurs. It takes drinks advertising and does not taste blind.
+- name: Breaking Bourbon
+  url: https://www.breakingbourbon.com/
+  covers: [rye, bourbon, whiskey]
+  why: Three named reviewers rate nose, palate and finish separately. Free samples and ads are labeled. American whiskey only.
+- name: Whisky Advocate
+  url: https://whiskyadvocate.com/ratings-reviews
+  covers: [rye, bourbon, whiskey, scotch]
+  why: A standing tasting panel with a large archive. For whisky from outside the US that the others don't have.
+- name: Tequila Matchmaker
+  url: https://www.tequilamatchmaker.com/
+  covers: [tequila, mezcal]
+  why: Its panel must have profiled at least 50 tequilas. Use the panel's score and flavor notes, never the community's.
+never:
+- crowd or community ratings
+- unsigned store descriptions, and producers' tasting notes repeated by a store
+- ads and sponsored posts

@@ -31,7 +31,7 @@ SAMPLE_RECIPES = [
 # Tracked paths that never go into the starter (prefix match). Overlay files replace some of them.
 EXCLUDE = [
     "starter/", "recipes/", "README.md", "data/site.yaml", "data/menus.yaml", "data/pairings.yaml",
-    "data/items.yaml", "data/shopping_templates/", "site/static/items/", "docs/DOC_MAP.md",
+    "data/items.yaml", "data/bottles.yaml", "data/bottle_sources.yaml", "data/variations.yaml", "data/shopping_templates/", "site/static/items/", "docs/DOC_MAP.md",
     "docs/DRIVE_TRASH_LOG.md", "docs/DOC_SYNC.json", "answers/", "data/taste_lenses.yaml",
     ".github/workflows/starter.yml",
 ]

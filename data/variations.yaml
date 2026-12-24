@@ -1,0 +1,50 @@
+# Which drinks have variations, and what can change. Not every drink belongs here.
+# recipe:  the library recipe that is the base. Its amounts and method are used as they stand; a slot swaps only the bottle.
+# axes:    the flavor sliders. key = a flavor in data/bottles.yaml; low / high = the words at each end.
+# slots:   the bottles that can be swapped. item = the ingredient's name in the recipe; types = bottle types that fit;
+#          base = the bottle shown before anyone changes anything (the recipe as written); its id is its name in
+#          lowercase with hyphens; weight = how much the slot counts toward the drink's flavor; garnish: true = never counted as missing from My bar.
+#          pick: true = the page offers a choice of type (gin or vodka), and the first type is the default; base_for = the base bottle for the others.
+# named:   library recipes that change more than the bottle (a Boulevardier). Add one when the household finds one it loves.
+- recipe: manhattan
+  axes:
+  - {key: spicy, name: Spicy, low: Mild, high: Bold}
+  - {key: rich, name: Rich, low: Light, high: Luxurious}
+  - {key: sweet, name: Sweet, low: Dry, high: Sweet}
+  - {key: bitter, name: Bitter, low: Soft, high: Bitter}
+  slots:
+  - {id: rye, name: Rye, item: Rye Whiskey, base: rittenhouse-rye, types: [rye], weight: 2}
+  - {id: vermouth, name: Sweet vermouth, item: Sweet Vermouth, base: carpano-antica, types: [sweet-vermouth], weight: 1.5}
+  - {id: bitters, name: Bitters, item: Angostura Bitters, base: angostura-aromatic-bitters, types: [bitters], weight: 0.7}
+  - {id: cherry, name: Cherry, item: Cocktail Cherries, base: luxardo-maraschino-cherries, types: [cherry], weight: 0.3, garnish: true}
+- recipe: negroni
+  axes:
+  - {key: bitter, name: Bitter, low: Soft, high: Assertive}
+  - {key: sweet, name: Sweet, low: Dry, high: Lush}
+  - {key: citrus, name: Citrus, low: Subtle, high: Bright}
+  - {key: botanical, name: Botanic, low: Clean, high: Botanical}
+  slots:
+  - {id: gin, name: Gin, item: Gin, base: beefeater, types: [gin], weight: 1}
+  - {id: vermouth, name: Sweet vermouth, item: Sweet Vermouth, base: cocchi-vermouth-di-torino, types: [sweet-vermouth], weight: 1}
+  - {id: aperitivo, name: Bitter aperitivo, item: Campari, base: campari, types: [aperitivo], weight: 1}
+  named:
+  - {slug: snowy-negroni, note: "Clear and gentler: Cocchi Americano for the Campari, dry vermouth for the sweet"}
+- recipe: mai-tai
+  axes:
+  - {key: funky, name: Funky, low: Mild, high: Bold}
+  - {key: rich, name: Rich, low: Light, high: Lush}
+  - {key: citrus, name: Citrus, low: Soft, high: Bold}
+  - {key: style, name: Style, low: Classic, high: Adventurous}
+  slots:
+  - {id: base-rum, name: Base rum, item: Aged Rum, base: appleton-estate-signature, types: [aged-rum], weight: 1.25}
+  - {id: character-rum, name: Character rum, item: Rhum Agricole, base: clement-vsop, types: [character-rum], weight: 1}
+  - {id: orange, name: Orange liqueur, item: Orange Liqueur, base: ferrand-dry-curacao, types: [orange-liqueur], weight: 0.6}
+  - {id: orgeat, name: Orgeat, item: Orgeat, base: liber-co-almond-orgeat, types: [orgeat], weight: 0.5}
+- recipe: martini
+  axes:
+  - {key: botanical, name: Botanic, low: Subtle, high: Bold}
+  - {key: savory, name: Savory, low: Clean, high: Savory}
+  slots:
+  - {id: spirit, name: Gin or vodka, item: Gin, base: beefeater, types: [gin, vodka], weight: 2, pick: true, base_for: {vodka: titos}}
+  - {id: vermouth, name: Dry vermouth, item: Dry Vermouth, base: dolin-dry, types: [dry-vermouth], weight: 1}
+  - {id: garnish, name: Twist or olive, item: Lemon, base: lemon-twist, types: [martini-garnish], weight: 0.5, garnish: true}

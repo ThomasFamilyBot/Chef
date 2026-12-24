@@ -40,6 +40,7 @@
   <a href="{{ base }}index.html">Recipes</a>
   <a href="{{ base }}shop.html">List <span id="nav-count" class="pill"></span></a>
   <a href="{{ base }}menus.html">Menus</a>
+  {% if drink_recipes %}<a href="{{ base }}drinks.html">Drinks</a>{% endif %}
   <details class="nav-more" id="nav-more">
     <summary class="fold"><svg class="legs legs-sm" viewBox="0 0 32 32" aria-hidden="true"><g class="leg-v"><use href="#drumstick-sm"/></g><g class="leg-h"><use href="#drumstick-sm"/></g></svg>Resources</summary>
     <div class="nav-panel">

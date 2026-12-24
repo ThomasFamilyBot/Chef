@@ -3,6 +3,7 @@
 import sys, re, pathlib, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from chef_lib import *
+import drinks_lib
 
 FRACTION_GLYPHS = "½⅓⅔¼¾⅛⅜⅝⅞"
 BARE_UNITS_OK = {"g", "tsp", "TBLS", "cup", "cups", "oz", "fl oz", "lb", "lbs"}
@@ -191,6 +192,8 @@ def main(argv):
                     continue
                 if count_in(ing.get("measure"), info["buy"]) is not None:
                     print(f"WARN  {r['slug']}.md: {ing['item']}: the measure gives a count ({ing['measure']!r}) but qty/unit is {ing.get('qty')} {ing.get('unit')}; run scripts/align_shop_units.py --write")
+        for e in drinks_lib.check({r["slug"]: r for r in load_all(sections)}):
+            print(f"ERROR {e}"); bad += 1
         _, aerrs = load_answers(slugs)
         for e in aerrs:
             print(f"ERROR answers/{e}"); bad += 1

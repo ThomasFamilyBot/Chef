@@ -50,6 +50,13 @@
   const getCustom = () => getState().custom;
   function setCustom(list) { const s = getState(); s.custom = list; saveState(s); }
   function addCustom(section, amount, item) { const l = getCustom(); l.push({ id: 'c' + Date.now() + Math.random().toString(36).slice(2, 6), section, amount: amount || '', item: item || '' }); setCustom(l); }
+  // add several of our own rows at once, skipping any already on the list; returns how many were added
+  function addItems(rows) {
+    const l = getCustom(), have = new Set(l.map(c => norm(c.item)));
+    const add = rows.filter(r => !have.has(norm(r.item))).map((r, i) => ({ id: 'c' + Date.now() + i + Math.random().toString(36).slice(2, 6), ...r }));
+    if (add.length) setCustom(l.concat(add));
+    return add.length;
+  }
   const checked = () => getState().checked;
   function setChecked(c) { const s = getState(); s.checked = c; saveState(s); }
 
@@ -580,5 +587,5 @@
     data().then(() => { syncSwitch(); syncPicker(); render(); updateNav(); startPolling(); });
   }
 
-  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, pull, showItem };
+  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, addItems, refresh: updateNav, pull, showItem };
 })(window);

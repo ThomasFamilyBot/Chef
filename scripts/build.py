@@ -7,6 +7,7 @@ from shop_units import item_units
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup, escape
 from chef_lib import *
+import drinks_lib
 import html as _html
 
 SITE = ROOT / "site"
@@ -117,6 +118,18 @@ def main():
         r["pairs"] = pairs_by.get(r["slug"], [])
         r["menus"] = [m for m in menus if r["slug"] in m["listed"]]
 
+    # drinks: the Drinks page, and Variations for the few drinks in data/variations.yaml
+    derrs = drinks_lib.check(by_slug)
+    if derrs:
+        sys.exit("\n".join(derrs))
+    variations = drinks_lib.load_variations()
+    for v in variations:
+        by_slug[v["recipe"]]["variations"] = True
+        for n in v.get("named") or []:
+            by_slug[n["slug"]]["named_variation_of"] = by_slug[v["recipe"]]
+    drinks_data = drinks_lib.page_data(by_slug) if variations else None
+    drink_recipes = sorted((r for r in recipes if "drink" in (r.get("tags") or [])), key=lambda r: r["title"].lower())
+
     env = Environment(loader=FileSystemLoader(SITE / "templates"), autoescape=select_autoescape(["html"]))
     env.filters["fmt_time"] = fmt_time
     env.filters["frac"] = frac_filter
@@ -136,7 +149,8 @@ def main():
         a["body_html"] = frac_html(md(a["body_md"])) if a["body_md"] else ""
         for lb in a["library"]:
             lb["title"] = by_slug[lb["slug"]]["title"]
-    ctx = dict(answers=answers, recipes=recipes, templates=templates, sections=[s["name"] for s in sections], built=built, menus=menus, site=site)
+    ctx = dict(answers=answers, recipes=recipes, templates=templates, sections=[s["name"] for s in sections], built=built, menus=menus, site=site,
+               drink_recipes=drink_recipes, drinks_data=drinks_data)
 
     (DIST / "index.html").write_text(env.get_template("index.html").render(base="", **ctx), encoding="utf-8")
     (DIST / "shop.html").write_text(env.get_template("shop.html").render(base="", **ctx), encoding="utf-8")
@@ -150,6 +164,10 @@ def main():
         "background_color": "#c2471d", "theme_color": "#c2471d", "icons": [{"src": "static/launch-icon.png", "sizes": "512x512", "type": "image/png"}]}), encoding="utf-8")
     (DIST / "ask.html").write_text(env.get_template("ask.html").render(base="", **ctx), encoding="utf-8")
     (DIST / "menus.html").write_text(env.get_template("menus.html").render(base="", **ctx), encoding="utf-8")
+    if drink_recipes:
+        (DIST / "drinks.html").write_text(env.get_template("drinks.html").render(base="", **ctx), encoding="utf-8")
+    if drinks_data:
+        (DIST / "variations.html").write_text(env.get_template("variations.html").render(base="", **ctx), encoding="utf-8")
     if site.get("submission_email"):
         (DIST / "contribute.html").write_text(env.get_template("contribute.html").render(base="", **ctx), encoding="utf-8")
     canonical = load_canonical()

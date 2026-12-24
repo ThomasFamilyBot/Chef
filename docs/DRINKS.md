@@ -1,0 +1,35 @@
+# Drinks, variations and My bar
+
+The **Drinks** page lists every recipe with `course: drink`. The other two parts are optional: they appear when `data/variations.yaml` and `data/bottles.yaml` exist. The procedure for adding bottles is `.claude/skills/bottle-intake/SKILL.md`.
+
+## data/variations.yaml
+
+```yaml
+- recipe: negroni              # library recipe; its amounts and method are used
+  axes:                        # the flavor sliders
+  - {key: bitter, name: Bitter, low: Soft, high: Assertive}
+  slots:                       # the bottles that can be swapped
+  - {id: gin, name: Gin, item: Gin, base: beefeater, types: [gin], weight: 1}
+  named:                       # recipes that change more than the bottle
+  - {slug: snowy-negroni, note: "Clear and gentler"}
+```
+
+`item` is the ingredient's name in the recipe. `base` is the bottle shown first. `weight` is how much the slot counts toward the drink's flavor. `garnish: true` is never counted as missing from My bar. `pick: true` offers a choice of type (gin or vodka), and `base_for` names the first bottle for the other types.
+
+## data/bottles.yaml
+
+```yaml
+bottles:
+- name: Campari
+  type: aperitivo
+  scores: {bitter: 5, sweet: 4}   # 1 to 5: spicy, rich, sweet, bitter, botanical, citrus, savory, funky, style
+  scored_by: source               # source | chefbot (from its review) | estimate
+  source: {name: Shop, url: https://...}
+  my_bar: true
+```
+
+Change it with `scripts/bottle.py` (`list`, `add`, `have`, `out`).
+
+## How the bottles are matched
+
+The page opens on the recipe's own bottles. When someone moves a slider or chooses a bottle, `site/static/drinks.js` tries every combination of the bottles that are left and keeps the one whose weighted flavor is closest to the sliders. A slider that was moved counts three times as much as one left at Balanced. A locked bottle never changes; the others make up for it. The address holds the whole build, so a copied link opens the same bottles.
