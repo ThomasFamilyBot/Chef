@@ -68,8 +68,8 @@
   }
 
   /* ---------- state in the address, so a build can be shared ---------- */
-  // shown: the ids of the bottles on screen; null means work them out (build)
-  function blank(slug) { return { d: slug, sliders: {}, locks: {}, kind: {}, barOnly: false, shown: null }; }
+  // shown: the ids of the bottles on screen; null means work them out (build). n: how many drinks. fixed: the whole drink is locked
+  function blank(slug) { return { d: slug, sliders: {}, locks: {}, kind: {}, barOnly: false, shown: null, n: 1, fixed: false }; }
   function toHash(st) {
     const kv = o => Object.entries(o).map(([k, v]) => k + '.' + v).join('_');
     const p = new URLSearchParams({ d: st.d });
@@ -78,7 +78,9 @@
     if (Object.keys(st.locks).length) p.set('l', kv(st.locks));
     if (Object.keys(st.kind).length) p.set('k', kv(st.kind));
     if (st.barOnly) p.set('bar', '1');
-    if (st.shown && !untouched(st)) p.set('b', st.shown.join('_'));
+    if (st.n > 1) p.set('n', st.n);
+    if (st.fixed) p.set('f', '1');
+    if (st.shown && (st.fixed || !untouched(st))) p.set('b', st.shown.join('_'));
     return '#' + p;
   }
   function fromHash(hash, D) {
@@ -91,6 +93,7 @@
       const s = drink.slots.find(x => x.id === k), b = D.bottles.find(x => x.id === v);
       if (s && b && s.types.includes(b.type)) { st.locks[k] = v; if (s.pick) st.kind[k] = b.type; }
     });
+    st.n = Math.min(50, Math.max(1, Math.round(Number(p.get('n'))) || 1)); st.fixed = p.get('f') === '1';
     st.barOnly = p.get('bar') === '1' && D.bottles.some(b => b.my_bar);
     const shown = (p.get('b') || '').split('_');
     if (shown.length === drink.slots.length && shown.every((id, i) => D.bottles.some(b => b.id === id && drink.slots[i].types.includes(b.type)))) st.shown = shown;
@@ -102,15 +105,16 @@
     return drink.slots.filter(s => !s.garnish && !bottles.some(b => s.types.includes(b.type) && (b.my_bar || b.fresh)));
   }
 
-  // what "add to list" adds: the chosen bottles we don't own, then the recipe's other ingredients
-  function shopping(drink, chosen) {
+  // what "add to list" adds for n drinks: the chosen bottles we don't own, then the recipe's other ingredients (rows for Chef.setBuild)
+  function shopping(drink, chosen, n) {
+    const Units = global.Units;
     const out = [];
     drink.slots.forEach((s, i) => {
-      const b = chosen[i]; if (b.my_bar) return;
-      if (b.fresh) out.push({ section: b.section, amount: '1', item: b.buy });
-      else out.push({ section: 'Beverages, Beer & Wine', amount: s.garnish ? '1 jar' : '1 bottle', item: b.name });
+      const b = chosen[i], ing = drink.ingredients.find(x => x.slot === s.id); if (b.my_bar) return;
+      if (b.fresh) out.push({ section: b.section, item: b.buy, qty: Units.scaleQty(ing, n), unit: ing.unit });
+      else out.push({ section: 'Beverages, Beer & Wine', item: b.name, qty: ing.qty * n, unit: ing.unit, as: s.garnish ? 'jar' : 'bottle' });
     });
-    drink.ingredients.filter(x => !x.slot && x.shop).forEach(x => out.push({ section: x.section, amount: x.measure, item: x.item }));
+    drink.ingredients.filter(x => !x.slot && x.shop).forEach(x => out.push({ section: x.section, item: x.item, qty: Units.scaleQty(x, n), unit: x.unit }));
     return out;
   }
 
@@ -128,39 +132,53 @@
   /* ---------- Variations page ---------- */
   function variationsPage() {
     const D = global.DRINKS, $ = id => document.getElementById(id), Chef = global.Chef;
-    let st = fromHash(location.hash, D), now = null;
+    // a locked drink is kept on this phone; a plain link to the drink opens it again
+    const lockKey = slug => 'chef.drink.' + slug;
+    const open = () => { const s = fromHash(location.hash, D), old = toHash(s) === toHash(blank(s.d)) && Chef.kept(lockKey(s.d)); return old ? fromHash(old, D) : s; };
+    let st = open(), now = null;
     const drink = () => D.drinks.find(x => x.slug === st.d);
     const hasBar = D.bottles.some(b => b.my_bar);
+    const showN = Chef.stepper($('v-n'), () => st.n, n => { st.n = n; render(); });
 
     function render() {
-      const d = drink(); now = build(d, D.bottles, st); st.shown = now.map(b => b.id);
+      const d = drink(), off = st.fixed ? ' disabled' : ''; now = build(d, D.bottles, st); st.shown = now.map(b => b.id);
       history.replaceState(null, '', toHash(st));
+      showN(st.fixed);
       $('v-tabs').innerHTML = D.drinks.map(x => `<a class="btn${x.slug === d.slug ? ' on' : ''}" href="${toHash(blank(x.slug))}"${x.slug === d.slug ? ' aria-current="page"' : ''}>${esc(x.title)}</a>`).join('');
       $('v-title').innerHTML = `${esc(d.title)} variations`;
-      $('v-recipe').href = `r/${d.slug}.html`; $('v-recipe').textContent = `${d.title} recipe`;
+      $('v-recipe').href = `r/${d.slug}.html${st.n > 1 ? `#n=${st.n}` : ''}`; $('v-recipe').textContent = `${d.title} recipe`;
       $('v-sliders').innerHTML = d.axes.map((a, i) => {
         const cur = st.sliders[a.key] ?? 1;
         return `<fieldset class="v-axis"><legend>${esc(a.name)}</legend><div class="v-stops">${[a.low, 'Balanced', a.high].map((t, v) =>
-          `<label><input type="radio" name="ax-${a.key}" value="${v}" data-axis="${a.key}"${v === cur ? ' checked' : ''}><span>${esc(t)}</span></label>`).join('')}</div></fieldset>`;
+          `<label><input type="radio" name="ax-${a.key}" value="${v}" data-axis="${a.key}"${v === cur ? ' checked' : ''}${off}><span>${esc(t)}</span></label>`).join('')}</div></fieldset>`;
       }).join('');
-      $('v-bar').checked = st.barOnly; $('v-bar').disabled = !hasBar; $('v-bar-none').hidden = hasBar;
+      $('v-bar').checked = st.barOnly; $('v-bar').disabled = !hasBar || st.fixed; $('v-bar-none').hidden = hasBar;
       $('v-slots').innerHTML = d.slots.map((s, i) => {
-        const b = now[i], locked = st.locks[s.id] === b.id, ing = d.ingredients.find(x => x.slot === s.id);
-        const kinds = s.pick ? `<div class="v-kinds" role="group" aria-label="${esc(s.name)}">${s.types.map(t => `<button type="button" class="btn small${b.type === t ? ' on' : ''}" data-kind="${t}" data-slot="${s.id}" aria-pressed="${b.type === t}">${esc(typeName(t))}</button>`).join('')}</div>` : '';
+        const b = now[i], locked = st.fixed || st.locks[s.id] === b.id, ing = d.ingredients.find(x => x.slot === s.id);
+        const kinds = s.pick ? `<div class="v-kinds" role="group" aria-label="${esc(s.name)}">${s.types.map(t => `<button type="button" class="btn small${b.type === t ? ' on' : ''}" data-kind="${t}" data-slot="${s.id}" aria-pressed="${b.type === t}"${off}>${esc(typeName(t))}</button>`).join('')}</div>` : '';
         return `<li class="card v-slot${locked ? ' locked' : ''}">
-          <div class="muted small v-role">${esc(s.name)}${b.fresh ? '' : ` · ${global.Units.fracHTML(esc(ing.measure))}`}</div>${kinds}
+          <div class="muted small v-role">${esc(s.name)}${b.fresh ? '' : ` · ${global.Units.fracHTML(esc(global.Units.scaleText(ing.measure, st.n)))}`}</div>${kinds}
           <div class="card-title v-bottle">${esc(b.name)}</div>
           <div class="small">${scoreLine(b, d.axes)}</div>
           <div class="muted small">${sourceLine(b)}${b.my_bar ? ' <span class="tag">My bar</span>' : st.barOnly && !b.fresh ? ' <span class="tag">Not in My bar</span>' : ''}</div>
-          <div class="v-actions"><button type="button" class="btn small" data-change="${s.id}">Change<span class="sr-only"> ${esc(s.name)}</span></button>
-          <button type="button" class="btn small${locked ? ' on' : ''}" data-lock="${s.id}" aria-pressed="${locked}">${locked ? 'Locked' : 'Lock'}<span class="sr-only"> ${esc(b.name)}</span></button></div></li>`;
+          <div class="v-actions"><button type="button" class="btn small" data-change="${s.id}"${off}>Change<span class="sr-only"> ${esc(s.name)}</span></button>
+          <button type="button" class="btn small${locked ? ' on' : ''}" data-lock="${s.id}" aria-pressed="${locked}"${off}>${locked ? 'Locked' : 'Lock'}<span class="sr-only"> ${esc(b.name)}</span></button></div></li>`;
       }).join('');
       $('v-said').textContent = `${d.title}: ${now.map(b => b.name).join(', ')}`;
-      $('v-rest').innerHTML = d.ingredients.filter(x => !x.slot).map(x => `<li>${esc(x.item)} <span class="muted small">${global.Units.fracHTML(esc(x.measure))}</span></li>`).join('');
+      $('v-rest').innerHTML = d.ingredients.filter(x => !x.slot).map(x => `<li>${esc(x.item)} <span class="muted small">${global.Units.fracHTML(esc(global.Units.scaleText(x.measure, st.n)))}</span></li>`).join('');
       $('v-named').hidden = !d.named.length;
       $('v-named-list').innerHTML = d.named.map(n => `<li><a href="r/${n.slug}.html">${esc(n.title)}</a> <span class="muted small">${esc(n.note || '')}</span></li>`).join('');
-      $('v-add').textContent = `+ ${Chef.listName()}'s list`; $('v-status').textContent = '';
+      $('v-lock').textContent = st.fixed ? 'Drink locked' : 'Lock this drink'; $('v-lock').classList.toggle('on', st.fixed); $('v-lock').setAttribute('aria-pressed', st.fixed);
+      $('v-status').textContent = ''; addButton();
       renderFrom();
+    }
+
+    const rows = () => shopping(drink(), now, st.n);
+    function addButton() {
+      const on = Chef.buildOnList(st.d, rows()), who = Chef.listName();
+      $('v-add').textContent = on === 'same' ? `✓ On ${who}'s list` : on === 'differs' ? `Update ${who}'s list` : `+ ${who}'s list`;
+      $('v-add').classList.toggle('on', on === 'same');
+      return on;
     }
 
     function openPicker(slotId) {
@@ -190,7 +208,8 @@
 
     $('v-sliders').addEventListener('change', e => { const a = e.target.dataset.axis; st.sliders[a] = +e.target.value; st.shown = null; again(`input[data-axis="${a}"]:checked`); });
     $('v-bar').addEventListener('change', e => { st.barOnly = e.target.checked; st.shown = null; render(); });
-    $('v-reset').addEventListener('click', () => { st = blank(st.d); render(); });
+    $('v-reset').addEventListener('click', () => { Chef.kept(lockKey(st.d), null); st = blank(st.d); render(); });
+    $('v-lock').addEventListener('click', () => { st.fixed = !st.fixed; render(); Chef.kept(lockKey(st.d), st.fixed ? toHash(st) : null); });
     $('v-slots').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       const { change, lock: lk, kind, slot } = b.dataset;
@@ -204,14 +223,19 @@
       else if (e.target === dlg || e.target.closest('.close')) dlg.close();
     });
     $('v-add').addEventListener('click', () => {
-      const n = Chef.addItems(shopping(drink(), now));
-      $('v-status').textContent = n ? `Added ${n} item${n > 1 ? 's' : ''} to ${Chef.listName()}'s list.` : `Everything is already on ${Chef.listName()}'s list.`;
+      const who = Chef.listName(), many = st.n > 1 ? ` for ${st.n} drinks` : '';
+      if (addButton() === 'same') { Chef.setBuild(st.d, null); addButton(); $('v-status').textContent = `Taken off ${who}'s list.`; return; }
+      const done = Chef.setBuild(st.d, rows()), owned = now.filter(b => b.my_bar).map(b => b.name);
+      addButton();
+      $('v-status').textContent = `${done.rows} item${done.rows === 1 ? '' : 's'}${many} on ${who}'s list.`
+        + (owned.length ? ` Not added, because you have them: ${owned.join(', ')}.` : '')
+        + (done.recipe ? ` This replaces the ${drink().title} recipe that was on the list.` : '');
     });
     $('v-share').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); $('v-status').textContent = 'Link copied.'; }
       catch { $('v-status').textContent = 'Could not copy. The link is in the address bar.'; }
     });
-    window.addEventListener('hashchange', () => { st = fromHash(location.hash, D); render(); });
+    window.addEventListener('hashchange', () => { st = open(); render(); });
     render();
   }
 

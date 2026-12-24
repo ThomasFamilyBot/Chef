@@ -13,7 +13,7 @@
   <p class="meta times"><b>Prep:</b> {{ r.times.prep|fmt_time }} &nbsp;|&nbsp; <b>Cook:</b> {{ r.times.cook|fmt_time }} &nbsp;|&nbsp; <b>Rest:</b> {{ r.times.rest|fmt_time }} &nbsp;|&nbsp; <b>Total:</b> {{ r.times.total|fmt_time }}</p>
   <div class="no-print actions">
     <button class="btn add" data-slug="{{ r.slug }}">+ Shopping list</button>
-    {% if r.variations %}<a class="btn" href="../variations.html#d={{ r.slug }}">Try variations</a>{% endif %}
+    {% if r.variations %}<a class="btn" id="vary" href="../variations.html#d={{ r.slug }}">Try variations</a>{% endif %}
     <button class="btn" onclick="window.print()">Print</button>
     {% if site.repo %}<a class="btn" href="https://github.com/{{ site.repo }}/edit/main/recipes/{{ r.slug }}.md">Edit</a>{% endif %}
     {% if r.drive_doc_id %}<a class="btn" href="https://docs.google.com/document/d/{{ r.drive_doc_id }}/edit">Google Doc</a>{% endif %}
@@ -21,12 +21,18 @@
   </div>
 </header>
 
+{% if "drink" in (r.tags or []) %}<div id="scale" class="scale no-print" data-slug="{{ r.slug }}" data-servings="{{ r.servings or 1 }}">
+  <span id="scale-name">{{ "Batches" if (r.servings or 1) != 1 else "Drinks" }}</span> <span id="scale-step" class="stepper" role="group" aria-labelledby="scale-name"></span>
+  <span id="scale-makes" class="muted small"></span>
+  <button type="button" class="btn small" id="scale-lock">Lock amounts</button>
+</div>
+<p id="scale-note" class="muted small" hidden></p>{% endif %}
 <p class="struck-bar no-print" id="struck-bar" hidden><button type="button">Clear lines</button></p>
 <table class="ingredients">
   <thead><tr><th>Measure</th><th>Ingredient</th><th>Prep</th><th>Mise Grouping</th></tr></thead>
   <tbody>
   {% for i in r.ingredients %}
-    <tr><td class="measure">{{ i.measure|frac }}</td><td class="item">{% if i.details %}<button type="button" class="item-link" data-item="{{ i.item }}">{{ i.item }}<span class="cam{{ "" if i.details == "photo" else " note" }} no-print" aria-hidden="true"></span></button>{% else %}{{ i.item }}{% endif %}</td><td class="prep">{{ i.prep|frac }}</td><td class="group">{{ i.group }}</td></tr>
+    <tr><td class="measure" data-raw="{{ i.measure }}">{{ i.measure|frac }}</td><td class="item">{% if i.details %}<button type="button" class="item-link" data-item="{{ i.item }}">{{ i.item }}<span class="cam{{ "" if i.details == "photo" else " note" }} no-print" aria-hidden="true"></span></button>{% else %}{{ i.item }}{% endif %}</td><td class="prep" data-raw="{{ i.prep or "" }}">{{ i.prep|frac }}</td><td class="group">{{ i.group }}</td></tr>
   {% endfor %}
   </tbody>
 </table>

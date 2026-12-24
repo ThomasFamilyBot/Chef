@@ -48,6 +48,7 @@ ingredients:
     group: 2 -> Garnish
     qty: 1
     unit: each
+    covers: 4
     nutrition: exclude
 nutrition:
   computed: '2026-12-24'
