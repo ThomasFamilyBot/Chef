@@ -32,4 +32,4 @@
 <dialog id="v-picker" class="item-card" aria-label="Choose a bottle"></dialog>
 {% endblock %}
 {% block scripts %}<script>window.DRINKS = {{ drinks_data|tojson }};</script>
-<script src="static/drinks.js"></script><script>Chef.refresh(); Drinks.variationsPage();</script>{% endblock %}
+<script src="static/{{ 'drinks.js'|asset }}"></script><script>Chef.refresh(); Drinks.variationsPage();</script>{% endblock %}
