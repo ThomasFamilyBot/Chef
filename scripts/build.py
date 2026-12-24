@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the static site into dist/."""
-import sys, re, json, shutil, pathlib, datetime
+import hashlib, sys, re, json, shutil, pathlib, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import markdown
 from shop_units import item_units
@@ -133,6 +133,8 @@ def main():
     env = Environment(loader=FileSystemLoader(SITE / "templates"), autoescape=select_autoescape(["html"]))
     env.filters["fmt_time"] = fmt_time
     env.filters["frac"] = frac_filter
+    # "app.js" -> "app.js?v=1a2b3c4d": a changed file gets a new address, so a browser never runs a new page with an old saved script
+    env.filters["asset"] = lambda name: f"{name}?v={hashlib.sha1((SITE / 'static' / name).read_bytes()).hexdigest()[:8]}"
 
     if DIST.exists():
         shutil.rmtree(DIST)
