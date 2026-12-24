@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Drink variations · {{ site.site_name or "Chef" }}{% endblock %}
+{% block content %}
+<h1 id="v-title">Drink variations</h1>
+<nav id="v-tabs" class="v-tabs no-print" aria-label="Drinks with variations"></nav>
+<p>Same amounts and method as the <a id="v-recipe" href="drinks.html">recipe</a>. Set the flavor you want, or choose a bottle and the others change to suit it.</p>
+<div class="v-layout">
+  <section>
+    <h2>Flavor</h2>
+    <div id="v-sliders"></div>
+    <p><label><input type="checkbox" id="v-bar"> My bar only</label> <span id="v-bar-none" class="muted small">No bottles in <a href="drinks.html#my-bar">My bar</a> yet</span></p>
+    <button type="button" class="btn small" id="v-reset">Start over</button>
+  </section>
+  <section>
+    <h2>Bottles</h2>
+    <ul id="v-slots" class="cards"></ul>
+    <p id="v-said" class="sr-only" aria-live="polite"></p>
+    <h3>Also in the glass</h3>
+    <ul id="v-rest"></ul>
+    <p class="actions no-print"><button type="button" class="btn" id="v-add">+ Shopping list</button> <button type="button" class="btn" id="v-share">Copy link</button></p>
+    <p id="v-status" class="small" role="status"></p>
+  </section>
+</div>
+<section id="v-named" hidden><h2>Named variations</h2><ul id="v-named-list"></ul></section>
+<section class="no-print">
+  <h2>Start from a bottle</h2>
+  <p><label for="v-from">Which drinks can use it?</label><br><select id="v-from" class="v-select"></select></p>
+  <ul id="v-from-out"></ul>
+  <p id="v-from-none" class="muted" hidden>No drink here uses this kind of bottle yet.</p>
+</section>
+<p class="muted small">Flavor scores run from 1 (low) to 5 (high). Each bottle says where its scores come from. The matching is {{ site.bot_name or "ChefBot" }}'s own.</p>
+<dialog id="v-picker" class="item-card" aria-label="Choose a bottle"></dialog>
+{% endblock %}
+{% block scripts %}<script>window.DRINKS = {{ drinks_data|tojson }};</script>
+<script src="static/drinks.js"></script><script>Chef.refresh(); Drinks.variationsPage();</script>{% endblock %}

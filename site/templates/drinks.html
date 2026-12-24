@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Drinks · {{ site.site_name or "Chef" }}{% endblock %}
+{% block content %}
+<h1>Drinks</h1>
+{% if drinks_data %}<p><a class="btn" href="variations.html">Variations: swap the bottles</a> <a class="btn" href="#my-bar">My bar</a></p>{% endif %}
+<div id="d-filters" class="tags no-print" role="group" aria-label="Filter drinks"></div>
+<ul id="d-list" class="cards">
+{% for r in drink_recipes %}
+  <li class="card" data-tags="{{ (r.tags or [])|join(' ') }}"{% if r.variations %} data-variations="1"{% endif %}>
+    <a class="card-title" href="r/{{ r.slug }}.html">{{ r.title }}</a>
+    <div class="muted small">{% if r.serves %}Serves {{ r.serves|frac }} · {% endif %}{% if r.times and r.times.total %}Total {{ r.times.total|fmt_time }}{% endif %}</div>
+    {% if r.variations %}<a class="small" href="variations.html#d={{ r.slug }}">Try variations</a>{% endif %}
+    <button class="btn small add" data-slug="{{ r.slug }}">+ Shopping list</button>
+  </li>
+{% endfor %}
+</ul>
+{% if drinks_data %}
+<section id="my-bar">
+  <h2>My bar</h2>
+  <p id="d-bar-empty">No bottles yet. Send {{ site.bot_name or "ChefBot" }} a photo of a bottle, or its name, to add it here.</p>
+  <div id="d-bar"></div>
+</section>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if drinks_data %}<script>window.DRINKS = {{ drinks_data|tojson }};</script>{% endif %}
+<script src="static/drinks.js"></script><script>Chef.refresh(); Drinks.drinksPage();</script>{% endblock %}

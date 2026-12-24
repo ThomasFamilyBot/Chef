@@ -1,0 +1,845 @@
+# Bottles for the Variations page and My bar. One entry per bottling. Change it with scripts/bottle.py, not by hand.
+# type:      which slots it fits (data/variations.yaml). A new type is fine; it shows in My bar until a drink uses it.
+# scores:    1 (low) to 5 (high): spicy, rich, sweet, bitter, botanical, citrus, savory, funky, style (1 classic, 5 adventurous).
+#            Only the flavors the source supports; a missing one is left out of the match, never guessed silently.
+# scored_by: source (the source's own scores) | chefbot (worked out from the source's written review) | estimate (from the style and
+#            producer's notes; shown as an estimate on the site).
+# source:    where the evaluation came from, chosen in the order of data/bottle_sources.yaml.
+# my_bar:    true = the household owns it. fresh: true = not a bottle (a lemon twist), so never missing from My bar.
+# The first set (2026-12-24) is a small sample of the Bitters & Bottles range, enough to run the four drinks. None are marked as owned.
+bottles:
+- name: Rittenhouse Rye
+  type: rye
+  scores:
+    spicy: 4
+    rich: 4
+    sweet: 3
+    bitter: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/rittenhouse-rye-whiskey
+  my_bar: false
+- name: Wild Turkey 101 Rye
+  type: rye
+  scores:
+    spicy: 5
+    rich: 4
+    sweet: 2
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/wild-turkey-101-proof-rye-whiskey
+  my_bar: false
+- name: Sazerac Straight Rye
+  type: rye
+  scores:
+    spicy: 1
+    rich: 1
+    sweet: 3
+    bitter: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/sazerac-6-year-rye-whiskey
+  my_bar: false
+- name: Bulleit Rye
+  type: rye
+  scores:
+    spicy: 4
+    rich: 3
+    sweet: 2
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/bulleit-rye-whiskey
+  my_bar: false
+- name: Old Overholt Bottled in Bond Rye
+  type: rye
+  scores:
+    spicy: 4
+    rich: 3
+    sweet: 3
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/old-overholt-bottled-in-bond-rye-whiskey
+  my_bar: false
+- name: Elijah Craig Rye
+  type: rye
+  scores:
+    spicy: 1
+    rich: 2
+    sweet: 3
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/elijah-craig-straight-rye-whiskey
+  my_bar: false
+- name: Michter's Single Barrel Rye
+  type: rye
+  scores:
+    spicy: 3
+    rich: 4
+    sweet: 3
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/michters-single-barrel-rye-whiskey
+  my_bar: false
+- name: Carpano Antica
+  type: sweet-vermouth
+  scores:
+    spicy: 3
+    rich: 5
+    sweet: 5
+    bitter: 2
+    botanical: 3
+    citrus: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/carpano-antica-vermouth
+  my_bar: false
+- name: Cocchi Vermouth di Torino
+  type: sweet-vermouth
+  scores:
+    spicy: 3
+    rich: 4
+    sweet: 4
+    bitter: 3
+    botanical: 4
+    citrus: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/cocchi-vermouth-di-torino
+  my_bar: false
+- name: Dolin Rouge
+  type: sweet-vermouth
+  scores:
+    spicy: 2
+    rich: 2
+    sweet: 3
+    bitter: 2
+    botanical: 2
+    citrus: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/dolin-vermouth-rouge
+  my_bar: false
+- name: Punt e Mes
+  type: sweet-vermouth
+  scores:
+    spicy: 3
+    rich: 4
+    sweet: 2
+    bitter: 5
+    botanical: 4
+    citrus: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/carpano-punt-e-mes-aperitif
+  my_bar: false
+- name: Antica Torino Rosso
+  type: sweet-vermouth
+  scores:
+    spicy: 3
+    rich: 4
+    sweet: 1
+    bitter: 4
+    botanical: 4
+    citrus: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/antica-torino-rosso-vermouth
+  my_bar: false
+- name: Lustau Red
+  type: sweet-vermouth
+  scores:
+    spicy: 3
+    rich: 4
+    sweet: 3
+    bitter: 3
+    botanical: 3
+    citrus: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/lustau-red-vermouth
+  my_bar: false
+- name: Angostura Aromatic Bitters
+  type: bitters
+  scores:
+    spicy: 4
+    rich: 3
+    sweet: 3
+    bitter: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/angostura-aromatic-bitters
+  my_bar: false
+- name: Bitter Truth Jerry Thomas Bitters
+  type: bitters
+  scores:
+    spicy: 5
+    rich: 4
+    sweet: 4
+    bitter: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/bitter-truth-jerry-thomas-own-bitters
+  my_bar: false
+- name: Bittercube Cherry Bark Vanilla Bitters
+  type: bitters
+  scores:
+    spicy: 3
+    rich: 5
+    sweet: 4
+    bitter: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/bittercube-cherry-bark-vanilla-bitters
+  my_bar: false
+- name: Regans' Orange Bitters
+  type: bitters
+  scores:
+    spicy: 2
+    rich: 3
+    sweet: 3
+    bitter: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/regans-orange-bitters
+  my_bar: false
+- name: Fee Brothers Aromatic Bitters
+  type: bitters
+  scores:
+    spicy: 3
+    rich: 2
+    sweet: 2
+    bitter: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/fee-brothers-old-fashioned-aromatic-bitters
+  my_bar: false
+- name: Scrappy's Aromatic Bitters
+  type: bitters
+  scores:
+    spicy: 3
+    rich: 3
+    sweet: 2
+    bitter: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/scrappys-aromatic-bitters
+  my_bar: false
+- name: Luxardo Maraschino Cherries
+  type: cherry
+  scores:
+    rich: 5
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/luxardo-maraschino-cherries
+  my_bar: false
+- name: Amarena Fabbri Cherries
+  type: cherry
+  scores:
+    rich: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/amarena-fabbri-wild-cherries-in-syrup
+  my_bar: false
+- name: Maraska Maraschino Cherries
+  type: cherry
+  scores:
+    rich: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/maraska-maraschino-cherries
+  my_bar: false
+- name: Jack Rudy Bourbon Cherries
+  type: cherry
+  scores:
+    rich: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/jack-rudy-bourbon-cocktail-cherries
+  my_bar: false
+- name: Bombay Sapphire
+  type: gin
+  scores:
+    sweet: 3
+    bitter: 2
+    botanical: 4
+    citrus: 5
+    savory: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/bombay-sapphire-gin
+  my_bar: false
+- name: Beefeater
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 3
+    botanical: 4
+    citrus: 4
+    savory: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/beefeater-gin
+  my_bar: false
+- name: Fords
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 3
+    botanical: 4
+    citrus: 4
+    savory: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/fords-dry-gin
+  my_bar: false
+- name: Plymouth
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 1
+    botanical: 3
+    citrus: 3
+    savory: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/plymouth-gin
+  my_bar: false
+- name: Junipero
+  type: gin
+  scores:
+    sweet: 1
+    bitter: 4
+    botanical: 5
+    citrus: 4
+    savory: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/junipero-gin
+  my_bar: false
+- name: The Botanist
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 2
+    botanical: 5
+    citrus: 3
+    savory: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/botanist-islay-gin
+  my_bar: false
+- name: Nordés
+  type: gin
+  scores:
+    sweet: 4
+    bitter: 1
+    botanical: 4
+    citrus: 3
+    savory: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/nordes-atlantic-gin
+  my_bar: false
+- name: Gin Mare
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 2
+    botanical: 4
+    citrus: 3
+    savory: 5
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/gin-mare-spanish-gin
+  my_bar: false
+- name: Tito's
+  type: vodka
+  scores:
+    botanical: 1
+    savory: 1
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/titos-handmade-vodka
+  my_bar: false
+- name: Haku
+  type: vodka
+  scores:
+    botanical: 1
+    savory: 1
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/haku-vodka
+  my_bar: false
+- name: Nikka Coffey Vodka
+  type: vodka
+  scores:
+    botanical: 2
+    savory: 1
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/nikka-coffey-vodka
+  my_bar: false
+- name: Kástra Elión
+  type: vodka
+  scores:
+    botanical: 2
+    savory: 4
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/kastra-elion-greek-vodka
+  my_bar: false
+- name: Campari
+  type: aperitivo
+  scores:
+    sweet: 4
+    bitter: 5
+    botanical: 4
+    citrus: 5
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/campari-aperitivo-liqueur
+  my_bar: false
+- name: Contratto Bitter
+  type: aperitivo
+  scores:
+    sweet: 3
+    bitter: 4
+    botanical: 4
+    citrus: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/contratto-bitter-liqueur
+  my_bar: false
+- name: Bordiga Bitter
+  type: aperitivo
+  scores:
+    sweet: 3
+    bitter: 3
+    botanical: 3
+    citrus: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/bordiga-bitter-liqueur
+  my_bar: false
+- name: Carpano Botanic Bitter
+  type: aperitivo
+  scores:
+    sweet: 2
+    bitter: 5
+    botanical: 5
+    citrus: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/carpano-botanic-bitter-liqueur
+  my_bar: false
+- name: Gran Classico Bitter
+  type: aperitivo
+  scores:
+    sweet: 4
+    bitter: 4
+    botanical: 5
+    citrus: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/gran-classico-bitter-liqueur
+  my_bar: false
+- name: Faccia Brutto Aperitivo
+  type: aperitivo
+  scores:
+    sweet: 3
+    bitter: 3
+    botanical: 4
+    citrus: 5
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/faccia-brutto-aperitivo-liqueur
+  my_bar: false
+- name: Appleton Estate Signature
+  type: aged-rum
+  scores:
+    rich: 2
+    style: 2
+    citrus: 3
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/appleton-estate-signature-jamaican-rum
+  my_bar: false
+- name: Denizen Merchant's Reserve 8 Year
+  type: aged-rum
+  scores:
+    rich: 4
+    style: 1
+    citrus: 2
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/denizen-8-year-merchants-reserve-rum
+  my_bar: false
+- name: Hamilton Demerara 86
+  type: aged-rum
+  scores:
+    rich: 5
+    style: 1
+    citrus: 1
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/hamilton-demerara-86-proof-rum
+  my_bar: false
+- name: Planteray 5 Year Barbados
+  type: aged-rum
+  scores:
+    rich: 4
+    style: 1
+    citrus: 2
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/planteray-grand-reserve-5-year-rum
+  my_bar: false
+- name: English Harbour 5 Year
+  type: aged-rum
+  scores:
+    rich: 2
+    style: 1
+    citrus: 3
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/english-harbour-5-year-rum
+  my_bar: false
+- name: Hamilton Jamaican Pot Still Gold
+  type: aged-rum
+  scores:
+    rich: 3
+    style: 4
+    citrus: 3
+    funky: 5
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/hamilton-jamaican-pot-still-gold-rum
+  my_bar: false
+- name: Clément VSOP
+  type: character-rum
+  scores:
+    rich: 5
+    style: 1
+    citrus: 2
+    funky: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/clement-vsop-rhum
+  my_bar: false
+- name: Smith & Cross
+  type: character-rum
+  scores:
+    rich: 5
+    style: 4
+    citrus: 4
+    funky: 5
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/smith-cross-jamaican-rum
+  my_bar: false
+- name: Clément Canne Bleue
+  type: character-rum
+  scores:
+    rich: 2
+    style: 3
+    citrus: 5
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/clement-canne-bleue-rhum
+  my_bar: false
+- name: Rhum J.M Blanc 50%
+  type: character-rum
+  scores:
+    rich: 1
+    style: 3
+    citrus: 3
+    funky: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/rhum-jm-blanc-100-proof-rhum
+  my_bar: false
+- name: Planteray Xaymaca
+  type: character-rum
+  scores:
+    rich: 3
+    style: 2
+    citrus: 3
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/planteray-xaymaca-special-dry-jamaican-rum
+  my_bar: false
+- name: Coruba Dark
+  type: character-rum
+  scores:
+    rich: 5
+    style: 2
+    citrus: 1
+    funky: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/coruba-dark-rum
+  my_bar: false
+- name: Ferrand Dry Curaçao
+  type: orange-liqueur
+  scores:
+    rich: 4
+    style: 1
+    citrus: 4
+    funky: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/ferrand-dry-curacao-orange-liqueur
+  my_bar: false
+- name: Grand Marnier
+  type: orange-liqueur
+  scores:
+    rich: 5
+    style: 1
+    citrus: 3
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/grand-marnier-orange-liqueur
+  my_bar: false
+- name: Clément Créole Shrubb
+  type: orange-liqueur
+  scores:
+    rich: 4
+    style: 2
+    citrus: 4
+    funky: 4
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/clement-creole-shrubb-orange-liqueur
+  my_bar: false
+- name: Leopold American Orange
+  type: orange-liqueur
+  scores:
+    rich: 2
+    style: 3
+    citrus: 4
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/leopold-american-orange-liqueur
+  my_bar: false
+- name: Alma Finca
+  type: orange-liqueur
+  scores:
+    rich: 3
+    style: 5
+    citrus: 5
+    funky: 3
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/alma-finca-orange-liqueur
+  my_bar: false
+- name: Liber & Co Almond Orgeat
+  type: orgeat
+  scores:
+    rich: 4
+    style: 2
+    citrus: 3
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/liber-co-almond-orgeat-syrup
+  my_bar: false
+- name: Small Hand Orgeat
+  type: orgeat
+  scores:
+    rich: 3
+    style: 2
+    citrus: 3
+    funky: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/small-hand-orgeat-syrup
+  my_bar: false
+- name: Liquid Alchemist Orgeat
+  type: orgeat
+  scores:
+    rich: 3
+    style: 2
+    citrus: 1
+    funky: 1
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/liquid-alchemist-orgeat-syrup
+  my_bar: false
+- name: Maika'i Macadamia Nut Orgeat
+  type: orgeat
+  scores:
+    rich: 5
+    style: 4
+    citrus: 1
+    funky: 2
+  scored_by: source
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/maika-i-macadamia-nut-orgeat
+  my_bar: false
+- name: Dolin Dry
+  type: dry-vermouth
+  scores:
+    botanical: 2
+    savory: 1
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/dolin-vermouth-dry
+  my_bar: false
+- name: Cocchi Extra Dry
+  type: dry-vermouth
+  scores:
+    botanical: 3
+    savory: 1
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/cocchi-extra-dry-vermouth-di-torino
+  my_bar: false
+- name: Carpano Dry
+  type: dry-vermouth
+  scores:
+    botanical: 3
+    savory: 2
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/carpano-dry-vermouth
+  my_bar: false
+- name: La Quintinye Extra Dry
+  type: dry-vermouth
+  scores:
+    botanical: 5
+    savory: 2
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/la-quintinye-royal-extra-dry-vermouth
+  my_bar: false
+- name: Veso Olive
+  type: dry-vermouth
+  scores:
+    botanical: 3
+    savory: 5
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/veso-olive-vermouth
+  my_bar: false
+- name: Lemon Twist
+  type: martini-garnish
+  scores:
+    botanical: 3
+    citrus: 4
+    savory: 1
+  scored_by: estimate
+  fresh: true
+  buy: Lemon
+  section: Produce
+  my_bar: false
+- name: La Saum Martini Olives
+  type: martini-garnish
+  scores:
+    botanical: 1
+    savory: 3
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/la-saum-martini-olives
+  my_bar: false
+- name: Jack Rudy Vermouth Brined Olives
+  type: martini-garnish
+  scores:
+    botanical: 3
+    savory: 3
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/jack-rudy-vermouth-brined-olives
+  my_bar: false
+- name: Divina Smoked Kalamata Olives
+  type: martini-garnish
+  scores:
+    botanical: 1
+    savory: 5
+  scored_by: estimate
+  source:
+    name: Bitters & Bottles
+    url: https://www.bittersandbottles.com/products/divina-smoked-kalamata-olives
+  my_bar: false

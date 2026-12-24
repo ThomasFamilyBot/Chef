@@ -26,6 +26,7 @@ Everything lives in this repo. A static site is built from it and deployed to Gi
 - `docs/DOC_MAP.md` — generated map of recipe ↔ Google Doc ↔ site page.
 - `answers/*.md` — published "Ask" answers (question, picks with links, library matches), shown on the site's Ask page. `data/taste_lenses.yaml` — cooks and styles the household asks for ("like Bourdain").
 - `data/menus.yaml` — menus / run of show (library slugs + not-yet-written dishes). `data/pairings.yaml` — "pairs well with" links with reasons.
+- `data/variations.yaml`, `data/bottles.yaml`, `data/bottle_sources.yaml` — which drinks have variations, the bottles (with My bar), and where bottles are looked up, in order. Formats: `docs/DRINKS.md`. `scripts/bottle.py` changes the bottles.
 - `scripts/validate.py` — checks every recipe against the format. Run it before committing.
 - `scripts/build.py` — builds the site into `dist/`.
 - `scripts/export_gdoc_html.py` — renders a recipe as HTML in the family's Google Doc template layout, for writing back to Drive.
@@ -37,7 +38,7 @@ Everything lives in this repo. A static site is built from it and deployed to Gi
 - `site/` — templates and static assets for the site.
 - `data/site.yaml` — site and household settings: names, repo, site address, list names, Google folder and label ids, and the optional video commands (frames and transcript) used to take recipes from reels.
 - `SETUP.md` + `scripts/setup_check.py` — first-time setup of a new copy (only when `setup_done` is false in `data/site.yaml`).
-- `.claude/skills/` — the procedures Claude follows: `recipe-intake`, `nutrition`, `drive-export`, `menu-planning`, `recipe-suggestions`, `recommend`, `drive-sync`, `inbox-processing`.
+- `.claude/skills/` — the procedures Claude follows: `recipe-intake`, `nutrition`, `drive-export`, `menu-planning`, `recipe-suggestions`, `recommend`, `drive-sync`, `inbox-processing`, `bottle-intake`.
 
 ## When asked to add / convert a recipe
 
@@ -132,6 +133,15 @@ Read the recipe file first and answer from it. The person may be at the stove an
 - **If advice goes wrong:** the rescue comes first, then what caused it. If the recipe page has the same gap, offer to add a Note there.
 
 Why: on 2026-11-23 a tip to "pour the cold milk in first" for an immersion-blender custard did not say the caramel had to be dissolved in the cream first, and the caramel seized in the pan.
+
+## Drinks, variations and My bar ("here's a bottle", "we ran out of...", "what can I make with this")
+
+Follow `.claude/skills/bottle-intake/SKILL.md`. Rules set 2026-12-24:
+
+- **Not every drink has variations.** The base of a variation is the library recipe unless the household says otherwise; a variation changes only the bottles. A drink that changes more than that (a Boulevardier) is its own recipe, listed under `named:`, and is added only when they find one they love.
+- **A photo of a bottle** is looked up in the order of `data/bottle_sources.yaml`, stopping at the first detailed evaluation of that exact bottling. Sources are never merged. A producer's notes on a store page don't count. A site the household didn't name is used only if it says brands can't pay for its reviews.
+- **Scores say where they come from** (`scored_by`). An estimate is labelled as one on the site.
+- **My bar holds only what the household says it owns.** It is public.
 
 ## When asked to process the recipe inbox (friends' email submissions)
 

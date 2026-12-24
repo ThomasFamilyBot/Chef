@@ -1,0 +1,45 @@
+# Where ChefBot looks a bottle up, in order. It stops at the first detailed evaluation of that exact bottling; nothing is merged.
+# The procedure is .claude/skills/bottle-intake/SKILL.md. 1 to 3 are the household's picks (2026-12-24); the rest were checked that day.
+# covers: which bottle types a source is used for ("all" = every type).
+# rule for adding one: a named person or standing panel tasted it, the review describes the flavor in its own words,
+#   and the site itself says that brands can't pay for reviews or scores. Ask the household first.
+# HOUSEHOLD RULE (2026-12-24): if we can't tell whether brands pay, and the household didn't name the site, it is out.
+# paid: what the site says about it, with the page where it says so. Required for every site the household didn't name.
+sources:
+- name: Bitters & Bottles
+  url: https://www.bittersandbottles.com/
+  covers: all
+  why: The household's first choice. Its cocktail builder has 1 to 5 flavor scores for many bottles.
+- name: San Francisco Wine Trading
+  url: https://www.sfwtc.com/all-spirits?bs=700
+  covers: all
+  why: The household's second choice. Skip a page that only repeats the producer's official tasting notes.
+- name: K&L
+  url: https://www.klwines.com/products/spirits
+  covers: all
+  why: The household's third choice. Use the signed staff reviews, not unsigned product copy.
+- name: Distiller
+  url: https://distiller.com/
+  covers: all
+  why: Reviews are signed by spirits buyers, bartenders, writers and educators, with a flavor profile per bottle.
+  paid: "No. It says reviews can't be bought and brands can't influence a score. Brands may work with it on samples, marketing and events."
+  paid_url: https://help.distiller.com/en/articles/18-our-review-process
+- name: Difford's Guide
+  url: https://www.diffordsguide.com/beer-wine-spirits
+  covers: all
+  why: Simon Difford tastes every product. Strong on vermouth, bitters and liqueurs. Not tasted blind.
+  paid: "Not for reviews or ratings. Brands do pay for a product page, ads and sponsored recipes or articles, so use only the tasting review."
+  paid_url: https://www.diffordsguide.com/g/1097/diffords-guide/our-reviews-ratings-and-rules-of-engagement
+- name: Breaking Bourbon
+  url: https://www.breakingbourbon.com/
+  covers: [rye, bourbon, whiskey]
+  why: Three named reviewers rate nose, palate and finish separately. American whiskey only.
+  paid: "No paid or sponsored posts. It takes free samples and ads, and labels both."
+  paid_url: https://www.breakingbourbon.com/site/ethics-policy
+never:
+- crowd or community ratings
+- unsigned store descriptions, and producers' tasting notes repeated by a store
+- ads and sponsored posts
+dropped:     # checked 2026-12-24; don't add back unless the site starts saying how it handles payment
+- Whisky Advocate (its site doesn't say whether brands pay)
+- Tequila Matchmaker (brands pay to be in its blind tastings, and it doesn't say whether that affects ratings)
