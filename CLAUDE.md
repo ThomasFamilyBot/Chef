@@ -38,7 +38,7 @@ Everything lives in this repo. A static site is built from it and deployed to Gi
 - `site/` — templates and static assets for the site.
 - `data/site.yaml` — site and household settings: names, repo, site address, list names, Google folder and label ids, and the optional video commands (frames and transcript) used to take recipes from reels.
 - `SETUP.md` + `scripts/setup_check.py` — first-time setup of a new copy (only when `setup_done` is false in `data/site.yaml`).
-- `.claude/skills/` — the procedures Claude follows: `recipe-intake`, `nutrition`, `drive-export`, `menu-planning`, `recipe-suggestions`, `recommend`, `drive-sync`, `inbox-processing`, `bottle-intake`.
+- `.claude/skills/` — the procedures Claude follows: `recipe-intake`, `nutrition`, `drive-export`, `menu-planning`, `recipe-suggestions`, `recommend`, `drive-sync`, `inbox-processing`, `bottle-intake`, `make-ahead`.
 
 ## When asked to add / convert a recipe
 
@@ -143,6 +143,10 @@ Follow `.claude/skills/bottle-intake/SKILL.md`. Rules set 2026-12-24:
 - **Scores say where they come from** (`scored_by`). An estimate is labelled as one on the site.
 - **My bar holds only what the household says it owns.** It is public.
 - **How many to make** (asked for 2026-12-24): drink recipes and the Variations page have a number that scales the amounts on the page, a lock, and a list button that adds exactly that. Locking also saves the drink, with its amounts and scaled directions, under **Saved drinks** on the Ask page until someone removes it (planning on Wednesday, making it on Saturday). Every drink recipe needs a `scaling:` line for its directions (`docs/DRINKS.md`). The recipe file always holds the unscaled recipe. A garnish that comes from a whole fruit gets `covers:` (strips of peel per fruit), or 8 Negronis put 8 oranges on the list.
+
+## Make-ahead drinks ("ChefBot, make ahead: ...", "can I batch this?")
+
+Follow `.claude/skills/make-ahead/SKILL.md`. Rules set 2026-12-24: a drink that is made in advance carries the tag `make-ahead-drinks`, including batch cocktails the household adds itself. A drink's **Make ahead?** button opens the Ask page, which shows the answer or says it is being researched. Every version ChefBot works out joins the library.
 
 ## When asked to process the recipe inbox (friends' email submissions)
 

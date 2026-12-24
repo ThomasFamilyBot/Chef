@@ -52,6 +52,7 @@ ask:
   url: "https://claude.ai/code/new"           # empty hides the question box; published answers still show
   prompt: "ChefBot, recommend: "               # put in front of the question
   hint: "In Claude, pick the workspace environment (Remote Control, the Mini) before you send."
+  make_ahead_auto: false                # true once the inbox script also starts ChefBot for "Make ahead?" (docs/INBOX_API.md, step 4)
   fetch_command: "node /Users/thomasfamilybot/workspace/tools/fetch-page.mjs"                     # optional: a local command that saves a web page's text, for sites that block plain fetching
 
 # --- Recipes from videos (Instagram reels, TikTok, YouTube): optional commands on the household's own computer.

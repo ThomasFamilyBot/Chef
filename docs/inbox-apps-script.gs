@@ -8,7 +8,8 @@
  *   - a thread where the sender has written again since ChefBot's last email (an answer to a
  *     question, or a correction after "done") goes back to ChefBot/Todo;
  *   - a thread ChefBot took more than 3 hours ago and never finished goes back to ChefBot/Todo;
- *   - when something new reached Todo, it starts the ChefBot inbox scheduled task (FIRE_URL, FIRE_TOKEN).
+ *   - when something new reached Todo, it starts the ChefBot inbox scheduled task (FIRE_URL, FIRE_TOKEN);
+ *   - when someone pressed "Make ahead?" on the site, it starts the same task (only if LISTS_API is set).
  *
  * Web app: every request is a POST with JSON {secret, action, ...}, sent by scripts/inbox.py.
  *   claim    one time: sets the secret, the address, the household name and the summary address
@@ -21,11 +22,12 @@
  *   status   counts per label and the result of the last start
  *
  * Set by hand in Project Settings > Script properties: FIRE_URL and FIRE_TOKEN (from the scheduled
- * task's API trigger). Never put them in the repository.
+ * task's API trigger). Never put them in the repository. LISTS_API is optional: the lists web app URL.
  */
 var L = {seen: 'ChefBot/Seen', todo: 'ChefBot/Todo', working: 'ChefBot/Working', waiting: 'ChefBot/Waiting', done: 'ChefBot/Done'};
 var STUCK_MS = 3 * 3600 * 1000;      // a taken thread not finished after this goes back to Todo
 var REFIRE_MS = 3 * 3600 * 1000;     // Todo still not empty this long after a start: start again
+var AHEAD_PER_DAY = 6;               // most starts a day for "Make ahead?", because anyone can open the site
 var MAX_ATTACH = 20 * 1024 * 1024;   // per take, total attachment bytes returned
 var MIN_IMAGE = 15 * 1024;           // smaller inline images are logos and signatures
 
@@ -159,22 +161,45 @@ function check() {
     var waiting = label(L.todo).getThreads(0, 1).length > 0;
     var lastFire = Number(p.getProperty('LAST_FIRE') || 0);
     if (fresh > 0 || (waiting && now - lastFire > REFIRE_MS)) {
-      if (waiting) fire(label(L.todo).getThreads(0, 50).length);
+      if (waiting) fire(label(L.todo).getThreads(0, 50).length + ' recipe email thread(s) waiting in ChefBot/Todo.');
     }
+    try { checkAhead(now); } catch (err) { p.setProperty('AHEAD_ERROR', new Date().toISOString() + ' ' + err); }   // never in the way of the mail
   } finally {
     lock.releaseLock();
   }
 }
 
+/**
+ * "Make ahead?" questions from the site wait in the row "Make ahead" of the shared lists sheet. A new one starts the
+ * scheduled task. Nothing from the sheet is passed on: ChefBot reads the row itself and only accepts the library's own drinks.
+ */
+function checkAhead(now) {
+  var p = props(), api = p.getProperty('LISTS_API');
+  if (!api) return;
+  var got = JSON.parse(UrlFetchApp.fetch(api + '?list=' + encodeURIComponent('Make ahead')).getContentText());
+  var asked = (got.state && got.state.asked) || {}, last = Number(p.getProperty('AHEAD_LAST') || 0), newest = last;
+  Object.keys(asked).forEach(function (s) {
+    var q = asked[s] || {}, t = Number(q.t) || 0;
+    if (/^[a-z0-9-]{1,80}$/.test(s) && !q.started && t <= now + 60000 && t > newest) newest = t;
+  });
+  if (newest === last) return;
+  var day = new Date(now).toISOString().slice(0, 10), count = (p.getProperty('AHEAD_COUNT') || '').split(' ');
+  var n = count[0] === day ? Number(count[1]) : 0;
+  if (n >= AHEAD_PER_DAY) return;      // still waiting tomorrow
+  p.setProperty('AHEAD_LAST', String(newest));
+  p.setProperty('AHEAD_COUNT', day + ' ' + (n + 1));
+  fire('Make ahead question(s) waiting.');
+}
+
 /** Starts the ChefBot inbox scheduled task through its API trigger. */
-function fire(count) {
+function fire(text) {
   var p = props(), url = p.getProperty('FIRE_URL'), token = p.getProperty('FIRE_TOKEN');
   p.setProperty('LAST_FIRE', String(Date.now()));
   if (!url || !token) { p.setProperty('LAST_FIRE_RESULT', 'FIRE_URL or FIRE_TOKEN not set'); return; }
   var r = UrlFetchApp.fetch(url, {
     method: 'post', contentType: 'application/json', muteHttpExceptions: true,
     headers: {'Authorization': 'Bearer ' + token, 'anthropic-beta': 'experimental-cc-routine-2026-04-01', 'anthropic-version': '2023-06-01'},
-    payload: JSON.stringify({text: count + ' recipe email thread(s) waiting in ChefBot/Todo.'})
+    payload: JSON.stringify({text: text})
   });
   p.setProperty('LAST_FIRE_RESULT', new Date().toISOString() + ' HTTP ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 300));
 }

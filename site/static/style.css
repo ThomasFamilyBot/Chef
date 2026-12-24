@@ -300,3 +300,9 @@ ul.checklist li.custom.build input.amt { width:10.5em; }
 .v-list { list-style:none; padding:0 !important; }
 .v-list button { width:100%; text-align:left; font:inherit; color:inherit; background:none; border:0; border-bottom:1px solid var(--line); padding:10px 6px; cursor:pointer; }
 .v-list button:hover, .v-list button[aria-current] { background:var(--soft); }
+#ahead .card { margin:10px 0; }
+#ahead h3 { margin:0 0 6px; }
+.busy { display:inline-block; width:.8em; height:.8em; margin-right:.5em; border:2px solid var(--line); border-top-color:var(--accent); border-radius:50%; vertical-align:-1px; animation:busy 1s linear infinite; }
+@keyframes busy { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion:reduce) { .busy { animation:none; } }
+#ahead, #saved { scroll-margin-top:calc(var(--nav-h, 50px) + 8px); }

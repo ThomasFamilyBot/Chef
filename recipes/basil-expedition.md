@@ -10,7 +10,7 @@ times:
   cook: null
   rest: 15
   total: 40
-tags: [drink, cocktail, bourbon, batch, make-ahead, party]
+tags: [drink, cocktail, bourbon, batch, make-ahead, make-ahead-drinks, party]
 drive_doc_id: 10ZIrsJ543BQMU3PuMq2cwzqUxhSYfD2jMI5mKYKvRpA
 scaling: {amounts: [makes about 1 cup, 1/4 cup warm water, 1/2 cup bourbon, 2 1/4 cups bourbon, 1 cup water]}
 ingredients:

@@ -19,7 +19,7 @@
     <p id="v-said" class="sr-only" aria-live="polite"></p>
     <h3>Also in the glass</h3>
     <ul id="v-rest"></ul>
-    <p class="actions no-print"><button type="button" class="btn" id="v-lock">Lock this drink</button> <button type="button" class="btn" id="v-add">+ Shopping list</button> <button type="button" class="btn" id="v-share">Copy link</button></p>
+    <p class="actions no-print"><button type="button" class="btn" id="v-lock">Lock this drink</button> <button type="button" class="btn" id="v-add">+ Shopping list</button> <a class="btn" id="v-ahead" href="ask.html">Make ahead?</a> <button type="button" class="btn" id="v-share">Copy link</button></p>
     <p id="v-status" class="small" role="status"></p>
     <p class="muted small no-print">Locking also saves the drink, with its ingredients and directions, on the <a href="ask.html#saved">Ask page</a>.</p>
   </section>
@@ -34,5 +34,5 @@
 <p class="muted small">Flavor scores run from 1 (low) to 5 (high). Each bottle says where its scores come from. The matching is {{ site.bot_name or "ChefBot" }}'s own.</p>
 <dialog id="v-picker" class="item-card" aria-label="Choose a bottle"></dialog>
 {% endblock %}
-{% block scripts %}<script>window.DRINKS = {{ drinks_data|tojson }};</script>
+{% block scripts %}<script>window.DRINKS = {{ drinks_data|tojson }}; window.AHEAD = {{ ahead|tojson }};</script>
 <script src="static/{{ 'drinks.js'|asset }}"></script><script>Chef.refresh(); Drinks.variationsPage();</script>{% endblock %}

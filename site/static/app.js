@@ -308,7 +308,7 @@
 
   /* ---------- ask page: hand the question to a new Claude session ---------- */
   function askPage() {
-    updateNav(); savedDrinks();
+    updateNav(); makeAhead(); savedDrinks();
     const q = document.getElementById('ask-q'), go = document.getElementById('ask-go'), st = document.getElementById('ask-status');
     if (!q || !go) return;
     const text = () => (go.dataset.prompt || '') + q.value.trim();
@@ -432,6 +432,100 @@
     });
     draw(); sync();
     if (location.hash === '#saved' && !box.hidden) box.scrollIntoView();
+  }
+
+  /* ---------- "Make ahead?" ----------
+     The button on a drink opens ask.html#make-ahead=<slug>. If the answer is not published yet, the question goes into its own
+     row of the shared sheet and this page says it is being researched until make-ahead.json (built with the site) has the answer.
+     Who starts ChefBot: with AHEAD.auto, the ChefBot Inbox script, which looks at that row every 5 minutes (docs/INBOX_API.md);
+     without it, the person, who opens Claude with the question typed in. Only the drink's slug is ever stored or sent on. */
+  const AHEAD_ROW = 'Make ahead', AHEAD_KEY = 'chef.ahead';
+  async function aheadRead() {
+    if (!CFG.api) { try { return { updated: 0, asked: JSON.parse(localStorage.getItem(AHEAD_KEY) || '{}') || {} }; } catch { return { updated: 0, asked: {} }; } }
+    const j = await (await fetch(CFG.api + (CFG.api.includes('?') ? '&' : '?') + 'list=' + encodeURIComponent(AHEAD_ROW) + '&_=' + Date.now(), { redirect: 'follow' })).json();
+    if (!j.ok) throw new Error('sheet');
+    return { updated: j.updated || 0, asked: (j.state && j.state.asked) || {} };
+  }
+  // change(asked) edits the questions; it runs again on a fresh copy when another phone saved in between. It returns false when there is nothing to save.
+  async function aheadWrite(change) {
+    for (let tries = 0; tries < 3; tries++) {
+      const { updated, asked } = await aheadRead();
+      if (change(asked) === false) return asked;
+      if (!CFG.api) { localStorage.setItem(AHEAD_KEY, JSON.stringify(asked)); return asked; }
+      const k = await (await fetch(CFG.api, { method: 'POST', body: JSON.stringify({ list: AHEAD_ROW, updated: Math.max(Date.now(), updated + 1), state: { asked } }), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, redirect: 'follow' })).json();
+      if (k.ok && !k.stale) return asked;
+    }
+    throw new Error('sheet');
+  }
+  function makeAhead() {
+    const box = document.getElementById('ahead'), list = document.getElementById('ahead-list'), A = global.AHEAD;
+    if (!box || !A) return;
+    const known = s => Object.prototype.hasOwnProperty.call(A.drinks, s), MIN = 60000, LATE = 45;
+    let here = '', asked = {}, ready = {}, failed = false, timer = null;     // here: the drink someone came to ask about
+    const goTo = answer => location.replace(`ask.html?a=${encodeURIComponent(answer)}#${answer}`);     // a new address, so the page is not an old saved copy
+    const at = t => new Date(t).toLocaleTimeString([], { ...(Date.now() - t > 12 * 3600000 ? { weekday: 'short' } : {}), hour: 'numeric', minute: '2-digit' });
+    const claude = (s, label) => A.url ? `<a class="btn small on" target="_blank" rel="noopener" data-start="${s}" href="${esc(A.url + (A.url.includes('?') ? '&' : '?') + 'q=' + encodeURIComponent(`${A.prompt}${A.drinks[s]} (${s})`))}">${label}</a>` : '';
+    const waiting = () => Object.keys(asked).filter(s => known(s) && !A.answers[s] && asked[s] && Date.now() - asked[s].t < 7 * 1440 * MIN);
+    function card(s) {
+      const q = asked[s], name = esc(A.drinks[s]);
+      let busy = false, text, act = '';
+      if (ready[s]) { text = 'The answer is ready.'; act = `<a class="btn small on" href="ask.html?a=${encodeURIComponent(ready[s])}#${esc(ready[s])}">Show it</a>`; }
+      else if (!q && failed) { text = 'The question could not be sent. Check the connection and open this page again, or ask in Claude yourself.'; act = claude(s, 'Ask in Claude'); }
+      else if (!q && A.auto) { busy = true; text = 'Sending the question…'; }
+      else if (!q) { text = `Nobody has worked this out yet. To start the research, open Claude with the question typed in and send it. The answer will show up here.${A.hint ? ' ' + esc(A.hint) : ''}`; act = claude(s, 'Start the research'); }
+      else if (Date.now() - (q.started || q.t) > LATE * MIN) { text = `Asked at ${at(q.t)}, and there is still no answer. Something may have gone wrong.`; act = claude(s, 'Ask again in Claude'); }
+      else {
+        busy = true;
+        text = `Researching a make-ahead solution. ` + (q.started ? `ChefBot started at ${at(q.started)}.` : A.auto ? `Asked at ${at(q.t)}. ChefBot starts within about 5 minutes.` : 'It starts when the question is sent in Claude.')
+          + ' It should take less than 30 minutes. You can close this page: the answer will be here when you come back.';
+        if (!A.auto && !q.started) act = claude(s, 'Open Claude again');
+      }
+      return `<div class="card" data-drink="${s}"${busy ? ' aria-busy="true"' : ''}><h3>${name}</h3><p>${busy ? '<span class="busy" aria-hidden="true"></span>' : ''}${text}</p><p class="actions no-print">${act}${q ? ` <button type="button" class="btn small" data-drop="${s}">Remove</button>` : ''}</p></div>`;
+    }
+    function draw() {
+      const all = [...new Set([...(here ? [here] : []), ...waiting()])], html = all.map(card).join('');
+      box.hidden = !all.length;
+      if (list.dataset.html !== html) { list.innerHTML = html; list.dataset.html = html; }
+    }
+    async function look() {         // has an answer been published? has ChefBot started?
+      clearTimeout(timer);
+      try {
+        ready = await (await fetch('make-ahead.json?_=' + Date.now(), { cache: 'no-store' })).json();
+        if (here && ready[here]) return goTo(ready[here]);      // only the page that is waiting for it jumps
+        asked = (await aheadRead()).asked; if (!here || asked[here]) failed = false;
+      } catch {}
+      draw(); next();
+    }
+    function next() { clearTimeout(timer); if (here || waiting().length) timer = setTimeout(() => document.hidden ? next() : look(), 30000); }
+    async function ask(s) {
+      try { asked = await aheadWrite(a => { if (a[s] && Date.now() - (a[s].started || a[s].t) < LATE * MIN) return false; a[s] = { t: Date.now() }; }); failed = false; }
+      catch { failed = true; }
+      draw(); next();
+    }
+    async function arrive() {
+      const s = new URLSearchParams(location.hash.slice(1)).get('make-ahead');
+      if (s && known(s)) {
+        if (A.answers[s]) return goTo(A.answers[s]);
+        here = s;
+      }
+      draw();
+      if (here) box.scrollIntoView();
+      await look();
+      if (here && A.auto && !(asked[here])) ask(here);
+    }
+    list.addEventListener('click', e => {
+      const go = e.target.closest('[data-start]'), drop = e.target.closest('[data-drop]');
+      if (go) setTimeout(() => ask(go.dataset.start), 0);       // the link opens Claude
+      if (drop) {
+        const s = drop.dataset.drop;
+        if (here === s) { here = ''; history.replaceState(null, '', location.pathname); }
+        delete asked[s]; draw();
+        aheadWrite(a => { if (!a[s]) return false; delete a[s]; }).catch(() => {});
+      }
+    });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && (here || waiting().length)) look(); });
+    window.addEventListener('hashchange', arrive);
+    arrive();
   }
 
   function scaleRecipe() {

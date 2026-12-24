@@ -32,6 +32,16 @@ The token stays in the script's properties. Don't paste it into a chat or the re
 
 Claude sends a test email to the address and checks each step: the acknowledgement, a question, an answer, and the "done" email. When that works, Claude sets `submission_email`, which turns on the site's **Send a recipe** page.
 
+### 4. Optional: answer "Make ahead?" by itself
+
+The site's **Make ahead?** button puts its question in the shared lists sheet (`docs/DRINKS.md`). With this step the script looks there every 5 minutes too and starts ChefBot, at most 6 times a day. Without it, the Ask page asks the person to send the question to Claude.
+
+1. Signed in to Google as the account that runs the script, open **ChefBot Inbox**, replace the code with the current `docs/inbox-apps-script.gs`, and press **Save**. The 5-minute check uses the saved code, so there is nothing to deploy.
+2. **Project Settings → Script properties** → add `LISTS_API` with the value of `lists_api` from `data/site.yaml`. Save.
+3. Claude adds to the scheduled task's instructions that a "Make ahead" start runs the `make-ahead` skill, sets `make_ahead_auto: true` under `ask` in `data/site.yaml`, and tests it with one drink.
+
+If nothing starts, look at the script properties `AHEAD_ERROR` and `LAST_FIRE_RESULT`.
+
 ## Checking on it
 
 - `python3 scripts/inbox.py status`: threads per label, whether the start URL is set, and the result of the last start.

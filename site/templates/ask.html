@@ -14,7 +14,12 @@
 </section>
 {% endif %}
 
-<section id="saved" hidden>
+{% if askable %}<section id="ahead" hidden>
+  <h2>Make ahead?</h2>
+  <div id="ahead-list" role="status"></div>
+</section>
+
+{% endif %}<section id="saved" hidden>
   <h2>Saved drinks</h2>
   <p id="saved-status" class="muted small" role="status"></p>
   <div id="saved-list"></div>
@@ -27,21 +32,25 @@
   <h3><a class="anchor" href="#{{ a.slug }}">{{ a.question }}</a></h3>
   <p class="muted small">{{ a.asked }}{% if a.lens %} · Lens: {{ a.lens }}{% endif %}</p>
   <p class="bottom-line">{{ a.summary|frac }}</p>
-  <ol class="picks">
-  {% for p in a.picks %}
-    <li><b>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</b>{% if p.source %} <span class="muted small">{{ p.source }}</span>{% endif %}{% if p.time %} <span class="tag">{{ p.time }}</span>{% endif %}<br>{{ p.why|frac }}</li>
-  {% endfor %}
-  </ol>
+  {% macro library() %}
   {% if a.library %}
-  <p class="lib-head"><b>From this library</b></p>
+  <p class="lib-head"><b>{{ "Added to the library" if a.make_ahead else "From this library" }}</b></p>
   <ul class="lib">
   {% for l in a.library %}
     <li><a href="r/{{ l.slug }}.html">{{ l.title }}</a>{% if l.why %} <span class="muted small">— {{ l.why|frac }}</span>{% endif %}</li>
   {% endfor %}
   </ul>
   {% endif %}
+  {% endmacro %}
+  {% if a.make_ahead %}{{ library() }}{% if a.picks %}<p class="lib-head"><b>Where this comes from</b></p>{% endif %}{% endif %}
+  {% if a.picks %}<ol class="picks">
+  {% for p in a.picks %}
+    <li><b>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</b>{% if p.source %} <span class="muted small">{{ p.source }}</span>{% endif %}{% if p.time %} <span class="tag">{{ p.time }}</span>{% endif %}<br>{{ p.why|frac }}</li>
+  {% endfor %}
+  </ol>{% endif %}
+  {% if not a.make_ahead %}{{ library() }}{% endif %}
   {% if a.body_html %}<div class="answer-notes">{{ a.body_html|safe }}</div>{% endif %}
 </section>
 {% endfor %}
 {% endblock %}
-{% block scripts %}<script>Chef.askPage();</script>{% endblock %}
+{% block scripts %}<script>window.AHEAD = {{ {"drinks": askable, "answers": ahead, "auto": (site.ask.make_ahead_auto if site.ask else false) or false, "url": (site.ask.url if site.ask else "") or "", "hint": (site.ask.hint if site.ask else "") or "", "prompt": "ChefBot, make ahead: "}|tojson }};</script><script>Chef.askPage();</script>{% endblock %}

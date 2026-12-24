@@ -160,6 +160,7 @@
       $('v-tabs').innerHTML = D.drinks.map(x => `<a class="btn${x.slug === d.slug ? ' on' : ''}" href="${toHash(blank(x.slug))}"${x.slug === d.slug ? ' aria-current="page"' : ''}>${esc(x.title)}</a>`).join('');
       $('v-title').innerHTML = `${esc(d.title)} variations`;
       $('v-recipe').href = `r/${d.slug}.html${st.n > 1 ? `#n=${st.n}` : ''}`; $('v-recipe').textContent = `${d.title} recipe`;
+      $('v-ahead').href = `ask.html#${(global.AHEAD || {})[d.slug] || 'make-ahead=' + d.slug}`;
       $('v-sliders').innerHTML = d.axes.map((a, i) => {
         const cur = st.sliders[a.key] ?? 1;
         return `<fieldset class="v-axis"><legend>${esc(a.name)}</legend><div class="v-stops">${[a.low, 'Balanced', a.high].map((t, v) =>
@@ -259,7 +260,7 @@
     const D = global.DRINKS, box = document.getElementById('d-filters'), cards = [...document.querySelectorAll('#d-list .card')];
     const tags = c => c.dataset.tags.split(' '), any = (...t) => c => t.some(x => tags(c).includes(x));
     const F = [['Gin', any('gin')], ['Vodka', any('vodka')], ['Whiskey', any('whiskey', 'rye', 'bourbon')], ['Rum', any('rum')], ['Tequila', any('tequila', 'mezcal')],
-      ['Alcohol-free', c => !tags(c).includes('cocktail')], ['For a crowd', any('batch', 'punch', 'party')], ['Has variations', c => !!c.dataset.variations]].filter(f => cards.some(f[1]));
+      ['Alcohol-free', c => !tags(c).includes('cocktail')], ['For a crowd', any('batch', 'punch', 'party')], ['Make ahead', any('make-ahead-drinks')], ['Has variations', c => !!c.dataset.variations]].filter(f => cards.some(f[1]));
     let on = null;
     F.forEach(([name, test]) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'tag btn'; b.textContent = name; b.setAttribute('aria-pressed', 'false');
