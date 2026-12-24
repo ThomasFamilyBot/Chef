@@ -227,7 +227,12 @@ def load_answers(recipe_slugs=None):
                 errs.append(f"{p.name}: missing {k}")
         a["asked"] = str(a.get("asked") or "")
         picks = a.get("picks") or []
-        if not isinstance(picks, list) or not picks:
+        ahead = a.get("make_ahead")            # the drink a "Make ahead?" answer is about
+        if ahead and recipe_slugs is not None and ahead not in recipe_slugs:
+            errs.append(f"{p.name}: make_ahead: no recipe {ahead!r}")
+        if ahead and ahead in [x.get("make_ahead") for x in out]:
+            errs.append(f"{p.name}: {ahead} already has a make-ahead answer; edit that one")
+        if not isinstance(picks, list) or not (picks or ahead):
             errs.append(f"{p.name}: needs at least one pick")
             picks = []
         for i, pk in enumerate(picks, 1):

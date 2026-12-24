@@ -14,6 +14,7 @@
   <div class="no-print actions">
     <button class="btn add" data-slug="{{ r.slug }}">+ Shopping list</button>
     {% if r.variations %}<a class="btn" id="vary" href="../variations.html#d={{ r.slug }}">Try variations</a>{% endif %}
+    {% if r.slug in askable %}<a class="btn" href="../ask.html#{{ ahead[r.slug] or 'make-ahead=' ~ r.slug }}">Make ahead?</a>{% endif %}
     <button class="btn" onclick="window.print()">Print</button>
     {% if site.repo %}<a class="btn" href="https://github.com/{{ site.repo }}/edit/main/recipes/{{ r.slug }}.md">Edit</a>{% endif %}
     {% if r.drive_doc_id %}<a class="btn" href="https://docs.google.com/document/d/{{ r.drive_doc_id }}/edit">Google Doc</a>{% endif %}

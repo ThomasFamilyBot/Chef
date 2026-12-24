@@ -155,7 +155,11 @@ def main():
         a["body_html"] = frac_html(md(a["body_md"])) if a["body_md"] else ""
         for lb in a["library"]:
             lb["title"] = by_slug[lb["slug"]]["title"]
-    ctx = dict(answers=answers, recipes=recipes, templates=templates, sections=[s["name"] for s in sections], built=built, menus=menus, site=site,
+    # "Make ahead?" on a drink: the drinks that can ask it, and the answers there are (docs/DRINKS.md)
+    ahead = {a["make_ahead"]: a["slug"] for a in answers if a.get("make_ahead")}
+    askable = {r["slug"]: r["title"] for r in drink_recipes if "make-ahead-drinks" not in r["tags"]}
+    (DIST / "make-ahead.json").write_text(json.dumps(ahead), encoding="utf-8")
+    ctx = dict(ahead=ahead, askable=askable, answers=answers, recipes=recipes, templates=templates, sections=[s["name"] for s in sections], built=built, menus=menus, site=site,
                drink_recipes=drink_recipes, drinks_data=drinks_data)
 
     (DIST / "index.html").write_text(env.get_template("index.html").render(base="", **ctx), encoding="utf-8")
