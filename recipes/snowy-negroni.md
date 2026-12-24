@@ -12,6 +12,7 @@ times:
   total: 10
 tags: [drink, cocktail, gin, negroni, holiday]
 drive_doc_id: 1KTTKRjlxhJfbcSOVObzFebZWqb7AzW3Rr90cso5UcW8
+scaling: {round: 2}
 ingredients:
   - measure: 1 fl oz
     item: London Dry Gin

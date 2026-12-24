@@ -260,6 +260,14 @@ summary.fold:focus-visible { outline:2px solid var(--accent); outline-offset:3px
 .stepper { display:inline-flex; align-items:center; gap:4px; }
 .stepper .btn { min-width:44px; min-height:44px; font-size:1.1em; }
 .stepper output { min-width:2.2em; text-align:center; font-weight:700; font-size:1.15em; }
+.scale-how { background:var(--soft); border-radius:10px; padding:10px 14px; }
+#saved .card { margin:10px 0; }
+#saved summary { cursor:pointer; }
+#saved summary b { color:var(--accent); font-size:1.15em; }
+#saved table { width:100%; border-collapse:collapse; margin:10px 0; }
+#saved td { padding:6px 8px 6px 0; border-top:1px solid var(--line); vertical-align:top; overflow-wrap:anywhere; }
+#saved td:first-child { font-weight:700; color:var(--accent); width:32%; }
+#saved h4 { margin:12px 0 2px; }
 .btn:disabled { opacity:.45; cursor:default; }
 ul.checklist li.custom.build input.amt { width:10.5em; }
 @media (max-width: 560px) {      /* a bottle's name gets the whole line, its amount goes under it */

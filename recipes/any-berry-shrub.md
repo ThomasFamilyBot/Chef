@@ -12,6 +12,7 @@ times:
   total: 11535
 tags: [drink, nonalcoholic, make-ahead, berries, pantry]
 drive_doc_id: 1jrgV1hemBA_zCkWZr9oDg-RVIuIxSI8iUctNErpfeDw
+scaling: {amounts: []}
 ingredients:
   - measure: 1 1/2 cups (300 g) + to taste
     item: Granulated Sugar

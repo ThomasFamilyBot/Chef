@@ -4,6 +4,7 @@
 # slots:   the bottles that can be swapped. item = the ingredient's name in the recipe; types = bottle types that fit;
 #          base = the bottle shown before anyone changes anything (the recipe as written); its id is its name in
 #          lowercase with hyphens; weight = how much the slot counts toward the drink's flavor; garnish: true = never counted as missing from My bar.
+#          step = the direction to change when another bottle than the base is in the slot: was (exactly as in the recipe) and now.
 #          pick: true = the page offers a choice of type (gin or vodka), and the first type is the default; base_for = the base bottle for the others.
 # named:   library recipes that change more than the bottle (a Boulevardier). Add one when the household finds one it loves.
 - recipe: manhattan
@@ -36,4 +37,5 @@
   slots:
   - {id: spirit, name: Gin or vodka, item: Gin, base: beefeater, types: [gin, vodka], weight: 2, pick: true, base_for: {vodka: titos}}
   - {id: vermouth, name: Dry vermouth, item: Dry Vermouth, base: dolin-dry, types: [dry-vermouth], weight: 1}
-  - {id: garnish, name: Twist or olive, item: Lemon, base: lemon-twist, types: [martini-garnish], weight: 0.5, garnish: true}
+  - {id: garnish, name: Twist or olive, item: Lemon, base: lemon-twist, types: [martini-garnish], weight: 0.5, garnish: true,
+     step: {was: "Squeeze the lemon peel from 2 → Garnish, skin side down, over the drink and drop it in.", now: "Drop in the garnish from 2 → Garnish."}}

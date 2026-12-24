@@ -12,6 +12,7 @@ times:
   total: 5
 tags: [drink, cocktail, gin, negroni, classic]
 drive_doc_id: 1IJlK_LtWdKyHxku2T--y-EBH8yLxJSEdmmUj98juRF4
+scaling: {round: 2}
 ingredients:
   - measure: 1 fl oz
     item: Gin

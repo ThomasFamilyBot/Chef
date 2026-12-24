@@ -142,7 +142,7 @@ Follow `.claude/skills/bottle-intake/SKILL.md`. Rules set 2026-12-24:
 - **A photo of a bottle** is looked up in the order of `data/bottle_sources.yaml`, stopping at the first detailed evaluation of that exact bottling. Sources are never merged. A producer's notes on a store page don't count. A site the household didn't name is used only if it says brands can't pay for its reviews.
 - **Scores say where they come from** (`scored_by`). An estimate is labelled as one on the site.
 - **My bar holds only what the household says it owns.** It is public.
-- **How many to make** (asked for 2026-12-24): drink recipes and the Variations page have a number that scales the amounts on the page, a lock that keeps it, and a list button that adds exactly that. The recipe file always holds the unscaled recipe. A garnish that comes from a whole fruit gets `covers:` (strips of peel per fruit), or 8 Negronis put 8 oranges on the list.
+- **How many to make** (asked for 2026-12-24): drink recipes and the Variations page have a number that scales the amounts on the page, a lock, and a list button that adds exactly that. Locking also saves the drink, with its amounts and scaled directions, under **Saved drinks** on the Ask page until someone removes it (planning on Wednesday, making it on Saturday). Every drink recipe needs a `scaling:` line for its directions (`docs/DRINKS.md`). The recipe file always holds the unscaled recipe. A garnish that comes from a whole fruit gets `covers:` (strips of peel per fruit), or 8 Negronis put 8 oranges on the list.
 
 ## When asked to process the recipe inbox (friends' email submissions)
 

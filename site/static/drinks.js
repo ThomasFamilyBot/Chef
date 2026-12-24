@@ -118,6 +118,19 @@
     return out;
   }
 
+  // the drink's recipe with the chosen bottles in it, for Chef.saveDrink
+  function asRecipe(drink, chosen) {
+    const r = drink.recipe, at = item => drink.slots.findIndex(s => s.item === item);
+    const swaps = drink.slots.filter((s, i) => s.step && chosen[i].id !== s.base).map(s => s.step);
+    return { ...r,
+      ingredients: r.ingredients.map(x => {
+        const i = at(x.item), b = chosen[i]; if (!b) return x;
+        const same = b.id === drink.slots[i].base && b.fresh;
+        return same ? x : { ...x, measure: drink.slots[i].step ? '1' : x.measure, item: b.name, prep: typeName(b.type) };
+      }),
+      steps: r.steps.map(g => ({ ...g, s: g.s.map(t => swaps.reduce((y, w) => y.replace(w.was, () => w.now), t)) })) };
+  }
+
   const typeName = t => t.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase());
   const link = (slug, slot, b) => 'variations.html' + toHash({ ...blank(slug), locks: { [slot.id]: b.id }, kind: slot.pick ? { [slot.id]: b.type } : {} });
   function sourceLine(b) {
@@ -209,7 +222,9 @@
     $('v-sliders').addEventListener('change', e => { const a = e.target.dataset.axis; st.sliders[a] = +e.target.value; st.shown = null; again(`input[data-axis="${a}"]:checked`); });
     $('v-bar').addEventListener('change', e => { st.barOnly = e.target.checked; st.shown = null; render(); });
     $('v-reset').addEventListener('click', () => { Chef.kept(lockKey(st.d), null); st = blank(st.d); render(); });
-    $('v-lock').addEventListener('click', () => { st.fixed = !st.fixed; render(); Chef.kept(lockKey(st.d), st.fixed ? toHash(st) : null); });
+    $('v-lock').addEventListener('click', () => { st.fixed = !st.fixed; render(); Chef.kept(lockKey(st.d), st.fixed ? toHash(st) : null);
+      if (st.fixed) $('v-status').innerHTML = Chef.savedMessage(Chef.saveDrink(asRecipe(drink(), now), st.n, `v:${st.d}:${now.map(b => b.id).join('_')}`, 'variations.html' + toHash(st)));
+    });
     $('v-slots').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       const { change, lock: lk, kind, slot } = b.dataset;

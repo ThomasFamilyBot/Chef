@@ -308,7 +308,7 @@
 
   /* ---------- ask page: hand the question to a new Claude session ---------- */
   function askPage() {
-    updateNav();
+    updateNav(); savedDrinks();
     const q = document.getElementById('ask-q'), go = document.getElementById('ask-go'), st = document.getElementById('ask-status');
     if (!q || !go) return;
     const text = () => (go.dataset.prompt || '') + q.value.trim();
@@ -327,7 +327,7 @@
   function recipePage() { scaleRecipe(); updateNav(); strikeRows(); fitColumns(); }
 
   /* ---------- how many to make: a number with - and +, and a lock (drink recipes and the Variations page) ---------- */
-  const SCALE_MAX = 50, SCALE_TTL = 12 * 3600 * 1000;      // a locked drink is kept on this phone for 12 hours, like the struck lines
+  const SCALE_MAX = 50;
   const clampScale = n => Math.min(SCALE_MAX, Math.max(1, Math.round(Number(n)) || 1));
   function stepper(el, get, set) {
     el.innerHTML = '<button type="button" class="btn small" data-step="-1" aria-label="Fewer">−</button><output aria-live="polite"></output><button type="button" class="btn small" data-step="1" aria-label="More">+</button>';
@@ -336,18 +336,109 @@
     el.addEventListener('click', e => { const b = e.target.closest('button'); if (b) set(clampScale(get() + Number(b.dataset.step))); });
     return show;
   }
-  function kept(key, value) {      // value: undefined = read, null = forget
+  function kept(key, value) {      // what is locked on this phone, until it is unlocked. value: undefined = read, null = forget
     try {
-      if (value === undefined) { const v = JSON.parse(localStorage.getItem(key) || 'null'); if (v && Date.now() - v.t < SCALE_TTL) return v.v; localStorage.removeItem(key); return null; }
+      if (value === undefined) { const v = JSON.parse(localStorage.getItem(key) || 'null'); return v ? v.v : null; }
       if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ t: Date.now(), v: value }));
     } catch {}
     return null;
   }
+  // d: a drink from drinks_lib.recipe_data. What to do differently for n times the recipe ('' for the recipe as written).
+  function scaleHow(d, n) {
+    if (n === 1) return '';
+    const S = d.servings, made = S * n, r = d.scaling.round, drinks = x => `${x} drink${x === 1 ? '' : 's'}`;
+    if (!r) return `${(d.scaling.amounts || []).length ? `Amounts in the steps are for ${n} batches (about ${made} drinks). ` : ''}Use containers ${n} times the size the steps give, or make the batches separately. Cooling, straining and chilling can take longer.`;
+    const garnish = d.ingredients.some(i => /garnish/i.test(i.group));
+    if (n <= r) return `Make ${made === 2 ? 'both' : `all ${made}`} drinks at once with the amounts above. Divide them between ${made} glasses${garnish ? ' and garnish each one' : ''}.`;
+    const full = Math.floor(n / r), rest = n % r, per = r * S;
+    const mix = d.ingredients.filter(i => i.shop && !/garnish|glass/i.test(i.group)).map(i => `${Units.scaleText(i.measure, r)} ${i.item}`).join(', ');
+    return `Make ${full} round${full > 1 ? 's' : ''} of ${drinks(per)}${rest ? `, then one of ${drinks(rest * S)}` : ''}. For each round of ${per}: ${mix}.${rest ? ` Use ${Units.frac(rest / r)} of that for the last one.` : ''}`
+      + ` ${per > 1 ? `Divide each round between ${per} glasses${garnish ? ' and garnish each drink' : ''}.` : garnish ? 'Garnish each drink.' : ''}`;
+  }
+
+  /* ---------- saved drinks: locking a drink puts it on the Ask page until someone removes it ----------
+     A copy of the drink as it was locked (amounts, bottles, directions), so it does not change if the recipe does. Kept on
+     this phone and, with CHEF_CFG.api, in its own row of the shared sheet, so the household sees the same ones. Phones merge
+     drink by drink, the newest of each wins; a removed one leaves a marker for 60 days so another phone does not bring it back.
+     Everything read back is plain text and is escaped: anyone with the address can write to the sheet. */
+  const SAVED = 'chef.saved', SAVED_ROW = 'Saved drinks', SAVED_MAX = 45000;     // a sheet cell holds 50,000 characters
+  function savedAll() { try { return JSON.parse(localStorage.getItem(SAVED) || '{}') || {}; } catch { return {}; } }
+  function savedPut(all) { try { localStorage.setItem(SAVED, JSON.stringify(all)); return true; } catch { return false; } }
+  const savedSize = all => JSON.stringify({ drinks: all }).length;
+  // d: the drink; id: tells two versions of a drink apart; open: the page that shows it again
+  function saveDrink(d, n, id, open) {
+    const all = savedAll();
+    all[id] = { t: Date.now(), slug: d.slug, title: d.title, made: d.servings * n, n, open, how: scaleHow(d, n),
+      ing: d.ingredients.map(i => [Units.scaleText(i.measure, n), i.item, Units.scaleText(i.prep, n), i.group.replace(/->/g, '→')]),
+      steps: d.steps.map(g => { const f = x => (d.scaling.amounts || []).reduce((s, a) => s.replace(a, () => Units.scaleText(a, n)), x); return { h: f(g.h), s: g.s.map(f) }; }) };
+    if (savedSize(all) > SAVED_MAX) return 'full';
+    if (!savedPut(all)) return 'failed';
+    syncSaved();
+    return 'saved';
+  }
+  const savedMessage = r => r === 'saved' ? `Saved on the <a href="${base()}ask.html#saved">Ask page</a>.`
+    : r === 'full' ? `Locked here, but not saved: the <a href="${base()}ask.html#saved">Ask page</a> is full. Remove a drink there first.` : 'Locked here, but this phone could not save it to the Ask page.';
+  let savedSync = null;
+  function syncSaved() { return savedSync = (savedSync || Promise.resolve()).then(syncSavedNow, syncSavedNow); }
+  // true = the shared sheet has the same drinks as this phone; false = it could not be reached; null = no shared sheet
+  async function syncSavedNow() {
+    if (!CFG.api) return null;
+    try {
+      for (let tries = 0; tries < 3; tries++) {
+        const j = await (await fetch(CFG.api + (CFG.api.includes('?') ? '&' : '?') + 'list=' + encodeURIComponent(SAVED_ROW) + '&_=' + Date.now(), { redirect: 'follow' })).json();
+        if (!j.ok) return false;
+        const theirs = (j.state && j.state.drinks) || {}, all = savedAll();
+        for (const [id, x] of Object.entries(theirs)) if (x && (!all[id] || (x.t || 0) > (all[id].t || 0))) all[id] = x;
+        for (const [id, x] of Object.entries(all)) if (x.gone && Date.now() - x.t > 60 * 86400000) delete all[id];
+        savedPut(all);
+        const ids = Object.keys(all);
+        if (ids.length === Object.keys(theirs).length && ids.every(id => theirs[id] && theirs[id].t === all[id].t)) return true;
+        if (savedSize(all) > SAVED_MAX) return false;
+        const k = await (await fetch(CFG.api, { method: 'POST', body: JSON.stringify({ list: SAVED_ROW, updated: Math.max(Date.now(), (j.updated || 0) + 1), state: { drinks: all } }), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, redirect: 'follow' })).json();
+        if (k.ok && !k.stale) return true;          // stale: another phone saved in between, so read again
+      }
+    } catch {}
+    return false;
+  }
+  function savedDrinks() {
+    const box = document.getElementById('saved'), list = document.getElementById('saved-list'), st = document.getElementById('saved-status');
+    if (!box) return;
+    const f = x => Units.fracHTML(esc(x == null ? '' : x)), arr = x => Array.isArray(x) ? x : [];
+    function draw() {
+      const open = new Set([...list.querySelectorAll('details[open]')].map(x => x.dataset.id));
+      const all = Object.entries(savedAll()).filter(([, x]) => x && !x.gone && /^[a-z0-9-]+$/.test(x.slug || '')).sort((a, b) => b[1].t - a[1].t);
+      box.hidden = !all.length && !st.textContent;
+      list.innerHTML = all.map(([id, x]) => {
+        const link = /^(r\/[a-z0-9-]+\.html|variations\.html)(#[^\s"<>]*)?$/.test(x.open || '') ? x.open : `r/${x.slug}.html`;
+        return `<details class="card" data-id="${esc(id)}"${open.has(id) ? ' open' : ''}><summary><b>${esc(x.title)}</b> <span class="muted small">${esc(x.made)} drink${x.made === 1 ? '' : 's'} · saved ${new Date(x.t).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}</span></summary>
+          <table><tbody>${arr(x.ing).map(r => `<tr><td>${f(r[0])}</td><td>${f(r[1])}${r[2] ? `<br><span class="muted small">${f(r[2])}</span>` : ''}</td><td class="muted small">${f(r[3])}</td></tr>`).join('')}</tbody></table>
+          ${x.how ? `<p class="scale-how">${f(x.how)}</p>` : ''}
+          ${arr(x.steps).map(g => `${g.h ? `<h4>${f(g.h)}</h4>` : ''}<ul>${arr(g.s).map(s => `<li>${f(s)}</li>`).join('')}</ul>`).join('')}
+          <p class="actions no-print"><a class="btn small" href="${esc(link)}">Open the drink</a> <button type="button" class="btn small" data-remove="${esc(id)}">Remove</button></p></details>`;
+      }).join('');
+    }
+    async function sync() {
+      const ok = await syncSaved(), any = Object.values(savedAll()).some(x => !x.gone);
+      st.textContent = !any ? '' : ok ? 'Kept until you remove them. Everyone in the household sees these.' : ok === null ? 'Kept on this phone until you remove them.' : 'Kept on this phone. The shared sheet could not be reached, so other phones may not have these yet.';
+      draw();
+    }
+    list.addEventListener('click', e => {
+      const b = e.target.closest('[data-remove]'); if (!b) return;
+      const all = savedAll(), id = b.dataset.remove; if (!all[id]) return;
+      all[id] = { t: Date.now(), gone: true }; savedPut(all);
+      if (id.startsWith('r:')) kept('chef.scale.' + id.slice(2), null);       // the page's lock goes with it
+      else if (id.startsWith('v:')) kept('chef.drink.' + id.split(':')[1], null);
+      draw(); sync();
+    });
+    draw(); sync();
+    if (location.hash === '#saved' && !box.hidden) box.scrollIntoView();
+  }
+
   function scaleRecipe() {
     const box = document.getElementById('scale'); if (!box) return;
-    const slug = box.dataset.slug, servings = Number(box.dataset.servings) || 1, one = servings === 1, key = 'chef.scale.' + slug;
-    const add = document.querySelector(`button.add[data-slug="${slug}"]`), vary = document.getElementById('vary'), note = document.getElementById('scale-note'), lock = document.getElementById('scale-lock');
-    const cells = [...document.querySelectorAll('table.ingredients tbody td.measure, table.ingredients tbody td.prep')].map(td => ({ td, html: td.innerHTML, text: td.dataset.raw }));
+    const d = global.DRINK, slug = d.slug, servings = d.servings, one = servings === 1, key = 'chef.scale.' + slug;
+    const add = document.querySelector(`button.add[data-slug="${slug}"]`), vary = document.getElementById('vary'), note = document.getElementById('scale-note'), lock = document.getElementById('scale-lock'), how = document.getElementById('scale-how'), said = document.getElementById('scale-saved');
+    const cells = [...document.querySelectorAll('table.ingredients tbody td.measure, table.ingredients tbody td.prep, .directions .scales')].map(td => ({ td, html: td.innerHTML, text: td.dataset.raw }));
     const keptN = kept(key), hashN = new URLSearchParams(location.hash.slice(1)).get('n');
     let locked = !!keptN && (!hashN || clampScale(hashN) === keptN), n = clampScale(locked ? keptN : hashN || getSel().r[slug] || 1);
     const show = stepper(document.getElementById('scale-step'), () => n, v => { n = v; draw(); });
@@ -356,14 +447,15 @@
       cells.forEach(c => { c.td.innerHTML = n > 1 ? Units.fracHTML(esc(Units.scaleText(c.text, n))) : c.html; });
       document.getElementById('scale-makes').textContent = one ? '' : `about ${servings * n} drinks`;
       note.hidden = n === 1;
-      note.textContent = one ? `The ingredient table is for ${n} drinks. The directions and nutrition are for 1.` : `The ingredient table is for ${n} batches. The directions and nutrition are for 1 batch.`;
+      note.textContent = one ? `The ingredient table is for ${n} drinks. The nutrition is for 1.` : `The ingredient table is for ${n} batches. The nutrition is for 1 batch.`;
+      how.hidden = n === 1; how.innerHTML = Units.fracHTML(esc(scaleHow(d, n)));
       lock.textContent = locked ? 'Amounts locked' : 'Lock amounts'; lock.classList.toggle('on', locked); lock.setAttribute('aria-pressed', locked);
       if (add) add.dataset.mult = n;
       if (vary) vary.href = vary.href.replace(/&n=\d+/, '') + (n > 1 ? `&n=${n}` : '');
       history.replaceState(null, '', location.pathname + location.search + (n > 1 ? `#n=${n}` : ''));
       updateNav(); if (refit) refit();
     }
-    lock.addEventListener('click', () => { locked = !locked; kept(key, locked ? n : null); draw(); });
+    lock.addEventListener('click', () => { locked = !locked; kept(key, locked ? n : null); draw(); said.innerHTML = locked ? savedMessage(saveDrink(d, n, 'r:' + slug, `r/${slug}.html${n > 1 ? `#n=${n}` : ''}`)) : ''; });
     draw();
   }
 
@@ -675,5 +767,5 @@
     data().then(() => { syncSwitch(); syncPicker(); render(); updateNav(); startPolling(); });
   }
 
-  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, stepper, kept, clampScale, refresh: updateNav, pull, showItem };
+  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, stepper, kept, clampScale, saveDrink, savedMessage, refresh: updateNav, pull, showItem };
 })(window);

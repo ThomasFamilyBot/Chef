@@ -11,6 +11,7 @@ times:
   total: 5
 tags: [drink, breakfast, vegetarian]
 drive_doc_id: 1fhtP2d2xyZQk-HweDQouWtsFRufDK28vIkYpG-IKB1M
+scaling: {round: 2}
 ingredients:
   - measure: 1/2
     item: Banana

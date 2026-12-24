@@ -12,6 +12,7 @@ times:
   total: 5
 tags: [drink, cocktail, whiskey, rye, classic]
 drive_doc_id: 1QqYQdkOhFkKz3JMONUyW6JLNVVRPUjQivwerRgecXxI
+scaling: {round: 2}
 ingredients:
   - measure: 2 fl oz
     item: Rye Whiskey

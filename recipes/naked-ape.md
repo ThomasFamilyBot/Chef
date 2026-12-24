@@ -12,6 +12,7 @@ times:
   total: 5
 tags: [drink, cocktail, rum, tiki]
 drive_doc_id: 1pcJl5GPdaiAQ5j2QyNdmuEmgUbDUiD7IwNewInUIqaM
+scaling: {round: 2}
 ingredients:
   - measure: 1/2 fl oz
     item: Lemon Juice

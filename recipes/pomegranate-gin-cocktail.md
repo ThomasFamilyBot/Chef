@@ -12,6 +12,7 @@ times:
   total: 5
 tags: [drink, cocktail, gin, holiday]
 drive_doc_id: 13CMbvjBkyHaVn5JjTIpbNKWnn2Nv0FAMXuzMnIDMyjM
+scaling: {round: 1}
 ingredients:
   - measure: 20+ seeds (about 2 TBLS)
     item: Pomegranate Seeds

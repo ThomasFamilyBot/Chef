@@ -21,11 +21,12 @@
   </div>
 </header>
 
-{% if "drink" in (r.tags or []) %}<div id="scale" class="scale no-print" data-slug="{{ r.slug }}" data-servings="{{ r.servings or 1 }}">
+{% if r.drink %}<div id="scale" class="scale no-print">
   <span id="scale-name">{{ "Batches" if (r.servings or 1) != 1 else "Drinks" }}</span> <span id="scale-step" class="stepper" role="group" aria-labelledby="scale-name"></span>
   <span id="scale-makes" class="muted small"></span>
   <button type="button" class="btn small" id="scale-lock">Lock amounts</button>
 </div>
+<p id="scale-saved" class="small no-print" role="status"></p>
 <p id="scale-note" class="muted small" hidden></p>{% endif %}
 <p class="struck-bar no-print" id="struck-bar" hidden><button type="button">Clear lines</button></p>
 <table class="ingredients">
@@ -39,6 +40,7 @@
 
 <section class="directions">
   <h2>Directions</h2>
+  {% if r.drink %}<p id="scale-how" class="scale-how" hidden></p>{% endif %}
   {{ r.body_html|safe }}
   {% if r.techniques %}
   <div class="techbox">
@@ -81,4 +83,4 @@
 </section>
 </article>
 {% endblock %}
-{% block scripts %}<script>Chef.recipePage();</script>{% endblock %}
+{% block scripts %}{% if r.drink %}<script>window.DRINK = {{ r.drink|tojson }};</script>{% endif %}<script>Chef.recipePage();</script>{% endblock %}
