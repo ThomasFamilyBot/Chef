@@ -12,6 +12,7 @@ times:
   total: 5
 tags: [drink, cocktail, gin, vodka, classic]
 drive_doc_id: 1cSWaXMUCl9suoAdDaiph3ymXTLGSAxYsoWmhFVKtHVM
+scaling: {round: 2}
 ingredients:
   - measure: 2 1/2 fl oz
     item: Gin

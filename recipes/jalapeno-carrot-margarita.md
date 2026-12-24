@@ -13,6 +13,7 @@ times:
 tags: [drink, cocktail, tequila]
 source_doc: https://docs.google.com/document/d/1dWuQ1eJcI7ZPKUafwVDDRMOx7XUyi6oa2wviAY2e5Sk/edit
 drive_doc_id: 1wJsov3vak0svW7qdY35oTjCv80aJvg2PEUUen1yhr2k
+scaling: {amounts: []}
 ingredients:
   - measure: 1 cup
     item: Unrefined Cane Sugar

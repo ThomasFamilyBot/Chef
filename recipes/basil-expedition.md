@@ -12,6 +12,7 @@ times:
   total: 40
 tags: [drink, cocktail, bourbon, batch, make-ahead, party]
 drive_doc_id: 10ZIrsJ543BQMU3PuMq2cwzqUxhSYfD2jMI5mKYKvRpA
+scaling: {amounts: [makes about 1 cup, 1/4 cup warm water, 1/2 cup bourbon, 2 1/4 cups bourbon, 1 cup water]}
 ingredients:
   - measure: 1 (4 1/2-inch) piece
     item: Ginger

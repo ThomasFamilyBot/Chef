@@ -12,6 +12,7 @@ times:
   total: 150
 tags: [drink, cocktail, punch, rum, make-ahead, holiday]
 drive_doc_id: 14HrUha4ZiP-S4--Ew0uiA-woXNqh1axgho7AeV-_Fpg
+scaling: {amounts: []}
 ingredients:
   - measure: 2 1/4 cups
     item: Water

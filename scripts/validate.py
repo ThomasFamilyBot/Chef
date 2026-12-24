@@ -68,6 +68,8 @@ def check(path, sections):
                 warns.append(f"delete_on is {on}; the house rule (one full calendar month after the event) gives {rule}")
             if on <= datetime.date.today():
                 warns.append(f"this version was for {r.get('variant_for')} ({ev}) and its delete_on date ({on}) has arrived: delete it (menu-planning skill, \"Versions for an event\")")
+    serrs, swarns = drinks_lib.check_scaling(r)
+    errs += serrs; warns += swarns
     seen = set()
     for i, ing in enumerate(r.get("ingredients") or [], 1):
         where = f"ingredient {i} ({ing.get('item', '?')})"

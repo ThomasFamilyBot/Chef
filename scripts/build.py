@@ -113,7 +113,11 @@ def main():
     glossary = load_techniques()
     for r in recipes:
         r["techniques"] = find_techniques(r["body_md"], glossary, r.get("techniques_skip"))
-        r["body_html"] = frac_html(md(r["body_md"]))
+        r["body_html"] = md(r["body_md"])
+        for a in (r.get("scaling") or {}).get("amounts") or []:      # amounts inside a drink's directions, scaled on the page (app.js)
+            r["body_html"] = r["body_html"].replace(str(a), f'<span class="scales" data-raw="{a}">{a}</span>')
+        r["body_html"] = frac_html(r["body_html"])
+        r["drink"] = drinks_lib.recipe_data(r) if "drink" in (r.get("tags") or []) else None
         r["section_order"] = [s["name"] for s in sections]
         r["pairs"] = pairs_by.get(r["slug"], [])
         r["menus"] = [m for m in menus if r["slug"] in m["listed"]]

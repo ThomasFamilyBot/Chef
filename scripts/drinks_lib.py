@@ -35,6 +35,46 @@ def load_sources():
     return (_load("bottle_sources.yaml") or {}).get("sources") or []
 
 
+def steps(body_md):
+    """The directions as plain text, without the Notes: [{"h": heading, "s": [step, ...]}]. A paragraph counts as a step."""
+    plain = lambda x: re.sub(r"[*`]", "", x).replace("->", "→").strip()
+    out = []
+    for line in body_md.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.startswith("**") and not line.startswith("- "):
+            out.append({"h": plain(line), "s": []})
+        elif re.match(r"(-|\d+\.) ", line):
+            out or out.append({"h": "", "s": []})
+            out[-1]["s"].append(plain(re.sub(r"^(-|\d+\.) ", "", line)))
+        else:
+            out.append({"h": "", "s": [plain(line)]})
+    return [g for g in out if g["s"] and g["h"].lower() != "notes"]
+
+
+def check_scaling(r):
+    """(errors, warnings) for a drink's `scaling:`, which says how its directions change for more drinks (docs/DRINKS.md)."""
+    if "drink" not in (r.get("tags") or []):
+        return [], []
+    sc = r.get("scaling")
+    if sc is None:
+        return [], ["a drink needs `scaling:` (docs/DRINKS.md, \"How many to make\")"]
+    if not isinstance(sc, dict) or ("round" in sc) == ("amounts" in sc):
+        return ["scaling: needs either round or amounts"], []
+    if "round" in sc:
+        return ([] if isinstance(sc["round"], int) and sc["round"] > 0 else ["scaling: round must be a whole number"]), []
+    text = "\n".join([g["h"] + "\n" + "\n".join(g["s"]) for g in steps(r["body_md"])])
+    return [f"scaling: {a!r} is not in the directions" for a in sc["amounts"] or [] if str(a) not in text], []
+
+
+def recipe_data(r):
+    """One drink for site/static/app.js: what it needs to scale it and to save it."""
+    return {"slug": r["slug"], "title": r["title"], "servings": r.get("servings") or 1, "scaling": r.get("scaling") or {}, "steps": steps(r["body_md"]),
+            "ingredients": [{"measure": str(i["measure"]), "item": i["item"], "prep": i.get("prep") or "", "group": i.get("group") or "", "shop": i.get("shop", True)}
+                            for i in r["ingredients"]]}
+
+
 def check_bottle(b):
     errs = []
     if not b.get("name") or not b.get("type"):
@@ -86,6 +126,8 @@ def check(recipes_by_slug):
         for s in v.get("slots") or []:
             if s.get("item") not in items:
                 errs.append(f"{where}: slot {s.get('id')!r} replaces {s.get('item')!r}, which is not an ingredient of the recipe")
+            if s.get("step") and not any(s["step"].get("was", "?") in x for g in steps(r["body_md"]) for x in g["s"]):
+                errs.append(f"{where}: slot {s.get('id')!r}: step.was is not in the recipe's directions")
             for t in s.get("types") or [None]:
                 if t not in types:
                     errs.append(f"{where}: slot {s.get('id')!r}: no bottle of type {t!r}")
@@ -110,7 +152,7 @@ def page_data(recipes_by_slug):
         r = recipes_by_slug[v["recipe"]]
         slot_of = {s["item"]: s["id"] for s in v["slots"]}
         drinks.append({
-            "slug": r["slug"], "title": r["title"], "axes": v["axes"], "slots": v["slots"],
+            "slug": r["slug"], "title": r["title"], "axes": v["axes"], "slots": v["slots"], "recipe": recipe_data(r),
             "named": [dict(n, title=recipes_by_slug[n["slug"]]["title"]) for n in v.get("named") or []],
             "ingredients": [{"measure": str(i["measure"]), "item": i["item"], "section": i["section_resolved"], "shop": i.get("shop", True),
                              "qty": i.get("qty"), "unit": i.get("unit"), "covers": i.get("covers"), "slot": slot_of.get(i["item"])} for i in r["ingredients"]],

@@ -14,6 +14,12 @@
 </section>
 {% endif %}
 
+<section id="saved" hidden>
+  <h2>Saved drinks</h2>
+  <p id="saved-status" class="muted small" role="status"></p>
+  <div id="saved-list"></div>
+</section>
+
 <h2>Answers</h2>
 {% if not answers %}<p class="muted"><i>No published answers yet. After a question is settled, {{ site.bot_name or "ChefBot" }} asks whether to publish it here.</i></p>{% endif %}
 {% for a in answers %}
