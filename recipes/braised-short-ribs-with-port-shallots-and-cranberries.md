@@ -11,7 +11,7 @@ times:
   cook: 225
   rest: null
   total: 250
-tags: [beef, main, braise, holiday, winter, project]
+tags: [beef, main, braise, holiday, winter, make-ahead, project]
 techniques_skip: [high heat, toast the spices, sear]
 drive_doc_id: 1WzlvOPR-sfxW8NJb619d0sxQ0fT1gfNRXqC1se7OHwE
 ingredients:
@@ -256,11 +256,13 @@ nutrition:
 
 **Finish**
 
-- Turn the burner to low. Return the ribs to the pot and heat them through. Serve hot.
+- Turn the burner to low. Return the ribs to the pot and heat them through. Serve hot, or cool completely and refrigerate for up to 48 hours (see Make ahead in the Notes).
 
 **Notes**
 
 - Serve over creamy polenta, with a bright green salad on the side.
 - Cooking it the same day: allow for the half hour the sauce needs to reduce after the ribs are done.
 - Prep and cook times are our estimate from the directions; the book doesn't give any.
-- The book has a Tip about the short ribs and making this ahead. It is not on the Food52 page, so it is not included here.
+- Beef Short Ribs, bone-in: pick ribs with as little fat on top as you can. If the only ones available have a thick fat cap, buy an extra pound so there is enough meat after trimming.
+- Tawny Port: if you can't find it, use 1 1/2 cups of a full-bodied red wine (Côtes du Rhône or Cabernet Sauvignon) plus 1/2 to 1 tsp sugar, depending on how sweet the wine is.
+- Make ahead: this is a great dish to make a day in advance. Once the sauce is reduced, let the ribs cool completely, then refrigerate them in the covered pot. Reheat, covered, over low heat, with a splash of water if the sauce needs loosening.
