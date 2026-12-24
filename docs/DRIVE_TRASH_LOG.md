@@ -337,3 +337,4 @@ Rule: never trash a doc before its replacement exists; log the old id, the new i
 | 2026-11-25 | annika-cookies-n-creme | 1piQ7qWH9eztYoIvxWx2tHTOxLsfaVrAHTchdNZBuY50 | 1himUjKtDoZWecV7U6B5WcOOG3rYXD_HVpf_oRn0Z8UY | mise groups redone: one bowl, one moment; old doc trashed 2026-11-25 |
 | 2026-11-25 | red-wine-braised-beef-short-ribs-thanksgiving-26 | 1zBXvMzfIZxzyskqNm6l3bmTAO7caIZyEAUIhAI0MBL8 | 1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4 | fork-tender test and 200-205°F added; old doc trashed 2026-11-25 |
 | 2026-11-25 | red-wine-braised-beef-short-ribs | 19xRmKD6yYwhQzDbKw6XL9smndIBRzYDQ4cGBJjJoyxY | 1Qqo66_Zp2beS9uZUR0PF061cIUmoMy-OeIb3ydNv9AQ | fork-tender test and 200-205°F added; old doc trashed 2026-11-25 |
+| 2026-12-24 | mai-tai | 1rxzJfhCA8A6PGCpZz4s0QlabYa_N0xQpxoSEXyZNkv8 | none | recipe removed at the household's request |
