@@ -15,7 +15,7 @@ The Variations page swaps bottles in a drink; the Drinks page shows My bar. Both
    - Detailed evaluation: someone at the source describes how it tastes, in enough words to score at least two flavors, or the source gives its own scores.
    - Not one: the producer's tasting notes repeated by a store, a bare rating, crowd reviews, ads, a different expression.
    - A site refuses the shell: try WebFetch, then Claude in Chrome if it is available. Say which sites could not be checked; don't count them as "not found".
-4. **Nothing on the list has it?** Look for a review that meets the rule at the top of `bottle_sources.yaml`. Use it for this bottle, say so, and ask before adding the site to the list. If there is none, estimate from the style and the producer's notes, with `--by estimate`; the site labels it as an estimate.
+4. **Nothing on the list has it?** Look for a review that meets the rule at the top of `bottle_sources.yaml`. Find the page where the site says brands can't pay for reviews; if there isn't one, don't use the site, even once. Use it for this bottle, say so, and ask before adding the site to the list. If there is none, estimate from the style and the producer's notes, with `--by estimate`; the site labels it as an estimate.
 5. **Score it, 1 (low) to 5 (high),** only for the flavors the review supports. The flavors a type needs are the sliders of the drinks that use it (`axes` in `variations.yaml`). Compare with two or three bottles of the same type (`bottle.py list --type`) so a 4 means the same thing for each. The source's own scores are used as they are.
    ```
    python3 scripts/bottle.py add --name "<brand and expression>" --type gin --scores botanical=5,citrus=4 \
