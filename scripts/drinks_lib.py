@@ -113,7 +113,7 @@ def page_data(recipes_by_slug):
             "slug": r["slug"], "title": r["title"], "axes": v["axes"], "slots": v["slots"],
             "named": [dict(n, title=recipes_by_slug[n["slug"]]["title"]) for n in v.get("named") or []],
             "ingredients": [{"measure": str(i["measure"]), "item": i["item"], "section": i["section_resolved"], "shop": i.get("shop", True),
-                             "slot": slot_of.get(i["item"])} for i in r["ingredients"]],
+                             "qty": i.get("qty"), "unit": i.get("unit"), "covers": i.get("covers"), "slot": slot_of.get(i["item"])} for i in r["ingredients"]],
         })
     keep = ("id", "name", "type", "scores", "scored_by", "source", "my_bar", "fresh", "buy", "section", "notes")
     return {"drinks": drinks, "bottles": [{k: b[k] for k in keep if b.get(k)} for b in load_bottles()]}

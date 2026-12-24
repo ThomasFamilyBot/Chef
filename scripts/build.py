@@ -188,7 +188,7 @@ def main():
             "slug": r["slug"], "title": r["title"], "tags": r.get("tags") or [], "serves": r.get("serves"),
             "servings": r.get("servings"), "times": r.get("times") or {},
             "reference": r.get("reference") or {},
-            "ingredients": [{k: ing.get(k) for k in ("measure", "item", "prep", "group", "qty", "unit", "shop")} | {"section": ing["section_resolved"]}
+            "ingredients": [{k: ing.get(k) for k in ("measure", "item", "prep", "group", "qty", "unit", "shop", "covers")} | {"section": ing["section_resolved"]}
                             for ing in (r.get("ingredients") or [])],
             "nutrition": r.get("nutrition"),
             "pairs": [p[0]["slug"] for p in r["pairs"]],

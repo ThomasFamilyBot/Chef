@@ -30,6 +30,10 @@ bottles:
 
 Change it with `scripts/bottle.py` (`list`, `add`, `have`, `out`).
 
+## How many to make
+
+Drink recipes and the Variations page scale the amounts on the page (`Units.scaleText`). **Lock** stops accidental changes and keeps the drink on that phone for 12 hours. A recipe goes on the shopping list as the recipe times that number. A variation goes on as its own rows, by the bottle, with the amount it needs ("1 bottle (8 fl oz)", counting 750 ml bottles). Adding it again replaces its rows, and two drinks that share a bottle share the row. Bottles in My bar are not added.
+
 ## How the bottles are matched
 
 The page opens on the recipe's own bottles. When someone moves a slider or chooses a bottle, `site/static/drinks.js` tries every combination of the bottles that are left and keeps the one whose weighted flavor is closest to the sliders. A slider that was moved counts three times as much as one left at Balanced. A locked bottle never changes; the others make up for it. The address holds the whole build, so a copied link opens the same bottles.

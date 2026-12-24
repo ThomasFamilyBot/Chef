@@ -30,6 +30,7 @@ ingredients:
     unit: TBLS                            # one of the unit vocabulary below
     section: Spices & Dried Herbs         # optional; falls back to data/store_sections.yaml keywords
     shop: true                            # optional; false keeps it off shopping lists (e.g. Water)
+    covers: 6                             # optional; this qty is enough for that many times the recipe (one orange gives about 6 strips of peel)
     storage: Spices & dried herbs         # optional; kitchen spot from data/kitchen_storage.yaml, only when its keywords get it wrong
 nutrition: null                           # or the block described in .claude/skills/nutrition/SKILL.md
 ---

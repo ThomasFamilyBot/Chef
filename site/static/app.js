@@ -50,12 +50,49 @@
   const getCustom = () => getState().custom;
   function setCustom(list) { const s = getState(); s.custom = list; saveState(s); }
   function addCustom(section, amount, item) { const l = getCustom(); l.push({ id: 'c' + Date.now() + Math.random().toString(36).slice(2, 6), section, amount: amount || '', item: item || '' }); setCustom(l); }
-  // add several of our own rows at once, skipping any already on the list; returns how many were added
-  function addItems(rows) {
-    const l = getCustom(), have = new Set(l.map(c => norm(c.item)));
-    const add = rows.filter(r => !have.has(norm(r.item))).map((r, i) => ({ id: 'c' + Date.now() + i + Math.random().toString(36).slice(2, 6), ...r }));
-    if (add.length) setCustom(l.concat(add));
-    return add.length;
+  /* A drink built on the Variations page, on the list as our own rows. Each row remembers how much every drink needs
+     (by: {slug: {qty, unit, as}}), so adding the drink again replaces its amounts, and two drinks can share a bottle.
+     rows: [{section, item, qty, unit, as}], as = "bottle" or "jar" when that is how it is bought. */
+  const BOTTLE_FL_OZ = 25.4;     // 750 ml
+  function buildAmount(row) {
+    const needs = Object.values(row.by), as = needs[0].as;
+    if (!as) return Units.merge(needs.map(x => ({ item: row.item, qty: x.qty, unit: x.unit })), {})[0].amount;
+    const sum = u => needs.filter(x => x.unit === u).reduce((s, x) => s + x.qty, 0), units = [...new Set(needs.map(x => x.unit))];
+    const n = Math.max(1, Math.ceil(sum('fl oz') / BOTTLE_FL_OZ - 1e-6));
+    return `${n} ${as}${n > 1 ? 's' : ''} (${units.map(u => u === 'fl oz' ? Units.frac(sum(u)) + ' fl oz' : Units.fmtCount(sum(u), u)).join(' + ')})`;
+  }
+  const need = x => [x.qty, x.unit, x.as || ''].join(' ');
+  // 'none' = not on the list, 'same' = on it exactly like this, 'differs' = on it with other bottles or amounts
+  function buildOnList(slug, rows) {
+    const l = getCustom(), mine = l.filter(c => c.by && c.by[slug]);
+    if (!mine.length) return 'none';
+    const byHand = new Set(l.filter(c => !c.by).map(c => norm(c.item)));
+    const want = rows.filter(r => !byHand.has(norm(r.item)));
+    return want.length === mine.length && want.every(r => mine.some(c => norm(c.item) === norm(r.item) && need(c.by[slug]) === need(r))) ? 'same' : 'differs';
+  }
+  // puts the drink on the list (rows = null takes it off) in place of whatever it had there, the recipe itself included
+  function setBuild(slug, rows) {
+    const s = getState(), before = new Map(s.custom.map(c => [c.id, c.amount]));
+    s.custom.forEach(c => { if (c.by) delete c.by[slug]; });
+    let n = 0;
+    (rows || []).forEach((r, i) => {
+      const row = s.custom.find(c => norm(c.item) === norm(r.item));
+      if (row && !row.by) return;                    // written in by hand: leave it alone
+      const x = { qty: r.qty, unit: r.unit, ...(r.as ? { as: r.as } : {}) };
+      n++;
+      if (row) row.by[slug] = x;
+      else s.custom.push({ id: 'c' + Date.now() + i + Math.random().toString(36).slice(2, 6), section: r.section, item: r.item, by: { [slug]: x } });
+    });
+    s.custom = s.custom.filter(c => !c.by || Object.keys(c.by).length);
+    s.custom.forEach(c => {
+      if (!c.by) return;
+      c.amount = buildAmount(c);
+      if (rows && c.amount !== before.get(c.id)) delete s.checked['custom:' + c.id];   // a new amount is not bought yet
+    });
+    const recipe = !!(rows && s.sel.r[slug]);
+    if (rows) delete s.sel.r[slug];
+    saveState(s);
+    return { rows: n, recipe };
   }
   const checked = () => getState().checked;
   function setChecked(c) { const s = getState(); s.checked = c; saveState(s); }
@@ -124,13 +161,21 @@
     const el = document.getElementById('nav-count');
     if (el) el.textContent = n ? n : '';
     document.querySelectorAll('button.add[data-slug]').forEach(b => {
-      const on = !!s.sel.r[b.dataset.slug];
-      b.textContent = on ? `✓ On ${listName()}'s list` : `+ ${listName()}'s list`;
+      const m = s.sel.r[b.dataset.slug], want = Number(b.dataset.mult) || m, on = !!m && m === want;
+      const build = !m && b.dataset.mult && s.custom.some(c => c.by && c.by[b.dataset.slug]);
+      b.textContent = on ? `✓ On ${listName()}'s list${m > 1 ? ` (×${m})` : ''}` : m ? `Update ${listName()}'s list to ×${want}`
+        : build ? `Replace the variation on ${listName()}'s list` : `+ ${listName()}'s list`;
       b.classList.toggle('on', on);
     });
   }
-  function toggleRecipe(slug) { const sel = getSel(); if (sel.r[slug]) delete sel.r[slug]; else sel.r[slug] = 1; setSel(sel); }
-  document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) toggleRecipe(b.dataset.slug); });
+  // m: how many times the recipe, on a page with a scale. On the list at another number: change the number, don't take it off.
+  function toggleRecipe(slug, m) {
+    if (m && getCustom().some(c => c.by && c.by[slug])) setBuild(slug, null);
+    const sel = getSel();
+    if (sel.r[slug] && (!m || sel.r[slug] === m)) delete sel.r[slug]; else sel.r[slug] = m || 1;
+    setSel(sel);
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) toggleRecipe(b.dataset.slug, Number(b.dataset.mult) || 0); });
 
   (function () {
     const b = document.getElementById('theme-toggle'); if (!b) return;
@@ -279,7 +324,48 @@
     });
   }
 
-  function recipePage() { updateNav(); strikeRows(); fitColumns(); }
+  function recipePage() { scaleRecipe(); updateNav(); strikeRows(); fitColumns(); }
+
+  /* ---------- how many to make: a number with - and +, and a lock (drink recipes and the Variations page) ---------- */
+  const SCALE_MAX = 50, SCALE_TTL = 12 * 3600 * 1000;      // a locked drink is kept on this phone for 12 hours, like the struck lines
+  const clampScale = n => Math.min(SCALE_MAX, Math.max(1, Math.round(Number(n)) || 1));
+  function stepper(el, get, set) {
+    el.innerHTML = '<button type="button" class="btn small" data-step="-1" aria-label="Fewer">−</button><output aria-live="polite"></output><button type="button" class="btn small" data-step="1" aria-label="More">+</button>';
+    const [less, more] = el.querySelectorAll('button');
+    const show = locked => { const n = get(); el.querySelector('output').textContent = n; less.disabled = locked || n <= 1; more.disabled = locked || n >= SCALE_MAX; };
+    el.addEventListener('click', e => { const b = e.target.closest('button'); if (b) set(clampScale(get() + Number(b.dataset.step))); });
+    return show;
+  }
+  function kept(key, value) {      // value: undefined = read, null = forget
+    try {
+      if (value === undefined) { const v = JSON.parse(localStorage.getItem(key) || 'null'); if (v && Date.now() - v.t < SCALE_TTL) return v.v; localStorage.removeItem(key); return null; }
+      if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify({ t: Date.now(), v: value }));
+    } catch {}
+    return null;
+  }
+  function scaleRecipe() {
+    const box = document.getElementById('scale'); if (!box) return;
+    const slug = box.dataset.slug, servings = Number(box.dataset.servings) || 1, one = servings === 1, key = 'chef.scale.' + slug;
+    const add = document.querySelector(`button.add[data-slug="${slug}"]`), vary = document.getElementById('vary'), note = document.getElementById('scale-note'), lock = document.getElementById('scale-lock');
+    const cells = [...document.querySelectorAll('table.ingredients tbody td.measure, table.ingredients tbody td.prep')].map(td => ({ td, html: td.innerHTML, text: td.dataset.raw }));
+    const keptN = kept(key), hashN = new URLSearchParams(location.hash.slice(1)).get('n');
+    let locked = !!keptN && (!hashN || clampScale(hashN) === keptN), n = clampScale(locked ? keptN : hashN || getSel().r[slug] || 1);
+    const show = stepper(document.getElementById('scale-step'), () => n, v => { n = v; draw(); });
+    function draw() {
+      show(locked);
+      cells.forEach(c => { c.td.innerHTML = n > 1 ? Units.fracHTML(esc(Units.scaleText(c.text, n))) : c.html; });
+      document.getElementById('scale-makes').textContent = one ? '' : `about ${servings * n} drinks`;
+      note.hidden = n === 1;
+      note.textContent = one ? `The ingredient table is for ${n} drinks. The directions and nutrition are for 1.` : `The ingredient table is for ${n} batches. The directions and nutrition are for 1 batch.`;
+      lock.textContent = locked ? 'Amounts locked' : 'Lock amounts'; lock.classList.toggle('on', locked); lock.setAttribute('aria-pressed', locked);
+      if (add) add.dataset.mult = n;
+      if (vary) vary.href = vary.href.replace(/&n=\d+/, '') + (n > 1 ? `&n=${n}` : '');
+      history.replaceState(null, '', location.pathname + location.search + (n > 1 ? `#n=${n}` : ''));
+      updateNav(); if (refit) refit();
+    }
+    lock.addEventListener('click', () => { locked = !locked; kept(key, locked ? n : null); draw(); });
+    draw();
+  }
 
   /* ---------- recipe page: column widths that make the ingredient table shortest ----------
      Rule of 2026-12-11 ("Ingredient table layout" in CLAUDE.md). Every layout the columns could take is
@@ -289,6 +375,7 @@
      scripts/chef_lib.py fit_columns does the same for the Google Docs. */
   const PRINT_W = 699;           // Letter, 0.6in margins (@page in style.css): 7.3in at 96px/in, less the table border
   const PRINT_PT = 10;           // table font size in print
+  let refit = null;              // set once the table has been measured; call it after the text in the table changes
   function fitColumns() {
     const table = document.querySelector('table.ingredients');
     if (!table || !table.tHead || !table.tBodies[0] || !table.tBodies[0].rows.length) return;
@@ -413,6 +500,7 @@
     ready.then(() => {
       try { fitPrint(); } catch (e) { table.classList.remove('fit-print'); }
       run();
+      refit = () => { try { fitPrint(); } catch (e) { table.classList.remove('fit-print'); } run(); };
       let t, lastW = window.innerWidth;
       window.addEventListener('resize', () => { if (window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(t); t = setTimeout(run, 150); });
     });
@@ -542,7 +630,7 @@
       const entries = [], names = [];
       const byslug = Object.fromEntries(d.recipes.map(r => [r.slug, r]));
       for (const t of d.templates) if (s.t.includes(t.slug)) { names.push(t.name); t.items.forEach(i => entries.push({ ...i, section: i.section_resolved || i.section, from: t.name })); }
-      for (const [slug, m] of Object.entries(s.r)) { const r = byslug[slug]; if (!r) continue; names.push(m > 1 ? `${r.title} ×${m}` : r.title); r.ingredients.forEach(i => entries.push({ ...i, qty: (Number(i.qty) || 0) * m, from: r.title })); }
+      for (const [slug, m] of Object.entries(s.r)) { const r = byslug[slug]; if (!r) continue; names.push(m > 1 ? `${r.title} ×${m}` : r.title); r.ingredients.forEach(i => entries.push({ ...i, qty: Units.scaleQty(i, m), from: r.title })); }
       const rows = Units.merge(entries, d.units);
       const order = d.sections;
       rows.sort((a, b) => (order.indexOf(a.section) - order.indexOf(b.section)) || a.item.localeCompare(b.item));
@@ -569,7 +657,7 @@
         for (const c of secCustom) {
           const key = 'custom:' + c.id;
           const li = document.createElement('li');
-          li.className = 'custom' + (ck[key] ? ' done' : ''); li.dataset.sec = sec;
+          li.className = 'custom' + (c.by ? ' build' : '') + (ck[key] ? ' done' : ''); li.dataset.sec = sec;
           li.innerHTML = `<input type="checkbox" ${ck[key] ? 'checked' : ''}> <input class="amt" placeholder="qty" value="${esc(c.amount)}"> <input class="item" placeholder="your item" value="${esc(c.item)}"> <button class="btn small x no-print" title="Remove">×</button>`;
           li.querySelector('input[type=checkbox]').addEventListener('change', e => { const k = checked(); if (e.target.checked) k[key] = 1; else delete k[key]; setChecked(k); li.classList.toggle('done', e.target.checked); if (hide) render(); });
           const save = () => { const l = getCustom(); const row = l.find(x => x.id === c.id); if (row) { row.amount = li.querySelector('input.amt').value; row.item = li.querySelector('input.item').value; setCustom(l); } };
@@ -587,5 +675,5 @@
     data().then(() => { syncSwitch(); syncPicker(); render(); updateNav(); startPolling(); });
   }
 
-  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, addItems, refresh: updateNav, pull, showItem };
+  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, stepper, kept, clampScale, refresh: updateNav, pull, showItem };
 })(window);

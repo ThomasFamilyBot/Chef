@@ -141,5 +141,31 @@
     });
   }
 
-  global.Units = { merge, fmtVolume, fmtWeight, fmtCount, frac, fracHTML, family };
+  // An amount as written ("2 1/2 fl oz", "1/4 cup + 2 TBLS", "30 leaves + 10 sprigs"), for n times the recipe.
+  // Sizes, temperatures and anything "per drink" stay as they are: "1 (4 1/2-inch) piece" becomes "2 (4 1/2-inch) pieces".
+  const ONES = /\b(cup|strip|cube|dash|bunch|sprig|piece|section|slice|wedge|bag|leaf|seed|drop|stick|stalk|can|bottle|marg|lime|lemon|orange)\b/;
+  const ONES_PL = { ...PLURAL, cup: 'cups', strip: 'strips', cube: 'cubes', section: 'sections', wedge: 'wedges', seed: 'seeds', drop: 'drops', marg: 'margs', lime: 'limes', lemon: 'lemons', orange: 'oranges' };
+  function scaleText(text, n) {
+    text = String(text == null ? '' : text);
+    if (!(n > 1) || /\bper\b/i.test(text)) return text;
+    const out = text.replace(/^dash\b/i, '1 dash').split(' + ').map(part => {
+      const sizes = [];
+      const t = part.replace(/\([^)]*inch[^)]*\)/g, m => { sizes.push(m); return '\u0001'; })
+        .replace(/(\d+ \d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?)(?![\d\/.]*[\s-]*(?:inch|°|%|"))/g, m => {
+          const v = m.split(' ').reduce((s, x) => { const [a, b] = x.split('/'); return s + (b ? a / b : Number(a)); }, 0) * n;
+          return frac(v) + (v > 1 + EPS ? '\u0002' : '');      // marks a number whose unit becomes plural
+        });
+      return t.replace(/\u0002([^\u0002\d]*)/g, (m, after) => after.replace(ONES, w => ONES_PL[w])).replace(/\u0001/g, () => sizes.shift());
+    }).join(' + ');
+    // eight fluid ounces or more is easier to pour by the cup
+    const fl = out.match(/^(?:(\d+) )?(?:(\d+)\/(\d+)|(\d+)) fl oz$/);
+    if (!fl) return out;
+    const oz = Number(fl[1] || 0) + (fl[4] ? Number(fl[4]) : fl[2] / fl[3]);
+    return oz >= 8 ? `${out} (${fmtVolume(oz * 6)})` : out;
+  }
+
+  // How many of an item to buy for n times the recipe. covers: one is enough for that many (one orange gives several strips of peel).
+  function scaleQty(i, n) { return (Number(i.qty) || 0) * (i.covers ? Math.ceil(n / i.covers) : n); }
+
+  global.Units = { scaleText, scaleQty, merge, fmtVolume, fmtWeight, fmtCount, frac, fracHTML, family };
 })(window);

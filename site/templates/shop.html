@@ -28,7 +28,7 @@
   <ul id="pick-recipes" class="plain">
   {% for r in recipes %}
     <li data-title="{{ r.title|lower }}"><label><input type="checkbox" data-recipe="{{ r.slug }}"> {{ r.title }}</label>
-      <span class="mult">× <input type="number" min="1" max="9" step="1" value="1" data-mult="{{ r.slug }}" title="multiplier"></span></li>
+      <span class="mult">× <input type="number" min="1" max="50" step="1" value="1" data-mult="{{ r.slug }}" title="multiplier"></span></li>
   {% endfor %}
   </ul>
   </details>

@@ -78,6 +78,8 @@ def check(path, sections):
             errs.append(f"{where}: unit {ing['unit']!r} not in vocabulary")
         if ing.get("qty") is not None and not isinstance(ing["qty"], (int, float)):
             errs.append(f"{where}: qty must be a number")
+        if "covers" in ing and (not isinstance(ing["covers"], int) or ing["covers"] < 1):
+            errs.append(f"{where}: covers must be a whole number, 1 or more")
         m = str(ing.get("measure", ""))
         if any(ch in m for ch in FRACTION_GLYPHS):
             errs.append(f"{where}: unicode fraction glyph in measure {m!r}; write 1/2 etc.")
