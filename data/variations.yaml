@@ -29,17 +29,6 @@
   - {id: aperitivo, name: Bitter aperitivo, item: Campari, base: campari, types: [aperitivo], weight: 1}
   named:
   - {slug: snowy-negroni, note: "Clear and gentler: Cocchi Americano for the Campari, dry vermouth for the sweet"}
-- recipe: mai-tai
-  axes:
-  - {key: funky, name: Funky, low: Mild, high: Bold}
-  - {key: rich, name: Rich, low: Light, high: Lush}
-  - {key: citrus, name: Citrus, low: Soft, high: Bold}
-  - {key: style, name: Style, low: Classic, high: Adventurous}
-  slots:
-  - {id: base-rum, name: Base rum, item: Aged Rum, base: appleton-estate-signature, types: [aged-rum], weight: 1.25}
-  - {id: character-rum, name: Character rum, item: Rhum Agricole, base: clement-vsop, types: [character-rum], weight: 1}
-  - {id: orange, name: Orange liqueur, item: Orange Liqueur, base: ferrand-dry-curacao, types: [orange-liqueur], weight: 0.6}
-  - {id: orgeat, name: Orgeat, item: Orgeat, base: liber-co-almond-orgeat, types: [orgeat], weight: 0.5}
 - recipe: martini
   axes:
   - {key: botanical, name: Botanic, low: Subtle, high: Bold}
