@@ -57,4 +57,6 @@ nutrition:
 
 - Ahin's preferred sous vide poached eggs: 146.5°F for 75 minutes.
 - Make as many as you like. The time and temperature stay the same as long as the eggs are covered by the water and it can move around them.
+- To try next: 149°F for 60 minutes, then 149°F for 45 minutes.
+- It takes an hour to pasteurize the eggs.
 - Prep time is an estimate (est.) for heating the bath.
