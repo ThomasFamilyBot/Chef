@@ -6,9 +6,9 @@ serves: 2 (2 eggs each)
 servings: 2
 times:
   prep: 15
-  cook: 75
+  cook: 60
   rest: null
-  total: 90
+  total: 75
 tags: [breakfast, eggs, sous-vide, vegetarian, gluten-free]
 drive_doc_id: 1H9FiWqRwsy0YSOzXrdV5XmzW3AdWhP3zHdiglW5yru8
 techniques_skip: [poach]
@@ -42,12 +42,12 @@ nutrition:
 ---
 **Heat the bath**
 
-- Set the sous vide bath to 146.5°F (63.6°C) and let it come fully up to temperature.
+- Set the sous vide bath to 149°F (65°C) and let it come fully up to temperature.
 
 **Cook the eggs**
 
 - Gently lower the whole eggs from `1 -> Eggs` into the bath, in their shells. No bag needed.
-- Cook 75 minutes at 146.5°F.
+- Cook 60 minutes at 149°F.
 
 **Serve**
 
@@ -55,8 +55,7 @@ nutrition:
 
 **Notes**
 
-- Ahin's preferred sous vide poached eggs: 146.5°F for 75 minutes.
+- Ahin's preferred sous vide poached eggs: 149°F for 60 minutes, the winner of the 2026-12-27 taste test. The earlier version was 146.5°F for 75 minutes.
 - Make as many as you like. The time and temperature stay the same as long as the eggs are covered by the water and it can move around them.
-- To try next: 149°F for 60 minutes, then 149°F for 45 minutes.
 - It takes an hour to pasteurize the eggs.
 - Prep time is an estimate (est.) for heating the bath.
