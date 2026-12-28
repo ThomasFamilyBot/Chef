@@ -13,6 +13,7 @@
   <p class="meta times"><b>Prep:</b> {{ r.times.prep|fmt_time }} &nbsp;|&nbsp; <b>Cook:</b> {{ r.times.cook|fmt_time }} &nbsp;|&nbsp; <b>Rest:</b> {{ r.times.rest|fmt_time }} &nbsp;|&nbsp; <b>Total:</b> {{ r.times.total|fmt_time }}</p>
   <div class="no-print actions">
     <button class="btn add" data-slug="{{ r.slug }}">+ Shopping list</button>
+    {% if (site.lists or [])|length > 1 %}<select id="add-to" class="add-to" aria-label="Whose shopping list" autocomplete="off">{% for n in site.lists %}<option>{{ n }}</option>{% endfor %}</select>{% endif %}
     {% if r.variations %}<a class="btn" id="vary" href="../variations.html#d={{ r.slug }}">Try variations</a>{% endif %}
     {% if r.slug in askable %}<a class="btn" href="../ask.html#{{ ahead[r.slug] or 'make-ahead=' ~ r.slug }}">Make ahead?</a>{% endif %}
     <button class="btn" onclick="window.print()">Print</button>

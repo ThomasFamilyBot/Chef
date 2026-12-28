@@ -8,6 +8,7 @@
   let DATA = null;
   let rerender = null;           // set by shopPage; called after a remote update
   let pushTimer = null, pulling = false;
+  let pageList = null;           // set by recipePage: the list this page's drop-down is on
 
   function base() { return document.querySelector('nav .brand').getAttribute('href').replace('index.html', ''); }
   async function data() {
@@ -18,7 +19,8 @@
   }
 
   /* ---------- per-list state ---------- */
-  function listName() { try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {} return CFG.lists[0]; }
+  function listName() { return pageList || savedList(); }
+  function savedList() { try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {} return CFG.lists[0]; }
   function setListName(n) { try { localStorage.setItem(LIST_KEY, n); } catch {} }
   function emptyState() { return { sel: { r: {}, t: [], m: [] }, custom: [], checked: {}, updated: 0 }; }
   function stateKey(n) { return 'chef.list.' + n; }
@@ -40,7 +42,7 @@
     return emptyState();
   }
   function saveState(s, { remote = true } = {}) {
-    s.updated = Date.now();
+    s.updated = Math.max(Date.now(), (s.updated || 0) + 1);     // always newer than the copy it was made from
     try { localStorage.setItem(stateKey(listName()), JSON.stringify(s)); } catch {}
     updateNav();
     if (remote) pushSoon();
@@ -107,19 +109,21 @@
     el.title = msg;
   }
   const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
-  function pushSoon() { if (!CFG.api) return; clearTimeout(pushTimer); status('Saving…', 'busy'); pushTimer = setTimeout(push, 800); }
-  async function push() {
-    if (!CFG.api) return;
-    const name = listName(), s = getState(name);
+  function pushSoon() { if (!CFG.api) return; clearTimeout(pushTimer); status('Saving…', 'busy'); pushTimer = setTimeout(() => push(), 800); }
+  async function push(name = listName()) {      // true = saved, 'stale' = the sheet had a newer copy, taken instead, false = not saved
+    if (!CFG.api) return true;
+    const s = getState(name);
     try {
       const res = await fetch(CFG.api, { method: 'POST', body: JSON.stringify({ list: name, updated: s.updated, state: { sel: s.sel, custom: s.custom, checked: s.checked } }), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, redirect: 'follow' });
       const txt = await res.text();
       let j; try { j = JSON.parse(txt); } catch (e) { throw new Error(res.status === 403 || /You need access|Sign in/i.test(txt) ? 'access' : 'badjson'); }
-      if (j.stale && j.state) { adopt(name, j); status('Updated from another phone', 'busy'); setTimeout(() => status('', 'ok'), 3000); }
-      else status('Saved to the shared list', 'ok');
+      if (j.stale && j.state) { adopt(name, j); status('Updated from another phone', 'busy'); setTimeout(() => status('', 'ok'), 3000); return 'stale'; }
+      if (!j.ok) throw new Error('refused');
+      status('Saved to the shared list', 'ok'); return true;
     } catch (e) {
       if (e && e.message === 'access') status('Not saved to the shared sheet: its web app is not set to "Anyone" (fix in Apps Script → Manage deployments). Saved on this phone.', 'warn');
       else status('Offline. Saved on this phone; will sync when back online.', 'warn');
+      return false;
     }
   }
   function adopt(name, j) {
@@ -156,11 +160,12 @@
 
   /* ---------- nav ---------- */
   function updateNav() {
-    const s = getState();
-    const n = Object.keys(s.sel.r).length + s.sel.t.length;
+    const s = getState(), mine = getState(savedList()).sel;     // the count is for the list the List page opens on
+    const n = Object.keys(mine.r).length + mine.t.length;
     const el = document.getElementById('nav-count');
     if (el) el.textContent = n ? n : '';
     document.querySelectorAll('button.add[data-slug]').forEach(b => {
+      if (b.getAttribute('aria-busy') === 'true') return;
       const m = s.sel.r[b.dataset.slug], want = Number(b.dataset.mult) || m, on = !!m && m === want;
       const build = !m && b.dataset.mult && s.custom.some(c => c.by && c.by[b.dataset.slug]);
       b.textContent = on ? `✓ On ${listName()}'s list${m > 1 ? ` (×${m})` : ''}` : m ? `Update ${listName()}'s list to ×${want}`
@@ -169,13 +174,47 @@
     });
   }
   // m: how many times the recipe, on a page with a scale. On the list at another number: change the number, don't take it off.
-  function toggleRecipe(slug, m) {
+  function putRecipe(slug, m, on) {
     if (m && getCustom().some(c => c.by && c.by[slug])) setBuild(slug, null);
     const sel = getSel();
-    if (sel.r[slug] && (!m || sel.r[slug] === m)) delete sel.r[slug]; else sel.r[slug] = m || 1;
+    if (on) sel.r[slug] = m || sel.r[slug] || 1; else delete sel.r[slug];
     setSel(sel);
   }
-  document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) toggleRecipe(b.dataset.slug, Number(b.dataset.mult) || 0); });
+  // takes the sheet's copy of a list if it is newer than this phone's; throws when the sheet can't be read
+  async function freshen(name) {
+    if (!CFG.api) return;
+    const res = await fetch(CFG.api + (CFG.api.includes('?') ? '&' : '?') + 'list=' + encodeURIComponent(name) + '&_=' + Date.now(), { redirect: 'follow', signal: AbortSignal.timeout(20000) });
+    const j = await res.json();
+    if (!j.ok) throw new Error('refused');
+    if (j.state && (j.updated || 0) > (getState(name).updated || 0)) adopt(name, j);
+  }
+  /* An add button. The whole list is saved at once, so this phone's copy has to be current first: adding to an old
+     copy would wipe what others put on the list since. If the sheet can't be reached, nothing changes. */
+  async function tapAdd(b) {
+    if (b.getAttribute('aria-busy') === 'true') return;
+    const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on'), name = listName();
+    if (!CFG.api) { putRecipe(slug, m, on); return; }
+    const who = document.getElementById('add-to');
+    b.setAttribute('aria-busy', 'true'); b.textContent = on ? 'Adding…' : 'Removing…'; if (who) who.disabled = true;
+    let saved = false;
+    try {
+      for (let tries = 0; tries < 3 && saved !== true; tries++) {
+        await freshen(name);
+        const before = localStorage.getItem(stateKey(name));
+        putRecipe(slug, m, on);
+        clearTimeout(pushTimer);
+        const mine = getState(name).updated;
+        saved = await push(name);
+        if (saved === false && getState(name).updated === mine) { if (before === null) localStorage.removeItem(stateKey(name)); else localStorage.setItem(stateKey(name), before); }
+        if (saved === false) break;
+      }
+    } catch {}
+    if (who) who.disabled = false;
+    if (saved === true) setListName(name);       // the List page opens on the list just changed
+    else { b.textContent = 'Not saved. Try again'; await new Promise(r => setTimeout(r, 3000)); }
+    b.removeAttribute('aria-busy'); updateNav();
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) tapAdd(b); });
 
   (function () {
     const b = document.getElementById('theme-toggle'); if (!b) return;
@@ -324,7 +363,15 @@
     });
   }
 
-  function recipePage() { scaleRecipe(); updateNav(); strikeRows(); fitColumns(); }
+  // Whose list the add button is for. Every recipe page opens on the first list (asked for 2026-12-28), whichever was used last.
+  function pickList() {
+    const who = document.getElementById('add-to'); if (!who) return;
+    const use = n => { pageList = n; updateNav(); freshen(n).catch(() => {}); };
+    who.value = CFG.lists[0];
+    who.addEventListener('change', () => { setListName(who.value); use(who.value); });
+    use(who.value);
+  }
+  function recipePage() { pickList(); scaleRecipe(); updateNav(); strikeRows(); fitColumns(); }
 
   /* ---------- how many to make: a number with - and +, and a lock (drink recipes and the Variations page) ---------- */
   const SCALE_MAX = 50;
