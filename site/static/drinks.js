@@ -189,6 +189,7 @@
 
     const rows = () => shopping(drink(), now, st.n);
     function addButton() {
+      if ($('v-add').getAttribute('aria-busy') === 'true') return;
       const on = Chef.buildOnList(st.d, rows()), who = Chef.listName();
       $('v-add').textContent = on === 'same' ? `✓ On ${who}'s list` : on === 'differs' ? `Update ${who}'s list` : `+ ${who}'s list`;
       $('v-add').classList.toggle('on', on === 'same');
@@ -238,14 +239,19 @@
       if (p) { lock(dlg.dataset.slot, p.dataset.pick); st.shown = null; dlg.close(); again(`[data-change="${dlg.dataset.slot}"]`); }
       else if (e.target === dlg || e.target.closest('.close')) dlg.close();
     });
-    $('v-add').addEventListener('click', () => {
-      const who = Chef.listName(), many = st.n > 1 ? ` for ${st.n} drinks` : '';
-      if (addButton() === 'same') { Chef.setBuild(st.d, null); addButton(); $('v-status').textContent = `Taken off ${who}'s list.`; return; }
-      const done = Chef.setBuild(st.d, rows()), owned = now.filter(b => b.my_bar).map(b => b.name);
-      addButton();
+    $('v-add').addEventListener('click', async () => {
+      const b = $('v-add'); if (b.getAttribute('aria-busy') === 'true') return;
+      // the drink as it is now: it can be changed while the list is being saved
+      const who = Chef.listName(), many = st.n > 1 ? ` for ${st.n} drinks` : '', slug = st.d, title = drink().title;
+      const off = addButton() === 'same', want = off ? null : rows(), owned = now.filter(b => b.my_bar).map(b => b.name);
+      $('v-status').textContent = '';
+      const res = await Chef.tapList(b, off ? 'Removing…' : 'Adding…', who, () => Chef.setBuild(slug, want), addButton);
+      if (!res) { $('v-status').textContent = `${who}'s list could not be reached, so nothing changed.`; return; }
+      if (off) { $('v-status').textContent = `Taken off ${who}'s list.`; return; }
+      const done = res.done;
       $('v-status').textContent = `${done.rows} item${done.rows === 1 ? '' : 's'}${many} on ${who}'s list.`
         + (owned.length ? ` Not added, because you have them: ${owned.join(', ')}.` : '')
-        + (done.recipe ? ` This replaces the ${drink().title} recipe that was on the list.` : '');
+        + (done.recipe ? ` This replaces the ${title} recipe that was on the list.` : '');
     });
     $('v-share').addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(location.href); $('v-status').textContent = 'Link copied.'; }
@@ -253,6 +259,7 @@
     });
     window.addEventListener('hashchange', () => { st = open(); render(); });
     render();
+    Chef.freshen(Chef.listName()).then(addButton).catch(() => {});
   }
 
   /* ---------- Drinks page: filters and My bar ---------- */

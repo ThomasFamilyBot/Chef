@@ -8,7 +8,7 @@
   let DATA = null;
   let rerender = null;           // set by shopPage; called after a remote update
   let pushTimer = null, pulling = false;
-  let pageList = null;           // set by recipePage: the list this page's drop-down is on
+  let onList = null;             // set by changeList while it changes a list, whichever one is picked
 
   function base() { return document.querySelector('nav .brand').getAttribute('href').replace('index.html', ''); }
   async function data() {
@@ -19,8 +19,7 @@
   }
 
   /* ---------- per-list state ---------- */
-  function listName() { return pageList || savedList(); }
-  function savedList() { try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {} return CFG.lists[0]; }
+  function listName() { if (onList) return onList; try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {} return CFG.lists[0]; }
   function setListName(n) { try { localStorage.setItem(LIST_KEY, n); } catch {} }
   function emptyState() { return { sel: { r: {}, t: [], m: [] }, custom: [], checked: {}, updated: 0 }; }
   function stateKey(n) { return 'chef.list.' + n; }
@@ -160,8 +159,8 @@
 
   /* ---------- nav ---------- */
   function updateNav() {
-    const s = getState(), mine = getState(savedList()).sel;     // the count is for the list the List page opens on
-    const n = Object.keys(mine.r).length + mine.t.length;
+    const s = getState();
+    const n = Object.keys(s.sel.r).length + s.sel.t.length;
     const el = document.getElementById('nav-count');
     if (el) el.textContent = n ? n : '';
     document.querySelectorAll('button.add[data-slug]').forEach(b => {
@@ -188,31 +187,42 @@
     if (!j.ok) throw new Error('refused');
     if (j.state && (j.updated || 0) > (getState(name).updated || 0)) adopt(name, j);
   }
-  /* An add button. The whole list is saved at once, so this phone's copy has to be current first: adding to an old
-     copy would wipe what others put on the list since. If the sheet can't be reached, nothing changes. */
-  async function tapAdd(b) {
-    if (b.getAttribute('aria-busy') === 'true') return;
-    const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on'), name = listName();
-    if (!CFG.api) { putRecipe(slug, m, on); return; }
-    const who = document.getElementById('add-to');
-    b.setAttribute('aria-busy', 'true'); b.textContent = on ? 'Adding…' : 'Removing…'; if (who) who.disabled = true;
-    let saved = false;
+  /* Changes a list from an add button. The whole list is saved at once, so this phone's copy has to be current first:
+     adding to an old copy would wipe what others put on the list since. change() makes the change with the functions
+     above and may run again on a newer copy. Gives back { done: what change() returned }, or null when the sheet
+     can't be reached; then nothing has changed. */
+  async function changeList(name, change) {
+    const run = () => { onList = name; try { return change(); } finally { onList = null; } };
+    if (!CFG.api) return { done: run() };
     try {
-      for (let tries = 0; tries < 3 && saved !== true; tries++) {
+      for (let tries = 0; tries < 3; tries++) {
         await freshen(name);
-        const before = localStorage.getItem(stateKey(name));
-        putRecipe(slug, m, on);
+        const before = localStorage.getItem(stateKey(name)), done = run(), mine = getState(name).updated;
         clearTimeout(pushTimer);
-        const mine = getState(name).updated;
-        saved = await push(name);
-        if (saved === false && getState(name).updated === mine) { if (before === null) localStorage.removeItem(stateKey(name)); else localStorage.setItem(stateKey(name), before); }
-        if (saved === false) break;
+        const saved = await push(name);
+        if (saved === true) return { done };
+        if (saved === false) {
+          if (getState(name).updated === mine) { if (before === null) localStorage.removeItem(stateKey(name)); else localStorage.setItem(stateKey(name), before); }
+          break;
+        }
       }
     } catch {}
+    return null;
+  }
+  // the same with the button's own messages; label() puts its usual text back
+  async function tapList(b, busy, name, change, label) {
+    if (b.getAttribute('aria-busy') === 'true') return null;
+    const who = document.getElementById('add-to');
+    b.setAttribute('aria-busy', 'true'); b.textContent = busy; if (who) who.disabled = true;
+    const res = await changeList(name, change);
     if (who) who.disabled = false;
-    if (saved === true) setListName(name);       // the List page opens on the list just changed
-    else { b.textContent = 'Not saved. Try again'; await new Promise(r => setTimeout(r, 3000)); }
-    b.removeAttribute('aria-busy'); updateNav();
+    if (!res) { b.textContent = 'Not saved. Try again'; await new Promise(r => setTimeout(r, 3000)); }
+    b.removeAttribute('aria-busy'); updateNav(); label();
+    return res;
+  }
+  function tapAdd(b) {
+    const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on');
+    return tapList(b, on ? 'Adding…' : 'Removing…', listName(), () => putRecipe(slug, m, on), () => {});
   }
   document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) tapAdd(b); });
 
@@ -363,13 +373,15 @@
     });
   }
 
-  // Whose list the add button is for. Every recipe page opens on the first list (asked for 2026-12-28), whichever was used last.
+  // Whose list the add button is for: the last one picked in this browser, here or on the List page; the first list if none was.
   function pickList() {
     const who = document.getElementById('add-to'); if (!who) return;
-    const use = n => { pageList = n; updateNav(); freshen(n).catch(() => {}); };
-    who.value = CFG.lists[0];
-    who.addEventListener('change', () => { setListName(who.value); use(who.value); });
-    use(who.value);
+    const show = () => { who.value = listName(); updateNav(); };
+    const use = () => { show(); freshen(listName()).catch(() => {}); };
+    who.addEventListener('change', () => { setListName(who.value); use(); });
+    window.addEventListener('storage', e => { if (e.key === LIST_KEY) use(); });      // picked in another tab
+    window.addEventListener('pageshow', e => { if (e.persisted) use(); });            // back to a page kept in memory
+    use();
   }
   function recipePage() { pickList(); scaleRecipe(); updateNav(); strikeRows(); fitColumns(); }
 
@@ -786,15 +798,14 @@
   }
 
   /* ---------- menus ---------- */
-  function addMenu(id, on) {
-    return data().then(d => {
-      const m = d.menus.find(x => x.id === id); if (!m) return;
-      const s = getState();
-      s.sel.m = s.sel.m.filter(x => x !== id);
-      if (on) { s.sel.m.push(id); m.slugs.forEach(slug => { if (!s.sel.r[slug]) s.sel.r[slug] = 1; }); }
-      else { const keep = new Set(d.menus.filter(x => s.sel.m.includes(x.id)).flatMap(x => x.slugs)); m.slugs.forEach(slug => { if (!keep.has(slug)) delete s.sel.r[slug]; }); }
-      saveState(s);
-    });
+  function addMenu(id, on) { return data().then(d => putMenu(d, id, on)); }
+  function putMenu(d, id, on) {
+    const m = d.menus.find(x => x.id === id); if (!m) return;
+    const s = getState();
+    s.sel.m = s.sel.m.filter(x => x !== id);
+    if (on) { s.sel.m.push(id); m.slugs.forEach(slug => { if (!s.sel.r[slug]) s.sel.r[slug] = 1; }); }
+    else { const keep = new Set(d.menus.filter(x => s.sel.m.includes(x.id)).flatMap(x => x.slugs)); m.slugs.forEach(slug => { if (!keep.has(slug)) delete s.sel.r[slug]; }); }
+    saveState(s);
   }
   function menusPage() {
     updateNav();
@@ -802,7 +813,11 @@
     const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     document.querySelectorAll('details.menu-fold').forEach(f => { if (f.dataset.date && f.dataset.date < today) f.open = false; });
     if (location.hash) { const t = document.querySelector(location.hash + ' details.menu-fold'); if (t) { t.open = true; const p = t.closest('details.past'); if (p) p.open = true; } }
-    document.querySelectorAll('button.add-menu').forEach(b => b.addEventListener('click', () => addMenu(b.dataset.menu, true).then(() => { b.textContent = `✓ Added to ${listName()}'s list`; b.classList.add('on'); })));
+    document.querySelectorAll('button.add-menu').forEach(b => b.addEventListener('click', async () => {
+      const name = listName(), was = b.textContent, d = await data();
+      const res = await tapList(b, 'Adding…', name, () => putMenu(d, b.dataset.menu, true), () => { b.textContent = was; });
+      if (res) { b.textContent = `✓ Added to ${name}'s list`; b.classList.add('on'); }
+    }));
   }
 
   /* ---------- shopping list page ---------- */
@@ -908,5 +923,5 @@
     data().then(() => { syncSwitch(); syncPicker(); render(); updateNav(); startPolling(); });
   }
 
-  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, stepper, kept, clampScale, saveDrink, savedMessage, refresh: updateNav, pull, showItem };
+  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, tapList, freshen, stepper, kept, clampScale, saveDrink, savedMessage, refresh: updateNav, pull, showItem };
 })(window);
