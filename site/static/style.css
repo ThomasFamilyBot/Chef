@@ -45,6 +45,7 @@ code { background:var(--soft); padding:0 4px; border-radius:4px; font-size:.9em;
 .search { width:100%; font: inherit; font-size:1.05em; padding:11px 16px; border:1.5px solid var(--ink); border-radius:999px; background:var(--card); color:var(--ink); margin:8px 0; }
 .btn { font: inherit; font-size:.92em; font-weight:600; padding:6px 14px; border:1.5px solid var(--ink); border-radius:999px; background:var(--card); color:var(--ink); cursor:pointer; text-decoration:none; display:inline-block; }
 .btn.on, .tag.btn.on { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+select.add-to { font:inherit; font-size:.92em; padding:6px 10px; border:1.5px solid var(--ink); border-radius:999px; background:var(--card); color:var(--ink); }
 .btn.small { font-size:.82em; padding:4px 10px; }
 .tag { display:inline-block; font-size:.75em; font-weight:600; padding:1px 9px; border-radius:999px; background:var(--soft); color:var(--ink); margin:2px 4px 2px 0; }
 .tags { margin: 4px 0 10px; }
