@@ -43,19 +43,20 @@ ingredients:
     group: 1 -> Croutons
     qty: 0.25
     unit: cup
-  - measure: 1/2 loaf
+  - measure: 1/2 loaf (about 8 oz)
     item: Crusty Italian Bread
     prep: Hand-torn into small pieces
     group: 1 -> Croutons
     qty: 0.5
     unit: loaf
+    nutrition: {oz: 8}
 nutrition:
   computed: '2026-12-28'
   basis: whole recipe, ingredients as listed, raw weights; see line notes
   totals:
-    calories: 1166.6
-    protein_g: 28.57
-    fat_g: 67.13
+    calories: 1171.2
+    protein_g: 28.74
+    fat_g: 67.18
   lines:
   - item: Kosher Salt (as Salt)
     amount: 'To taste (to taste: counted as 0)'
@@ -93,11 +94,11 @@ nutrition:
     fat_g: 6.96
     source: 'USDA SR Legacy: Cheese, parmesan, grated'
   - item: Crusty Italian Bread (as Bread, Italian / baguette)
-    amount: 1/2 loaf (0.5 loaf at 450 g each)
-    oz: 7.94
-    calories: 582.8
-    protein_g: 21.35
-    fat_g: 6.14
+    amount: 1/2 loaf (about 8 oz) (override 8 oz)
+    oz: 8.0
+    calories: 587.4
+    protein_g: 21.52
+    fat_g: 6.19
     source: 'USDA SR Legacy: Bread, Italian'
   assumptions:
   - Values per oz from data/canonical_ingredients.csv (family custom entries first, then the cited source).
@@ -113,5 +114,6 @@ nutrition:
 
 **Notes**
 
+- Crusty Italian Bread: the 8 oz (about 225 g) is an estimate: half of a 16 oz loaf, the usual supermarket size. If your loaf is a different size, weigh out 8 oz.
 - These are the croutons from the library's [Caesar Salad with Crunchy Croutons](https://thomasfamilybot.github.io/Chef/r/caesar-salad-and-croutons.html), on their own page. The amounts are the same: enough for that salad, which serves 4-6.
 - Also good on the [Cauliflower Soup](https://thomasfamilybot.github.io/Chef/r/cauliflower-soup.html).
