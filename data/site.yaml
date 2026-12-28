@@ -29,6 +29,8 @@ equipment:
     detail: "Quart size. Write packing steps for quart containers (a 1 1/2 quart batch goes into 2 of them), not pints or one big tub."
   - name: Cuisipro Deluxe Food Mill
     detail: "Stainless food mill, about 12 cups capacity, with hooks that sit it over a pot or bowl. Three discs: 2 mm (fine: strains seeds and skins from tomatoes, berries, smooth purees), 3 mm (medium: riced potatoes), 4 mm (coarse: applesauce, rustic sauces and soups). Mill soft, cooked food only; raw or hard food can jam it. Dishwasher-safe. Added 2026-12-08."
+  - name: Zojirushi BB-PDC20 bread machine
+    detail: "Two kneading blades, both removable. Bakes without kneading: course 15 HOMEMADE, every cycle OFF except BAKE (1 minute to 1 hr 30 min). Baking pauses while the lid is open; after a bake it shows HOT and won't restart until it is under 104°F inside. Added 2026-12-28."
 
 # --- GitHub
 repo: ThomasFamilyBot/chef       # owner/repository
