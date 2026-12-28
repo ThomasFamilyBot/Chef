@@ -190,8 +190,8 @@
     const rows = () => shopping(drink(), now, st.n);
     function addButton() {
       if ($('v-add').getAttribute('aria-busy') === 'true') return;
-      const on = Chef.buildOnList(st.d, rows()), who = Chef.listName();
-      $('v-add').textContent = on === 'same' ? `✓ On ${who}'s list` : on === 'differs' ? `Update ${who}'s list` : `+ ${who}'s list`;
+      const who = Chef.picked(), on = who ? Chef.buildOnList(st.d, rows()) : 'none';
+      $('v-add').textContent = !who ? '+ Add to list' : on === 'same' ? `✓ On ${who}'s list` : on === 'differs' ? `Update ${who}'s list` : `+ ${who}'s list`;
       $('v-add').classList.toggle('on', on === 'same');
       return on;
     }
@@ -241,9 +241,11 @@
     });
     $('v-add').addEventListener('click', async () => {
       const b = $('v-add'); if (b.getAttribute('aria-busy') === 'true') return;
+      const asked = !Chef.picked();        // the button said "add", so never take the drink off a list just chosen
       // the drink as it is now: it can be changed while the list is being saved
-      const who = Chef.listName(), many = st.n > 1 ? ` for ${st.n} drinks` : '', slug = st.d, title = drink().title;
-      const off = addButton() === 'same', want = off ? null : rows(), owned = now.filter(b => b.my_bar).map(b => b.name);
+      const who = await Chef.chooseList(); if (!who) return;
+      const many = st.n > 1 ? ` for ${st.n} drinks` : '', slug = st.d, title = drink().title;
+      const off = asked ? false : addButton() === 'same', want = off ? null : rows(), owned = now.filter(b => b.my_bar).map(b => b.name);
       $('v-status').textContent = '';
       const res = await Chef.tapList(b, off ? 'Removing…' : 'Adding…', who, () => Chef.setBuild(slug, want), addButton);
       if (!res) { $('v-status').textContent = `${who}'s list could not be reached, so nothing changed.`; return; }
@@ -259,7 +261,7 @@
     });
     window.addEventListener('hashchange', () => { st = open(); render(); });
     render();
-    Chef.freshen(Chef.listName()).then(addButton).catch(() => {});
+    if (Chef.picked()) Chef.freshen(Chef.picked()).then(addButton).catch(() => {});
   }
 
   /* ---------- Drinks page: filters and My bar ---------- */
