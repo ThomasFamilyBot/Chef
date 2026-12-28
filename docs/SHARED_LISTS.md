@@ -16,7 +16,7 @@ To change the script later: edit it, then **Deploy → Manage deployments → ed
 ## How it behaves
 
 - The shopping page shows a switch with one button per name. The chosen list is remembered on that phone.
-- A recipe page has a drop-down beside its add button for whose list to add to. It starts on the last name picked in that browser, here or on the List page, or on the first name in `lists:` if none was picked yet.
+- A recipe page has a drop-down beside its add button for whose list to add to. It starts on the last name picked in that browser, here or on the List page, or on "Choose a list" if none was picked yet; any add button (recipes, menus, drinks) then asks whose list first.
 - An add button (recipes, menus, Variations) reads the shared list before it changes it, so it never overwrites what others added. If the sheet can't be reached it says "Not saved. Try again" and changes nothing.
 - Changes save about a second after you make them. Other phones pick them up within ~15 seconds while the page is open, and on every page load.
 - If the sheet can't be reached, the page keeps working from the phone's local copy and syncs when it can. The status line under the switch says which.

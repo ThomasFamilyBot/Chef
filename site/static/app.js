@@ -19,7 +19,13 @@
   }
 
   /* ---------- per-list state ---------- */
-  function listName() { if (onList) return onList; try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {} return CFG.lists[0]; }
+  // the list picked last in this browser; '' when none was (add buttons then ask, see chooseList)
+  function picked() {
+    if (onList) return onList;
+    try { const n = localStorage.getItem(LIST_KEY); if (n && CFG.lists.includes(n)) return n; } catch {}
+    return CFG.lists.length > 1 ? '' : CFG.lists[0];
+  }
+  function listName() { return picked() || CFG.lists[0]; }
   function setListName(n) { try { localStorage.setItem(LIST_KEY, n); } catch {} }
   function emptyState() { return { sel: { r: {}, t: [], m: [] }, custom: [], checked: {}, updated: 0 }; }
   function stateKey(n) { return 'chef.list.' + n; }
@@ -159,7 +165,7 @@
 
   /* ---------- nav ---------- */
   function updateNav() {
-    const s = getState();
+    const who = picked(), s = who ? getState() : emptyState();
     const n = Object.keys(s.sel.r).length + s.sel.t.length;
     const el = document.getElementById('nav-count');
     if (el) el.textContent = n ? n : '';
@@ -167,8 +173,8 @@
       if (b.getAttribute('aria-busy') === 'true') return;
       const m = s.sel.r[b.dataset.slug], want = Number(b.dataset.mult) || m, on = !!m && m === want;
       const build = !m && b.dataset.mult && s.custom.some(c => c.by && c.by[b.dataset.slug]);
-      b.textContent = on ? `✓ On ${listName()}'s list${m > 1 ? ` (×${m})` : ''}` : m ? `Update ${listName()}'s list to ×${want}`
-        : build ? `Replace the variation on ${listName()}'s list` : `+ ${listName()}'s list`;
+      b.textContent = !who ? '+ Add to list' : on ? `✓ On ${who}'s list${m > 1 ? ` (×${m})` : ''}` : m ? `Update ${who}'s list to ×${want}`
+        : build ? `Replace the variation on ${who}'s list` : `+ ${who}'s list`;
       b.classList.toggle('on', on);
     });
   }
@@ -220,9 +226,28 @@
     b.removeAttribute('aria-busy'); updateNav(); label();
     return res;
   }
-  function tapAdd(b) {
+  // the picked list, or, when this browser has none yet, asks whose and remembers it; '' = closed without choosing
+  function chooseList() {
+    if (picked()) return Promise.resolve(picked());
+    return new Promise(done => {
+      const dlg = document.createElement('dialog'); dlg.className = 'item-card'; dlg.setAttribute('aria-label', 'Choose a list');
+      dlg.innerHTML = `<div class="item-card-body"><button type="button" class="btn small close" aria-label="Close">×</button><h2>Choose a list</h2>
+        <ul class="v-list">${CFG.lists.map(n => `<li><button type="button" data-list="${esc(n)}">${esc(n)}</button></li>`).join('')}</ul></div>`;
+      let n = '';
+      dlg.addEventListener('click', e => { const b = e.target.closest('[data-list]'); if (b) n = b.dataset.list; if (b || e.target === dlg || e.target.closest('.close')) dlg.close(); });
+      dlg.addEventListener('close', () => {
+        dlg.remove();
+        if (n) { setListName(n); const who = document.getElementById('add-to'); if (who) who.value = n; }
+        done(n);
+      });
+      document.body.appendChild(dlg); dlg.showModal();
+    });
+  }
+  async function tapAdd(b) {
+    if (b.getAttribute('aria-busy') === 'true') return;
     const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on');
-    return tapList(b, on ? 'Adding…' : 'Removing…', listName(), () => putRecipe(slug, m, on), () => {});
+    const name = await chooseList(); if (!name) return;
+    return tapList(b, on ? 'Adding…' : 'Removing…', name, () => putRecipe(slug, m, on), () => {});
   }
   document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) tapAdd(b); });
 
@@ -373,11 +398,11 @@
     });
   }
 
-  // Whose list the add button is for: the last one picked in this browser, here or on the List page; the first list if none was.
+  // Whose list the add button is for: the last one picked in this browser, here or on the List page; "Choose a list" if none was.
   function pickList() {
     const who = document.getElementById('add-to'); if (!who) return;
-    const show = () => { who.value = listName(); updateNav(); };
-    const use = () => { show(); freshen(listName()).catch(() => {}); };
+    const show = () => { who.value = picked(); updateNav(); };
+    const use = () => { show(); if (picked()) freshen(picked()).catch(() => {}); };
     who.addEventListener('change', () => { setListName(who.value); use(); });
     window.addEventListener('storage', e => { if (e.key === LIST_KEY) use(); });      // picked in another tab
     window.addEventListener('pageshow', e => { if (e.persisted) use(); });            // back to a page kept in memory
@@ -593,7 +618,7 @@
     const add = document.querySelector(`button.add[data-slug="${slug}"]`), vary = document.getElementById('vary'), note = document.getElementById('scale-note'), lock = document.getElementById('scale-lock'), how = document.getElementById('scale-how'), said = document.getElementById('scale-saved');
     const cells = [...document.querySelectorAll('table.ingredients tbody td.measure, table.ingredients tbody td.prep, .directions .scales')].map(td => ({ td, html: td.innerHTML, text: td.dataset.raw }));
     const keptN = kept(key), hashN = new URLSearchParams(location.hash.slice(1)).get('n');
-    let locked = !!keptN && (!hashN || clampScale(hashN) === keptN), n = clampScale(locked ? keptN : hashN || getSel().r[slug] || 1);
+    let locked = !!keptN && (!hashN || clampScale(hashN) === keptN), n = clampScale(locked ? keptN : hashN || (picked() && getSel().r[slug]) || 1);
     const show = stepper(document.getElementById('scale-step'), () => n, v => { n = v; draw(); });
     function draw() {
       show(locked);
@@ -814,7 +839,8 @@
     document.querySelectorAll('details.menu-fold').forEach(f => { if (f.dataset.date && f.dataset.date < today) f.open = false; });
     if (location.hash) { const t = document.querySelector(location.hash + ' details.menu-fold'); if (t) { t.open = true; const p = t.closest('details.past'); if (p) p.open = true; } }
     document.querySelectorAll('button.add-menu').forEach(b => b.addEventListener('click', async () => {
-      const name = listName(), was = b.textContent, d = await data();
+      const name = await chooseList(); if (!name) return;
+      const was = b.textContent, d = await data();
       const res = await tapList(b, 'Adding…', name, () => putMenu(d, b.dataset.menu, true), () => { b.textContent = was; });
       if (res) { b.textContent = `✓ Added to ${name}'s list`; b.classList.add('on'); }
     }));
@@ -923,5 +949,5 @@
     data().then(() => { syncSwitch(); syncPicker(); render(); updateNav(); startPolling(); });
   }
 
-  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, buildOnList, setBuild, tapList, freshen, stepper, kept, clampScale, saveDrink, savedMessage, refresh: updateNav, pull, showItem };
+  global.Chef = { askPage, indexPage, recipePage, shopPage, menusPage, addMenu, getSel, setSel, data, listName, picked, chooseList, buildOnList, setBuild, tapList, freshen, stepper, kept, clampScale, saveDrink, savedMessage, refresh: updateNav, pull, showItem };
 })(window);
