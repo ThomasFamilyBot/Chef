@@ -4,7 +4,7 @@
 
 https://thomasfamilybot.github.io/Chef/
 
-- **Recipes**: search by title, ingredient, or any word in the directions. Click a tag to filter. Each recipe page has a **Print** button (the ingredient table stays on one page) and an add-to-list button with a drop-down beside it for whose list; the drop-down starts on the first name each time a recipe is opened.
+- **Recipes**: search by title, ingredient, or any word in the directions. Click a tag to filter. Each recipe page has a **Print** button (the ingredient table stays on one page) and an add-to-list button with a drop-down beside it for whose list; the drop-down remembers the last name picked in that browser.
 - **Filters** on the Recipes page: total time, course, protein, and an ingredient search box (comma-separated ingredients) that ranks recipes by how many of them they use.
 - **Menus**: dinners we've cooked, with the run of show. One tap adds every library recipe on a menu to the shopping list. Recipe pages show "Pairs well with" and the menus they're on.
 - **Drinks**: every drink recipe, with filters by spirit. **My bar** lists the bottles you own and what they can make.
