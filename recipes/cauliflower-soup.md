@@ -140,3 +140,7 @@ Paul Bertolli's soup from *Cooking by Hand*: four ingredients, no cream, and it 
 
 - If the soup is thicker than you like, thin it with the remaining 1/2 cup hot water. Reheat.
 - Serve hot, drizzled with extra-virgin olive oil and scattered with freshly ground black pepper.
+
+**Notes**
+
+- Recommended: top each bowl with [Tyler Florence Croutons](https://thomasfamilybot.github.io/Chef/r/tyler-florence-croutons.html). Add them at the table so they stay crunchy. One batch serves 4-6, so make a double batch for all 8 servings.
