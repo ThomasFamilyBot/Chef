@@ -1,8 +1,7 @@
 ---
 title: Martini
 reference:
-  text: Bitters & Bottles
-  url: https://www.bittersandbottles.com/pages/cocktail-builder
+  text: Family recipe
 serves: 1
 servings: 1
 times:
@@ -98,5 +97,5 @@ nutrition:
 - Procera Green Dot Gin: 47% alcohol, stronger than a standard 40% gin. Vodka works too.
 - Procera Green Dot Salt: the botanical salt from the small jar in the gin's box, so it isn't put on the shopping list. A dash is a light sprinkle. A strip of lemon peel or an olive can stand in for it.
 - Cocchi Extra Dry Vermouth di Torino: keep it in the fridge once it is open.
-- The gin, vermouth and salt are the household's own choice (December 2026). The amounts and method are from Bitters & Bottles; the stirring time is ChefBot's detail.
+- The gin, vermouth and salt are the household's own choice (December 2026). The stirring time is ChefBot's detail.
 - Nutrition: the salt and the bitters are not counted.
