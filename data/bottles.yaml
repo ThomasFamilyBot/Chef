@@ -510,7 +510,7 @@ bottles:
     name: Bitters & Bottles
     url: https://www.bittersandbottles.com/products/dolin-vermouth-dry
   my_bar: false
-- name: Cocchi Extra Dry
+- name: Cocchi Extra Dry Vermouth di Torino
   type: dry-vermouth
   scores:
     botanical: 3
@@ -560,6 +560,12 @@ bottles:
   fresh: true
   buy: Lemon
   section: Produce
+  serve:
+    measure: 1 strip
+    qty: 1
+    unit: each
+    covers: 4
+    step: Squeeze the lemon peel from 2 → Garnish, skin side down, over the drink and drop it in.
   my_bar: false
 - name: La Saum Martini Olives
   type: martini-garnish
@@ -570,6 +576,10 @@ bottles:
   source:
     name: Bitters & Bottles
     url: https://www.bittersandbottles.com/products/la-saum-martini-olives
+  serve:
+    measure: 1 olive
+    qty: 1
+    unit: each
   my_bar: false
 - name: Jack Rudy Vermouth Brined Olives
   type: martini-garnish
@@ -580,6 +590,10 @@ bottles:
   source:
     name: Bitters & Bottles
     url: https://www.bittersandbottles.com/products/jack-rudy-vermouth-brined-olives
+  serve:
+    measure: 1 olive
+    qty: 1
+    unit: each
   my_bar: false
 - name: Divina Smoked Kalamata Olives
   type: martini-garnish
@@ -590,4 +604,33 @@ bottles:
   source:
     name: Bitters & Bottles
     url: https://www.bittersandbottles.com/products/divina-smoked-kalamata-olives
+  serve:
+    measure: 1 olive
+    qty: 1
+    unit: each
+  my_bar: false
+- name: Procera Green Dot Gin
+  type: gin
+  scores:
+    sweet: 2
+    bitter: 2
+    botanical: 5
+    citrus: 2
+    savory: 3
+  scored_by: chefbot
+  source:
+    name: Distiller
+    url: https://distiller.com/spirits/procera-green-dot-gin
+  notes: 47% abv, all juniper
+  my_bar: false
+- name: Procera Green Dot Salt
+  type: martini-garnish
+  scores:
+    botanical: 4
+    savory: 4
+  scored_by: estimate
+  source:
+    name: Procera
+    url: https://www.proceragin.com/products/pre-order-limited-release-procera-green-dot-2025-vintage
+  notes: Comes in a small jar with the gin
   my_bar: false

@@ -28,6 +28,8 @@ bottles:
   my_bar: true
 ```
 
+`serve: {measure: 1 strip, qty: 1, unit: each, covers: 4, step: "..."}` is optional: the amount (and direction) to use when this bottle replaces a base that is measured another way, such as a strip of lemon peel for a dash of salt.
+
 Change it with `scripts/bottle.py` (`list`, `add`, `have`, `out`).
 
 ## How many to make

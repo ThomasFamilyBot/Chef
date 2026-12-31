@@ -40,6 +40,12 @@ def check(path, sections):
         errs.append("servings must be a number")
     if not r.get("body_md"):
         errs.append("directions body is empty")
+    pic = r.get("picture")
+    if pic is not None:
+        if not isinstance(pic, dict) or not {"file", "still", "alt"} <= set(pic):
+            errs.append("picture needs file, still and alt (docs/RECIPE_FORMAT.md)")
+        else:
+            errs += [f"picture: site/static/recipes/{pic[k]} not found" for k in ("file", "still") if not (ROOT / "site" / "static" / "recipes" / pic[k]).exists()]
     skip = r.get("techniques_skip")
     if skip is not None:
         terms = {g["term"].lower() for g in load_techniques()}

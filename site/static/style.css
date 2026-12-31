@@ -76,6 +76,9 @@ select.add-to { font:inherit; font-size:.92em; padding:6px 10px; border:1.5px so
 /* recipe page */
 .recipe-head { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px 10px; margin-top:12px; box-shadow:var(--shadow); }
 .recipe-head h1 { margin:.1em 0 .3em; }
+.recipe-pic { float:right; width:clamp(104px, 32%, 180px); margin:2px 0 10px 14px; }
+.recipe-pic img { display:block; width:100%; height:auto; border-radius:10px; }
+.recipe-head::after { content:""; display:block; clear:both; }
 .recipe-head .ref, .recipe-head .meta { margin: 3px 0; }
 .recipe-head .times b { color:var(--muted); font-weight:500; }
 table { border-collapse: separate; border-spacing:0; width:100%; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:var(--shadow); }

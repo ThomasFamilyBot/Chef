@@ -3,6 +3,7 @@
 {% block content %}
 <article class="recipe" data-slug="{{ r.slug }}">
 <header class="recipe-head">
+  {% if r.picture %}<picture class="recipe-pic no-print"><source media="(prefers-reduced-motion: reduce)" srcset="../static/recipes/{{ r.picture.still }}"><img src="../static/recipes/{{ r.picture.file }}" alt="{{ r.picture.alt }}"{% if r.picture.width %} width="{{ r.picture.width }}" height="{{ r.picture.height }}"{% endif %} decoding="async"></picture>{% endif %}
   <h1>{% if r.reference.url %}<a class="title-link" href="{{ r.reference.url }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}</h1>
   <p class="ref">Reference:
     {% if r.reference.url %}<a href="{{ r.reference.url }}">{{ r.reference.text }}{% if r.reference.url_text and r.reference.url_text != r.reference.text %} — {{ r.reference.url_text }}{% endif %}</a>{% else %}{{ r.reference.text }}{% endif %}
