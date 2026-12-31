@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the static site into dist/."""
-import hashlib, sys, re, json, shutil, pathlib, datetime
+import hashlib, struct, sys, re, json, shutil, pathlib, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import markdown
 from shop_units import item_units
@@ -112,6 +112,11 @@ def main():
             pairs_by.setdefault(b, []).append((by_slug[a], why))
     glossary = load_techniques()
     for r in recipes:
+        if r.get("picture"):       # the image's size, so the page doesn't jump while it loads
+            with (SITE / "static" / "recipes" / r["picture"]["file"]).open("rb") as f:
+                head = f.read(10)
+            if head[:3] == b"GIF":
+                r["picture"]["width"], r["picture"]["height"] = struct.unpack("<HH", head[6:10])
         r["techniques"] = find_techniques(r["body_md"], glossary, r.get("techniques_skip"))
         r["body_html"] = md(r["body_md"])
         for a in (r.get("scaling") or {}).get("amounts") or []:      # amounts inside a drink's directions, scaled on the page (app.js)

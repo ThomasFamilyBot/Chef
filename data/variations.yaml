@@ -35,7 +35,7 @@
   - {key: botanical, name: Botanic, low: Subtle, high: Bold}
   - {key: savory, name: Savory, low: Clean, high: Savory}
   slots:
-  - {id: spirit, name: Gin or vodka, item: Gin, base: beefeater, types: [gin, vodka], weight: 2, pick: true, base_for: {vodka: titos}}
-  - {id: vermouth, name: Dry vermouth, item: Dry Vermouth, base: dolin-dry, types: [dry-vermouth], weight: 1}
-  - {id: garnish, name: Twist or olive, item: Lemon, base: lemon-twist, types: [martini-garnish], weight: 0.5, garnish: true,
-     step: {was: "Squeeze the lemon peel from 2 → Garnish, skin side down, over the drink and drop it in.", now: "Drop in the garnish from 2 → Garnish."}}
+  - {id: spirit, name: Gin or vodka, item: Procera Green Dot Gin, base: procera-green-dot-gin, types: [gin, vodka], weight: 2, pick: true, base_for: {vodka: titos}}
+  - {id: vermouth, name: Dry vermouth, item: Cocchi Extra Dry Vermouth di Torino, base: cocchi-extra-dry-vermouth-di-torino, types: [dry-vermouth], weight: 1}
+  - {id: garnish, name: Garnish, item: Procera Green Dot Salt, base: procera-green-dot-salt, types: [martini-garnish], weight: 0.5, garnish: true,
+     step: {was: "Sprinkle the salt from 2 → Garnish lightly over the drink.", now: "Drop in the garnish from 2 → Garnish."}}

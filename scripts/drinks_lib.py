@@ -91,6 +91,9 @@ def check_bottle(b):
             errs.append(f"{b['name']}: {k} must be 1 to 5, got {v!r}")
     if b.get("scored_by") not in SCORED_BY:
         errs.append(f"{b['name']}: scored_by must be one of {SCORED_BY}")
+    serve = b.get("serve")
+    if serve is not None and not (isinstance(serve, dict) and {"measure", "qty", "unit"} <= set(serve) <= {"measure", "qty", "unit", "covers", "step"}):
+        errs.append(f"{b['name']}: serve needs measure, qty and unit (covers and step are optional)")
     src = b.get("source") or {}
     if b.get("scored_by") in ("source", "chefbot") and not (src.get("name") and src.get("url")):
         errs.append(f"{b['name']}: needs source name and url (or scored_by: estimate)")
@@ -157,5 +160,5 @@ def page_data(recipes_by_slug):
             "ingredients": [{"measure": str(i["measure"]), "item": i["item"], "section": i["section_resolved"], "shop": i.get("shop", True),
                              "qty": i.get("qty"), "unit": i.get("unit"), "covers": i.get("covers"), "slot": slot_of.get(i["item"])} for i in r["ingredients"]],
         })
-    keep = ("id", "name", "type", "scores", "scored_by", "source", "my_bar", "fresh", "buy", "section", "notes")
+    keep = ("id", "name", "type", "scores", "scored_by", "source", "my_bar", "fresh", "buy", "section", "notes", "serve")
     return {"drinks": drinks, "bottles": [{k: b[k] for k in keep if b.get(k)} for b in load_bottles()]}

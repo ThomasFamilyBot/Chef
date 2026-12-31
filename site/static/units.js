@@ -143,8 +143,8 @@
 
   // An amount as written ("2 1/2 fl oz", "1/4 cup + 2 TBLS", "30 leaves + 10 sprigs"), for n times the recipe.
   // Sizes, temperatures and anything "per drink" stay as they are: "1 (4 1/2-inch) piece" becomes "2 (4 1/2-inch) pieces".
-  const ONES = /\b(cup|strip|cube|dash|bunch|sprig|piece|section|slice|wedge|bag|leaf|seed|drop|stick|stalk|can|bottle|marg|lime|lemon|orange)\b/;
-  const ONES_PL = { ...PLURAL, cup: 'cups', strip: 'strips', cube: 'cubes', section: 'sections', wedge: 'wedges', seed: 'seeds', drop: 'drops', marg: 'margs', lime: 'limes', lemon: 'lemons', orange: 'oranges' };
+  const ONES = /\b(cup|strip|cube|dash|bunch|sprig|piece|section|slice|wedge|bag|leaf|seed|drop|stick|stalk|can|bottle|marg|lime|lemon|orange|olive)\b/;
+  const ONES_PL = { ...PLURAL, cup: 'cups', strip: 'strips', cube: 'cubes', section: 'sections', wedge: 'wedges', seed: 'seeds', drop: 'drops', marg: 'margs', lime: 'limes', lemon: 'lemons', orange: 'oranges', olive: 'olives' };
   function scaleText(text, n) {
     text = String(text == null ? '' : text);
     if (!(n > 1) || /\bper\b/i.test(text)) return text;

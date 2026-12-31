@@ -105,12 +105,15 @@
     return drink.slots.filter(s => !s.garnish && !bottles.some(b => s.types.includes(b.type) && (b.my_bar || b.fresh)));
   }
 
+  // the amount to use of a bottle: the recipe's, unless another bottle stands in and is measured its own way (a strip of peel for a dash of salt)
+  const amount = (slot, b, ing) => b.id !== slot.base && b.serve ? { ...ing, covers: undefined, ...b.serve } : ing;
+
   // what "add to list" adds for n drinks: the chosen bottles we don't own, then the recipe's other ingredients (rows for Chef.setBuild)
   function shopping(drink, chosen, n) {
     const Units = global.Units;
     const out = [];
     drink.slots.forEach((s, i) => {
-      const b = chosen[i], ing = drink.ingredients.find(x => x.slot === s.id); if (b.my_bar) return;
+      const b = chosen[i], ing = amount(s, b, drink.ingredients.find(x => x.slot === s.id)); if (b.my_bar || (b.id === s.base && !ing.shop)) return;
       if (b.fresh) out.push({ section: b.section, item: b.buy, qty: Units.scaleQty(ing, n), unit: ing.unit });
       else out.push({ section: 'Beverages, Beer & Wine', item: b.name, qty: ing.qty * n, unit: ing.unit, as: s.garnish ? 'jar' : 'bottle' });
     });
@@ -121,12 +124,12 @@
   // the drink's recipe with the chosen bottles in it, for Chef.saveDrink
   function asRecipe(drink, chosen) {
     const r = drink.recipe, at = item => drink.slots.findIndex(s => s.item === item);
-    const swaps = drink.slots.filter((s, i) => s.step && chosen[i].id !== s.base).map(s => s.step);
+    const swaps = drink.slots.flatMap((s, i) => s.step && chosen[i].id !== s.base ? [{ was: s.step.was, now: (chosen[i].serve || {}).step || s.step.now }] : []);
     return { ...r,
       ingredients: r.ingredients.map(x => {
         const i = at(x.item), b = chosen[i]; if (!b) return x;
-        const same = b.id === drink.slots[i].base && b.fresh;
-        return same ? x : { ...x, measure: drink.slots[i].step ? '1' : x.measure, item: b.name, prep: typeName(b.type) };
+        const same = b.id === drink.slots[i].base && (b.fresh || b.name === x.item);
+        return same ? x : { ...x, shop: true, measure: amount(drink.slots[i], b, x).measure, item: b.name, prep: typeName(b.type) };
       }),
       steps: r.steps.map(g => ({ ...g, s: g.s.map(t => swaps.reduce((y, w) => y.replace(w.was, () => w.now), t)) })) };
   }
@@ -168,10 +171,10 @@
       }).join('');
       $('v-bar').checked = st.barOnly; $('v-bar').disabled = !hasBar || st.fixed; $('v-bar-none').hidden = hasBar;
       $('v-slots').innerHTML = d.slots.map((s, i) => {
-        const b = now[i], locked = st.fixed || st.locks[s.id] === b.id, ing = d.ingredients.find(x => x.slot === s.id);
+        const b = now[i], locked = st.fixed || st.locks[s.id] === b.id, ing = amount(s, b, d.ingredients.find(x => x.slot === s.id));
         const kinds = s.pick ? `<div class="v-kinds" role="group" aria-label="${esc(s.name)}">${s.types.map(t => `<button type="button" class="btn small${b.type === t ? ' on' : ''}" data-kind="${t}" data-slot="${s.id}" aria-pressed="${b.type === t}"${off}>${esc(typeName(t))}</button>`).join('')}</div>` : '';
         return `<li class="card v-slot${locked ? ' locked' : ''}">
-          <div class="muted small v-role">${esc(s.name)}${b.fresh ? '' : ` · ${global.Units.fracHTML(esc(global.Units.scaleText(ing.measure, st.n)))}`}</div>${kinds}
+          <div class="muted small v-role">${esc(s.name)} · ${global.Units.fracHTML(esc(global.Units.scaleText(ing.measure, st.n)))}</div>${kinds}
           <div class="card-title v-bottle">${esc(b.name)}</div>
           <div class="small">${scoreLine(b, d.axes)}</div>
           <div class="muted small">${sourceLine(b)}${b.my_bar ? ' <span class="tag">My bar</span>' : st.barOnly && !b.fresh ? ' <span class="tag">Not in My bar</span>' : ''}</div>
