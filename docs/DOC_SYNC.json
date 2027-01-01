@@ -89,12 +89,6 @@
   "pushed": "2026-12-11T20:58:38.766Z",
   "sha": "2a521b338f84a8f847c37c6b05eeca20a1b953dba61d3c8a87917b7e498c1abd"
  },
- "bachelor-farmer-popovers-thanksgiving-26": {
-  "doc": "1ZetXaIT8t2IE07VgcnKIVyOMwZSMhcMwtpn0TzMdOjI",
-  "method": "update",
-  "pushed": "2026-12-11T20:58:32.877Z",
-  "sha": "807e07a015357a95d34a32f9736bfd413d6f055ee77790f86c87209be1ff6b73"
- },
  "baked-fish-and-chips": {
   "doc": "1Abqw_BkuT73d5sbAyVj8b2qFdb6cy4LgYmHVos9m7DA",
   "method": "update",
@@ -779,12 +773,6 @@
   "pushed": "2026-12-11T21:06:45.569Z",
   "sha": "4356529ccd1e695370aba9bb62cb780271c7ed1efdab4642f36629e323c3baf7"
  },
- "red-wine-braised-beef-short-ribs-thanksgiving-26": {
-  "doc": "1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4",
-  "method": "update",
-  "pushed": "2026-12-11T21:06:41.728Z",
-  "sha": "2021a511a560c0e9b6024b37ec8ae51468cae157ce6602a8e6edc089040f6af3"
- },
  "rice-krispie-treat-ice-cream": {
   "doc": "10_DM7Fd-vZnjvERIryESrRTq-tTZMwuxSXH2e2AtpUg",
   "method": "update",
@@ -874,12 +862,6 @@
   "method": "update",
   "pushed": "2026-12-11T21:07:43.053Z",
   "sha": "f404d7e392759e85bee8e06a9177d677d80b189c4254a169dc696421d762d8d5"
- },
- "skillet-roasted-lamb-loins-with-herbs-thanksgiving-26": {
-  "doc": "1i5qDTgDhmSBPkePZ3-ts4XmbYnYl0OIOV2Z37m_0OoA",
-  "method": "update",
-  "pushed": "2026-12-11T21:07:37.733Z",
-  "sha": "e14d498b0de3e744aa51412be6e847cbf56e81b2c4df2dc2af5d25c350484af3"
  },
  "slow-roasted-glazed-pork-shoulder": {
   "doc": "15CDiOqOHWktHneYAoxQnYjvqJPBM3az1YzbZIpGpE_g",

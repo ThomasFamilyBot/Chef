@@ -338,3 +338,6 @@ Rule: never trash a doc before its replacement exists; log the old id, the new i
 | 2026-11-25 | red-wine-braised-beef-short-ribs-thanksgiving-26 | 1zBXvMzfIZxzyskqNm6l3bmTAO7caIZyEAUIhAI0MBL8 | 1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4 | fork-tender test and 200-205°F added; old doc trashed 2026-11-25 |
 | 2026-11-25 | red-wine-braised-beef-short-ribs | 19xRmKD6yYwhQzDbKw6XL9smndIBRzYDQ4cGBJjJoyxY | 1Qqo66_Zp2beS9uZUR0PF061cIUmoMy-OeIb3ydNv9AQ | fork-tender test and 200-205°F added; old doc trashed 2026-11-25 |
 | 2026-12-24 | mai-tai | 1rxzJfhCA8A6PGCpZz4s0QlabYa_N0xQpxoSEXyZNkv8 | none | recipe removed at the household's request |
+| 2027-01-01 | bachelor-farmer-popovers-thanksgiving-26 | 1ZetXaIT8t2IE07VgcnKIVyOMwZSMhcMwtpn0TzMdOjI | none | Thanksgiving 26 version past its delete_on date; menu back on the original |
+| 2027-01-01 | skillet-roasted-lamb-loins-with-herbs-thanksgiving-26 | 1i5qDTgDhmSBPkePZ3-ts4XmbYnYl0OIOV2Z37m_0OoA | none | Thanksgiving 26 version past its delete_on date; menu back on the original |
+| 2027-01-01 | red-wine-braised-beef-short-ribs-thanksgiving-26 | 1xm7553iTcSDm3x_CrH05oM_-I58yvZ9HbZV61IC2HT4 | none | Thanksgiving 26 version past its delete_on date; menu back on the original |
