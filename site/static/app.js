@@ -178,12 +178,19 @@
       b.classList.toggle('on', on);
     });
   }
+  // Ticks stay on the list after their recipe is taken off. Newly added ingredients are not bought yet, so adding clears
+  // theirs; otherwise last month's tick crosses the bread out (or hides it, with "hide checked" on). Needs DATA loaded.
+  function untick(s, things) {
+    const names = new Set((things || []).map(i => i.item.trim().toLowerCase()));
+    Object.keys(s.checked).forEach(k => { if (!k.startsWith('custom:') && names.has(k.slice(0, k.lastIndexOf('|')))) delete s.checked[k]; });
+  }
+  const ingredientsOf = slug => DATA?.recipes.find(r => r.slug === slug)?.ingredients;
   // m: how many times the recipe, on a page with a scale. On the list at another number: change the number, don't take it off.
   function putRecipe(slug, m, on) {
     if (m && getCustom().some(c => c.by && c.by[slug])) setBuild(slug, null);
-    const sel = getSel();
-    if (on) sel.r[slug] = m || sel.r[slug] || 1; else delete sel.r[slug];
-    setSel(sel);
+    const s = getState();
+    if (on) { if (!s.sel.r[slug]) untick(s, ingredientsOf(slug)); s.sel.r[slug] = m || s.sel.r[slug] || 1; } else delete s.sel.r[slug];
+    saveState(s);
   }
   // takes the sheet's copy of a list if it is newer than this phone's; throws when the sheet can't be read
   async function freshen(name) {
@@ -247,6 +254,7 @@
     if (b.getAttribute('aria-busy') === 'true') return;
     const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on');
     const name = await chooseList(); if (!name) return;
+    if (on) await data().catch(() => {});      // for the ingredients to untick; the recipe is added without them too
     return tapList(b, on ? 'Adding…' : 'Removing…', name, () => putRecipe(slug, m, on), () => {});
   }
   document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) tapAdd(b); });
@@ -828,7 +836,7 @@
     const m = d.menus.find(x => x.id === id); if (!m) return;
     const s = getState();
     s.sel.m = s.sel.m.filter(x => x !== id);
-    if (on) { s.sel.m.push(id); m.slugs.forEach(slug => { if (!s.sel.r[slug]) s.sel.r[slug] = 1; }); }
+    if (on) { s.sel.m.push(id); m.slugs.forEach(slug => { if (!s.sel.r[slug]) { untick(s, ingredientsOf(slug)); s.sel.r[slug] = 1; } }); }
     else { const keep = new Set(d.menus.filter(x => s.sel.m.includes(x.id)).flatMap(x => x.slugs)); m.slugs.forEach(slug => { if (!keep.has(slug)) delete s.sel.r[slug]; }); }
     saveState(s);
   }
@@ -880,9 +888,9 @@
       tpicks.forEach(i => i.checked = s.sel.t.includes(i.dataset.template));
       document.querySelectorAll('input[data-menu]').forEach(i => { i.checked = s.sel.m.includes(i.dataset.menu); });
     }
-    picks.forEach(i => i.addEventListener('change', () => { const s = getState(); if (i.checked) s.sel.r[i.dataset.recipe] = Number(document.querySelector(`input[data-mult="${i.dataset.recipe}"]`).value) || 1; else { delete s.sel.r[i.dataset.recipe]; if (DATA) s.sel.m = s.sel.m.filter(id => { const m = DATA.menus.find(x => x.id === id); return !(m && m.slugs.includes(i.dataset.recipe)); }); } saveState(s); syncPicker(); render(); }));
+    picks.forEach(i => i.addEventListener('change', () => { const s = getState(); if (i.checked) { untick(s, ingredientsOf(i.dataset.recipe)); s.sel.r[i.dataset.recipe] = Number(document.querySelector(`input[data-mult="${i.dataset.recipe}"]`).value) || 1; } else { delete s.sel.r[i.dataset.recipe]; if (DATA) s.sel.m = s.sel.m.filter(id => { const m = DATA.menus.find(x => x.id === id); return !(m && m.slugs.includes(i.dataset.recipe)); }); } saveState(s); syncPicker(); render(); }));
     mults.forEach(i => i.addEventListener('change', () => { const s = getState(); if (s.sel.r[i.dataset.mult]) { s.sel.r[i.dataset.mult] = Math.max(1, Number(i.value) || 1); saveState(s); render(); } }));
-    tpicks.forEach(i => i.addEventListener('change', () => { const s = getState(); s.sel.t = s.sel.t.filter(t => t !== i.dataset.template); if (i.checked) s.sel.t.push(i.dataset.template); saveState(s); render(); }));
+    tpicks.forEach(i => i.addEventListener('change', () => { const s = getState(); s.sel.t = s.sel.t.filter(t => t !== i.dataset.template); if (i.checked) { untick(s, DATA?.templates.find(t => t.slug === i.dataset.template)?.items); s.sel.t.push(i.dataset.template); } saveState(s); render(); }));
     document.querySelectorAll('input[data-menu]').forEach(i => i.addEventListener('change', () => addMenu(i.dataset.menu, i.checked).then(() => { syncPicker(); render(); })));
     document.getElementById('clear-sel').onclick = () => { const s = getState(); s.sel = { r: {}, t: [], m: [] }; s.custom = []; s.checked = {}; saveState(s); syncPicker(); render(); };
     document.getElementById('uncheck').onclick = () => { setChecked({}); render(); };
