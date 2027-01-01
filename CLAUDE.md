@@ -77,6 +77,7 @@ Every ingredient with the same `item` name is one row on the shopping list, with
 - **"To taste", pinches and dashes always show,** after a plus ("3 TBLS + to taste + 2 pinches"). The household chose this.
 - **A part that cannot be converted yet** also shows after a plus. That is a gap to fix: `validate.py` warns, naming the item and unit, and the fix is a portion weight (with its source) in the canonical table, or an entry in `data/buy_as.yaml`. Shopping-template lines ("1 bottle" of a staple) may stay after a plus and are not warned about.
 - **Keep names identical** for the same thing you buy (see "Canonical item names" in the recipe-intake skill). Different products keep different names (Fresh Thyme and Dried Thyme, a 15 oz and a 28 oz can).
+- **Adding a recipe, menu or template unticks its items** (`untick` in `site/static/app.js`, 2027-01-01): ticks outlive the recipe they were made for, so an old one would cross out something not bought yet.
 - Only `qty`/`unit` feed the list; the `measure` the cook reads never has to change for this.
 - **When the measure already says how many to buy** ("1 large (14 oz)" onion, "4 stalks (12 oz)" celery), `qty`/`unit` say it too (1 each, 4 stalk), so the list shows 1 onion rather than an average-weight guess. The stated weight moves to `nutrition: {oz: ...}` so calories don't change. `scripts/align_shop_units.py --write` does this; `validate.py` warns when a line needs it.
 
