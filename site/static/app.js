@@ -184,12 +184,18 @@
     const names = new Set((things || []).map(i => i.item.trim().toLowerCase()));
     Object.keys(s.checked).forEach(k => { if (!k.startsWith('custom:') && names.has(k.slice(0, k.lastIndexOf('|')))) delete s.checked[k]; });
   }
+  // After something is taken off: forget the ticks of items nothing left on the list needs. Needs DATA loaded.
+  function sweep(s) {
+    const rows = new Set(s.custom.map(c => 'custom:' + c.id));
+    const names = DATA && new Set([...Object.keys(s.sel.r).flatMap(slug => ingredientsOf(slug) || []), ...DATA.templates.filter(t => s.sel.t.includes(t.slug)).flatMap(t => t.items)].map(i => i.item.trim().toLowerCase()));
+    Object.keys(s.checked).forEach(k => { if (k.startsWith('custom:') ? !rows.has(k) : names && !names.has(k.slice(0, k.lastIndexOf('|')))) delete s.checked[k]; });
+  }
   const ingredientsOf = slug => DATA?.recipes.find(r => r.slug === slug)?.ingredients;
   // m: how many times the recipe, on a page with a scale. On the list at another number: change the number, don't take it off.
   function putRecipe(slug, m, on) {
     if (m && getCustom().some(c => c.by && c.by[slug])) setBuild(slug, null);
     const s = getState();
-    if (on) { if (!s.sel.r[slug]) untick(s, ingredientsOf(slug)); s.sel.r[slug] = m || s.sel.r[slug] || 1; } else delete s.sel.r[slug];
+    if (on) { if (!s.sel.r[slug]) untick(s, ingredientsOf(slug)); s.sel.r[slug] = m || s.sel.r[slug] || 1; } else { delete s.sel.r[slug]; sweep(s); }
     saveState(s);
   }
   // takes the sheet's copy of a list if it is newer than this phone's; throws when the sheet can't be read
@@ -254,7 +260,7 @@
     if (b.getAttribute('aria-busy') === 'true') return;
     const slug = b.dataset.slug, m = Number(b.dataset.mult) || 0, on = !b.classList.contains('on');
     const name = await chooseList(); if (!name) return;
-    if (on) await data().catch(() => {});      // for the ingredients to untick; the recipe is added without them too
+    await data().catch(() => {});      // for the ticks to clear; the recipe goes on or off without them too
     return tapList(b, on ? 'Adding…' : 'Removing…', name, () => putRecipe(slug, m, on), () => {});
   }
   document.addEventListener('click', e => { const b = e.target.closest('button.add[data-slug]'); if (b) tapAdd(b); });
@@ -837,7 +843,7 @@
     const s = getState();
     s.sel.m = s.sel.m.filter(x => x !== id);
     if (on) { s.sel.m.push(id); m.slugs.forEach(slug => { if (!s.sel.r[slug]) { untick(s, ingredientsOf(slug)); s.sel.r[slug] = 1; } }); }
-    else { const keep = new Set(d.menus.filter(x => s.sel.m.includes(x.id)).flatMap(x => x.slugs)); m.slugs.forEach(slug => { if (!keep.has(slug)) delete s.sel.r[slug]; }); }
+    else { const keep = new Set(d.menus.filter(x => s.sel.m.includes(x.id)).flatMap(x => x.slugs)); m.slugs.forEach(slug => { if (!keep.has(slug)) delete s.sel.r[slug]; }); sweep(s); }
     saveState(s);
   }
   function menusPage() {
@@ -856,7 +862,10 @@
 
   /* ---------- shopping list page ---------- */
   function shopPage() {
-    const fromHash = parseHash();
+    // render() keeps the list in the address. A tab the phone reloads later still has that old address, and taking it
+    // for a share link would put a list cleared since then back on everyone's phone. Only an address we didn't write is one.
+    let own = null; try { own = sessionStorage.getItem('chef.hash'); } catch {}
+    const fromHash = location.hash && location.hash === own ? null : parseHash();
     if (fromHash) { const s = getState(); s.sel = fromHash.sel; if (fromHash.custom.length) s.custom = fromHash.custom; saveState(s); }
     const groups = document.getElementById('groups');
     const picks = document.querySelectorAll('input[data-recipe]'), tpicks = document.querySelectorAll('input[data-template]');
@@ -888,15 +897,15 @@
       tpicks.forEach(i => i.checked = s.sel.t.includes(i.dataset.template));
       document.querySelectorAll('input[data-menu]').forEach(i => { i.checked = s.sel.m.includes(i.dataset.menu); });
     }
-    picks.forEach(i => i.addEventListener('change', () => { const s = getState(); if (i.checked) { untick(s, ingredientsOf(i.dataset.recipe)); s.sel.r[i.dataset.recipe] = Number(document.querySelector(`input[data-mult="${i.dataset.recipe}"]`).value) || 1; } else { delete s.sel.r[i.dataset.recipe]; if (DATA) s.sel.m = s.sel.m.filter(id => { const m = DATA.menus.find(x => x.id === id); return !(m && m.slugs.includes(i.dataset.recipe)); }); } saveState(s); syncPicker(); render(); }));
+    picks.forEach(i => i.addEventListener('change', () => { const s = getState(); if (i.checked) { untick(s, ingredientsOf(i.dataset.recipe)); s.sel.r[i.dataset.recipe] = Number(document.querySelector(`input[data-mult="${i.dataset.recipe}"]`).value) || 1; } else { delete s.sel.r[i.dataset.recipe]; if (DATA) s.sel.m = s.sel.m.filter(id => { const m = DATA.menus.find(x => x.id === id); return !(m && m.slugs.includes(i.dataset.recipe)); }); sweep(s); } saveState(s); syncPicker(); render(); }));
     mults.forEach(i => i.addEventListener('change', () => { const s = getState(); if (s.sel.r[i.dataset.mult]) { s.sel.r[i.dataset.mult] = Math.max(1, Number(i.value) || 1); saveState(s); render(); } }));
-    tpicks.forEach(i => i.addEventListener('change', () => { const s = getState(); s.sel.t = s.sel.t.filter(t => t !== i.dataset.template); if (i.checked) { untick(s, DATA?.templates.find(t => t.slug === i.dataset.template)?.items); s.sel.t.push(i.dataset.template); } saveState(s); render(); }));
+    tpicks.forEach(i => i.addEventListener('change', () => { const s = getState(); s.sel.t = s.sel.t.filter(t => t !== i.dataset.template); if (i.checked) { untick(s, DATA?.templates.find(t => t.slug === i.dataset.template)?.items); s.sel.t.push(i.dataset.template); } else sweep(s); saveState(s); render(); }));
     document.querySelectorAll('input[data-menu]').forEach(i => i.addEventListener('change', () => addMenu(i.dataset.menu, i.checked).then(() => { syncPicker(); render(); })));
     document.getElementById('clear-sel').onclick = () => { const s = getState(); s.sel = { r: {}, t: [], m: [] }; s.custom = []; s.checked = {}; saveState(s); syncPicker(); render(); };
     document.getElementById('uncheck').onclick = () => { setChecked({}); render(); };
     document.getElementById('blank-all').onclick = () => { data().then(d => { const l = getCustom(); d.sections.forEach(sec => l.push({ id: 'c' + Date.now() + Math.random().toString(36).slice(2, 6), section: sec, amount: '', item: '' })); setCustom(l); render(); }); };
     document.getElementById('blank-one').onclick = () => { addCustom('Other', '', ''); render(); };
-    document.getElementById('clear-custom').onclick = () => { setCustom([]); render(); };
+    document.getElementById('clear-custom').onclick = () => { const s = getState(); s.custom = []; sweep(s); saveState(s); render(); };
     document.getElementById('hide-checked').onchange = render;
     document.getElementById('pick-q').addEventListener('input', e => { const t = e.target.value.toLowerCase(); document.querySelectorAll('#pick-recipes li').forEach(li => li.hidden = t && !li.dataset.title.includes(t)); });
     document.getElementById('share').onclick = async () => {
@@ -909,6 +918,7 @@
       const d = await data();
       const st = getState(), s = st.sel;
       history.replaceState(null, '', location.pathname + (Object.keys(s.r).length || s.t.length || s.m.length || st.custom.length ? '#' + toHash(st) : ''));
+      try { sessionStorage.setItem('chef.hash', location.hash); } catch {}
       const entries = [], names = [];
       const byslug = Object.fromEntries(d.recipes.map(r => [r.slug, r]));
       for (const t of d.templates) if (s.t.includes(t.slug)) { names.push(t.name); t.items.forEach(i => entries.push({ ...i, section: i.section_resolved || i.section, from: t.name })); }
